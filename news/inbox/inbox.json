@@ -1,5 +1,15 @@
 [
 {
+"id": "60311ac13731b2f6",
+"title": "Team update: ZECsy Community Building grant",
+"link": "https://forum.zcashcommunity.com/t/team-update-zecsy-community-building-grant/59743",
+"published": "2026-11-28T17:35:17Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-11-28T17:37:10Z"
+},
+{
 "id": "2131d4eae239416d",
 "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
 "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
@@ -18,6 +28,16 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-11-28T16:37:11Z"
+},
+{
+"id": "97ce54937f2f5f0d",
+"title": "Zcash Grant Accountability Tracker",
+"link": "https://forum.zcashcommunity.com/t/zcash-grant-accountability-tracker/59737",
+"published": "2026-11-28T16:32:08Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-11-28T17:37:10Z"
 },
 {
 "id": "28ba82f0fcb5b2a6",
@@ -4898,26 +4918,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-21T18:07:09Z"
-},
-{
-"id": "291b52fa85ca4745",
-"title": "Grant Application - Zcash Mining Job Delivery Benchmark",
-"link": "https://forum.zcashcommunity.com/t/grant-application-zcash-mining-job-delivery-benchmark/59523",
-"published": "2026-11-21T17:10:32Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-21T17:37:08Z"
-},
-{
-"id": "78c5e48cc07206ef",
-"title": "Conservatism and Tolerance",
-"link": "https://forum.zcashcommunity.com/t/conservatism-and-tolerance/59522",
-"published": "2026-11-21T17:07:55Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-21T17:37:08Z"
 },
 {
 "id": "0e90985b959159a1",
