@@ -1,0 +1,124 @@
+{
+  "generated": "2026-11-28T21:32:00Z",
+  "mood": "calm",
+  "briefing": {
+    "developments": [
+      "The Block reported that World Liberty's reserve wallet sold about $20 million of ether to shore up a $75 million loan on Dolomite, a lending protocol co-founded by World Liberty's CTO, and that Binance is reviewing the WLFI trading.",
+      "Bitcoin drifted to about $59,150 on Kraken at 21:30 UK, down about 1.2% on the day, with the low of $58,890 still about $365 above Galaxy's $58,525 warning level.",
+      "Zcash slipped further to about $711, near its Saturday low of $710 and about 3% down on the day."
+    ],
+    "changed": "Little has moved since the afternoon edition. Bitcoin is about $220 lower and ZEC about $9 lower. The new detail is why World Liberty sold ether: to prop up a loan, according to The Block, and that more than $15 million of leveraged WLFI positions were liquidated.",
+    "question": "Does bitcoin hold above $58,525 into the weekly close, with no US market until Monday?",
+    "watch": "The bitcoin weekly close at 00:00 UK on Monday 30 November. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
+  },
+  "lead": {
+    "headline": "World Liberty sold ether to prop up loan, report says",
+    "standfirst": "The Trump-linked project's ether sale backed a $75 million loan on a protocol co-founded by its own technology chief, The Block reported, as bitcoin ended a quiet Saturday slightly lower.",
+    "body": [
+      "World Liberty Financial's strategic reserve wallet sold about $20 million of ether on Friday at an estimated loss of $19.3 million to shore up a $75 million loan on Dolomite, a lending protocol co-founded by World Liberty's chief technology officer Corey Caplan, The Block reported.",
+      "The project said that not a single WLFI token was sold in the process. WLFI nonetheless fell to a record low of $0.0158 on Binance and traded near $0.0171 on Saturday afternoon, down 52% in 24 hours, with more than $15 million of leveraged positions liquidated, according to The Block. Binance said it was reviewing the market activity and execution data.",
+      "Justin Sun, who is suing World Liberty, repeated his call for WLFI and the USD1 stablecoin to be delisted and alleged insider lending, without giving evidence, The Block reported. USD1 recovered to about $0.997 after briefly touching $0.94.",
+      "Bitcoin was little affected. It stood near $59,150 on Kraken at 21:30 UK, about 1.2% lower on the day, after a range of $58,890 to $60,200. Zcash slipped to about $711.",
+      "With no US trading until Monday, attention turns to bitcoin's weekly close at midnight on Sunday and the US jobs report on Friday."
+    ]
+  },
+  "headline": "A quiet Saturday evening: bitcoin near $59,150 and still above Galaxy's $58,525 level, ZEC near $711. The Block reported World Liberty's ether sale propped up a $75 million loan on a protocol co-founded by its CTO.",
+  "spoken": "Cryptonaire Post, evening edition. A quiet Saturday evening. Bitcoin is near fifty nine thousand one hundred and fifty dollars, about one per cent lower on the day, and still above Galaxy's warning level of fifty eight thousand five hundred. Zcash slipped to about seven hundred and eleven dollars. On World Liberty, The Block reported that its ether sale was made to shore up a seventy five million dollar loan on a protocol co-founded by its own technology chief, and Binance says it is reviewing the token's trading. The weekly close is at midnight on Sunday. Information only, not advice.",
+  "stories": [
+    {
+      "section": "Markets",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-11-28",
+      "status": "Developing",
+      "title": "World Liberty's ether sale propped up a $75m Dolomite loan, The Block reports",
+      "why": "The new detail: the $20 million ether sale shored up a $75 million loan on Dolomite, co-founded by World Liberty CTO Corey Caplan, and over $15 million of leveraged WLFI positions were liquidated in 24 hours. Binance said it is reviewing the market activity; USD1 was back near $0.997.",
+      "caveat": "Justin Sun's insider-lending allegation came without evidence; World Liberty says no WLFI tokens were sold.",
+      "note": {
+        "horizon": "swing",
+        "read": "Still contained to the project: bitcoin and the wider market barely moved, and USD1 held near its peg.",
+        "alt": "Conflict-of-interest questions around a Trump-linked project could add to US political scrutiny of crypto.",
+        "change": "A Binance finding or delisting, or USD1 losing its peg again for longer."
+      },
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602"},
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"}
+      ]
+    },
+    {
+      "section": "BTC",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-11-28",
+      "status": "No material change",
+      "title": "Bitcoin near $59,150, still above Galaxy's $58,525 level",
+      "why": "Kraken showed BTC near $59,150 at 21:30 UK, about $220 below the afternoon edition and 1.2% down on the day, after a 24-hour range of $58,890 to $60,200. No new low since the afternoon.",
+      "note": {
+        "horizon": "swing",
+        "read": "Slow weekend drift on thin trading, holding support so far.",
+        "alt": "Thin Sunday books can produce a sharp move either way before the weekly close.",
+        "change": "A weekly close below $58,525 at midnight Sunday; a move back above $61,000 would ease the pressure."
+      },
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"}
+      ]
+    },
+    {
+      "section": "ZEC",
+      "impact": "🟢",
+      "confidence": "High",
+      "date": "2026-11-28",
+      "status": "Developing",
+      "title": "ZEC slips to about $711, near the day's low",
+      "why": "Kraken showed ZEC near $711 at 21:30 UK, down from $720 in the afternoon and about 3% on the day, close to the Saturday low of $710. The NU7.1 coinholder and ZCAP polls still close at 02:59 UK on Tuesday.",
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"}
+      ]
+    },
+    {
+      "section": "Policy",
+      "impact": "🟢",
+      "confidence": "Medium",
+      "date": "2026-11-28",
+      "status": "New",
+      "title": "Latvia's central bank says a bitcoin reserve has 'never been discussed'",
+      "why": "Latvijas Banka deputy governor Santa Purgaile pushed back on the economics minister's call for a national bitcoin reserve and said tokenised bonds for 2027 are not confirmed, CoinDesk reported. A reminder that state bitcoin-reserve talk in Europe faces central-bank resistance.",
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"}
+      ]
+    },
+    {
+      "section": "Beyond",
+      "impact": "🟢",
+      "confidence": "Medium",
+      "date": "2026-11-28",
+      "status": "New",
+      "title": "Bank of Japan wants stablecoins linked to central bank money",
+      "why": "BOJ executive director Kazushige Kamiyama said stablecoins need reserve rules and links to central bank money, and warned automated collateral liquidations could worsen crashes, Decrypt reported. No new rules were announced.",
+      "sources": [
+        {"name": "Decrypt", "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking"}
+      ]
+    }
+  ],
+  "explained": {
+    "title": "Why a crypto project sells assets to protect a loan",
+    "body": [
+      "On crypto lending protocols, a borrower posts collateral worth more than the loan. If the collateral's value falls too far, the protocol automatically sells it to repay the lender, a liquidation, often at a poor price.",
+      "To avoid that, a borrower can repay part of the loan or add collateral, sometimes by selling other assets such as ether. That is what The Block reported World Liberty did, crystallising a loss to keep its loan safe."
+    ]
+  },
+  "investigating": [
+    "What will Binance's review of WLFI trading find? Evidence: a Binance statement or any exchange delisting notice.",
+    "Does bitcoin close the week above $58,525? Evidence: the weekly close at 00:00 UK on Monday.",
+    "Did US spot bitcoin ETFs see outflows on Wednesday and Friday? Evidence: issuer or Farside flow figures, still not confirmed from a primary source."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Mon 30 Nov 00:00 UK", "impact": "🟢", "what": "Bitcoin weekly close (Galaxy's warning level $58,525)"},
+    {"when": "Mon 30 Nov", "impact": "🟢", "what": "KuCoin delists Monero"},
+    {"when": "Tue 1 Dec 02:59 UK", "impact": "🟢", "what": "Zcash NU7.1 coinholder and ZCAP polls close"},
+    {"when": "Tue 1 Dec", "impact": "🟢", "what": "HYPE added to Franklin Crypto Index ETF; Moscow Exchange and SPB Exchange open regulated crypto trading"},
+    {"when": "Fri 4 Dec 13:30 UK", "impact": "🟠", "what": "US jobs report (November)"},
+    {"when": "Wed 9 Dec 19:00 UK", "impact": "🔴", "what": "Fed rate decision and projections"}
+  ]
+}
