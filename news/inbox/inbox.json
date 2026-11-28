@@ -1,5 +1,15 @@
 [
 {
+"id": "2131d4eae239416d",
+"title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+"link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+"published": "2026-11-28T17:01:02Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-11-28T17:07:16Z"
+},
+{
 "id": "45e68fd860ac5730",
 "title": "Zcash Grant Accountability Tracker — Weekly Reports",
 "link": "https://forum.zcashcommunity.com/t/zcash-grant-accountability-tracker-weekly-reports/59737",
@@ -4908,26 +4918,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-11-21T17:37:08Z"
-},
-{
-"id": "79f4104b0e57176f",
-"title": "Fraudsters Used Fake Crypto Exchanges to Steal $37 Million, SEC Alleges",
-"link": "https://decrypt.co/383752/fraudsters-fake-crypto-exchanges-steal-37-million-sec",
-"published": "2026-11-21T17:01:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-21T17:07:15Z"
-},
-{
-"id": "c1d289258c9e8b15",
-"title": "Cross-chain protocol Chainflip's FLIP tanks 30% after suspected $4.86 million vault drain",
-"link": "https://www.coindesk.com/business/2026/11/21/cross-chain-protocol-chainflip-s-flip-tanks-30-after-suspected-usd4-86-million-vault-drain",
-"published": "2026-11-21T16:41:00Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-21T17:07:15Z"
 },
 {
 "id": "0e90985b959159a1",
