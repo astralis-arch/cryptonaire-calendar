@@ -1,5 +1,15 @@
 [
 {
+"id": "654976fea8e0b50b",
+"title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+"link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+"published": "2026-11-29T18:27:05Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-11-29T18:37:10Z"
+},
+{
 "id": "9d654d0ff16a8321",
 "title": "Introducing ZecGlobe Explore the Zcash Network",
 "link": "https://forum.zcashcommunity.com/t/introducing-zecglobe-explore-the-zcash-network/59767",
@@ -4948,16 +4958,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-22T19:07:09Z"
-},
-{
-"id": "b444c4ccd618a6ce",
-"title": "Introducing ZecLens, a dashboard for Zcash client diversity",
-"link": "https://forum.zcashcommunity.com/t/introducing-zeclens-a-dashboard-for-zcash-client-diversity/59543",
-"published": "2026-11-22T18:13:46Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-22T18:37:09Z"
 },
 {
 "id": "dbd3c53cc5c1738e",
