@@ -1,0 +1,132 @@
+{
+  "generated": "2026-11-29T21:32:00Z",
+  "mood": "mixed",
+  "briefing": {
+    "developments": [
+      "Bitcoin rallied to $60,933 on Kraken between 18:00 and 19:00 UK, then gave it all back and was near $59,470 at 21:30 UK, about $550 below the afternoon edition.",
+      "US spot bitcoin ETFs have lost about $5.5 billion in November, a record month of outflows beating June's $4.51 billion, Decrypt reported; Friday was the eighth straight day of withdrawals.",
+      "Leading cryptographers launched a review group for disclosing cryptographic breaks as unverified rumours of AI-driven breakthroughs spread; Coinbase and Blockstream's Adam Back said there is no practical threat to bitcoin's signatures."
+    ],
+    "changed": "A busier evening than a normal Sunday. Bitcoin's push above $60,900 failed within two hours and it is back below $59,500, still about $950 above Galaxy's $58,525 warning level. The ETF outflow record confirms the weak institutional backdrop. There is no US close on a Sunday.",
+    "question": "Can bitcoin hold above $58,525 into the weekly close at midnight, or does the failed evening rally lead to a retest?",
+    "watch": "The bitcoin weekly close at 00:00 UK on Monday 30 November, then Monday's ETF flow data. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
+  },
+  "lead": {
+    "headline": "Bitcoin ETFs log record $5.5bn November exodus",
+    "standfirst": "Investors have pulled about $5.5 billion from US spot bitcoin funds this month, the most on record, as bitcoin's Sunday evening rally above $60,900 faded.",
+    "body": [
+      "US spot bitcoin exchange-traded funds have recorded about $5.5 billion of net outflows in November, Decrypt reported on Sunday, citing its ETF tracker. That beats the previous record of $4.51 billion set in June 2026, according to SoSoValue data, with one trading day of the month still to come.",
+      "Friday brought a further $389 million of withdrawals, the eighth straight day of outflows, Decrypt said. Total net assets in the funds fell to about $76.2 billion, down from more than $100 billion in October.",
+      "The record came as bitcoin swung again in thin weekend trading. It climbed to $60,933 on Kraken between 18:00 and 19:00 UK, the weekend's high, then slid back to about $59,470 by 21:30 UK, according to the exchange's hourly data. That left it about $950 above the $58,525 level Galaxy had flagged as a warning sign.",
+      "Separately, a group of 21 leading cryptographers, including Dan Boneh of Stanford and Matthew Green of Johns Hopkins, launched the Cryptography Incident Review Group to advise on disclosing cryptographic breaks, CoinDesk reported. It follows unverified rumours that AI labs can break widely used encryption. Coinbase said no one has publicly shown a practical break of any major blockchain's signature scheme.",
+      "Bitcoin's weekly close falls at midnight UK. Monday's ETF flows will show whether the outflow streak extends into a ninth day."
+    ]
+  },
+  "headline": "US spot bitcoin ETFs have lost a record $5.5 billion in November. Bitcoin's evening rally to $60,933 faded to about $59,470, still above Galaxy's $58,525 warning level.",
+  "spoken": "Cryptonaire Post, evening edition. US bitcoin funds have lost about five and a half billion dollars this month, a record for outflows, with eight straight days of withdrawals. Bitcoin rallied to almost sixty one thousand dollars around six this evening, then slipped back to about fifty nine thousand five hundred. That is still above Galaxy's warning level of fifty eight thousand five hundred. Top cryptographers set up a group to handle any encryption breaks, as rumours spread about artificial intelligence, but no practical threat to bitcoin has been shown. Zcash is near seven hundred and thirty dollars. Bitcoin's weekly close is at midnight. Information only, not advice.",
+  "stories": [
+    {
+      "section": "ETFs",
+      "impact": "🟠",
+      "confidence": "Medium",
+      "date": "2026-11-29",
+      "status": "New",
+      "title": "Bitcoin ETFs set monthly outflow record of about $5.5 billion",
+      "why": "Decrypt's tracker puts November net outflows from US spot bitcoin ETFs at about $5.5 billion, beating June 2026's $4.51 billion (SoSoValue). Friday added $389 million of outflows, the eighth straight down day, and total fund assets fell to about $76.2 billion from over $100 billion in October.",
+      "caveat": "SoSoValue showed $5.39 billion through 25 November; final November totals depend on Monday's session and the data provider used.",
+      "note": {
+        "horizon": "swing",
+        "read": "Sustained selling by fund investors is the clearest sign that institutional demand is still weak, which fits bitcoin's struggle to hold above $60,000.",
+        "alt": "Month-end rebalancing and tax-loss selling can inflate late-month outflows; the streak may not carry into December.",
+        "change": "A run of net inflow days in early December would ease this read; a ninth and tenth outflow day would strengthen it."
+      },
+      "sources": [
+        {"name": "Decrypt", "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"}
+      ]
+    },
+    {
+      "section": "BTC",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-11-29",
+      "status": "Developing",
+      "title": "Bitcoin rallies to $60,933, then slides to about $59,470",
+      "why": "Kraken's hourly data show bitcoin rising from about $60,000 to $60,933 between 18:00 and 19:00 UK, then easing through the evening and dropping about $700 after 21:00 UK to near $59,470. That is about $550 below the afternoon edition and $950 above Galaxy's $58,525 level. The 24-hour range was $58,200 to $60,933.",
+      "caveat": "Price from Kraken only this edition.",
+      "note": {
+        "horizon": "intraday",
+        "read": "A second failed push above $60,000 today suggests sellers are active at that level, while buyers defended the dip below $58,525 this morning.",
+        "alt": "Thin Sunday order books can produce swings in both directions that mean little once US markets reopen.",
+        "change": "A weekly close below $58,525 at midnight would count as a break; a hold above $61,000 after Monday's US open would ease the pressure."
+      },
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"}
+      ]
+    },
+    {
+      "section": "Protocol",
+      "impact": "🟢",
+      "confidence": "High",
+      "date": "2026-11-29",
+      "status": "New",
+      "title": "Cryptographers form review group as AI encryption rumours spread",
+      "why": "CoinDesk and The Block reported the launch of the Cryptography Incident Review Group, 21 researchers including Dan Boneh and Matthew Green, to advise on disclosing cryptographic breaks. It follows unverified rumours since mid-November that AI can break widely used encryption such as RSA. Bitcoin does not use RSA, and Coinbase said no practical break of any major blockchain's signature scheme has been shown.",
+      "note": {
+        "horizon": "longer",
+        "read": "A sign the field is preparing processes for a future break, not evidence that one has happened; bitcoin's risk discussion remains mainly about quantum computing.",
+        "alt": "The rumours themselves could unsettle sentiment if they gain traction, regardless of whether they are true.",
+        "change": "A published, peer-reviewed attack on elliptic-curve signatures or SHA-256 would change this completely."
+      },
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"},
+        {"name": "The Block", "url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622"}
+      ]
+    },
+    {
+      "section": "ZEC",
+      "impact": "🟢",
+      "confidence": "High",
+      "date": "2026-11-29",
+      "status": "Developing",
+      "title": "ZEC touches $761, then eases to about $732",
+      "why": "Kraken showed a new 24-hour high of about $761.63 this evening, above the afternoon's $748, before ZEC eased to about $732 at 21:30 UK, slightly below the afternoon edition's $736. The NU7.1 coinholder and ZCAP polls close at 02:59 UK on Tuesday.",
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"}
+      ]
+    },
+    {
+      "section": "Markets",
+      "impact": "🟢",
+      "confidence": "Medium",
+      "date": "2026-11-28",
+      "status": "No material change",
+      "title": "Tether ownership report and WLFI review: still no new response",
+      "why": "No new statement from Tether or regulators on the FT's ownership report, and no update on Binance's WLFI review since the afternoon edition.",
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607"}
+      ]
+    }
+  ],
+  "explained": {
+    "title": "Why an AI break of RSA would not directly hit bitcoin",
+    "body": [
+      "RSA is an encryption method whose security rests on how hard it is to split very large numbers into their factors. Much of the web has used it, so a faster factoring method would matter there.",
+      "Bitcoin does not use RSA. Its signatures use elliptic-curve maths (ECDSA and, since Taproot in 2021, Schnorr), and its mining uses the SHA-256 hash. A break of RSA would not by itself expose bitcoin keys, though it would be a sign that other assumptions deserve a fresh look."
+    ]
+  },
+  "investigating": [
+    "Does bitcoin close the week above $58,525? Evidence: the weekly close at 00:00 UK on Monday.",
+    "Does the ETF outflow streak reach nine days? Evidence: Monday's flow data from Farside or SoSoValue, published Tuesday morning UK.",
+    "Is there any substance to the AI cryptography rumours? Evidence: a published paper or a statement from the new review group."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Mon 30 Nov 00:00 UK", "impact": "🟢", "what": "Bitcoin weekly close (Galaxy's warning level $58,525)"},
+    {"when": "Mon 30 Nov", "impact": "🟢", "what": "KuCoin delists Monero"},
+    {"when": "Mon 30 Nov 14:30 UK", "impact": "🟢", "what": "US stock market open; last day of November ETF flows"},
+    {"when": "Tue 1 Dec 02:59 UK", "impact": "🟢", "what": "Zcash NU7.1 coinholder and ZCAP polls close"},
+    {"when": "Tue 1 Dec", "impact": "🟢", "what": "HYPE added to Franklin Crypto Index ETF; Moscow Exchange and SPB Exchange open regulated crypto trading"},
+    {"when": "Fri 4 Dec 13:30 UK", "impact": "🟠", "what": "US jobs report (November)"},
+    {"when": "Wed 9 Dec 19:00 UK", "impact": "🔴", "what": "Fed rate decision and projections"}
+  ]
+}
