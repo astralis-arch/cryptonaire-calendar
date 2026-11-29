@@ -1,0 +1,125 @@
+{
+  "generated": "2026-11-29T16:32:00Z",
+  "mood": "mixed",
+  "briefing": {
+    "developments": [
+      "Bitcoin dipped to $58,200 on Kraken around 10:00 to 11:00 UK, briefly below Galaxy's $58,525 warning level, then rallied through the afternoon to about $60,015 at 16:30 UK.",
+      "Zcash swung from a low of about $689 to a high of about $748 over 24 hours on Kraken and stood near $736 at 16:30 UK, up about 1.5% since the morning edition.",
+      "A $5.7 million exploit drained USDT from the Pots Money IBS token on BNB Chain, Cointelegraph reported; it is a small, contained hack with no sign of wider spill-over."
+    ],
+    "changed": "Busier than the morning suggested. Bitcoin broke below $58,525 mid-morning but did not stay there, and is now about $550 above the morning edition. No follow-up yet on the FT's Tether ownership report or on Binance's WLFI review.",
+    "question": "Was the morning dip below $58,525 a one-off weekend flush, or a sign the level is weakening before the weekly close?",
+    "watch": "The bitcoin weekly close at 00:00 UK on Monday 30 November. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
+  },
+  "lead": {
+    "headline": "Bitcoin dips below $58,525 warning level, then rebounds to $60,000",
+    "standfirst": "Bitcoin briefly broke below a level analysts at Galaxy had flagged as a warning sign on Sunday morning, before recovering to about $60,000 by the late afternoon in thin weekend trading.",
+    "body": [
+      "Bitcoin fell to $58,200 on Kraken between 10:00 and 11:00 UK on Sunday, according to the exchange's hourly price data, slipping about $325 below the $58,525 level Galaxy had identified as a warning sign. The drop began shortly after 08:00 UK, when the price slid from about $59,330 to $58,420 within an hour.",
+      "The break did not last. Bitcoin climbed back above $59,000 by midday and jumped about $1,100 between 13:00 and 14:00 UK, reaching a session high of $60,133. It traded near $60,015 at 16:30 UK, roughly $550 above the morning edition.",
+      "No single news story explained the swing. Weekend order books are typically thin, which can exaggerate moves in both directions.",
+      "Zcash followed a similar path, trading between about $689 and $748 over 24 hours on Kraken and standing near $736 by the afternoon.",
+      "Elsewhere, Cointelegraph reported a $5.7 million exploit of the Pots Money IBS token on BNB Chain. There was no new public response to Saturday's Financial Times report on a previously undisclosed Tether shareholder.",
+      "Attention now turns to bitcoin's weekly close at midnight, then the US jobs report on Friday 4 December at 13:30 UK."
+    ]
+  },
+  "headline": "Bitcoin briefly broke below Galaxy's $58,525 warning level at $58,200 this morning, then rebounded to about $60,015. ZEC swung between $689 and $748 and sits near $736.",
+  "spoken": "Cryptonaire Post, afternoon edition. A choppy Sunday. Bitcoin slipped to fifty eight thousand two hundred dollars around ten this morning, briefly below Galaxy's warning level of fifty eight thousand five hundred, then rallied this afternoon to about sixty thousand dollars. No single story explained the move, and weekend trading is thin. Zcash swung between about six hundred and ninety and seven hundred and fifty, and sits near seven hundred and thirty six. A five point seven million dollar hack hit a small token on BNB Chain. Bitcoin's weekly close is at midnight. Information only, not advice.",
+  "stories": [
+    {
+      "section": "BTC",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-11-29",
+      "status": "Outlook changed",
+      "title": "Bitcoin dips to $58,200, below $58,525, then rebounds to about $60,015",
+      "why": "Kraken's hourly data show a slide from about $59,330 after 08:00 UK to a low of $58,200 between 10:00 and 11:00 UK, then a climb to $60,133 by 14:00 UK. BTC was near $60,015 at 16:30 UK, about $550 above the morning edition. The morning's assumption that $58,525 was holding no longer stands, though the price recovered quickly.",
+      "caveat": "Price from Kraken only this edition; Coinbase could not be checked.",
+      "note": {
+        "horizon": "swing",
+        "read": "Looks like a weekend stop-run below an obvious level followed by a quick recovery, rather than a decisive break.",
+        "alt": "A level that breaks once often breaks again; the dip shows sellers are testing it.",
+        "change": "A weekly close below $58,525 at midnight would make the break count; a hold above $61,000 into Monday's US open would ease the pressure."
+      },
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"}
+      ]
+    },
+    {
+      "section": "ZEC",
+      "impact": "🟢",
+      "confidence": "High",
+      "date": "2026-11-29",
+      "status": "Developing",
+      "title": "ZEC swings between $689 and $748, now near $736",
+      "why": "Kraken showed a 24-hour range of about $689 to $748, wider than the morning's, with ZEC near $736 at 16:30 UK, up from about $725 at the morning edition. The NU7.1 coinholder and ZCAP polls close at 02:59 UK on Tuesday.",
+      "note": {
+        "horizon": "intraday",
+        "read": "ZEC tracked bitcoin's dip and recovery, with a larger percentage range, as usual for a smaller coin.",
+        "alt": "Positioning ahead of Tuesday's governance poll results could be adding to the swings.",
+        "change": "A move outside the $689 to $748 range, or a surprise poll outcome."
+      },
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"}
+      ]
+    },
+    {
+      "section": "DeFi",
+      "impact": "🟢",
+      "confidence": "Medium",
+      "date": "2026-11-29",
+      "status": "New",
+      "title": "Pots Money IBS exploit drains $5.7 million in USDT on BNB Chain",
+      "why": "Cointelegraph reported about $5.71 million in USDT was drained in an exploit of the IBS token linked to Pots Money on BNB Chain. It is a small token, and there was no sign of knock-on effects for BTC, ZEC or USDT itself.",
+      "sources": [
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain"}
+      ]
+    },
+    {
+      "section": "Markets",
+      "impact": "🟢",
+      "confidence": "Medium",
+      "date": "2026-11-28",
+      "status": "No material change",
+      "title": "Tether ownership report and WLFI review: no new response",
+      "why": "No public statement yet from Tether or regulators on the FT's report of a Russian former Kaspersky executive's stake, and no update on Binance's review of WLFI trading.",
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607"}
+      ]
+    },
+    {
+      "section": "Policy",
+      "impact": "🟢",
+      "confidence": "Medium",
+      "date": "2026-11-29",
+      "status": "New",
+      "title": "Massachusetts crypto ATMs may face a January deadline",
+      "why": "Cointelegraph reported that crypto ATM operators in Massachusetts could face a January deadline under state moves against kiosk scams. It is a US state matter with no direct UK effect; the FCA already treats unregistered crypto ATMs in the UK as illegal.",
+      "sources": [
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts"}
+      ]
+    }
+  ],
+  "explained": {
+    "title": "Why weekend moves can overshoot",
+    "body": [
+      "At weekends, US stock and futures markets are closed and many large traders step back, so fewer buy and sell orders sit near the price. A modest sell order can then push the price further than it would on a weekday.",
+      "Well-known levels, such as Galaxy's $58,525, often attract stop-loss orders just below them. When the price touches that area, those orders can trigger together, causing a sharp dip that reverses once they are filled."
+    ]
+  },
+  "investigating": [
+    "Does bitcoin close the week above $58,525 after this morning's dip? Evidence: the weekly close at 00:00 UK on Monday.",
+    "What caused the 08:00 to 11:00 UK sell-off? Evidence: liquidation data or an exchange-flow report from a reputable outlet.",
+    "Will Tether or regulators respond to the FT ownership report? Evidence: a Tether statement or any US Treasury or EU comment."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Mon 30 Nov 00:00 UK", "impact": "🟢", "what": "Bitcoin weekly close (Galaxy's warning level $58,525)"},
+    {"when": "Mon 30 Nov", "impact": "🟢", "what": "KuCoin delists Monero"},
+    {"when": "Mon 30 Nov 14:30 UK", "impact": "🟢", "what": "US stock market open, first test after the weekend swing"},
+    {"when": "Tue 1 Dec 02:59 UK", "impact": "🟢", "what": "Zcash NU7.1 coinholder and ZCAP polls close"},
+    {"when": "Tue 1 Dec", "impact": "🟢", "what": "HYPE added to Franklin Crypto Index ETF; Moscow Exchange and SPB Exchange open regulated crypto trading"},
+    {"when": "Fri 4 Dec 13:30 UK", "impact": "🟠", "what": "US jobs report (November)"},
+    {"when": "Wed 9 Dec 19:00 UK", "impact": "🔴", "what": "Fed rate decision and projections"}
+  ]
+}

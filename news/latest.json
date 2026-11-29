@@ -1,74 +1,50 @@
 {
- "generated": "2026-11-29T06:32:00Z",
- "mood": "calm",
+ "generated": "2026-11-29T16:32:00Z",
+ "mood": "mixed",
  "briefing": {
   "developments": [
-   "Bitcoin edged up overnight to about $59,460 on Kraken at 06:30 UK, about $300 above the evening edition, with the 24-hour low of $58,890 still above Galaxy's $58,525 warning level.",
-   "The Financial Times reported that Vitaly Bezrodnykh, a Russian venture capitalist and former Kaspersky Lab executive, holds a multibillion-dollar stake in Tether, according to The Block.",
-   "Zcash recovered to about $725, up from about $711 last night and off its Saturday low of $710."
+   "Bitcoin dipped to $58,200 on Kraken around 10:00 to 11:00 UK, briefly below Galaxy's $58,525 warning level, then rallied through the afternoon to about $60,015 at 16:30 UK.",
+   "Zcash swung from a low of about $689 to a high of about $748 over 24 hours on Kraken and stood near $736 at 16:30 UK, up about 1.5% since the morning edition.",
+   "A $5.7 million exploit drained USDT from the Pots Money IBS token on BNB Chain, Cointelegraph reported; it is a small, contained hack with no sign of wider spill-over."
   ],
-  "changed": "A quiet night. Bitcoin and ZEC both bounced slightly, and the only new story of note is the FT report on a previously undisclosed Tether shareholder. Nothing new on World Liberty overnight.",
-  "question": "Does bitcoin hold above $58,525 into the weekly close at midnight tonight?",
+  "changed": "Busier than the morning suggested. Bitcoin broke below $58,525 mid-morning but did not stay there, and is now about $550 above the morning edition. No follow-up yet on the FT's Tether ownership report or on Binance's WLFI review.",
+  "question": "Was the morning dip below $58,525 a one-off weekend flush, or a sign the level is weakening before the weekly close?",
   "watch": "The bitcoin weekly close at 00:00 UK on Monday 30 November. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
  },
  "lead": {
-  "headline": "Russian investor holds multibillion-dollar Tether stake, FT reports",
-  "standfirst": "A former Kaspersky Lab executive has quietly owned part of the world's largest stablecoin issuer since about 2017, the Financial Times reported, as bitcoin edged higher on a quiet Sunday morning.",
+  "headline": "Bitcoin dips below $58,525 warning level, then rebounds to $60,000",
+  "standfirst": "Bitcoin briefly broke below a level analysts at Galaxy had flagged as a warning sign on Sunday morning, before recovering to about $60,000 by the late afternoon in thin weekend trading.",
   "body": [
-   "Vitaly Bezrodnykh, a Russian venture capitalist and founder of Fulgur Ventures, holds a multibillion-dollar stake in Tether, the Financial Times reported on Saturday, citing people familiar with the matter. The Block, which carried the report, said the stake had not previously been public and was bought around 2017.",
-   "Tether and a representative for Bezrodnykh declined to comment on the record. Kaspersky told the FT that he had sold his minority stake in the company long after leaving it, and that it has no inappropriate ties to any government. The report did not say Bezrodnykh himself faces sanctions.",
-   "The disclosure matters because Tether's USDT is the main dollar stablecoin in crypto trading, and ownership questions feed into how regulators in the US, EU and UK treat it. Tether reported $4.5 billion of net operating profit for the first nine months of 2026, according to the FT.",
-   "Markets barely reacted. Bitcoin traded near $59,460 on Kraken at 06:30 UK, about $300 above Saturday evening, after a 24-hour range of $58,890 to $59,840. Zcash rose to about $725.",
-   "Attention now turns to bitcoin's weekly close at midnight, then the US jobs report on Friday 4 December."
+   "Bitcoin fell to $58,200 on Kraken between 10:00 and 11:00 UK on Sunday, according to the exchange's hourly price data, slipping about $325 below the $58,525 level Galaxy had identified as a warning sign. The drop began shortly after 08:00 UK, when the price slid from about $59,330 to $58,420 within an hour.",
+   "The break did not last. Bitcoin climbed back above $59,000 by midday and jumped about $1,100 between 13:00 and 14:00 UK, reaching a session high of $60,133. It traded near $60,015 at 16:30 UK, roughly $550 above the morning edition.",
+   "No single news story explained the swing. Weekend order books are typically thin, which can exaggerate moves in both directions.",
+   "Zcash followed a similar path, trading between about $689 and $748 over 24 hours on Kraken and standing near $736 by the afternoon.",
+   "Elsewhere, Cointelegraph reported a $5.7 million exploit of the Pots Money IBS token on BNB Chain. There was no new public response to Saturday's Financial Times report on a previously undisclosed Tether shareholder.",
+   "Attention now turns to bitcoin's weekly close at midnight, then the US jobs report on Friday 4 December at 13:30 UK."
   ]
  },
- "headline": "A quiet Sunday morning: bitcoin edged up to about $59,460 and ZEC to about $725. The FT reported a Russian former Kaspersky executive holds a multibillion-dollar stake in Tether.",
- "spoken": "Cryptonaire Post, morning edition. A quiet Sunday night. Bitcoin edged up to about fifty nine thousand four hundred and sixty dollars, still above Galaxy's warning level of fifty eight thousand five hundred. Zcash recovered to about seven hundred and twenty five dollars. The main new story: the Financial Times reported that a Russian venture capitalist and former Kaspersky executive holds a multibillion dollar stake in Tether, the biggest stablecoin issuer. Tether declined to comment. Nothing new on World Liberty overnight. Bitcoin's weekly close is at midnight tonight. Information only, not advice.",
+ "headline": "Bitcoin briefly broke below Galaxy's $58,525 warning level at $58,200 this morning, then rebounded to about $60,015. ZEC swung between $689 and $748 and sits near $736.",
+ "spoken": "Cryptonaire Post, afternoon edition. A choppy Sunday. Bitcoin slipped to fifty eight thousand two hundred dollars around ten this morning, briefly below Galaxy's warning level of fifty eight thousand five hundred, then rallied this afternoon to about sixty thousand dollars. No single story explained the move, and weekend trading is thin. Zcash swung between about six hundred and ninety and seven hundred and fifty, and sits near seven hundred and thirty six. A five point seven million dollar hack hit a small token on BNB Chain. Bitcoin's weekly close is at midnight. Information only, not advice.",
  "stories": [
-  {
-   "section": "Markets",
-   "impact": "🟠",
-   "confidence": "Medium",
-   "date": "2026-11-28",
-   "status": "New",
-   "title": "FT: Russian former Kaspersky executive holds a multibillion-dollar Tether stake",
-   "why": "Vitaly Bezrodnykh, founder of Fulgur Ventures, has held the previously undisclosed stake since about 2017, the FT reported via The Block. Tether declined to comment; the report does not say he is sanctioned. Ownership of USDT's issuer is a live question for US, EU and UK regulators.",
-   "caveat": "Based on the FT's unnamed sources; no stake size or percentage was given.",
-   "note": {
-    "horizon": "longer",
-    "read": "A governance and reputation story rather than a solvency one; USDT trading was unaffected overnight.",
-    "alt": "If it draws sanctions or regulatory scrutiny, exchanges in regulated markets could face pressure over USDT.",
-    "change": "A US Treasury or EU statement, a Tether disclosure, or USDT losing its dollar peg."
-   },
-   "sources": [
-    {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607"
-    }
-   ]
-  },
   {
    "section": "BTC",
    "impact": "🟠",
    "confidence": "High",
    "date": "2026-11-29",
-   "status": "Developing",
-   "title": "Bitcoin edges up to about $59,460, holding above $58,525",
-   "why": "Kraken showed BTC near $59,460 at 06:30 UK, about $300 above the evening edition; Coinbase was near $59,450. The 24-hour low of $58,890 stayed about $365 above Galaxy's $58,525 warning level.",
+   "status": "Outlook changed",
+   "title": "Bitcoin dips to $58,200, below $58,525, then rebounds to about $60,015",
+   "why": "Kraken's hourly data show a slide from about $59,330 after 08:00 UK to a low of $58,200 between 10:00 and 11:00 UK, then a climb to $60,133 by 14:00 UK. BTC was near $60,015 at 16:30 UK, about $550 above the morning edition. The morning's assumption that $58,525 was holding no longer stands, though the price recovered quickly.",
+   "caveat": "Price from Kraken only this edition; Coinbase could not be checked.",
    "note": {
     "horizon": "swing",
-    "read": "A small overnight bounce on thin weekend trading; the level has held so far.",
-    "alt": "Sunday evening books are thin, so a sharp move either way before the weekly close is still possible.",
-    "change": "A weekly close below $58,525 at midnight; a move back above $61,000 would ease the pressure."
+    "read": "Looks like a weekend stop-run below an obvious level followed by a quick recovery, rather than a decisive break.",
+    "alt": "A level that breaks once often breaks again; the dip shows sellers are testing it.",
+    "change": "A weekly close below $58,525 at midnight would make the break count; a hold above $61,000 into Monday's US open would ease the pressure."
    },
    "sources": [
     {
      "name": "Kraken",
      "url": "https://www.kraken.com/prices/bitcoin"
-    },
-    {
-     "name": "Coinbase",
-     "url": "https://www.coinbase.com/price/bitcoin"
     }
    ]
   },
@@ -78,8 +54,14 @@
    "confidence": "High",
    "date": "2026-11-29",
    "status": "Developing",
-   "title": "ZEC recovers to about $725",
-   "why": "Kraken showed ZEC near $725 at 06:30 UK, up from about $711 last night and off Saturday's $710 low. The NU7.1 coinholder and ZCAP polls close at 02:59 UK on Tuesday.",
+   "title": "ZEC swings between $689 and $748, now near $736",
+   "why": "Kraken showed a 24-hour range of about $689 to $748, wider than the morning's, with ZEC near $736 at 16:30 UK, up from about $725 at the morning edition. The NU7.1 coinholder and ZCAP polls close at 02:59 UK on Tuesday.",
+   "note": {
+    "horizon": "intraday",
+    "read": "ZEC tracked bitcoin's dip and recovery, with a larger percentage range, as usual for a smaller coin.",
+    "alt": "Positioning ahead of Tuesday's governance poll results could be adding to the swings.",
+    "change": "A move outside the $689 to $748 range, or a surprise poll outcome."
+   },
    "sources": [
     {
      "name": "Kraken",
@@ -88,32 +70,62 @@
    ]
   },
   {
+   "section": "DeFi",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-11-29",
+   "status": "New",
+   "title": "Pots Money IBS exploit drains $5.7 million in USDT on BNB Chain",
+   "why": "Cointelegraph reported about $5.71 million in USDT was drained in an exploit of the IBS token linked to Pots Money on BNB Chain. It is a small token, and there was no sign of knock-on effects for BTC, ZEC or USDT itself.",
+   "sources": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain"
+    }
+   ]
+  },
+  {
    "section": "Markets",
    "impact": "🟢",
-   "confidence": "High",
+   "confidence": "Medium",
    "date": "2026-11-28",
    "status": "No material change",
-   "title": "World Liberty: nothing new overnight",
-   "why": "No update yet on Binance's review of WLFI trading after The Block reported the project's ether sale propped up a $75 million Dolomite loan.",
+   "title": "Tether ownership report and WLFI review: no new response",
+   "why": "No public statement yet from Tether or regulators on the FT's report of a Russian former Kaspersky executive's stake, and no update on Binance's review of WLFI trading.",
    "sources": [
     {
      "name": "The Block",
-     "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602"
+     "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607"
+    }
+   ]
+  },
+  {
+   "section": "Policy",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-11-29",
+   "status": "New",
+   "title": "Massachusetts crypto ATMs may face a January deadline",
+   "why": "Cointelegraph reported that crypto ATM operators in Massachusetts could face a January deadline under state moves against kiosk scams. It is a US state matter with no direct UK effect; the FCA already treats unregistered crypto ATMs in the UK as illegal.",
+   "sources": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts"
     }
    ]
   }
  ],
  "explained": {
-  "title": "Why it matters who owns a stablecoin issuer",
+  "title": "Why weekend moves can overshoot",
   "body": [
-   "A stablecoin like USDT is a promise by its issuer to redeem each token for one dollar. Holders rely on the issuer's reserves and on regulators and banks continuing to deal with it.",
-   "Owners with links to sanctioned people or countries can make banks and regulated exchanges more cautious, which is why ownership disclosures get attention even when reserves are not in question."
+   "At weekends, US stock and futures markets are closed and many large traders step back, so fewer buy and sell orders sit near the price. A modest sell order can then push the price further than it would on a weekday.",
+   "Well-known levels, such as Galaxy's $58,525, often attract stop-loss orders just below them. When the price touches that area, those orders can trigger together, causing a sharp dip that reverses once they are filled."
   ]
  },
  "investigating": [
-  "Will regulators or Tether respond to the FT ownership report? Evidence: a Tether statement or any US Treasury or EU comment.",
-  "What will Binance's review of WLFI trading find? Evidence: a Binance statement or delisting notice.",
-  "Does bitcoin close the week above $58,525? Evidence: the weekly close at 00:00 UK on Monday."
+  "Does bitcoin close the week above $58,525 after this morning's dip? Evidence: the weekly close at 00:00 UK on Monday.",
+  "What caused the 08:00 to 11:00 UK sell-off? Evidence: liquidation data or an exchange-flow report from a reputable outlet.",
+  "Will Tether or regulators respond to the FT ownership report? Evidence: a Tether statement or any US Treasury or EU comment."
  ],
  "corrections": [],
  "ahead": [
@@ -126,6 +138,11 @@
    "when": "Mon 30 Nov",
    "impact": "🟢",
    "what": "KuCoin delists Monero"
+  },
+  {
+   "when": "Mon 30 Nov 14:30 UK",
+   "impact": "🟢",
+   "what": "US stock market open, first test after the weekend swing"
   },
   {
    "when": "Tue 1 Dec 02:59 UK",
@@ -148,5 +165,5 @@
    "what": "Fed rate decision and projections"
   }
  ],
- "id": "2026-11-29-0632"
+ "id": "2026-11-29-1632"
 }
