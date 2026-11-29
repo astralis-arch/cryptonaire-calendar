@@ -1,0 +1,112 @@
+{
+  "generated": "2026-11-29T06:32:00Z",
+  "mood": "calm",
+  "briefing": {
+    "developments": [
+      "Bitcoin edged up overnight to about $59,460 on Kraken at 06:30 UK, about $300 above the evening edition, with the 24-hour low of $58,890 still above Galaxy's $58,525 warning level.",
+      "The Financial Times reported that Vitaly Bezrodnykh, a Russian venture capitalist and former Kaspersky Lab executive, holds a multibillion-dollar stake in Tether, according to The Block.",
+      "Zcash recovered to about $725, up from about $711 last night and off its Saturday low of $710."
+    ],
+    "changed": "A quiet night. Bitcoin and ZEC both bounced slightly, and the only new story of note is the FT report on a previously undisclosed Tether shareholder. Nothing new on World Liberty overnight.",
+    "question": "Does bitcoin hold above $58,525 into the weekly close at midnight tonight?",
+    "watch": "The bitcoin weekly close at 00:00 UK on Monday 30 November. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
+  },
+  "lead": {
+    "headline": "Russian investor holds multibillion-dollar Tether stake, FT reports",
+    "standfirst": "A former Kaspersky Lab executive has quietly owned part of the world's largest stablecoin issuer since about 2017, the Financial Times reported, as bitcoin edged higher on a quiet Sunday morning.",
+    "body": [
+      "Vitaly Bezrodnykh, a Russian venture capitalist and founder of Fulgur Ventures, holds a multibillion-dollar stake in Tether, the Financial Times reported on Saturday, citing people familiar with the matter. The Block, which carried the report, said the stake had not previously been public and was bought around 2017.",
+      "Tether and a representative for Bezrodnykh declined to comment on the record. Kaspersky told the FT that he had sold his minority stake in the company long after leaving it, and that it has no inappropriate ties to any government. The report did not say Bezrodnykh himself faces sanctions.",
+      "The disclosure matters because Tether's USDT is the main dollar stablecoin in crypto trading, and ownership questions feed into how regulators in the US, EU and UK treat it. Tether reported $4.5 billion of net operating profit for the first nine months of 2026, according to the FT.",
+      "Markets barely reacted. Bitcoin traded near $59,460 on Kraken at 06:30 UK, about $300 above Saturday evening, after a 24-hour range of $58,890 to $59,840. Zcash rose to about $725.",
+      "Attention now turns to bitcoin's weekly close at midnight, then the US jobs report on Friday 4 December."
+    ]
+  },
+  "headline": "A quiet Sunday morning: bitcoin edged up to about $59,460 and ZEC to about $725. The FT reported a Russian former Kaspersky executive holds a multibillion-dollar stake in Tether.",
+  "spoken": "Cryptonaire Post, morning edition. A quiet Sunday night. Bitcoin edged up to about fifty nine thousand four hundred and sixty dollars, still above Galaxy's warning level of fifty eight thousand five hundred. Zcash recovered to about seven hundred and twenty five dollars. The main new story: the Financial Times reported that a Russian venture capitalist and former Kaspersky executive holds a multibillion dollar stake in Tether, the biggest stablecoin issuer. Tether declined to comment. Nothing new on World Liberty overnight. Bitcoin's weekly close is at midnight tonight. Information only, not advice.",
+  "stories": [
+    {
+      "section": "Markets",
+      "impact": "🟠",
+      "confidence": "Medium",
+      "date": "2026-11-28",
+      "status": "New",
+      "title": "FT: Russian former Kaspersky executive holds a multibillion-dollar Tether stake",
+      "why": "Vitaly Bezrodnykh, founder of Fulgur Ventures, has held the previously undisclosed stake since about 2017, the FT reported via The Block. Tether declined to comment; the report does not say he is sanctioned. Ownership of USDT's issuer is a live question for US, EU and UK regulators.",
+      "caveat": "Based on the FT's unnamed sources; no stake size or percentage was given.",
+      "note": {
+        "horizon": "longer",
+        "read": "A governance and reputation story rather than a solvency one; USDT trading was unaffected overnight.",
+        "alt": "If it draws sanctions or regulatory scrutiny, exchanges in regulated markets could face pressure over USDT.",
+        "change": "A US Treasury or EU statement, a Tether disclosure, or USDT losing its dollar peg."
+      },
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607"}
+      ]
+    },
+    {
+      "section": "BTC",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-11-29",
+      "status": "Developing",
+      "title": "Bitcoin edges up to about $59,460, holding above $58,525",
+      "why": "Kraken showed BTC near $59,460 at 06:30 UK, about $300 above the evening edition; Coinbase was near $59,450. The 24-hour low of $58,890 stayed about $365 above Galaxy's $58,525 warning level.",
+      "note": {
+        "horizon": "swing",
+        "read": "A small overnight bounce on thin weekend trading; the level has held so far.",
+        "alt": "Sunday evening books are thin, so a sharp move either way before the weekly close is still possible.",
+        "change": "A weekly close below $58,525 at midnight; a move back above $61,000 would ease the pressure."
+      },
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"},
+        {"name": "Coinbase", "url": "https://www.coinbase.com/price/bitcoin"}
+      ]
+    },
+    {
+      "section": "ZEC",
+      "impact": "🟢",
+      "confidence": "High",
+      "date": "2026-11-29",
+      "status": "Developing",
+      "title": "ZEC recovers to about $725",
+      "why": "Kraken showed ZEC near $725 at 06:30 UK, up from about $711 last night and off Saturday's $710 low. The NU7.1 coinholder and ZCAP polls close at 02:59 UK on Tuesday.",
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"}
+      ]
+    },
+    {
+      "section": "Markets",
+      "impact": "🟢",
+      "confidence": "High",
+      "date": "2026-11-28",
+      "status": "No material change",
+      "title": "World Liberty: nothing new overnight",
+      "why": "No update yet on Binance's review of WLFI trading after The Block reported the project's ether sale propped up a $75 million Dolomite loan.",
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602"}
+      ]
+    }
+  ],
+  "explained": {
+    "title": "Why it matters who owns a stablecoin issuer",
+    "body": [
+      "A stablecoin like USDT is a promise by its issuer to redeem each token for one dollar. Holders rely on the issuer's reserves and on regulators and banks continuing to deal with it.",
+      "Owners with links to sanctioned people or countries can make banks and regulated exchanges more cautious, which is why ownership disclosures get attention even when reserves are not in question."
+    ]
+  },
+  "investigating": [
+    "Will regulators or Tether respond to the FT ownership report? Evidence: a Tether statement or any US Treasury or EU comment.",
+    "What will Binance's review of WLFI trading find? Evidence: a Binance statement or delisting notice.",
+    "Does bitcoin close the week above $58,525? Evidence: the weekly close at 00:00 UK on Monday."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Mon 30 Nov 00:00 UK", "impact": "🟢", "what": "Bitcoin weekly close (Galaxy's warning level $58,525)"},
+    {"when": "Mon 30 Nov", "impact": "🟢", "what": "KuCoin delists Monero"},
+    {"when": "Tue 1 Dec 02:59 UK", "impact": "🟢", "what": "Zcash NU7.1 coinholder and ZCAP polls close"},
+    {"when": "Tue 1 Dec", "impact": "🟢", "what": "HYPE added to Franklin Crypto Index ETF; Moscow Exchange and SPB Exchange open regulated crypto trading"},
+    {"when": "Fri 4 Dec 13:30 UK", "impact": "🟠", "what": "US jobs report (November)"},
+    {"when": "Wed 9 Dec 19:00 UK", "impact": "🔴", "what": "Fed rate decision and projections"}
+  ]
+}
