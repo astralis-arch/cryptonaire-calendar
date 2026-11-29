@@ -1,5 +1,15 @@
 [
 {
+"id": "804eac7ea06ec41d",
+"title": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
+"link": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
+"published": "2026-11-29T19:53:07Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-11-29T20:07:10Z"
+},
+{
 "id": "654976fea8e0b50b",
 "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
 "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
@@ -4928,16 +4938,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-22T21:07:08Z"
-},
-{
-"id": "ee5ee73425a9c286",
-"title": "More on the pending oversight hearings: State of Crypto",
-"link": "https://www.coindesk.com/",
-"published": "2026-11-22T19:30:00Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-22T19:37:10Z"
 },
 {
 "id": "096629ba29fdbd04",
