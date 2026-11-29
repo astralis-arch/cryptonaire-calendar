@@ -1,5 +1,25 @@
 [
 {
+"id": "55759c869e099db6",
+"title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+"link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+"published": "2026-11-29T17:01:02Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-11-29T17:07:10Z"
+},
+{
+"id": "a2d0d5bf1c5519c1",
+"title": "Grant Application - CertCheck-Zcash: certificates for Sapling spend-authorization verification",
+"link": "https://forum.zcashcommunity.com/t/grant-application-certcheck-zcash-certificates-for-sapling-spend-authorization-verification/59762",
+"published": "2026-11-29T16:37:23Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-11-29T17:07:10Z"
+},
+{
 "id": "fc9fe829ca485193",
 "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
 "link": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
