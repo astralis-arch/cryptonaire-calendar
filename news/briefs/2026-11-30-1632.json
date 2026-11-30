@@ -1,0 +1,175 @@
+{
+  "generated": "2026-11-30T16:32:00Z",
+  "mood": "risk-off",
+  "briefing": {
+    "developments": [
+      "Bitcoin gave back the overnight bounce, slipping from about $60,090 at 06:30 UK to near $58,825 at 16:30 UK on Kraken, and briefly dipped to $58,378, below Galaxy's $58,525 warning level.",
+      "US spot bitcoin ETFs lost $389 million on Friday, the eighth straight day of outflows, taking November to a record $5.78 billion, according to SoSoValue and Farside figures reported by Cointelegraph and CoinDesk.",
+      "Strategy bought 1,195 BTC for $71.5 million on the day MSCI removes it from its indexes, and Binance's emergency fund moved its last 7,500 BTC into a $500 million USDC reserve, CoinDesk and The Block reported."
+    ],
+    "changed": "The morning's calm has gone. Bitcoin is about $1,250 lower than at 06:30 UK as the dollar and US yields rose, and it briefly broke the $58,525 level it had held at the weekly close. ZEC is the exception, about 1% higher.",
+    "question": "Does bitcoin close the month, and the day, above $58,525, or does the break below it stick?",
+    "watch": "The US close and MSCI's removal of Strategy at 21:00 UK tonight. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
+  },
+  "lead": {
+    "headline": "Bitcoin slips below $59,000 as record November nears its end",
+    "standfirst": "Bitcoin gave up its overnight gains during the US session, briefly breaking a closely watched level, as a stronger dollar and higher Treasury yields weighed on the last day of its worst month since 2022.",
+    "body": [
+      "Bitcoin traded near $58,825 at 16:30 UK on Monday, according to Kraken data, about $1,250 below its level at 06:30 UK. It touched $58,378 shortly after 15:00 UK, briefly below the $58,525 level Galaxy had flagged as a warning sign.",
+      "The slide came as the dollar index rose 0.4% to 104.39 and the US 10-year Treasury yield climbed to about 4.98%, CoinDesk reported, after the Chicago PMI beat forecasts at 57.4. A quarter-point Federal Reserve rate rise on 9 December is close to fully priced, according to several outlets.",
+      "Bitcoin is down about 23% in November, its steepest monthly fall since June 2022, CoinDesk and Bitcoin Magazine reported. US spot bitcoin ETFs lost $389 million on Friday, the eighth straight day of withdrawals, taking the month to a record $5.78 billion.",
+      "Strategy said it bought 1,195 BTC for $71.5 million last week, lifting its holdings to 852,500 BTC, on the day MSCI drops it from its indexes. JPMorgan has estimated the removal could prompt about $2.8 billion of passive share selling.",
+      "Separately, Binance's SAFU emergency fund moved its last 7,500 BTC and now holds $500 million in USDC. Binance called it an internal reallocation, not a sale.",
+      "Traders now look to Friday's US jobs report at 13:30 UK, then the Fed decision."
+    ]
+  },
+  "headline": "Bitcoin fell back below $59,000 in the US session and briefly broke $58,525 as the dollar and yields rose. November ETF outflows hit a record $5.78 billion.",
+  "spoken": "Cryptonaire Post, afternoon edition. Bitcoin has given back this morning's bounce and is near fifty eight thousand eight hundred dollars, after briefly dipping below Galaxy's warning level of fifty eight thousand five hundred. A stronger dollar and higher US bond yields weighed. Bitcoin funds lost three hundred and eighty nine million dollars on Friday, a record five point seven eight billion for November. Strategy bought more bitcoin on the day it leaves the MSCI indexes, and Binance's emergency fund swapped its bitcoin for dollar coins. Zcash is steady near seven hundred and seventy five. Watch the US close at nine tonight. Information only, not advice.",
+  "stories": [
+    {
+      "section": "BTC",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-11-30",
+      "status": "Outlook changed",
+      "title": "Bitcoin gives back the bounce, briefly breaks $58,525",
+      "why": "Kraken's hourly data show a steady slide from about $60,000 at 07:00 UK to a low of $58,378 after 15:00 UK, and a price near $58,825 at 16:30 UK. That briefly undoes the weekly close that held Galaxy's level this morning. CoinDesk and Bitcoin Magazine put November's loss at about 23%, the worst month since June 2022; Bitcoin Magazine puts the range since Tuesday at $57,500 to $62,000.",
+      "note": {
+        "horizon": "swing",
+        "read": "The morning's hold above $58,525 has not survived the US session; the level is now being tested rather than defended.",
+        "alt": "Month-end rebalancing and the MSCI removal of Strategy may be adding one-off selling that fades on Tuesday.",
+        "change": "A daily close back above $60,000 would ease the pressure; a daily close below $58,525, and then $57,500, would confirm the break."
+      },
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"},
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000"},
+        {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/markets/bitcoin-price-trades-november-closes"}
+      ]
+    },
+    {
+      "section": "ETFs",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-11-30",
+      "status": "Developing",
+      "title": "Friday outflow of $389m takes November to a record $5.78bn",
+      "why": "US spot bitcoin ETFs lost $389 million on Friday, the eighth straight day of outflows, with BlackRock's IBIT accounting for $327 million, CoinDesk reported citing Farside. Cointelegraph, citing SoSoValue, put November at $5.78 billion, about 28% above June's record, and total fund assets at $71.34 billion, down 27% since October. This firms up the morning's $5.4 to $5.5 billion estimates.",
+      "note": {
+        "horizon": "swing",
+        "read": "Steady fund selling remains the clearest source of pressure on bitcoin this month.",
+        "alt": "Part of the selling may be year-end tax and rebalancing flows rather than a lasting change of view.",
+        "change": "A run of inflow days in early December would be the first sign the selling is exhausted."
+      },
+      "sources": [
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session"},
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"}
+      ]
+    },
+    {
+      "section": "Macro",
+      "impact": "🟠",
+      "confidence": "Medium",
+      "date": "2026-11-30",
+      "status": "New",
+      "title": "Dollar and US yields rise as Fed hike bets firm",
+      "why": "The dollar index rose 0.4% to 104.39 and the US 10-year yield rose to about 4.98% after the Chicago PMI came in at 57.4 against a 55.0 forecast, CoinDesk reported. A quarter-point Fed rise on 9 December is close to fully priced, according to CoinDesk and Bitcoin Magazine, and Friday's jobs report (consensus 85,000 to 90,000) could settle it.",
+      "caveat": "Forecasts for Friday's payrolls differ: 85,000 (FactSet, via CoinDesk) and 90,000 (CoinDesk week ahead, Bitcoin Magazine).",
+      "note": {
+        "horizon": "swing",
+        "read": "Rising yields and a firmer dollar are working against bitcoin into the Fed meeting.",
+        "alt": "A hike is already priced, so the decision itself may move markets less than the Fed's projections.",
+        "change": "A weak jobs report on Friday that pulls yields lower would remove some of the pressure."
+      },
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000"},
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead"}
+      ]
+    },
+    {
+      "section": "Whales",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-11-30",
+      "status": "New",
+      "title": "Strategy buys 1,195 BTC as MSCI drops it tonight",
+      "why": "Strategy bought 1,195 BTC for $71.5 million at an average $59,842 last week, taking it to 852,500 BTC bought at an average $75,424, about $13.5 billion under water, The Block reported from its filing. MSCI removes Strategy and Metaplanet from its indexes at Monday's close; JPMorgan has estimated about $2.8 billion of passive share selling, CoinDesk reported.",
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662"},
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price"}
+      ]
+    },
+    {
+      "section": "Whales",
+      "impact": "🟢",
+      "confidence": "Medium",
+      "date": "2026-11-30",
+      "status": "New",
+      "title": "Binance emergency fund swaps last bitcoin for USDC",
+      "why": "Binance's SAFU fund moved its last 7,500 BTC (about $445 million) on Saturday and now holds $500 million in USDC, CoinDesk reported. Binance said it was an internal reallocation to meet a regulatory requirement, not a sale, and that the fund will be topped up. A moved coin is not proof of a sale.",
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc"}
+      ]
+    },
+    {
+      "section": "ZEC",
+      "impact": "🟢",
+      "confidence": "High",
+      "date": "2026-11-30",
+      "status": "Developing",
+      "title": "ZEC holds gains near $776 as bitcoin slips",
+      "why": "Kraken shows ZEC near $776 at 16:30 UK, about 1% above the morning edition, with a 24-hour high of $791. A new forum proposal (spec draft only, nothing deployed) sets out a USDC-backed private dollar, zUSD, as a Zcash Shielded Asset; it notes about 29% of ZEC supply was shielded at the end of Q3. The coinholder polls close imminently.",
+      "caveat": "The poll close time is still unconfirmed: 23:59 UTC Monday or 02:59 UK Tuesday.",
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"},
+        {"name": "Zcash Community Forum", "url": "https://forum.zcashcommunity.com/t/rfc-shielded-dollar-protocol-a-design-for-private-dollars-and-shielded-defi-on-zcash/59793"}
+      ]
+    },
+    {
+      "section": "Protocol",
+      "impact": "🟢",
+      "confidence": "Medium",
+      "date": "2026-11-30",
+      "status": "Developing",
+      "title": "Cryptographer says Anthropic result due this week, not a bitcoin threat",
+      "why": "Applied cryptographer Nadim Kobeissi said there is a 'very significant' result that Anthropic should publish this week, but that he does not believe it affects bitcoin or ethereum 'as they are deployed today', and ruled out RSA, The Block reported. Anthropic had not commented.",
+      "caveat": "Based on social-media posts reported by The Block; no paper or Anthropic statement yet.",
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079"}
+      ]
+    },
+    {
+      "section": "Beyond",
+      "impact": "🟢",
+      "confidence": "Medium",
+      "date": "2026-11-30",
+      "status": "New",
+      "title": "Trump-backed WLFI token halves after Binance closes positions",
+      "why": "WLFI fell from about $0.035 to below $0.02 late Friday after Binance automatically closed perpetual futures positions, and traded near $0.014 on Monday, down 68% on the week, Decrypt reported. Binance said it is reviewing the trading. A reminder of how fast thin leveraged markets can unwind in a falling market.",
+      "sources": [
+        {"name": "Decrypt", "url": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge"}
+      ]
+    }
+  ],
+  "explained": {
+    "title": "What an index deletion means",
+    "body": [
+      "Index providers such as MSCI decide which shares go into the indexes that passive funds copy. When a company is removed, those funds must sell its shares around the effective date, whatever they think of the business.",
+      "MSCI removes Strategy at Monday's close under a new rule for companies that mainly hold assets. JPMorgan estimated about $2.8 billion of forced share selling. That is selling of the shares, not of Strategy's bitcoin, though it can weigh on sentiment."
+    ]
+  },
+  "investigating": [
+    "Does the ETF outflow streak reach nine days on Monday? Evidence: Monday's flow data from Farside or SoSoValue, due Tuesday morning UK.",
+    "Does the break below $58,525 stick? Evidence: bitcoin's daily close at 00:00 UK tonight, which is also the monthly close.",
+    "What did the Zcash coinholder polls decide? Evidence: the official result post on the Zcash Community Forum."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Mon 30 Nov 21:00 UK", "impact": "🟠", "what": "US close; MSCI removes Strategy and Metaplanet from its indexes"},
+    {"when": "Tue 1 Dec 00:00 UK", "impact": "🟢", "what": "Bitcoin monthly close (November)"},
+    {"when": "Tue 1 Dec 02:59 UK", "impact": "🟢", "what": "Zcash NU7.1 coinholder and ZCAP polls close (time to confirm)"},
+    {"when": "Tue 1 Dec 15:00 UK", "impact": "🟢", "what": "US ISM manufacturing (November)"},
+    {"when": "Wed 2 Dec", "impact": "🟢", "what": "Malaysia's first spot bitcoin ETF lists on Bursa Malaysia"},
+    {"when": "Fri 4 Dec 13:30 UK", "impact": "🟠", "what": "US jobs report (November)"},
+    {"when": "Wed 9 Dec 19:00 UK", "impact": "🔴", "what": "Fed rate decision and projections"}
+  ]
+}
