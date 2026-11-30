@@ -1,5 +1,35 @@
 [
 {
+"id": "6ad003a0c6113270",
+"title": "Grant Application: ZecGuard — Spend-Policy Firewall & UFVK Audit Trail for AI Agents Paying in Shielded ZEC",
+"link": "https://forum.zcashcommunity.com/t/grant-application-zecguard-spend-policy-firewall-ufvk-audit-trail-for-ai-agents-paying-in-shielded-zec/59784",
+"published": "2026-11-30T10:32:38Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-11-30T10:37:09Z"
+},
+{
+"id": "28a67bcff7b2a97f",
+"title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
+"link": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
+"published": "2026-11-30T10:29:56Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-11-30T10:37:09Z"
+},
+{
+"id": "e916bccdcffb2825",
+"title": "Worst November since 2018: Three things to know in Bitcoin this week",
+"link": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-11-30T10:19:57Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-11-30T10:37:09Z"
+},
+{
 "id": "559f6e86deab4cdb",
 "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
 "link": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
@@ -4860,26 +4890,6 @@
 "first_seen": "2026-11-23T10:37:11Z"
 },
 {
-"id": "d0e5a7b269d24d29",
-"title": "Singapore’s OCBC, StraitsX launch pilot for cross-border business stablecoin payments",
-"link": "https://www.theblock.co/news/business/2026-11-23-ocbc-straitsx-pilot-stablecoin-payments-444880",
-"published": "2026-11-23T10:04:03Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-23T10:07:11Z"
-},
-{
-"id": "3115150d02cfada9",
-"title": "Broken website: z.cash",
-"link": "https://forum.zcashcommunity.com/t/broken-website-z-cash/59551",
-"published": "2026-11-23T09:50:28Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-23T10:07:11Z"
-},
-{
 "id": "5c789f0a534391f3",
 "title": "Broken website: z.cash :globe_with_meridians: [FIXED]",
 "link": "https://forum.zcashcommunity.com/t/broken-website-z-cash-fixed/59551",
@@ -4888,16 +4898,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-11-24T00:19:35Z"
-},
-{
-"id": "314fc052bd620174",
-"title": "U.S. inflation, Thanksgiving trading: Crypto Week Ahead",
-"link": "https://www.coindesk.com/markets/2026/11/23/u-s-inflation-thanksgiving-trading-crypto-week-ahead",
-"published": "2026-11-23T09:40:25Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-23T10:07:11Z"
 },
 {
 "id": "096629ba29fdbd04",
