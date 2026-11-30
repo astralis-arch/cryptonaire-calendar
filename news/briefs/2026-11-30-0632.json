@@ -1,0 +1,139 @@
+{
+  "generated": "2026-11-30T06:32:00Z",
+  "mood": "mixed",
+  "briefing": {
+    "developments": [
+      "Bitcoin closed the week at about $59,954 on Kraken, above Galaxy's $58,525 warning level, after dipping to $58,684 around 23:00 UK on Sunday; it was near $60,090 at 06:30 UK.",
+      "Asian stocks rallied on an AI rebound, with South Korea up nearly 4% and Nasdaq 100 futures up 1%, CoinDesk reported, which helped bitcoin back above $60,000.",
+      "ZEC led the major coins overnight, touching $786 on Kraken and trading near $765 at 06:30 UK, about 4% above the evening edition, as the Zcash coinholder polls near their close."
+    ],
+    "changed": "A calmer and slightly firmer picture than last night. Bitcoin survived the weekly close above $58,525 and is about $600 higher than at 21:30 UK, helped by a risk-on Asian session. Nothing new on ETF flows until Monday's data.",
+    "question": "Does Monday's US session, the last day of November, extend the bitcoin ETF outflow streak to nine days?",
+    "watch": "US stock market open at 14:30 UK and the end of November ETF flows. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
+  },
+  "lead": {
+    "headline": "Bitcoin back above $60,000 after holding weekly close",
+    "standfirst": "Bitcoin closed the week above a closely watched warning level and climbed back over $60,000 in Asian trading as an AI-led rebound lifted regional stocks.",
+    "body": [
+      "Bitcoin traded near $60,090 at 06:30 UK on Monday, according to Kraken data, about $600 above Sunday evening's level. It closed the week at about $59,954, above the $58,525 level Galaxy had flagged as a warning sign, after a late Sunday dip to $58,684.",
+      "The recovery came as Asian markets rallied. The MSCI Asia Pacific Index rose more than 1% and South Korean shares gained nearly 4% after officials agreed to expand a market stabilisation fund, CoinDesk reported. Nasdaq 100 futures added 1% and S&P 500 futures 0.5%.",
+      "Zcash led the larger tokens, rising nearly 7% to about $770 in Asian hours, according to CoinDesk. Kraken showed a 24-hour high of $786 and a price near $765 at 06:30 UK.",
+      "The bounce follows a record month of withdrawals from US spot bitcoin funds. Cointelegraph, citing SoSoValue, put November net outflows at $5.39 billion, above June's $4.51 billion record, while Decrypt's tracker showed about $5.5 billion.",
+      "Investors are watching Monday's US session, the final day of November ETF flows, then Friday's US jobs report ahead of the Federal Reserve's 9 December decision."
+    ]
+  },
+  "headline": "Bitcoin held the weekly close above $58,525 and is back near $60,000 as Asian stocks rallied. ZEC led the majors, touching $786.",
+  "spoken": "Cryptonaire Post, morning edition. Bitcoin closed the week at just under sixty thousand dollars, above Galaxy's warning level of fifty eight thousand five hundred, and is now just above sixty thousand. Asian stocks rallied on an artificial intelligence rebound, with South Korea up nearly four percent. Zcash led the big coins overnight, touching seven hundred and eighty six dollars and now near seven hundred and sixty five. Watch the US stock market open at half past two this afternoon, the last day of a record month of bitcoin fund outflows. Information only, not advice.",
+  "stories": [
+    {
+      "section": "BTC",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-11-30",
+      "status": "Developing",
+      "title": "Bitcoin holds weekly close above $58,525, back near $60,000",
+      "why": "Kraken's hourly data show a dip to $58,684 around 23:00 UK on Sunday, a weekly close near $59,954, then a climb to $60,567 overnight. At 06:30 UK it was near $60,090, about $600 above the evening edition. CoinDesk put the Sunday low at about $58,300.",
+      "caveat": "Exchanges differ on the Sunday low: Kraken $58,200 over 24 hours and $58,684 at the late dip; CoinDesk about $58,300.",
+      "note": {
+        "horizon": "swing",
+        "read": "Holding the weekly close above $58,525 removes one near-term warning sign, but bitcoin is still stuck around $60,000 where sellers have stepped in twice since Sunday.",
+        "alt": "The overnight lift may simply follow Asian equities and fade if the US session turns risk-off.",
+        "change": "A daily close above $61,000 would ease the pressure; a fall back below $58,525 would revive the warning."
+      },
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"},
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks"}
+      ]
+    },
+    {
+      "section": "Markets",
+      "impact": "🟠",
+      "confidence": "Medium",
+      "date": "2026-11-30",
+      "status": "New",
+      "title": "AI rebound lifts Asian stocks and US futures",
+      "why": "The MSCI Asia Pacific Index rose more than 1%, South Korea nearly 4% after a stabilisation fund was expanded, and Nasdaq 100 futures 1%, CoinDesk reported. Brent traded below $96 after OPEC+ pushed quota decisions into next year. Bitcoin has tended to move with tech stocks this month.",
+      "note": {
+        "horizon": "intraday",
+        "read": "A risk-on start in Asia is a supportive backdrop for crypto into the US open.",
+        "alt": "Futures gains before the open often fade; one session does not change the month's weak trend.",
+        "change": "A Nasdaq close lower on Monday would undo this tailwind."
+      },
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks"}
+      ]
+    },
+    {
+      "section": "ZEC",
+      "impact": "🟢",
+      "confidence": "High",
+      "date": "2026-11-30",
+      "status": "Developing",
+      "title": "ZEC leads the majors, touching $786",
+      "why": "CoinDesk said ZEC rose nearly 7% to about $770 in Asian trading, the best of the large tokens. Kraken shows a 24-hour high of $786 and a price near $765 at 06:30 UK, about 4% above the evening edition's $732. The NU7.1 coinholder and ZCAP polls close imminently.",
+      "caveat": "One earlier report gave the poll close as 23:59 UTC on Monday 30 November rather than 02:59 UK on Tuesday; check the Zcash forum for the official time.",
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks"},
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"}
+      ]
+    },
+    {
+      "section": "Protocol",
+      "impact": "🟢",
+      "confidence": "Medium",
+      "date": "2026-11-29",
+      "status": "Developing",
+      "title": "Review group member says many AI encryption rumours are wrong",
+      "why": "MIT's Vinod Vaikuntanathan, one of the new Cryptography Incident Review Group's 21 members, wrote that some rumours of AI-driven breaks are 'flat out wrong', Cointelegraph reported. A social-media claim that Anthropic presented a lattice cryptanalysis advance at an MIT workshop is unconfirmed. Lattice schemes are post-quantum methods; bitcoin uses elliptic-curve signatures.",
+      "caveat": "The Anthropic workshop claim comes from a social-media post cited by Cointelegraph, not from Anthropic.",
+      "sources": [
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest"}
+      ]
+    },
+    {
+      "section": "ETFs",
+      "impact": "🟢",
+      "confidence": "Medium",
+      "date": "2026-11-30",
+      "status": "No material change",
+      "title": "ETF outflow record stands; final November figure due",
+      "why": "No new flow data since the evening edition. Cointelegraph cites SoSoValue's $5.39 billion of November net outflows; Decrypt's tracker shows about $5.5 billion. Monday is the final trading day of the month.",
+      "sources": [
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest"}
+      ]
+    },
+    {
+      "section": "Beyond",
+      "impact": "🟢",
+      "confidence": "Medium",
+      "date": "2026-11-30",
+      "status": "New",
+      "title": "XRP Ledger lending upgrade wins validator approval",
+      "why": "Two lending proposals crossed the XRP Ledger's 80% validator threshold on Friday, CoinDesk reported, with vaults on track for 9 December and lending possibly from 11 December. A sign that institutional on-chain lending is still being built despite the weak market.",
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger"}
+      ]
+    }
+  ],
+  "explained": {
+    "title": "What a weekly close is",
+    "body": [
+      "Crypto trades every day, so traders pick a fixed moment to mark the end of the week, usually midnight UTC between Sunday and Monday, which is midnight UK in winter. The price at that moment is the weekly close.",
+      "Analysts watch it because a close above or below a level counts for more than a brief dip during the week. Bitcoin dipped to about $58,700 late on Sunday but closed near $59,950, so Galaxy's $58,525 warning level held."
+    ]
+  },
+  "investigating": [
+    "Does the ETF outflow streak reach nine days? Evidence: Monday's flow data from Farside or SoSoValue, published Tuesday morning UK.",
+    "When exactly do the Zcash coinholder polls close, and what is the result? Evidence: the official post on the Zcash Community Forum.",
+    "Is there any substance to the AI lattice cryptography report? Evidence: a paper or statement from Anthropic or the review group."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Mon 30 Nov 14:30 UK", "impact": "🟢", "what": "US stock market open; last day of November ETF flows"},
+    {"when": "Mon 30 Nov", "impact": "🟢", "what": "KuCoin delists Monero"},
+    {"when": "Tue 1 Dec 02:59 UK", "impact": "🟢", "what": "Zcash NU7.1 coinholder and ZCAP polls close (time to confirm)"},
+    {"when": "Tue 1 Dec", "impact": "🟢", "what": "HYPE added to Franklin Crypto Index ETF; Moscow Exchange and SPB Exchange open regulated crypto trading"},
+    {"when": "Fri 4 Dec 13:30 UK", "impact": "🟠", "what": "US jobs report (November)"},
+    {"when": "Wed 9 Dec 19:00 UK", "impact": "🔴", "what": "Fed rate decision and projections"}
+  ]
+}
