@@ -1,5 +1,35 @@
 [
 {
+"id": "c49adc8bd8693a12",
+"title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+"link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+"published": "2026-11-30T23:29:27Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-11-30T23:37:09Z"
+},
+{
+"id": "2c1e0d72d1905a74",
+"title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
+"link": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+"published": "2026-11-30T23:26:02Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-11-30T23:37:09Z"
+},
+{
+"id": "4f8eabd04c2e228d",
+"title": "U.S. Senate committee advances CFTC nominees to final vote",
+"link": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+"published": "2026-11-30T23:14:31Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-11-30T23:37:09Z"
+},
+{
 "id": "6db7bc23fab39c03",
 "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
 "link": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
