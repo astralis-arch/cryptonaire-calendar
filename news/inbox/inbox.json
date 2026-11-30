@@ -1,5 +1,15 @@
 [
 {
+"id": "8b45bf427a8f0c64",
+"title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+"link": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+"published": "2026-11-30T05:13:26Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-11-30T05:37:08Z"
+},
+{
 "id": "f4eb92731501fb34",
 "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
 "link": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4928,16 +4938,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-11-23T06:07:16Z"
-},
-{
-"id": "42cbb903b4e07ff9",
-"title": "Market rout kills 50 basis points December Fed rate hike bets",
-"link": "https://www.coindesk.com/markets/2026/11/23/market-rout-kills-50-basis-points-december-fed-rate-hike-bets",
-"published": "2026-11-23T04:45:47Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-23T05:07:10Z"
 },
 {
 "id": "096629ba29fdbd04",
