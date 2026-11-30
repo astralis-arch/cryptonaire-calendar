@@ -1,5 +1,25 @@
 [
 {
+"id": "c4ff38f33be79fad",
+"title": "Bitcoin Price Trades Near $59,000 as November Closes With Worst Monthly Loss Since 2022",
+"link": "https://bitcoinmagazine.com/markets/bitcoin-price-trades-november-closes",
+"published": "2026-11-30T14:49:14Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-11-30T15:07:20Z"
+},
+{
+"id": "c57a40a7ca59eb8b",
+"title": "Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift",
+"link": "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095",
+"published": "2026-11-30T14:47:51Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-11-30T15:07:20Z"
+},
+{
 "id": "67bd501cc2b5df52",
 "title": "Strive (ASST) Adds 48 Bitcoin for $3 Million as Holdings Reach 43,452 BTC",
 "link": "https://bitcoinmagazine.com/news/strive-asst-adds-48-bitcoin-for-3-million",
@@ -4660,116 +4680,6 @@
 "first_seen": "2026-11-23T15:37:18Z"
 },
 {
-"id": "44b6300a385dc197",
-"title": "Bitmine adds 7,819 ETH as Tom Lee makes the ‘hard money’ case",
-"link": "https://www.theblock.co/news/business/2026-11-23-bitmine-adds-7819-eth-tom-lee-makes-hard-money-case-444948",
-"published": "2026-11-23T15:02:41Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-23T15:07:09Z"
-},
-{
-"id": "3f2e0616506f0a35",
-"title": "Eric Trump-backed American Bitcoin secures $150 million loan against its bitcoin",
-"link": "https://www.coindesk.com/business/2026/11/23/eric-trump-backed-american-bitcoin-secures-usd150-million-loan-against-its-bitcoin",
-"published": "2026-11-23T15:02:32Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-23T15:07:09Z"
-},
-{
-"id": "aef753504b5ab0a1",
-"title": "Bitcoin, crypto and tech stocks rally as Nvidia reinstates Jensen Huang as CEO; NVDA jumps 30%",
-"link": "https://www.theblock.co/news/markets/2026-11-23-bitcoin-crypto-tech-stocks-rally-nvidia-reinstates-jensen-huang-ceo-nvda-jumps-444952",
-"published": "2026-11-23T15:02:21Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-23T15:07:09Z"
-},
-{
-"id": "1331f5e0fa6f3bcc",
-"title": "Nvidia reinstates Jensen Huang as CEO amid ongoing intelligence probe",
-"link": "https://cointelegraph.com/news/nvidia-reinstates-jensen-huang-ceo-intelligence-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-23T14:47:00Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-23T15:07:09Z"
-},
-{
-"id": "e3b90f160b890fdd",
-"title": "Bitcoin Core Patches Node-Stall Bug Found by Block’s AI Scanner",
-"link": "https://bitcoinmagazine.com/news/bitcoin-core-patches-ai-found-node-bug",
-"published": "2026-11-23T14:45:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-23T15:07:09Z"
-},
-{
-"id": "705c37d6a969eb7a",
-"title": "Bitcoin's 5-year return is nearly zero, great narratives are fading and what's left is the Fed",
-"link": "https://www.coindesk.com/opinion/2026/11/23/bitcoin-s-5-year-return-is-nearly-zero-great-narratives-are-fading-and-what-s-left-is-the-fed",
-"published": "2026-11-23T14:43:18Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-23T15:07:09Z"
-},
-{
-"id": "9b3f2713ccba15f1",
-"title": "Bitcoin Price Surges Above $64,000 as Nvidia Reinstates CEO",
-"link": "https://bitcoinmagazine.com/markets/bitcoin-price-surges-64000-nvidia",
-"published": "2026-11-23T14:33:18Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-23T14:37:12Z"
-},
-{
-"id": "32f363f44c593b91",
-"title": "UK FCA Bars Crypto Exchanges From Market Making on Their Own Venues",
-"link": "https://bitcoinmagazine.com/news/uk-bars-crypto-exchanges-market-making",
-"published": "2026-11-23T14:20:29Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-23T14:37:12Z"
-},
-{
-"id": "5d92af61ba8d8993",
-"title": "Receipts for Tachyon Payments",
-"link": "https://forum.zcashcommunity.com/t/receipts-for-tachyon-payments/59555",
-"published": "2026-11-23T14:16:31Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-23T14:37:12Z"
-},
-{
-"id": "c6885ade78738c34",
-"title": "Jensen Huang returns as Nvidia CEO as shares jump 27%",
-"link": "https://www.coindesk.com/markets/2026/11/23/jensen-huang-returns-as-nvidia-ceo-as-shares-jump-27",
-"published": "2026-11-23T14:13:44Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-23T14:37:12Z"
-},
-{
-"id": "e24fc9fb1bdf9370",
-"title": "Nvidia Reinstates Jensen Huang as CEO Days After Board Ruled Out His Return",
-"link": "https://decrypt.co/383797/nvidia-reinstates-jensen-huang-as-ceo-days-after-board-ruled-out-his-return",
-"published": "2026-11-23T14:07:21Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-23T14:37:12Z"
-},
-{
 "id": "5c789f0a534391f3",
 "title": "Broken website: z.cash :globe_with_meridians: [FIXED]",
 "link": "https://forum.zcashcommunity.com/t/broken-website-z-cash-fixed/59551",
@@ -4778,16 +4688,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-11-24T00:19:35Z"
-},
-{
-"id": "096629ba29fdbd04",
-"title": "More on the pending oversight hearings: State of Crypto",
-"link": "https://www.coindesk.com/policy/2026/11/22/more-on-the-pending-oversight-hearings-state-of-crypto",
-"published": "2026-11-22T19:30:00Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-23T14:37:12Z"
 },
 {
 "id": "e98d45b9241aa47f",
