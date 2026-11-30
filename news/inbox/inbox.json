@@ -1,5 +1,15 @@
 [
 {
+"id": "ba42afa1d2403fb3",
+"title": "Nomination: Artkor for ZCG (December 2026)",
+"link": "https://forum.zcashcommunity.com/t/nomination-artkor-for-zcg-december-2026/59776",
+"published": "2026-11-30T06:47:05Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-11-30T07:07:08Z"
+},
+{
 "id": "8b45bf427a8f0c64",
 "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
 "link": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
@@ -4888,16 +4898,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-23T07:37:10Z"
-},
-{
-"id": "42a8c67d6cb6c274",
-"title": "Cardano holders are turning down a $4 million request for running its flagship event",
-"link": "https://www.coindesk.com/markets/2026/11/23/cardano-holders-are-turning-down-a-usd4-million-request-for-running-its-flagship-event",
-"published": "2026-11-23T06:15:45Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-23T06:37:10Z"
 },
 {
 "id": "096629ba29fdbd04",
