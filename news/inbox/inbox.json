@@ -1,5 +1,55 @@
 [
 {
+"id": "940c7aaf6e2d1661",
+"title": "This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship",
+"link": "https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship",
+"published": "2026-11-30T19:36:02Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-11-30T19:37:10Z"
+},
+{
+"id": "5bc8482ec4f8a4d9",
+"title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
+"link": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135",
+"published": "2026-11-30T19:30:11Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-11-30T19:37:10Z"
+},
+{
+"id": "eef1d7395e326069",
+"title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
+"link": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-11-30T19:26:45Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-11-30T19:37:10Z"
+},
+{
+"id": "09adb1040e8f9ae5",
+"title": "SpideyDev for ZCG (December 2026)",
+"link": "https://forum.zcashcommunity.com/t/spideydev-for-zcg-december-2026/59813",
+"published": "2026-11-30T19:17:02Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-11-30T19:37:10Z"
+},
+{
+"id": "e0c22ea3a6aa8323",
+"title": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders",
+"link": "https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders",
+"published": "2026-11-30T19:09:31Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-11-30T19:37:10Z"
+},
+{
 "id": "af4c15b4631a86dc",
 "title": "Aescobar for ZCG December 2026",
 "link": "https://forum.zcashcommunity.com/t/aescobar-for-zcg-december-2026/59809",
@@ -28,6 +78,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-30T19:07:11Z"
+},
+{
+"id": "ba7d3667a323a327",
+"title": "Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook",
+"link": "https://bitcoinmagazine.com/videos/matt-dines-bitcoin-and-the-dollar-squeeze-bitcoins-2027-outlook",
+"published": "2026-11-30T18:33:13Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-11-30T19:37:10Z"
 },
 {
 "id": "1c65fc2adf6d56cc",
@@ -4660,16 +4720,6 @@
 "first_seen": "2026-11-23T20:07:10Z"
 },
 {
-"id": "bf85c169d07b4074",
-"title": "Base makes quantum security a 2027 priority as regulators warn of risks",
-"link": "https://cointelegraph.com/interview/base-quantum-security-2027-priority-regulators-warn-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-23T19:16:46Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-23T19:37:09Z"
-},
-{
 "id": "4ed01b2867100460",
 "title": "Grant Cardone: Bitcoin to 5x – MSTR So Cheap “You Have to Buy it”",
 "link": "https://bitcoinmagazine.com/videos/grant-cardone-bitcoin-to-5x-mstr-so-cheap-you-have-to-buy-it",
@@ -4678,16 +4728,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-11-23T20:37:15Z"
-},
-{
-"id": "f57c5d5b43f08fb8",
-"title": "Bitwise Head of Research: Did NVIDIA Just Ignite the Bitcoin Bull Market?",
-"link": "https://bitcoinmagazine.com/videos/bitwise-head-of-research-did-nvidia-just-ignite-the-bitcoin-bull-market",
-"published": "2026-11-23T18:21:13Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-23T19:37:09Z"
 },
 {
 "id": "5c789f0a534391f3",
@@ -4998,6 +5038,26 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-11-24T02:37:09Z"
+},
+{
+"id": "21d2dfd3cfaf6988",
+"title": "Warsh, Opening Remarks",
+"link": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",
+"published": "2026-11-16T17:00:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-11-30T19:37:10Z"
+},
+{
+"id": "52ffae40888153ea",
+"title": "Barr, Some Potential Financial Stability Implications of Artificial Intelligence",
+"link": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
+"published": "2026-11-16T10:00:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-11-30T19:37:10Z"
 },
 {
 "id": "9ea03567012702e4",
