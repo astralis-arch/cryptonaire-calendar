@@ -1,5 +1,35 @@
 [
 {
+"id": "af4c15b4631a86dc",
+"title": "Aescobar for ZCG December 2026",
+"link": "https://forum.zcashcommunity.com/t/aescobar-for-zcg-december-2026/59809",
+"published": "2026-11-30T18:57:46Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-11-30T19:07:11Z"
+},
+{
+"id": "1ab3262d39f865ba",
+"title": "Aescobar - ZCG Election December 2026",
+"link": "https://forum.zcashcommunity.com/t/aescobar-zcg-election-december-2026/59808",
+"published": "2026-11-30T18:55:11Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-11-30T19:07:11Z"
+},
+{
+"id": "f7dd2298f7836caa",
+"title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
+"link": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
+"published": "2026-11-30T18:48:50Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-11-30T19:07:11Z"
+},
+{
 "id": "1c65fc2adf6d56cc",
 "title": "Onboarded Jason McGee as Noir Wallet advisor",
 "link": "https://forum.zcashcommunity.com/t/onboarded-jason-mcgee-as-noir-wallet-advisor/59806",
@@ -4650,16 +4680,6 @@
 "first_seen": "2026-11-23T20:37:15Z"
 },
 {
-"id": "04a817e082ac7baf",
-"title": "GPU Jesus Has Risen: Jensen Huang’s Nvidia Comeback Gets a Meme Parade",
-"link": "https://decrypt.co/383820/jensen-huang-returns-nvidia-memes-gpu-jesus",
-"published": "2026-11-23T18:45:21Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-23T19:07:10Z"
-},
-{
 "id": "f57c5d5b43f08fb8",
 "title": "Bitwise Head of Research: Did NVIDIA Just Ignite the Bitcoin Bull Market?",
 "link": "https://bitcoinmagazine.com/videos/bitwise-head-of-research-did-nvidia-just-ignite-the-bitcoin-bull-market",
@@ -4978,26 +4998,6 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-11-24T02:37:09Z"
-},
-{
-"id": "21d2dfd3cfaf6988",
-"title": "Warsh, Opening Remarks",
-"link": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",
-"published": "2026-11-16T17:00:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-11-23T19:07:10Z"
-},
-{
-"id": "52ffae40888153ea",
-"title": "Barr, Some Potential Financial Stability Implications of Artificial Intelligence",
-"link": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
-"published": "2026-11-16T10:00:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-11-23T19:07:10Z"
 },
 {
 "id": "9ea03567012702e4",
