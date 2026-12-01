@@ -1,5 +1,35 @@
 [
 {
+"id": "a380479c3171d0f1",
+"title": "Russia Won’t Add Bitcoin to Its National Reserves, Finance Minister Says",
+"link": "https://bitcoinmagazine.com/news/russia-siluanov-no-bitcoin-reserves",
+"published": "2026-12-01T19:45:41Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-01T20:07:10Z"
+},
+{
+"id": "744c3d0ae08d47b1",
+"title": "Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
+"published": "2026-12-01T19:38:00Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T20:07:10Z"
+},
+{
+"id": "6299044e3caa31fe",
+"title": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft",
+"link": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
+"published": "2026-12-01T19:36:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T20:07:10Z"
+},
+{
 "id": "b021da0365c5e460",
 "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
 "link": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4760,26 +4790,6 @@
 "first_seen": "2026-11-24T20:37:09Z"
 },
 {
-"id": "c616e7b45a27dfd0",
-"title": "Bitcoin sell-off driven by weak demand, forced liquidations: 21Shares",
-"link": "https://cointelegraph.com/news/bitcoin-selloff-weak-demand-forced-liquidations-21shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-24T19:44:23Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T20:07:09Z"
-},
-{
-"id": "ac125d3105b422d2",
-"title": "Bitcoin Losses Are the Worst Since FTX. Is the Bottom Near?",
-"link": "https://decrypt.co/383909/bitcoin-losses-worst-since-ftx-is-bottom-near",
-"published": "2026-11-24T19:35:32Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T19:37:20Z"
-},
-{
 "id": "a08a5c1ac355909f",
 "title": "Inside the UAE’s $1.5 Billion Bitcoin & Real Estate Play",
 "link": "https://bitcoinmagazine.com/videos/inside-the-uaes-1-5-billion-bitcoin-real-estate-play",
@@ -4788,26 +4798,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-11-24T20:37:09Z"
-},
-{
-"id": "cda7cb8d841a4aed",
-"title": "ZecFlow — Privacy-Preserving Shielded Distribution & Affiliate Protocol",
-"link": "https://forum.zcashcommunity.com/t/zecflow-privacy-preserving-shielded-distribution-affiliate-protocol/59610",
-"published": "2026-11-24T19:18:44Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-24T19:37:20Z"
-},
-{
-"id": "adb18dd6423b1ba3",
-"title": "Coldcard reveals how security reviews missed Bitcoin wallet flaw for over 5 years",
-"link": "https://cointelegraph.com/news/coldcard-how-security-reviews-missed-bitcoin-wallet-flaw-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-24T19:04:26Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T19:37:20Z"
 },
 {
 "id": "04af64fc022b2902",
