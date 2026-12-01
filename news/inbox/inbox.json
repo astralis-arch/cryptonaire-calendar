@@ -1,5 +1,65 @@
 [
 {
+"id": "935db40fb0f350d9",
+"title": "Paradigm-backed Symbiotic launches Merkle Adapter for institutional DeFi strategies",
+"link": "https://www.theblock.co/news/defi/2026-12-01-symbiotic-launches-merkle-adapter-446830",
+"published": "2026-12-01T13:05:02Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T13:07:11Z"
+},
+{
+"id": "08f28b15f2d73256",
+"title": "Moscow Exchange Opens Russia’s First Legal Bitcoin Trading",
+"link": "https://bitcoinmagazine.com/news/moscow-exchange-bitcoin-trading-opens",
+"published": "2026-12-01T13:02:39Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-01T13:07:11Z"
+},
+{
+"id": "bc6b6da0d8141e69",
+"title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
+"link": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
+"published": "2026-12-01T13:00:00Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T13:07:11Z"
+},
+{
+"id": "6b8002d2021b3a97",
+"title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
+"link": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
+"published": "2026-12-01T12:55:42Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T13:07:11Z"
+},
+{
+"id": "69690fd7ea2abfe3",
+"title": "Live updates: Bitcoin bounces after disastrous November",
+"link": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
+"published": "2026-12-01T12:51:11Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T13:07:11Z"
+},
+{
+"id": "448d066f4564b916",
+"title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
+"link": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-01T12:47:02Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T13:07:11Z"
+},
+{
 "id": "1fdc9c39db2c3d3c",
 "title": "‘A complete nothingburger’: Anthropic releases lattice cryptography research, says findings pose no practical threat today",
 "link": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218",
@@ -4730,26 +4790,6 @@
 "first_seen": "2026-11-24T13:37:09Z"
 },
 {
-"id": "ab775989a2b143e4",
-"title": "GTA 6 PC Ports ‘Nuked’ Just Days Before Devs Expected It to Be Playable",
-"link": "https://decrypt.co/383860/gta-6-pc-ports-nuked-just-days-before-devs-expected-it-to-be-playable",
-"published": "2026-11-24T13:01:30Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T13:07:10Z"
-},
-{
-"id": "d7fe0c2fe69a4e4d",
-"title": "Crypto Market Structure Basics",
-"link": "https://www.theblock.co/learn/campus/crypto-market-structure-basics-442986",
-"published": "2026-11-24T12:49:13Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T13:07:10Z"
-},
-{
 "id": "b22e1df2bc04085e",
 "title": "Crypto trader Ansem says his wallet was hacked as $2 million in memecoins were sold",
 "link": "https://www.coindesk.com/markets/2026/11/24/a-wallet-linked-to-popular-crypto-trader-ansem-sold-usd2-million-in-memecoins-as-his-namesake-token-cratered",
@@ -4758,46 +4798,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-24T13:37:09Z"
-},
-{
-"id": "cf5deb468b1bf6a8",
-"title": "Live updates: Bitcoin pulls back to $60,000 as stock rally fails to budge crypto",
-"link": "https://www.coindesk.com/tech/2026/11/24/live-updates-bitcoin-pulls-back-to-usd60-000-as-stock-rally-fails-to-budge-crypto",
-"published": "2026-11-24T12:47:40Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T13:07:10Z"
-},
-{
-"id": "e025bf9befebb525",
-"title": "$14.7B in ‘Lost’ Bitcoin Has Moved Since 2018: Report",
-"link": "https://decrypt.co/383854/14-7b-in-lost-bitcoin-has-moved-since-2018-report",
-"published": "2026-11-24T12:40:47Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T13:07:10Z"
-},
-{
-"id": "1684182ea77d242b",
-"title": "Bitcoin drops as November spot ETF outflows increase to record $4.71 billion",
-"link": "https://www.coindesk.com/daybook-us/2026/11/24/bitcoin-drops-as-november-spot-etf-outflows-increase-to-record-usd4-71-billion",
-"published": "2026-11-24T12:36:28Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T13:07:10Z"
-},
-{
-"id": "3d783b69537f10d6",
-"title": "South Korea proposes bank-led stablecoins, 20% cap on crypto exchange stakes",
-"link": "https://cointelegraph.com/news/south-korea-draft-bill-crypto-innovation-user-protection?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-24T12:04:16Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T12:37:17Z"
 },
 {
 "id": "b431ea497743c593",
