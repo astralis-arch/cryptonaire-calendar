@@ -1,5 +1,15 @@
 [
 {
+"id": "088e9f84d27f09ff",
+"title": "ZCAP Polling Results: NU7.1",
+"link": "https://zfnd.org/zcap-polling-results-nu7-1/",
+"published": "2026-12-01T15:07:22Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-01T15:37:10Z"
+},
+{
 "id": "7c83d1c71fa5df91",
 "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
 "link": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
@@ -4750,16 +4760,6 @@
 "first_seen": "2026-11-24T15:37:19Z"
 },
 {
-"id": "fdc6ff04b636ada8",
-"title": "Anchorage Digital to unveil new asset-management subsidiary",
-"link": "https://www.coindesk.com/business/2026/11/24/anchorage-digital-to-unveil-new-asset-management-subsidiary",
-"published": "2026-11-24T15:06:32Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T15:07:16Z"
-},
-{
 "id": "61b4f39e2def6087",
 "title": "Global Debt Will Make Bitcoin the Best Performing Asset in the World",
 "link": "https://bitcoinmagazine.com/videos/global-debt-will-make-bitcoin-the-best-performing-asset-in-the-world",
@@ -4768,46 +4768,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-11-24T15:37:19Z"
-},
-{
-"id": "864d392bff099e02",
-"title": "UniCredit Opens Bitcoin to Italian Savers, Capping Gains at 65%",
-"link": "https://bitcoinmagazine.com/news/unicredit-bitcoin-certificate-italy",
-"published": "2026-11-24T14:58:09Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-24T15:07:16Z"
-},
-{
-"id": "5e5574a47cf3f3d4",
-"title": "South Korea Unveils Crypto Bill Capping Exchange Ownership at 20%",
-"link": "https://bitcoinmagazine.com/news/south-korea-crypto-bill-exchange-ownership-cap",
-"published": "2026-11-24T14:45:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-24T15:07:16Z"
-},
-{
-"id": "50444a7d0f0624da",
-"title": "South Korea proposes ending 2017 ICO ban to boost jobs and onshore crypto investment",
-"link": "https://www.coindesk.com/policy/2026/11/24/south-korea-proposes-ending-2017-ico-ban-to-boost-jobs-and-onshore-crypto-investment",
-"published": "2026-11-24T14:40:53Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T15:07:16Z"
-},
-{
-"id": "b431ea497743c593",
-"title": "Here’s what happened in crypto today",
-"link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-24T06:00:00Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T15:07:16Z"
 },
 {
 "id": "e76ddea322a59b2d",
@@ -5018,16 +4978,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-11-25T19:37:09Z"
-},
-{
-"id": "64aad33a1b6b741d",
-"title": "Waller, Considerations at the Intersection of Payments and Tokenized Markets",
-"link": "https://www.federalreserve.gov/newsevents/speech/waller20261117a.htm",
-"published": "2026-11-17T14:10:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-11-24T15:07:16Z"
 },
 {
 "id": "9619fd0641e4c940",
