@@ -1,5 +1,15 @@
 [
 {
+"id": "869c8fa36ece866d",
+"title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
+"link": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
+"published": "2026-12-01T05:08:21Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T05:37:14Z"
+},
+{
 "id": "6500b17534eeb0b3",
 "title": "Consensus Branch ID Needs an Overhaul",
 "link": "https://forum.zcashcommunity.com/t/consensus-branch-id-needs-an-overhaul/59826",
@@ -4738,16 +4748,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-24T06:37:09Z"
-},
-{
-"id": "559e7aff3666bdf3",
-"title": "Why 42 Macro says it’s waiting to buy the Bitcoin dip",
-"link": "https://cointelegraph.com/markets/why-42-macro-says-its-waiting-to-buy-the-bitcoin-dip?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-24T05:07:30Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T05:37:09Z"
 },
 {
 "id": "e76ddea322a59b2d",
