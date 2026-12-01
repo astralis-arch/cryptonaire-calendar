@@ -1,5 +1,115 @@
 [
 {
+"id": "bdad095aab8dc3bd",
+"title": "Zebra 7.2.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/v7.2.0",
+"published": "2026-12-01T18:22:30Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-01T18:37:11Z"
+},
+{
+"id": "3e35926e963ff128",
+"title": "zebra-utils-v11.0.1",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-utils-v11.0.1",
+"published": "2026-12-01T18:07:55Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-01T18:37:11Z"
+},
+{
+"id": "660f952c9b09f50f",
+"title": "zebra-state-v18.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-state-v18.0.0",
+"published": "2026-12-01T18:07:53Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-01T18:37:11Z"
+},
+{
+"id": "f93f68d82076d871",
+"title": "zebra-script-v16.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-script-v16.0.0",
+"published": "2026-12-01T18:07:51Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-01T18:37:11Z"
+},
+{
+"id": "52e9ae5ec307ef3d",
+"title": "zebra-rpc-v21.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-rpc-v21.0.0",
+"published": "2026-12-01T18:07:49Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-01T18:37:11Z"
+},
+{
+"id": "9dfc93d6560bdbdb",
+"title": "zebra-node-services-v15.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-node-services-v15.0.0",
+"published": "2026-12-01T18:07:47Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-01T18:37:11Z"
+},
+{
+"id": "25b487b8077c7e1b",
+"title": "zebra-network-v17.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-network-v17.0.0",
+"published": "2026-12-01T18:07:45Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-01T18:37:11Z"
+},
+{
+"id": "5329f26bc36ad757",
+"title": "zebra-consensus-v20.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-consensus-v20.0.0",
+"published": "2026-12-01T18:07:43Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-01T18:37:11Z"
+},
+{
+"id": "14eab18f7bf638a8",
+"title": "zebra-chain-v16.1.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-chain-v16.1.0",
+"published": "2026-12-01T18:07:41Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-01T18:37:11Z"
+},
+{
+"id": "a3d0a4b00cd4ef72",
+"title": "tower-batch-control-v2.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/tower-batch-control-v2.0.0",
+"published": "2026-12-01T18:07:39Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-01T18:37:11Z"
+},
+{
+"id": "17481b82de2b3dd2",
+"title": "Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models",
+"link": "https://decrypt.co/384364/nvidia-frontier-ai-race-nemotron-4-open-models",
+"published": "2026-12-01T18:06:51Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T18:37:11Z"
+},
+{
 "id": "dbd03dbe9cd9fde3",
 "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
 "link": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4818,6 +4928,26 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-11-27T14:07:11Z"
+},
+{
+"id": "c768e98272503ad2",
+"title": "Bitcoin Core 30.5",
+"link": "https://github.com/bitcoin/bitcoin/releases/tag/v30.5",
+"published": "2026-11-20T11:30:35Z",
+"source": "Bitcoin Core releases",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-01T18:37:11Z"
+},
+{
+"id": "bf577beb388c7700",
+"title": "Bitcoin Core 31.3",
+"link": "https://github.com/bitcoin/bitcoin/releases/tag/v31.3",
+"published": "2026-11-20T11:29:43Z",
+"source": "Bitcoin Core releases",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-01T18:37:11Z"
 },
 {
 "id": "e3ce744aff580e24",
