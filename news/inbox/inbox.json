@@ -1,5 +1,45 @@
 [
 {
+"id": "9b80dc57527a96d0",
+"title": "What we’re learning from firms engaging with our innovation services",
+"link": "https://www.fca.org.uk/news/blogs/what-were-learning-firms-engaging-our-innovation-services",
+"published": null,
+"source": "FCA",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-01T11:07:11Z"
+},
+{
+"id": "8d93d57e14b138c4",
+"title": "Russia’s Largest Bank Sberbank Adds Bitcoin Wallet to Its App",
+"link": "https://bitcoinmagazine.com/news/russia-sberbank-bitcoin-wallet-app",
+"published": "2026-12-01T11:00:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-01T11:07:11Z"
+},
+{
+"id": "08a384c8dc41ab18",
+"title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
+"link": "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
+"published": "2026-12-01T10:46:47Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T11:07:11Z"
+},
+{
+"id": "d9c7d7579e31ae1f",
+"title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
+"link": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-01T10:40:06Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T11:07:11Z"
+},
+{
 "id": "79556d6c6f54683a",
 "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
 "link": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining",
@@ -4750,26 +4790,6 @@
 "first_seen": "2026-11-24T11:37:10Z"
 },
 {
-"id": "4dd29143426f6959",
-"title": "U.S. seeks $1.1 billion seized in Binance hack as North Korean funds keep moving",
-"link": "https://www.coindesk.com/policy/2026/11/24/u-s-seeks-usd1-1-billion-seized-in-binance-hack-as-north-korean-funds-keep-moving",
-"published": "2026-11-24T10:58:51Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T11:07:10Z"
-},
-{
-"id": "d7eacaf63baa1655",
-"title": "BTCS sells more than half its ether to repay $43.8 million in Aave debt",
-"link": "https://www.coindesk.com/business/2026/11/24/btcs-sells-more-than-half-its-ether-to-repay-usd43-8-million-in-aave-debt",
-"published": "2026-11-24T10:55:30Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T11:07:10Z"
-},
-{
 "id": "b431ea497743c593",
 "title": "Here’s what happened in crypto today",
 "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5190,6 +5210,16 @@
 "first_seen": "2026-11-25T02:37:10Z"
 },
 {
+"id": "8cdfc14340a44d52",
+"title": "Waller, The Economic Outlook and Some Thoughts on Labor Market Dynamism",
+"link": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
+"published": "2026-11-10T09:00:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-01T11:07:11Z"
+},
+{
 "id": "de3144e9ce900fd2",
 "title": "Bitcoin Optech Newsletter #430 Recap Podcast",
 "link": "https://bitcoinops.org/en/podcast/2026/11/10/",
@@ -5198,6 +5228,16 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-11-25T02:37:10Z"
+},
+{
+"id": "6e4cb5ab08bc01e5",
+"title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
+"published": "2026-11-09T21:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-01T11:07:11Z"
 },
 {
 "id": "523fcaffe803342d",
