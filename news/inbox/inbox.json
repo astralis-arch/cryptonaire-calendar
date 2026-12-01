@@ -1,5 +1,15 @@
 [
 {
+"id": "79556d6c6f54683a",
+"title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
+"link": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining",
+"published": "2026-12-01T10:28:51Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T10:37:14Z"
+},
+{
 "id": "9372165543e3d315",
 "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
 "link": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
@@ -4760,36 +4770,6 @@
 "first_seen": "2026-11-24T11:07:10Z"
 },
 {
-"id": "27cfe45fbe2a533c",
-"title": "South Korea regulator backs bank-controlled stablecoins after months of dispute",
-"link": "https://www.coindesk.com/policy/2026/11/24/south-korea-regulator-backs-bank-controlled-stablecoins-after-months-of-dispute",
-"published": "2026-11-24T10:29:14Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T10:37:09Z"
-},
-{
-"id": "9b80dc57527a96d0",
-"title": "What we’re learning from firms engaging with our innovation services",
-"link": "https://www.fca.org.uk/news/blogs/what-were-learning-firms-engaging-our-innovation-services",
-"published": null,
-"source": "FCA",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-11-24T10:24:07Z"
-},
-{
-"id": "e1ca88b62e4fc3db",
-"title": "Bitcoin falls below $60,000 as rally on Jensen Huang’s Nvidia return fades",
-"link": "https://www.coindesk.com/markets/2026/11/24/bitcoin-falls-below-usd60-000-as-rally-on-jensen-huang-s-nvidia-return-fades",
-"published": "2026-11-24T10:08:38Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T10:24:07Z"
-},
-{
 "id": "b431ea497743c593",
 "title": "Here’s what happened in crypto today",
 "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4808,16 +4788,6 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-11-24T20:37:09Z"
-},
-{
-"id": "aa743eef4835bac4",
-"title": "Zcash chat on Signal :speech_balloon:",
-"link": "https://forum.zcashcommunity.com/t/zcash-chat-on-signal/59567",
-"published": "2026-11-23T20:56:27Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-24T10:07:10Z"
 },
 {
 "id": "e98d45b9241aa47f",
@@ -5220,16 +5190,6 @@
 "first_seen": "2026-11-25T02:37:10Z"
 },
 {
-"id": "8cdfc14340a44d52",
-"title": "Waller, The Economic Outlook and Some Thoughts on Labor Market Dynamism",
-"link": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
-"published": "2026-11-10T09:00:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-11-24T10:37:09Z"
-},
-{
 "id": "de3144e9ce900fd2",
 "title": "Bitcoin Optech Newsletter #430 Recap Podcast",
 "link": "https://bitcoinops.org/en/podcast/2026/11/10/",
@@ -5238,16 +5198,6 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-11-25T02:37:10Z"
-},
-{
-"id": "6e4cb5ab08bc01e5",
-"title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
-"published": "2026-11-09T21:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-11-24T10:24:07Z"
 },
 {
 "id": "523fcaffe803342d",
