@@ -1,5 +1,45 @@
 [
 {
+"id": "f746d905c62441f4",
+"title": "Jordan’s Central Bank Publishes Rules that Let Banks Hold Bitcoin With 90% Cold Storage Rule",
+"link": "https://bitcoinmagazine.com/news/jordan-central-bank-bitcoin-custody-rules",
+"published": "2026-12-01T15:51:27Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-01T16:07:11Z"
+},
+{
+"id": "be88f2cee5a2ba6b",
+"title": "Uphold acquires Germany’s DLT Finance to expand tokenized securities in Europe",
+"link": "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261",
+"published": "2026-12-01T15:44:02Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T16:07:11Z"
+},
+{
+"id": "4b39a71f2b8ee300",
+"title": "Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9",
+"link": "https://bitcoinmagazine.com/news/abu-dhabi-exchange-bitcoin-etf-gbtc",
+"published": "2026-12-01T15:40:35Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-01T16:07:11Z"
+},
+{
+"id": "d034f336c2a58183",
+"title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
+"link": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
+"published": "2026-12-01T15:38:03Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T16:07:11Z"
+},
+{
 "id": "088e9f84d27f09ff",
 "title": "ZCAP Polling Results: NU7.1",
 "link": "https://zfnd.org/zcap-polling-results-nu7-1/",
@@ -118,6 +158,16 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-01T14:07:11Z"
+},
+{
+"id": "b431ea497743c593",
+"title": "Here’s what happened in crypto today",
+"link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-01T13:33:56Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T16:07:11Z"
 },
 {
 "id": "9dacb8f0e3124cfc",
@@ -4700,76 +4750,6 @@
 "first_seen": "2026-11-24T16:37:10Z"
 },
 {
-"id": "61bd709d2953789f",
-"title": "Stacks Opens Bond 4 With 1,050 BTC of Bitcoin Staking Capacity",
-"link": "https://bitcoinmagazine.com/press-releases/stacks-opens-bond-4-with-1050-btc-of-bitcoin-staking-capacity",
-"published": "2026-11-24T16:03:03Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-24T16:07:10Z"
-},
-{
-"id": "7afe7646bb23de0b",
-"title": "Europol Traces $28M in Crypto Behind Europe's Illegal Streaming Industry",
-"link": "https://decrypt.co/383877/europol-traces-28m-in-crypto-behind-europes-illegal-streaming-industry",
-"published": "2026-11-24T16:00:44Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T16:07:10Z"
-},
-{
-"id": "f26bd324c8c6b5e3",
-"title": "'AI trade never died': Traders see room for market recovery, but bitcoin's participation another story",
-"link": "https://www.coindesk.com/markets/2026/11/24/ai-trade-never-died-traders-see-room-for-market-recovery-despite-bitcoin-s-weakness",
-"published": "2026-11-24T16:00:25Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T16:07:10Z"
-},
-{
-"id": "1ee45b07892e9f53",
-"title": "Questions for ZCG Candidates (December 2026 Election)",
-"link": "https://forum.zcashcommunity.com/t/questions-for-zcg-candidates-december-2026-election/59600",
-"published": "2026-11-24T15:53:57Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-24T16:07:10Z"
-},
-{
-"id": "c6a7e35a44eb9ab9",
-"title": "Ethereum treasury firm BTCS sells $43.8 million in ETH to cut Aave debt, CEO says ‘we do not take this lightly’",
-"link": "https://www.theblock.co/news/business/2026-11-24-ethereum-treasury-firm-btcs-sells-43-8-million-eth-cut-aave-debt-ceo-says-we-do-not-take-this-lightly-445562",
-"published": "2026-11-24T15:27:50Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T15:37:19Z"
-},
-{
-"id": "c4f1fcfe1301eda9",
-"title": "State of the Forum",
-"link": "https://forum.zcashcommunity.com/t/state-of-the-forum/59590",
-"published": "2026-11-24T15:23:49Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-24T15:37:19Z"
-},
-{
-"id": "61b4f39e2def6087",
-"title": "Global Debt Will Make Bitcoin the Best Performing Asset in the World",
-"link": "https://bitcoinmagazine.com/videos/global-debt-will-make-bitcoin-the-best-performing-asset-in-the-world",
-"published": "2026-11-24T15:00:05Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-24T15:37:19Z"
-},
-{
 "id": "e76ddea322a59b2d",
 "title": "Bitcoin Optech Newsletter #432 Recap Podcast",
 "link": "https://bitcoinops.org/en/podcast/2026/11/24/",
@@ -4978,6 +4958,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-11-25T19:37:09Z"
+},
+{
+"id": "64aad33a1b6b741d",
+"title": "Waller, Considerations at the Intersection of Payments and Tokenized Markets",
+"link": "https://www.federalreserve.gov/newsevents/speech/waller20261117a.htm",
+"published": "2026-11-17T14:10:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-01T16:07:11Z"
 },
 {
 "id": "9619fd0641e4c940",
