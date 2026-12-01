@@ -40,6 +40,16 @@
 "first_seen": "2026-12-01T17:07:13Z"
 },
 {
+"id": "1e7869d2a998bb9d",
+"title": "52 Week Lows; Last Bidder Standing",
+"link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing-448193",
+"published": "2026-12-01T16:54:44Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T18:07:13Z"
+},
+{
 "id": "048bee184f557757",
 "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
 "link": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
@@ -4740,76 +4750,6 @@
 "first_seen": "2026-11-24T18:37:20Z"
 },
 {
-"id": "4d1f439dbf451fc6",
-"title": "Rep. Raskin probes Trump Jr.’s firm’s investments into Polymarket and Juul over ‘suspiciously well-timed government favors’",
-"link": "https://www.theblock.co/news/regulation/2026-11-24-rep-raskin-probes-trump-jr-s-firms-investments-polymarket-juul-suspiciously-well-timed-government-favors-446052",
-"published": "2026-11-24T18:05:03Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T18:07:11Z"
-},
-{
-"id": "ad6086f5b4cc8313",
-"title": "Utah moves to drop criminal pursuit of Kalshi after the firm halted services there",
-"link": "https://www.coindesk.com/policy/2026/11/24/utah-moves-to-drop-criminal-pursuit-of-kalshi-after-the-firm-halted-services-there",
-"published": "2026-11-24T17:50:08Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T18:07:11Z"
-},
-{
-"id": "f954174988e9f882",
-"title": "What Is Pons? The Robinhood Chain Meme Coin Launchpad Explained",
-"link": "https://decrypt.co/resources/what-is-pons-the-robinhood-chain-meme-coin-launchpad-explained",
-"published": "2026-11-24T17:45:22Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T18:07:11Z"
-},
-{
-"id": "d86532f120ca1f19",
-"title": "Introducing the Zcash Governance Portal",
-"link": "https://forum.zcashcommunity.com/t/introducing-the-zcash-governance-portal/59602",
-"published": "2026-11-24T17:45:01Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-24T18:07:11Z"
-},
-{
-"id": "380cd6eed7f6c73c",
-"title": "Ansem Meme Coin Crashes After $2.57 Million Wallet Drain, Bullpen Confirms Security Breach",
-"link": "https://decrypt.co/383889/ansem-meme-coin-crashes-wallet-drain-bullpen-security-breach",
-"published": "2026-11-24T17:43:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T18:07:11Z"
-},
-{
-"id": "e0762a20fedb5bc7",
-"title": "We’ve Entered Peak FEAR; SKY Falls",
-"link": "https://www.theblock.co/newsletters/data-and-insights/2026-11-24-weve-entered-peak-fear-sky-falls-445476",
-"published": "2026-11-24T17:42:29Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T18:07:11Z"
-},
-{
-"id": "1130bf6f48d556ff",
-"title": "Bitcoin slides amid US tariff nerves as Anthropic falls below IPO price",
-"link": "https://cointelegraph.com/markets/bitcoin-slides-us-tariff-nerves-anthropic-falls-ipo-price?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-24T17:09:11Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T17:37:11Z"
-},
-{
 "id": "e76ddea322a59b2d",
 "title": "Bitcoin Optech Newsletter #432 Recap Podcast",
 "link": "https://bitcoinops.org/en/podcast/2026/11/24/",
@@ -4878,26 +4818,6 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-11-27T14:07:11Z"
-},
-{
-"id": "c768e98272503ad2",
-"title": "Bitcoin Core 30.5",
-"link": "https://github.com/bitcoin/bitcoin/releases/tag/v30.5",
-"published": "2026-11-20T11:30:35Z",
-"source": "Bitcoin Core releases",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-11-24T17:37:11Z"
-},
-{
-"id": "bf577beb388c7700",
-"title": "Bitcoin Core 31.3",
-"link": "https://github.com/bitcoin/bitcoin/releases/tag/v31.3",
-"published": "2026-11-20T11:29:43Z",
-"source": "Bitcoin Core releases",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-11-24T17:37:11Z"
 },
 {
 "id": "e3ce744aff580e24",
