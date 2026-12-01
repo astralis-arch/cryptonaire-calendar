@@ -1,5 +1,15 @@
 [
 {
+"id": "e9773758f43812ab",
+"title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
+"link": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
+"published": "2026-12-01T18:50:01Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T19:07:11Z"
+},
+{
 "id": "bdad095aab8dc3bd",
 "title": "Zebra 7.2.0",
 "link": "https://github.com/ZcashFoundation/zebra/releases/tag/v7.2.0",
@@ -4778,86 +4788,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-24T19:37:20Z"
-},
-{
-"id": "04af64fc022b2902",
-"title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-"published": "2026-11-24T19:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-11-24T19:07:09Z"
-},
-{
-"id": "c3a5e833a6d2ccda",
-"title": "What the CFTC’s New Crypto Reserves Guidance Actually Allows—And What It Doesn’t",
-"link": "https://decrypt.co/383906/cftc-new-crypto-reserves-guidance-actually-allows-what-it-doesnt",
-"published": "2026-11-24T18:55:27Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T19:07:09Z"
-},
-{
-"id": "a4e3a154317b5ab6",
-"title": "Anchorage Digital Sets Up Asset Manager to Offer Bitcoin Yield to Clients",
-"link": "https://bitcoinmagazine.com/news/anchorage-digital-bitcoin-yield-asset-manager",
-"published": "2026-11-24T18:38:01Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-24T19:07:09Z"
-},
-{
-"id": "b1d5282cedc6e40f",
-"title": "South Korea Moves to Lift Its ICO Ban After Nearly a Decade",
-"link": "https://decrypt.co/383905/south-korea-moves-lift-ico-ban-after-nearly-decade",
-"published": "2026-11-24T18:36:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T18:37:20Z"
-},
-{
-"id": "31a886a2d0bc345c",
-"title": "Kraken’s Krak plans early 2027 launch of US credit cards with bitcoin cashback, including one secured by USDC",
-"link": "https://www.theblock.co/news/business/2026-11-24-kraken-krak-early-2027-launch-us-credit-cards-bitcoin-cashback-usdc-collateral-445498",
-"published": "2026-11-24T18:35:02Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T18:37:20Z"
-},
-{
-"id": "3a31b57931017e67",
-"title": "CFTC sets new prediction market rules as more firms seek US entry",
-"link": "https://cointelegraph.com/news/cftc-new-prediction-market-rules-firms-seek-us-entry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-24T18:31:42Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T18:37:20Z"
-},
-{
-"id": "53997e5117987a69",
-"title": "Wall Street and Crypto Are in 'Extreme Fear'. What's Spooking Investors?",
-"link": "https://decrypt.co/383898/wall-street-crypto-extreme-whats-spooking-investors",
-"published": "2026-11-24T18:16:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T18:37:20Z"
-},
-{
-"id": "930c16407921b71b",
-"title": "BlackRock launches tokenized money market fund accepting stablecoins in Hong Kong",
-"link": "https://cointelegraph.com/news/blackrock-launches-tokenized-money-market-fund-stablecoins-hong-kong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-24T18:07:22Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T18:37:20Z"
 },
 {
 "id": "e76ddea322a59b2d",
