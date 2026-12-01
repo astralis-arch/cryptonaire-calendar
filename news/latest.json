@@ -1,45 +1,44 @@
 {
- "generated": "2026-11-30T21:40:00Z",
- "mood": "risk-off",
+ "generated": "2026-12-01T06:32:00Z",
+ "mood": "mixed",
  "briefing": {
   "developments": [
-   "Bitcoin slid to $57,757 on Kraken in the 20:00 UK hour, its lowest of the day, before recovering to about $58,730 by 21:40 UK, roughly 2% down on the day while US tech stocks rallied.",
-   "Bitcoin is set to end November about 23 to 25% lower, its worst month since June 2022, with US spot ETFs losing a record $5.78 billion, Decrypt and CoinDesk reported.",
-   "A forthcoming Anthropic-assisted cryptography paper weakens some lattice-based schemes, but researchers quoted by CoinDesk said it does not affect bitcoin or ethereum."
+   "Bitcoin climbed back above $60,000 overnight, trading near $60,380 on Kraken at 06:30 UK, about 3% above last night's $58,730, after closing November near $59,450.",
+   "US spot bitcoin ETFs lost about $6.2 billion in November, their worst month on record, with BlackRock's IBIT alone shedding $5.24 billion, The Block reported citing SoSoValue.",
+   "Zcash holders and the community advisory panel backed faster 20-second blocks in nonbinding NU7.1 polls, while Foundry, the only named mining pool to vote, opposed for now; ZEC rose about 8% overnight to near $839."
   ],
-  "changed": "The afternoon's test of $58,525 turned into a clear break during the evening, down to $57,757, before a partial bounce into the US close. ZEC moved the other way, up about 3.5% on the day near $777.",
-  "question": "Does bitcoin's monthly close at midnight UK hold above about $58,500, or does the slide continue towards November's $55,300 low?",
-  "watch": "Bitcoin's monthly close at 00:00 UK tonight, then US ISM manufacturing at 15:00 UK Tuesday. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
+  "changed": "Last night's worry was a monthly close below $58,500; instead bitcoin closed November near $59,450 and recovered $60,000 in Asian trading. The ETF outflow figure for November was revised up from $5.78 billion to $6.2 billion. ZEC extended its gain.",
+  "question": "Is the overnight bounce above $60,000 the start of a December recovery, or a pause in an eight-week slide while ETF selling continues?",
+  "watch": "US ISM manufacturing at 15:00 UK today, then Friday's US jobs report at 13:30 UK. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
  },
  "lead": {
-  "headline": "Bitcoin ends worst month since 2022 out of step with stocks",
-  "standfirst": "Bitcoin fell below $58,000 on Monday evening and was heading for a November loss of about a quarter, even as US technology shares rallied into the month end.",
+  "headline": "Bitcoin reclaims $60,000 after record month of ETF outflows",
+  "standfirst": "Bitcoin rose back above $60,000 in Asian trading on Tuesday, hours after closing its worst month since 2022, as data showed US spot funds lost a record $6.2 billion in November.",
   "body": [
-   "Bitcoin touched $57,757 in the 20:00 UK hour on Monday, according to Kraken data, its lowest level of the day, before recovering to about $58,730 by 21:40 UK. That left it about 2% down on the day.",
-   "The coin was on course for a November fall of about 25%, its worst month since June 2022, Decrypt reported. It opened the month at $77,557 and fell as low as $55,326. US spot bitcoin ETFs recorded about $5.78 billion of net outflows in November, the largest since they launched, and bitcoin has fallen for eight straight weeks.",
-   "The move diverged from US shares. The Nasdaq rose more than 1% on Monday but still posted a second monthly loss, CNBC reported. Cointelegraph said bitcoin missed a tech-led rebound, while The Block reported that bitcoin miners and AI-linked stocks jumped as much as 14%.",
-   "Pressure on miners is building. The Block, citing on-chain data, said miner reserves fell to 1.77 million BTC on Saturday, the lowest since 2010, with bitcoin below an estimated $62,000 average power cost of mining.",
-   "Separately, researchers quoted by CoinDesk said a forthcoming cryptography paper produced with Anthropic's Claude weakens some lattice-based schemes but does not affect bitcoin or ethereum.",
-   "Markets now look to Friday's US jobs report and the Federal Reserve's 9 December decision, where a quarter-point rise is fully priced, according to Reuters."
+   "Bitcoin traded near $60,380 at 06:30 UK on Tuesday, according to Kraken data, up about 3% from late Monday. It crossed $60,000 in the 02:00 UK hour and touched $60,675 around 05:00 UK.",
+   "The coin closed November near $59,450, down roughly a quarter on the month. US spot bitcoin ETFs recorded about $6.2 billion of net outflows in November, the largest since they launched and above June's $4.51 billion, The Block reported, citing SoSoValue. BlackRock's IBIT accounted for $5.24 billion.",
+   "Presto Research's Min Jung blamed persistent inflation and expectations of a Federal Reserve rate rise in December, The Block said. CME FedWatch put the probability of a hike at 99.6%.",
+   "Corporate holders were also active. Trump Media borrowed about $450 million against its bitcoin to repay convertible notes and said it would seek to convert unencumbered bitcoin to cash, CoinDesk reported. Binance moved the last 7,500 BTC from its SAFU emergency fund to its treasury, replacing it with 500 million USDC, and called it an internal reallocation, not a sale, Bitcoin Magazine reported.",
+   "Zcash moved more sharply. ZEC rose about 8% overnight to near $839 after nonbinding polls backed faster 20-second blocks, according to CoinDesk and the Zcash Community Forum.",
+   "Attention turns to US manufacturing data at 15:00 UK today, Friday's jobs report and the Fed's 9 December decision."
   ]
  },
- "headline": "Bitcoin broke below $58,000 in the evening before bouncing to about $58,700, ending its worst month since 2022 as US tech stocks rallied. ZEC rose about 3.5% on the day.",
- "spoken": "Cryptonaire Post, evening edition. Bitcoin dipped to fifty seven thousand seven hundred and fifty dollars this evening, its low of the day, before bouncing to about fifty eight thousand seven hundred. It is down around a quarter in November, its worst month since twenty twenty two, while US tech shares rallied into the close. Bitcoin miner reserves are at their lowest since twenty ten. Researchers say a new Anthropic cryptography result does not threaten bitcoin. Zcash rose about three and a half percent to around seven hundred and seventy five. Watch the monthly close at midnight, then the Fed on the ninth of December at seven in the evening. Information only, not advice.",
+ "headline": "Bitcoin climbed back above $60,000 overnight after closing its worst month since 2022, as November's record ETF outflows came in at $6.2 billion. ZEC rose about 8% after holders backed faster blocks.",
+ "spoken": "Cryptonaire Post, morning edition. Bitcoin is back above sixty thousand dollars, near sixty thousand four hundred, up about three percent overnight after closing November near fifty nine thousand five hundred. US spot bitcoin funds lost a record six point two billion dollars in November. Trump Media borrowed against its bitcoin to repay debt and may sell some. Zcash rose about eight percent to around eight hundred and forty after holders backed faster twenty second blocks in a nonbinding poll. Today, watch US manufacturing data at three this afternoon. The Fed decides on the ninth of December at seven in the evening. Information only, not advice.",
  "stories": [
   {
    "section": "BTC",
    "impact": "🟠",
    "confidence": "High",
-   "date": "2026-11-30",
-   "status": "Developing",
-   "title": "Bitcoin breaks $58,000 in the evening, then bounces",
-   "why": "Kraken's hourly data show bitcoin fell from about $58,860 at 18:00 UK to a low of $57,757 in the 20:00 UK hour, below the afternoon's $58,378 low and Galaxy's $58,525 level, before recovering to about $58,730 by 21:40 UK. Decrypt put November's fall at about 25%, from $77,557, with a monthly low of $55,326; CoinDesk earlier put it at 23%.",
-   "caveat": "November's percentage loss differs by source and time of measurement: about 23% (CoinDesk, earlier) and 25% (Decrypt, near $58,100).",
+   "date": "2026-12-01",
+   "status": "Outlook changed",
+   "title": "Bitcoin back above $60,000 after November close near $59,450",
+   "why": "Kraken's hourly data show bitcoin rose from about $58,730 at 21:40 UK to close November near $59,450, then crossed $60,000 in the 02:00 UK hour, peaking at $60,675 and trading near $60,380 at 06:30 UK. The $55,300 November low was not retested, easing last night's concern about a weak monthly close.",
    "note": {
     "horizon": "swing",
-    "read": "The $58,525 level broke this evening rather than holding; the late bounce has not yet won it back convincingly.",
-    "alt": "Month-end flows and the MSCI removal of Strategy at today's close may have added one-off selling that fades in December.",
-    "change": "A daily close back above $60,000 would ease the pressure; a move below November's $55,300 low would extend the downtrend."
+    "read": "The monthly close held above the $58,500 area and the coin has regained $60,000, a modest repair after an eight-week fall.",
+    "alt": "Thin Asian-session trading can lift prices that fade once US funds trade; ETF outflows have not yet turned.",
+    "change": "A daily close above $62,000, near the estimated mining cost, would point to recovery; a fall back under $58,000 would undo it."
    },
    "sources": [
     {
@@ -47,101 +46,94 @@
      "url": "https://www.kraken.com/prices/bitcoin"
     },
     {
-     "name": "Decrypt",
-     "url": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes"
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/markets/brian-armstrong-bitcoin-bottomed"
     }
    ]
   },
   {
-   "section": "Markets",
+   "section": "ETFs",
    "impact": "🟠",
    "confidence": "Medium",
-   "date": "2026-11-30",
-   "status": "New",
-   "title": "Tech stocks rally into month end, bitcoin does not follow",
-   "why": "The Nasdaq rose more than 1% on Monday but still posted back-to-back monthly losses, CNBC reported; Reuters had it down more than 4% for November at midday. Anthropic shares returned to about $100 and chip stocks rose 3%, Cointelegraph and Reuters reported, while bitcoin fell. A quarter-point Fed rise on 9 December is fully priced, Reuters said.",
+   "date": "2026-12-01",
+   "status": "Developing",
+   "title": "November ETF outflows a record $6.2 billion",
+   "why": "US spot bitcoin ETFs lost about $6.2 billion in November, beating June 2026's $4.51 billion, with IBIT accounting for $5.24 billion, The Block reported citing SoSoValue. The final total is higher than the $5.78 billion reported yesterday. Presto Research tied the selling to persistent inflation and a December Fed hike that FedWatch prices at 99.6%.",
+   "caveat": "Monday's single-day flow was not yet published; monthly totals differ slightly between SoSoValue and Farside.",
    "note": {
     "horizon": "swing",
-    "read": "Bitcoin is trading on its own selling pressure, chiefly fund outflows, rather than following risk appetite in stocks.",
-    "alt": "Crypto often lags equities at turning points, so the gap could close if the stock rebound holds.",
-    "change": "Bitcoin rising alongside the Nasdaq for several sessions would suggest the decoupling is over."
-   },
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
-    },
-    {
-     "name": "Reuters via Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20261201/wall-st-rises-as-ai-rebound-continues-though-november-losses-loom"
-    },
-    {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100"
-    }
-   ]
-  },
-  {
-   "section": "BTC",
-   "impact": "🟠",
-   "confidence": "Medium",
-   "date": "2026-11-30",
-   "status": "New",
-   "title": "Miner reserves fall to lowest since 2010",
-   "why": "Total bitcoin miner reserves fell to 1.774 million BTC on Saturday, the lowest since 2010, with bitcoin below an estimated $62,000 average electricity cost of mining, The Block reported. Miner shares still jumped as much as 14% on Monday as firms such as MARA push into AI data-centre power.",
-   "note": {
-    "horizon": "longer",
-    "read": "Miners running below cost are likely to keep selling coins, adding steady supply.",
-    "alt": "Much of the drawdown may be miners funding a shift into AI hosting, not distress.",
-    "change": "Reserves stabilising, or the hashrate falling sharply, would change the picture."
+    "read": "Fund selling has been the main driver of the slide, so a turn in daily flows matters more than the overnight price bounce.",
+    "alt": "Some outflows may be year-end rebalancing or basis-trade unwinds rather than lost conviction.",
+    "change": "Several days of net inflows would signal that the main source of selling is fading."
    },
    "sources": [
     {
      "name": "The Block",
-     "url": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135"
-    }
-   ]
-  },
-  {
-   "section": "Protocol",
-   "impact": "🟢",
-   "confidence": "High",
-   "date": "2026-11-30",
-   "status": "Outlook changed",
-   "title": "Anthropic cryptography result hits lattice schemes, not bitcoin",
-   "why": "CoinDesk reported that a forthcoming paper produced with Anthropic's Claude could solve RingLWE and ModuleLWE lattice problems much faster than thought, citing Scott Aaronson, who said there is no immediate threat. Bitcoin Core contributor Rob Hamilton put the impact on bitcoin at 'zero'; Zcash cryptographer Dev Ojha said it raises long-term doubts about 128-bit lattice security. This confirms the afternoon's report that bitcoin is not affected.",
-   "caveat": "The paper itself has not been published yet.",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography"
+     "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656"
     }
    ]
   },
   {
    "section": "ZEC",
-   "impact": "🟢",
+   "impact": "🟠",
    "confidence": "High",
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "status": "Developing",
-   "title": "ZEC up about 3.5% on the day; Zinder wallet server goes live",
-   "why": "Kraken shows ZEC near $777 at 21:40 UK, up from $750 at midnight UTC, with a high of $791. The Zcash Foundation said its Zinder wallet indexer is live on mainnet in alpha, handling eight times as many wallets per second as lightwalletd, and its engineering update confirmed the NU7.1 miner poll closes on 1 December.",
+   "title": "Zcash polls back 20-second blocks; ZEC up about 8% overnight",
+   "why": "The NU7.1 polls closed at 02:59 UTC. CoinDesk said 98.5% of ZEC used in the coinholder vote backed cutting the planned target block time from 25 to 20 seconds, and the forum shows 105 of 145 answering ZCAP members (72.4%) in favour. Foundry opposed for now, citing orphaned-block costs. ZEC rose from about $777 to near $839 on Kraken, peaking at $867.90 in the 02:00 UK hour.",
+   "caveat": "The polls are nonbinding and miner results were still pending; the price rise came as results were posted but other causes cannot be ruled out.",
+   "note": {
+    "horizon": "swing",
+    "read": "Broad holder support makes faster blocks likely in NU7.1, a visible upgrade the market appears to welcome.",
+    "alt": "ZEC has been rising with its own momentum for days; the poll may be a convenient headline rather than the cause.",
+    "change": "Firm miner opposition, or a delay to the NU7.1 timetable, would weaken the case."
+   },
    "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first"
+    },
+    {
+     "name": "Zcash Community Forum",
+     "url": "https://forum.zcashcommunity.com/t/nu7-1-polling-results/59819"
+    },
     {
      "name": "Kraken",
      "url": "https://www.kraken.com/prices/zcash"
+    }
+   ]
+  },
+  {
+   "section": "BTC",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-01",
+   "status": "New",
+   "title": "Trump Media borrows against bitcoin and may sell some",
+   "why": "Trump Media borrowed about $450 million against its bitcoin and used it with cash to buy back $883.5 million of convertible notes, CoinDesk reported. Interim CEO Kevin McGurn said it would seek to convert unencumbered bitcoin to cash; it held about 15,649 BTC at the end of September.",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc"
     },
     {
-     "name": "Zcash Community Forum",
-     "url": "https://forum.zcashcommunity.com/t/zinder-one-index-for-every-wallet-explorer-and-operator/59814"
-    },
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/trump-media-pays-off-debt-bitcoin-loan"
+    }
+   ]
+  },
+  {
+   "section": "Whales",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-11-30",
+   "status": "New",
+   "title": "Binance moves last 7,500 SAFU bitcoin into USDC",
+   "why": "Binance moved the final 7,500 BTC from its SAFU emergency fund to its treasury and added 500 million USDC, calling it an internal reallocation, not a sale, and citing an unnamed regulatory requirement, Bitcoin Magazine reported. The coins were not reported as sold on the market.",
+   "sources": [
     {
-     "name": "Zcash Community Forum",
-     "url": "https://forum.zcashcommunity.com/t/zf-engineering-update-november-17-30-2026/59803"
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/binance-safu-fund-bitcoin-usdc-swap"
     }
    ]
   },
@@ -149,42 +141,32 @@
    "section": "Policy",
    "impact": "🟢",
    "confidence": "Medium",
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "status": "New",
-   "title": "TD Cowen doubts Clarity Act after WLFI plunge",
-   "why": "TD Cowen's Jaret Seiberg expects Democrats, who won both chambers in November's midterms, to investigate World Liberty Financial early next year, and so does not expect the next Congress to pass the Clarity Act market-structure bill, The Block reported. WLFI hit a new low near $0.013 on Monday.",
+   "title": "Russia bars buyers from UK and other 'unfriendly' states",
+   "why": "The Bank of Russia said non-residents from 'unfriendly' countries, including the UK, US and EU, cannot buy crypto through Russian intermediaries from 1 December to 31 May 2027, Bitcoin Magazine reported. Moscow and SPB exchanges begin bitcoin, ether and USDT trading today.",
    "sources": [
     {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119"
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/russia-bars-unfriendly-foreigners-bitcoin"
     }
    ]
   }
  ],
  "explained": {
-  "title": "Miner reserves and production cost",
+  "title": "Block time",
   "body": [
-   "Miners earn new bitcoin and usually hold some of it. When the price falls below what it costs them to mine a coin, mostly electricity, many must sell more of what they hold to pay bills, so their reserves shrink.",
-   "The Block put the average cost near $62,000, above today's price. That can add steady selling, though miners with cheap power or other income, such as AI hosting, can hold out longer."
+   "Block time is how often a blockchain adds a new batch of transactions. Zcash's upgrade plans had targeted 25 seconds between blocks; holders now back 20 seconds, which would mean faster confirmations for payments.",
+   "The trade-off is that shorter gaps give miners less time to hear about each other's blocks, so more blocks get 'orphaned' and wasted. That is why Foundry, a large mining pool, wants fixes first."
   ]
  },
  "investigating": [
-  "Did Monday extend the ETF outflow streak to nine days? Evidence: Farside or SoSoValue flow data, due Tuesday morning UK.",
-  "Where does bitcoin's November monthly candle close? Evidence: the price at 00:00 UK tonight.",
-  "What did the Zcash NU7.1 and ZCAP polls decide? Evidence: the official result post on the Zcash Community Forum."
+  "What was Monday's ETF flow, and does December open with inflows? Evidence: Farside or SoSoValue daily data, published later today.",
+  "How did miners vote in the NU7.1 poll? Evidence: the miner results post on the Zcash Community Forum.",
+  "Will Trump Media actually sell bitcoin? Evidence: its next filing or on-chain transfers from its known wallets."
  ],
  "corrections": [],
  "ahead": [
-  {
-   "when": "Tue 1 Dec 00:00 UK",
-   "impact": "🟢",
-   "what": "Bitcoin monthly close (November)"
-  },
-  {
-   "when": "Tue 1 Dec 02:59 UK",
-   "impact": "🟢",
-   "what": "Zcash NU7.1 coinholder and ZCAP polls close (time to confirm)"
-  },
   {
    "when": "Tue 1 Dec 15:00 UK",
    "impact": "🟢",
@@ -206,5 +188,5 @@
    "what": "Fed rate decision and projections"
   }
  ],
- "id": "2026-11-30-2140"
+ "id": "2026-12-01-0632"
 }
