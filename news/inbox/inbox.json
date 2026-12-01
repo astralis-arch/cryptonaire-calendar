@@ -1,5 +1,65 @@
 [
 {
+"id": "cd61f237ca341dba",
+"title": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
+"link": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
+"published": "2026-12-01T20:36:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T20:37:19Z"
+},
+{
+"id": "5de6c585870effa8",
+"title": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote",
+"link": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
+"published": "2026-12-01T20:32:43Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T20:37:19Z"
+},
+{
+"id": "ae4fddeaebe5b162",
+"title": "To FPF: An Open Request for Transparency",
+"link": "https://forum.zcashcommunity.com/t/to-fpf-an-open-request-for-transparency/59848",
+"published": "2026-12-01T20:26:01Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-01T20:37:19Z"
+},
+{
+"id": "bd312cec1c97acf7",
+"title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
+"link": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-01T20:23:20Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T20:37:19Z"
+},
+{
+"id": "99ad641cce85c64c",
+"title": "Anthropic Found a Way to Break Cryptography. Here’s Why Nobody’s Panicking",
+"link": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
+"published": "2026-12-01T20:16:02Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T20:37:19Z"
+},
+{
+"id": "142adfb32ded2f5b",
+"title": "JAN3’s A1 Lab Takes Over Tether’s PearPass Password Manager",
+"link": "https://bitcoinmagazine.com/news/jan3-a1-lab-pearpass-tether",
+"published": "2026-12-01T20:15:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-01T20:37:19Z"
+},
+{
 "id": "a380479c3171d0f1",
 "title": "Russia Won’t Add Bitcoin to Its National Reserves, Finance Minister Says",
 "link": "https://bitcoinmagazine.com/news/russia-siluanov-no-bitcoin-reserves",
@@ -8,6 +68,16 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-01T20:07:10Z"
+},
+{
+"id": "b3f333bd01127af6",
+"title": "George Selgin: Bitcoin “Too Risky” for Banks but Has “Some Legs” as Investible Asset",
+"link": "https://bitcoinmagazine.com/videos/george-selgin-bitcoin-too-risky-for-banks-but-has-some-legs-as-investible-asset",
+"published": "2026-12-01T19:40:37Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-01T20:37:19Z"
 },
 {
 "id": "744c3d0ae08d47b1",
@@ -4760,16 +4830,6 @@
 "first_seen": "2026-11-24T21:07:11Z"
 },
 {
-"id": "ac564b69812efd28",
-"title": "Ethereum Foundation Says AI Is a More Urgent Threat Than Quantum Computing",
-"link": "https://decrypt.co/383927/ethereum-foundation-ai-more-urgent-threat-quantum-computing",
-"published": "2026-11-24T20:36:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T20:37:09Z"
-},
-{
 "id": "7bc97fef11c3b64a",
 "title": "André Dragosch: Bitcoin at “Fire Sale” Valuations Heading Into Fed Pivot",
 "link": "https://bitcoinmagazine.com/videos/andre-dragosch-bitcoin-at-fire-sale-valuations-heading-into-fed-pivot",
@@ -4780,26 +4840,6 @@
 "first_seen": "2026-11-24T21:37:10Z"
 },
 {
-"id": "b13a1c2680099aa1",
-"title": "Bitcoin Lender Ledn Moves US Clients Onshore With New Custody Accounts",
-"link": "https://bitcoinmagazine.com/news/ledn-launches-us-custody-accounts",
-"published": "2026-11-24T20:15:19Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-24T20:37:09Z"
-},
-{
-"id": "a08a5c1ac355909f",
-"title": "Inside the UAE’s $1.5 Billion Bitcoin & Real Estate Play",
-"link": "https://bitcoinmagazine.com/videos/inside-the-uaes-1-5-billion-bitcoin-real-estate-play",
-"published": "2026-11-24T19:34:31Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-24T20:37:09Z"
-},
-{
 "id": "04af64fc022b2902",
 "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
 "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
@@ -4808,16 +4848,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-01T19:37:12Z"
-},
-{
-"id": "e76ddea322a59b2d",
-"title": "Bitcoin Optech Newsletter #432 Recap Podcast",
-"link": "https://bitcoinops.org/en/podcast/2026/11/24/",
-"published": "2026-11-24T00:00:00Z",
-"source": "Bitcoin Optech",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-11-24T20:37:09Z"
 },
 {
 "id": "e98d45b9241aa47f",
