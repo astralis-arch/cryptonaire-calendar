@@ -1,5 +1,35 @@
 [
 {
+"id": "cbcaa1ffd1177ac5",
+"title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+"published": "2026-12-01T21:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-01T21:07:10Z"
+},
+{
+"id": "7677c5f0e38ac7fe",
+"title": "Nvidia’s Jensen Huang Tells Congress He Didn’t Believe Alice Huang Was a Chinese Spy",
+"link": "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy",
+"published": "2026-12-01T20:57:25Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T21:07:10Z"
+},
+{
+"id": "abc03a04c7a89a0d",
+"title": "Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5%",
+"link": "https://bitcoinmagazine.com/markets/bitcoin-price-60500-treasury-yields",
+"published": "2026-12-01T20:54:59Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-01T21:07:10Z"
+},
+{
 "id": "cd61f237ca341dba",
 "title": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
 "link": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
@@ -4848,6 +4878,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-01T19:37:12Z"
+},
+{
+"id": "e76ddea322a59b2d",
+"title": "Bitcoin Optech Newsletter #432 Recap Podcast",
+"link": "https://bitcoinops.org/en/podcast/2026/11/24/",
+"published": "2026-11-24T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-01T21:07:10Z"
 },
 {
 "id": "e98d45b9241aa47f",
