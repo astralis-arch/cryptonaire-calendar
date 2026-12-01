@@ -1,5 +1,25 @@
 [
 {
+"id": "b021da0365c5e460",
+"title": "Cypherpunk brings Zcash mining home with $8M data center deal",
+"link": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-01T19:26:48Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T19:37:12Z"
+},
+{
+"id": "4258900b4a66e139",
+"title": "Grant Application - Shielded Zcash in Coin Wallet",
+"link": "https://forum.zcashcommunity.com/t/grant-application-shielded-zcash-in-coin-wallet/59847",
+"published": "2026-12-01T19:11:17Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-01T19:37:12Z"
+},
+{
 "id": "e9773758f43812ab",
 "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
 "link": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
@@ -4788,6 +4808,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-24T19:37:20Z"
+},
+{
+"id": "04af64fc022b2902",
+"title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+"published": "2026-11-24T19:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-01T19:37:12Z"
 },
 {
 "id": "e76ddea322a59b2d",
