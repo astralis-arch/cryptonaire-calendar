@@ -1,5 +1,25 @@
 [
 {
+"id": "cf0badc5c1f784b4",
+"title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+"link": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
+"published": "2026-12-01T06:35:42Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T06:37:14Z"
+},
+{
+"id": "230fc238c75c3fcb",
+"title": "House Democrats seek broader prediction market ban for top officials",
+"link": "https://www.theblock.co/news/regulation/2026-12-01-house-democrats-seek-broader-prediction-market-ban-for-top-officials-448189",
+"published": "2026-12-01T06:21:02Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T06:37:14Z"
+},
+{
 "id": "0bb01f95a88b6c7a",
 "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
 "link": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
@@ -4730,16 +4750,6 @@
 "first_seen": "2026-11-24T08:07:09Z"
 },
 {
-"id": "291bf6a3657e3ad2",
-"title": "Bitcoin slips back toward $60,000 as Jensen Huang’s Nvidia return rally fizzles",
-"link": "https://www.theblock.co/news/markets/2026-11-24-bitcoin-60000-jensen-huang-fizzles-445472",
-"published": "2026-11-24T06:21:34Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T06:37:09Z"
-},
-{
 "id": "b431ea497743c593",
 "title": "Here’s what happened in crypto today",
 "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4748,16 +4758,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-24T15:07:16Z"
-},
-{
-"id": "b3e6fc7c8454b91f",
-"title": "DOJ moves to recover $1.17 billion from Binance hack, Strategy buys another 457 BTC, and more",
-"link": "https://www.theblock.co/newsletters/the-daily/2026-11-24-doj-binance-hack-strategy-bitcoin-more-crypto-news-445430",
-"published": "2026-11-24T05:40:00Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T06:37:09Z"
 },
 {
 "id": "e76ddea322a59b2d",
