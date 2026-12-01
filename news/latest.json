@@ -1,44 +1,69 @@
 {
- "generated": "2026-12-01T16:33:00Z",
+ "generated": "2026-12-01T21:32:00Z",
  "mood": "mixed",
  "briefing": {
   "developments": [
-   "Bitcoin pushed to $61,457 on Kraken in the 11:00 UK hour, its best level since the weekend, then gave most of it back to trade near $60,570 at 16:30 UK.",
-   "US spot bitcoin ETFs lost about $423.5 million on Monday, a ninth straight day of outflows, according to SoSoValue figures reported by TokenPost and CoinReporter.",
-   "US factory activity held strong: the ISM manufacturing index was 55.4 in November against 55.5 in October, while its prices gauge fell about five points, TD Economics and others reported."
+   "The US 10-year Treasury yield rose more than 12 basis points to 5.048% after stronger job openings data, Bitcoin Magazine reported, and bitcoin drifted to about $60,270 on Kraken by 21:30 UK.",
+   "Brent crude jumped about 4.5% to near $95 on reports that Israel planned to strike Iran, which Israel's prime minister's office called fake news, Cointelegraph reported.",
+   "Binance sent on-chain court notices to more than 23,000 addresses linked to its $6.4 billion October hack, holding about 21,543 BTC, The Block reported."
   ],
-  "changed": "This morning bitcoin had just reclaimed $60,000; it rallied further into the UK lunchtime but the US session has faded the move, leaving it only slightly above the morning level. Monday's ETF figure, missing this morning, came in as another outflow. ZEC has gone sideways near $843.",
-  "question": "Can bitcoin hold $60,000 while the ETF outflow streak continues, or is today's fade the start of a retest of $58,000?",
-  "watch": "Tuesday's ETF flow figure, due overnight. Friday's US jobs report at 13:30 UK. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
+  "changed": "This afternoon the worry was ETF selling; tonight it is rates and oil. Bitcoin held $60,000 through the US close but slipped about 0.5% from the afternoon edition, ending the day roughly 1% higher. ZEC firmed slightly to about $847.",
+  "question": "Can bitcoin hold $60,000 if the 10-year yield stays above 5% into Friday's jobs report?",
+  "watch": "Tuesday's ETF flow figure, due overnight. Friday 4 December brings the US jobs report at 13:30 UK and the weekly bitcoin options expiry at 08:00 UK. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
  },
  "lead": {
-  "headline": "Bitcoin tops $61,000 but fades as ETF outflows hit ninth day",
-  "standfirst": "Bitcoin briefly climbed above $61,400 on Tuesday before slipping back toward $60,500 in US trading, as data showed US spot funds sold for a ninth straight session.",
+  "headline": "Bitcoin holds $60,000 as Treasury yields break back above 5%",
+  "standfirst": "Bitcoin ended the US session little changed near $60,300 after strong jobs data and an oil spike pushed the 10-year Treasury yield above 5%.",
   "body": [
-   "Bitcoin touched $61,457 in the 11:00 UK hour on Tuesday, according to Kraken data, extending an overnight rebound from November's close. By 16:30 UK it had eased to about $60,570, roughly level with where it traded at the start of the European day.",
-   "US spot bitcoin ETFs recorded about $423.5 million of net outflows on Monday, the ninth consecutive day of withdrawals, TokenPost and CoinReporter reported, citing SoSoValue. The figure followed a record $6.2 billion of outflows in November.",
-   "Shares in Strategy, the largest corporate holder of bitcoin, jumped in their first session after the company's removal from MSCI indexes took effect, Bitcoin Magazine and Benzinga reported. Reported gains ranged from about 6% to 9%.",
-   "US economic data were firm. The ISM manufacturing index stood at 55.4 in November, little changed from 55.5 in October, while the survey's prices index fell about five points, according to TD Economics and StockAnalysis.",
-   "In the UK, asset manager WisdomTree was registered by the Financial Conduct Authority as a crypto provider, CoinDesk reported. Zcash was little changed near $843, Kraken data showed.",
-   "Attention now turns to Friday's US jobs report and the Federal Reserve's decision on 9 December."
+   "Bitcoin traded at about $60,270 on Kraken at 21:30 UK on Tuesday, roughly 1% higher on the day but below the $61,457 peak it reached at UK lunchtime, Kraken data showed.",
+   "The 10-year US Treasury yield rose more than 12 basis points to 5.048% and the two-year to 4.833%, Bitcoin Magazine reported, after job openings rose to 7.74 million in October against 7.4 million expected. A quarter-point Fed rate rise on 9 December is widely expected.",
+   "Oil added to the pressure. Brent rose about 4.5% to near $95 a barrel, its highest since mid-November, on reports that Israel planned to strike Iran, Cointelegraph reported. Israel's prime minister's office called the report fake news.",
+   "Shares in Strategy rose 7.3% and Coinbase 6.2%, according to Bitcoin Magazine.",
+   "Separately, Binance sent on-chain legal notices to more than 23,000 addresses tied to its $6.4 billion October hack, The Block reported. In Zcash, listed miner Cypherpunk bought a $7.95 million Tennessee mining site, Cointelegraph reported.",
+   "Attention turns to Friday's US jobs report and the Fed's decision on 9 December."
   ]
  },
- "headline": "Bitcoin rose to $61,457 at UK lunchtime, then faded to about $60,570 as US funds sold for a ninth straight day. US factory data held firm and ZEC was flat.",
- "spoken": "Cryptonaire Post, afternoon edition. Bitcoin rose to about sixty one thousand five hundred dollars around lunchtime, then slipped back to near sixty thousand six hundred as the US session got going. US bitcoin funds saw about four hundred and twenty million dollars leave on Monday, the ninth day of outflows in a row. Strategy shares jumped after leaving the MSCI indexes. US factory activity stayed strong, with price pressure easing. WisdomTree won UK registration as a crypto provider. Zcash was flat near eight hundred and forty. Next, the US jobs report on Friday at half past one. Information only, not advice.",
+ "headline": "Bitcoin held about $60,300 through the US close as the 10-year yield jumped above 5% and oil spiked on Iran strike reports. ZEC firmed to about $847.",
+ "spoken": "Cryptonaire Post, evening edition. Bitcoin held above sixty thousand dollars through the US close, ending near sixty thousand three hundred, about one percent up on the day. The ten year US Treasury yield jumped back above five percent after strong job openings figures, and oil rose about four and a half percent on reports of a possible Israeli strike on Iran, which Israel denied. Binance sent court notices on chain to wallets holding its hacked bitcoin. Zcash was steady near eight hundred and forty seven. Next, the US jobs report on Friday at half past one. Information only, not advice.",
  "stories": [
+  {
+   "section": "Macro",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2026-12-01",
+   "status": "New",
+   "title": "10-year Treasury yield tops 5% after strong job openings",
+   "why": "The 10-year yield rose more than 12 basis points to 5.048% and the two-year to 4.833%, Bitcoin Magazine reported, after US job openings rose 214,000 to 7.74 million in October against 7.4 million expected. Cointelegraph also reported the 10-year back above 5%, last seen on 20 November. Higher yields raise the bar for risk assets ahead of the expected 9 December hike.",
+   "note": {
+    "horizon": "swing",
+    "read": "Rates, not ETF flows, were tonight's main pressure; bitcoin holding $60,000 despite a 5% yield is a modest sign of resilience.",
+    "alt": "The jump may partly reflect the oil spike and could reverse if the Iran report fades.",
+    "change": "A soft jobs report on Friday that pulls the 10-year back under 5% would ease the pressure; a strong one could push it higher."
+   },
+   "sources": [
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-60500-treasury-yields"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high"
+    }
+   ]
+  },
   {
    "section": "BTC",
    "impact": "🟠",
    "confidence": "High",
    "date": "2026-12-01",
    "status": "Developing",
-   "title": "Bitcoin hits $61,457, then fades toward $60,500",
-   "why": "Kraken's hourly data show bitcoin rising from about $60,380 at 06:30 UK to $61,457 in the 11:00 UK hour, then sliding to $60,074 after the US open and trading near $60,570 at 16:30 UK. The net gain since the morning edition is small; the day's high is about $1,000 short of the $62,000 level flagged this morning.",
+   "title": "Bitcoin closes the US session near $60,300, up about 1% on the day",
+   "why": "Kraken data show bitcoin at about $60,270 at 21:30 UK, against $60,570 at the afternoon edition and $59,538 at midnight UTC. The evening low was about $60,130; the day's high was $61,457. Bitfinex's options-implied range for Friday's expiry is $55,450 to $63,020, Cointelegraph reported.",
    "note": {
     "horizon": "intraday",
-    "read": "The rebound stalled once US funds began trading, consistent with ETF selling still capping rallies.",
-    "alt": "A pause after a 5% two-day bounce is normal and may simply be profit-taking.",
-    "change": "A close above $62,000 would suggest buyers are regaining control; a drop under $60,000 tonight would put $58,000 back in view."
+    "read": "A quiet evening: the $60,000 level held, but the rebound has stalled below $61,500.",
+    "alt": "Thin evening trade says little; Asia hours and the ETF figure will be a better test.",
+    "change": "A drop below $60,000 overnight would reopen the $58,000 and $55,000 lows; a move through $61,500 would resume the bounce."
    },
    "sources": [
     {
@@ -46,38 +71,8 @@
      "url": "https://www.kraken.com/prices/bitcoin"
     },
     {
-     "name": "Bitcoin Magazine",
-     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-61000-strategy-msci"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day"
-    }
-   ]
-  },
-  {
-   "section": "ETFs",
-   "impact": "🟠",
-   "confidence": "Medium",
-   "date": "2026-12-01",
-   "status": "Developing",
-   "title": "ETF outflows extend to a ninth day: $423.5 million on Monday",
-   "why": "US spot bitcoin ETFs lost about $423.5 million on Monday 30 November, a ninth straight day of outflows, according to SoSoValue figures reported by TokenPost and CoinReporter. This answers this morning's open question: December's first data point is still selling, not buying.",
-   "caveat": "Figures are from SoSoValue via smaller outlets; Farside's daily total may differ slightly.",
-   "note": {
-    "horizon": "swing",
-    "read": "Fund selling remains the main headwind, so the bounce has happened despite flows rather than because of them.",
-    "alt": "Month-end rebalancing may have inflated Monday's figure; early-December flows are a cleaner test.",
-    "change": "Two or three days of net inflows would end the streak and remove the main source of selling."
-   },
-   "sources": [
-    {
-     "name": "TokenPost",
-     "url": "https://www.tokenpost.com/news/investing/65691"
-    },
-    {
-     "name": "CoinReporter",
-     "url": "https://www.coinreporter.io/2026/12/bitcoin-etfs-record-6-2-billion-november-outflows-423-million-monday/"
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high"
     }
    ]
   },
@@ -87,80 +82,67 @@
    "confidence": "Medium",
    "date": "2026-12-01",
    "status": "New",
-   "title": "US factory index holds at 55.4; prices gauge eases",
-   "why": "The ISM manufacturing index was 55.4 in November against 55.5 in October and a forecast near 55, near a four-year high, while its prices index fell about five points, TD Economics and StockAnalysis reported. Strong activity supports the case for the Fed hike that markets price for 9 December; easing prices slightly soften the inflation worry.",
-   "note": {
-    "horizon": "swing",
-    "read": "Nothing here challenges the near-certain December hike; the lower prices reading is a small positive for risk assets.",
-    "alt": "One survey's price component is noisy and may not carry into CPI on 10 December.",
-    "change": "A weak jobs report on Friday would matter more for rate expectations than this survey."
-   },
+   "title": "Oil jumps 4.5% to near $95 on Israel-Iran strike report",
+   "why": "Brent rose about 4.5% to near $95 a barrel, its highest since 16 November, after reports that Israel planned to strike Iran, Cointelegraph reported. Israel's prime minister's office called the report fake news. Higher oil feeds inflation fears and yields.",
+   "caveat": "The underlying strike report was denied; the move could unwind quickly.",
    "sources": [
     {
-     "name": "TD Economics",
-     "url": "https://economics.td.com/us-ism-manufacturing-index"
-    },
-    {
-     "name": "StockAnalysis",
-     "url": "https://stockanalysis.com/news/ism-manufacturing-november-2026/"
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high"
     }
    ]
   },
   {
-   "section": "Markets",
+   "section": "Whales",
    "impact": "🟢",
    "confidence": "Medium",
    "date": "2026-12-01",
    "status": "New",
-   "title": "Strategy shares jump after MSCI index exit takes effect",
-   "why": "Strategy, the largest corporate bitcoin holder, rose in its first session after removal from MSCI indexes, with reported gains of about 6% to 9%, Bitcoin Magazine and Benzinga reported. Forced selling by index-tracking funds is now behind it.",
-   "caveat": "Outlets reported different percentage gains at different times of the session.",
+   "title": "Binance serves on-chain court notices on hacked bitcoin wallets",
+   "why": "Binance sent tiny bitcoin amounts carrying legal notices to more than 23,000 addresses linked to its $6.4 billion October hack, which hold about 21,543 BTC (about $1.6 billion), The Block reported. About 85% sits in 19 addresses. The notices cite Abu Dhabi Global Market Courts orders. It does not move the coins, but any movement from these wallets would now be closely watched.",
    "sources": [
     {
-     "name": "Bitcoin Magazine",
-     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-61000-strategy-msci"
-    },
-    {
-     "name": "Benzinga",
-     "url": "https://benzinga.com/trading-ideas/movers/26/12/63741032/strategy-stock-bounces-as-bitcoin-shakes-off-worst-month-since-2022"
-    }
-   ]
-  },
-  {
-   "section": "UK",
-   "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-01",
-   "status": "New",
-   "title": "WisdomTree registered by the FCA as a UK crypto provider",
-   "why": "WisdomTree won registration with the Financial Conduct Authority to operate as a crypto provider in the UK under the current anti-money-laundering regime, CoinDesk reported. It adds another large asset manager to the register ahead of the full UK crypto regime due in October 2027.",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider"
-    },
-    {
-     "name": "Coinpedia",
-     "url": "https://coinpedia.org/news/wisdomtree-wins-fca-crypto-registration-ahead-of-uks-2027-rules/"
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314"
     }
    ]
   },
   {
    "section": "ZEC",
    "impact": "🟢",
-   "confidence": "High",
+   "confidence": "Medium",
    "date": "2026-12-01",
-   "status": "No material change",
-   "title": "ZEC flat near $843 as Zcash Foundation posts poll results",
-   "why": "ZEC traded near $843 on Kraken at 16:30 UK, unchanged from the morning, after this morning's 8% jump. The Zcash Foundation published its write-up of the ZCAP NU7.1 poll results this afternoon; the overnight finding that holders back 20-second blocks still stands.",
+   "status": "Developing",
+   "title": "Cypherpunk buys $7.95 million Zcash mining site; ZEC near $847",
+   "why": "Nasdaq-listed Cypherpunk Technologies bought a 15-megawatt Tennessee data center for $7.95 million in cash, aiming for 25% of Zcash's hashrate from about 13% now, Cointelegraph reported. Concentration of mining in one listed company is worth watching. ZEC traded near $847 on Kraken at 21:30 UK, slightly above the afternoon. The Zcash Foundation also published Zebra node 7.2.0, which RootData reported adds block pruning and mining and sync improvements.",
+   "caveat": "We could not open the Zebra release notes to confirm whether the upgrade is required.",
    "sources": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal"
+    },
     {
      "name": "Kraken",
      "url": "https://www.kraken.com/prices/zcash"
     },
     {
-     "name": "Zcash Foundation",
-     "url": "https://zfnd.org/zcap-polling-results-nu7-1/"
+     "name": "Zebra on GitHub",
+     "url": "https://github.com/ZcashFoundation/zebra/releases/tag/v7.2.0"
+    }
+   ]
+  },
+  {
+   "section": "Policy",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-01",
+   "status": "New",
+   "title": "Senate panel advances two SEC nominees 24-0",
+   "why": "The Senate Banking Committee voted 24-0 to send SEC nominees Kristin Johnson and Steven Levine to a full Senate vote, a day after two CFTC nominees cleared the Agriculture Committee, The Block reported. Time is short before the new Congress in January.",
+   "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324"
     }
    ]
   },
@@ -170,27 +152,27 @@
    "confidence": "Medium",
    "date": "2026-12-01",
    "status": "New",
-   "title": "Abu Dhabi exchange to list Grayscale's bitcoin ETF from 9 December",
-   "why": "Abu Dhabi's securities exchange will list Grayscale's bitcoin trust from 9 December, Bitcoin Magazine reported, adding a Gulf venue for regulated bitcoin exposure the same day as the Fed decision.",
+   "title": "Russia rules out bitcoin in reserves as exchanges open crypto trading",
+   "why": "Finance Minister Anton Siluanov said Russia would not add crypto to national reserves, calling it a lottery, while the Moscow and SPB exchanges began bitcoin, ether and USDT trading on Tuesday, Bitcoin Magazine reported.",
    "sources": [
     {
      "name": "Bitcoin Magazine",
-     "url": "https://bitcoinmagazine.com/news/abu-dhabi-exchange-bitcoin-etf-gbtc"
+     "url": "https://bitcoinmagazine.com/news/russia-siluanov-no-bitcoin-reserves"
     }
    ]
   }
  ],
  "explained": {
-  "title": "Index exclusion",
+  "title": "Why bond yields matter for bitcoin",
   "body": [
-   "Index providers such as MSCI decide which companies sit in the benchmarks that trillions of dollars of funds track. When a company is removed, tracker funds must sell its shares on a set date, which often pushes the price down beforehand.",
-   "Once the removal takes effect, that forced selling is over. That is one reason a share can rise right after being dropped, as Strategy's did on Tuesday."
+   "The 10-year Treasury yield is roughly what investors earn for lending to the US government for ten years. When it rises, safe returns get more attractive, and assets that pay no income, such as bitcoin, have to compete harder for money.",
+   "That is why a jump above 5% often weighs on crypto and tech shares, even with no crypto-specific news."
   ]
  },
  "investigating": [
-  "Does the ETF outflow streak end this week? Evidence: Tuesday's and Wednesday's daily flows from Farside or SoSoValue.",
-  "How did miners vote in the NU7.1 poll? Evidence: the Zcash Foundation results post and the forum miner thread.",
-  "Will Trump Media actually sell bitcoin? Evidence: its next filing or on-chain transfers from its known wallets."
+  "Did the ETF outflow streak reach ten days? Evidence: Tuesday's daily flows from Farside or SoSoValue, due overnight.",
+  "Will the hacked Binance bitcoin move after the court notices? Evidence: on-chain transfers from the 19 large addresses, and Binance's promised statement.",
+  "Is Zebra 7.2.0 a required upgrade for Zcash node operators? Evidence: the Zcash Foundation release notes or blog."
  ],
  "corrections": [],
  "ahead": [
@@ -198,6 +180,11 @@
    "when": "Wed 2 Dec",
    "impact": "🟢",
    "what": "Malaysia's first spot bitcoin ETF lists on Bursa Malaysia"
+  },
+  {
+   "when": "Fri 4 Dec 08:00 UK",
+   "impact": "🟠",
+   "what": "Weekly bitcoin options expiry"
   },
   {
    "when": "Fri 4 Dec 13:30 UK",
@@ -220,5 +207,5 @@
    "what": "US CPI (November)"
   }
  ],
- "id": "2026-12-01-1633"
+ "id": "2026-12-01-2132"
 }
