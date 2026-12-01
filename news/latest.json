@@ -1,44 +1,44 @@
 {
- "generated": "2026-12-01T06:32:00Z",
+ "generated": "2026-12-01T16:33:00Z",
  "mood": "mixed",
  "briefing": {
   "developments": [
-   "Bitcoin climbed back above $60,000 overnight, trading near $60,380 on Kraken at 06:30 UK, about 3% above last night's $58,730, after closing November near $59,450.",
-   "US spot bitcoin ETFs lost about $6.2 billion in November, their worst month on record, with BlackRock's IBIT alone shedding $5.24 billion, The Block reported citing SoSoValue.",
-   "Zcash holders and the community advisory panel backed faster 20-second blocks in nonbinding NU7.1 polls, while Foundry, the only named mining pool to vote, opposed for now; ZEC rose about 8% overnight to near $839."
+   "Bitcoin pushed to $61,457 on Kraken in the 11:00 UK hour, its best level since the weekend, then gave most of it back to trade near $60,570 at 16:30 UK.",
+   "US spot bitcoin ETFs lost about $423.5 million on Monday, a ninth straight day of outflows, according to SoSoValue figures reported by TokenPost and CoinReporter.",
+   "US factory activity held strong: the ISM manufacturing index was 55.4 in November against 55.5 in October, while its prices gauge fell about five points, TD Economics and others reported."
   ],
-  "changed": "Last night's worry was a monthly close below $58,500; instead bitcoin closed November near $59,450 and recovered $60,000 in Asian trading. The ETF outflow figure for November was revised up from $5.78 billion to $6.2 billion. ZEC extended its gain.",
-  "question": "Is the overnight bounce above $60,000 the start of a December recovery, or a pause in an eight-week slide while ETF selling continues?",
-  "watch": "US ISM manufacturing at 15:00 UK today, then Friday's US jobs report at 13:30 UK. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
+  "changed": "This morning bitcoin had just reclaimed $60,000; it rallied further into the UK lunchtime but the US session has faded the move, leaving it only slightly above the morning level. Monday's ETF figure, missing this morning, came in as another outflow. ZEC has gone sideways near $843.",
+  "question": "Can bitcoin hold $60,000 while the ETF outflow streak continues, or is today's fade the start of a retest of $58,000?",
+  "watch": "Tuesday's ETF flow figure, due overnight. Friday's US jobs report at 13:30 UK. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
  },
  "lead": {
-  "headline": "Bitcoin reclaims $60,000 after record month of ETF outflows",
-  "standfirst": "Bitcoin rose back above $60,000 in Asian trading on Tuesday, hours after closing its worst month since 2022, as data showed US spot funds lost a record $6.2 billion in November.",
+  "headline": "Bitcoin tops $61,000 but fades as ETF outflows hit ninth day",
+  "standfirst": "Bitcoin briefly climbed above $61,400 on Tuesday before slipping back toward $60,500 in US trading, as data showed US spot funds sold for a ninth straight session.",
   "body": [
-   "Bitcoin traded near $60,380 at 06:30 UK on Tuesday, according to Kraken data, up about 3% from late Monday. It crossed $60,000 in the 02:00 UK hour and touched $60,675 around 05:00 UK.",
-   "The coin closed November near $59,450, down roughly a quarter on the month. US spot bitcoin ETFs recorded about $6.2 billion of net outflows in November, the largest since they launched and above June's $4.51 billion, The Block reported, citing SoSoValue. BlackRock's IBIT accounted for $5.24 billion.",
-   "Presto Research's Min Jung blamed persistent inflation and expectations of a Federal Reserve rate rise in December, The Block said. CME FedWatch put the probability of a hike at 99.6%.",
-   "Corporate holders were also active. Trump Media borrowed about $450 million against its bitcoin to repay convertible notes and said it would seek to convert unencumbered bitcoin to cash, CoinDesk reported. Binance moved the last 7,500 BTC from its SAFU emergency fund to its treasury, replacing it with 500 million USDC, and called it an internal reallocation, not a sale, Bitcoin Magazine reported.",
-   "Zcash moved more sharply. ZEC rose about 8% overnight to near $839 after nonbinding polls backed faster 20-second blocks, according to CoinDesk and the Zcash Community Forum.",
-   "Attention turns to US manufacturing data at 15:00 UK today, Friday's jobs report and the Fed's 9 December decision."
+   "Bitcoin touched $61,457 in the 11:00 UK hour on Tuesday, according to Kraken data, extending an overnight rebound from November's close. By 16:30 UK it had eased to about $60,570, roughly level with where it traded at the start of the European day.",
+   "US spot bitcoin ETFs recorded about $423.5 million of net outflows on Monday, the ninth consecutive day of withdrawals, TokenPost and CoinReporter reported, citing SoSoValue. The figure followed a record $6.2 billion of outflows in November.",
+   "Shares in Strategy, the largest corporate holder of bitcoin, jumped in their first session after the company's removal from MSCI indexes took effect, Bitcoin Magazine and Benzinga reported. Reported gains ranged from about 6% to 9%.",
+   "US economic data were firm. The ISM manufacturing index stood at 55.4 in November, little changed from 55.5 in October, while the survey's prices index fell about five points, according to TD Economics and StockAnalysis.",
+   "In the UK, asset manager WisdomTree was registered by the Financial Conduct Authority as a crypto provider, CoinDesk reported. Zcash was little changed near $843, Kraken data showed.",
+   "Attention now turns to Friday's US jobs report and the Federal Reserve's decision on 9 December."
   ]
  },
- "headline": "Bitcoin climbed back above $60,000 overnight after closing its worst month since 2022, as November's record ETF outflows came in at $6.2 billion. ZEC rose about 8% after holders backed faster blocks.",
- "spoken": "Cryptonaire Post, morning edition. Bitcoin is back above sixty thousand dollars, near sixty thousand four hundred, up about three percent overnight after closing November near fifty nine thousand five hundred. US spot bitcoin funds lost a record six point two billion dollars in November. Trump Media borrowed against its bitcoin to repay debt and may sell some. Zcash rose about eight percent to around eight hundred and forty after holders backed faster twenty second blocks in a nonbinding poll. Today, watch US manufacturing data at three this afternoon. The Fed decides on the ninth of December at seven in the evening. Information only, not advice.",
+ "headline": "Bitcoin rose to $61,457 at UK lunchtime, then faded to about $60,570 as US funds sold for a ninth straight day. US factory data held firm and ZEC was flat.",
+ "spoken": "Cryptonaire Post, afternoon edition. Bitcoin rose to about sixty one thousand five hundred dollars around lunchtime, then slipped back to near sixty thousand six hundred as the US session got going. US bitcoin funds saw about four hundred and twenty million dollars leave on Monday, the ninth day of outflows in a row. Strategy shares jumped after leaving the MSCI indexes. US factory activity stayed strong, with price pressure easing. WisdomTree won UK registration as a crypto provider. Zcash was flat near eight hundred and forty. Next, the US jobs report on Friday at half past one. Information only, not advice.",
  "stories": [
   {
    "section": "BTC",
    "impact": "🟠",
    "confidence": "High",
    "date": "2026-12-01",
-   "status": "Outlook changed",
-   "title": "Bitcoin back above $60,000 after November close near $59,450",
-   "why": "Kraken's hourly data show bitcoin rose from about $58,730 at 21:40 UK to close November near $59,450, then crossed $60,000 in the 02:00 UK hour, peaking at $60,675 and trading near $60,380 at 06:30 UK. The $55,300 November low was not retested, easing last night's concern about a weak monthly close.",
+   "status": "Developing",
+   "title": "Bitcoin hits $61,457, then fades toward $60,500",
+   "why": "Kraken's hourly data show bitcoin rising from about $60,380 at 06:30 UK to $61,457 in the 11:00 UK hour, then sliding to $60,074 after the US open and trading near $60,570 at 16:30 UK. The net gain since the morning edition is small; the day's high is about $1,000 short of the $62,000 level flagged this morning.",
    "note": {
-    "horizon": "swing",
-    "read": "The monthly close held above the $58,500 area and the coin has regained $60,000, a modest repair after an eight-week fall.",
-    "alt": "Thin Asian-session trading can lift prices that fade once US funds trade; ETF outflows have not yet turned.",
-    "change": "A daily close above $62,000, near the estimated mining cost, would point to recovery; a fall back under $58,000 would undo it."
+    "horizon": "intraday",
+    "read": "The rebound stalled once US funds began trading, consistent with ETF selling still capping rallies.",
+    "alt": "A pause after a 5% two-day bounce is normal and may simply be profit-taking.",
+    "change": "A close above $62,000 would suggest buyers are regaining control; a drop under $60,000 tonight would put $58,000 back in view."
    },
    "sources": [
     {
@@ -47,7 +47,11 @@
     },
     {
      "name": "Bitcoin Magazine",
-     "url": "https://bitcoinmagazine.com/markets/brian-armstrong-bitcoin-bottomed"
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-61000-strategy-msci"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day"
     }
    ]
   },
@@ -57,121 +61,139 @@
    "confidence": "Medium",
    "date": "2026-12-01",
    "status": "Developing",
-   "title": "November ETF outflows a record $6.2 billion",
-   "why": "US spot bitcoin ETFs lost about $6.2 billion in November, beating June 2026's $4.51 billion, with IBIT accounting for $5.24 billion, The Block reported citing SoSoValue. The final total is higher than the $5.78 billion reported yesterday. Presto Research tied the selling to persistent inflation and a December Fed hike that FedWatch prices at 99.6%.",
-   "caveat": "Monday's single-day flow was not yet published; monthly totals differ slightly between SoSoValue and Farside.",
+   "title": "ETF outflows extend to a ninth day: $423.5 million on Monday",
+   "why": "US spot bitcoin ETFs lost about $423.5 million on Monday 30 November, a ninth straight day of outflows, according to SoSoValue figures reported by TokenPost and CoinReporter. This answers this morning's open question: December's first data point is still selling, not buying.",
+   "caveat": "Figures are from SoSoValue via smaller outlets; Farside's daily total may differ slightly.",
    "note": {
     "horizon": "swing",
-    "read": "Fund selling has been the main driver of the slide, so a turn in daily flows matters more than the overnight price bounce.",
-    "alt": "Some outflows may be year-end rebalancing or basis-trade unwinds rather than lost conviction.",
-    "change": "Several days of net inflows would signal that the main source of selling is fading."
+    "read": "Fund selling remains the main headwind, so the bounce has happened despite flows rather than because of them.",
+    "alt": "Month-end rebalancing may have inflated Monday's figure; early-December flows are a cleaner test.",
+    "change": "Two or three days of net inflows would end the streak and remove the main source of selling."
    },
    "sources": [
     {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656"
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/65691"
+    },
+    {
+     "name": "CoinReporter",
+     "url": "https://www.coinreporter.io/2026/12/bitcoin-etfs-record-6-2-billion-november-outflows-423-million-monday/"
+    }
+   ]
+  },
+  {
+   "section": "Macro",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2026-12-01",
+   "status": "New",
+   "title": "US factory index holds at 55.4; prices gauge eases",
+   "why": "The ISM manufacturing index was 55.4 in November against 55.5 in October and a forecast near 55, near a four-year high, while its prices index fell about five points, TD Economics and StockAnalysis reported. Strong activity supports the case for the Fed hike that markets price for 9 December; easing prices slightly soften the inflation worry.",
+   "note": {
+    "horizon": "swing",
+    "read": "Nothing here challenges the near-certain December hike; the lower prices reading is a small positive for risk assets.",
+    "alt": "One survey's price component is noisy and may not carry into CPI on 10 December.",
+    "change": "A weak jobs report on Friday would matter more for rate expectations than this survey."
+   },
+   "sources": [
+    {
+     "name": "TD Economics",
+     "url": "https://economics.td.com/us-ism-manufacturing-index"
+    },
+    {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/ism-manufacturing-november-2026/"
+    }
+   ]
+  },
+  {
+   "section": "Markets",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-01",
+   "status": "New",
+   "title": "Strategy shares jump after MSCI index exit takes effect",
+   "why": "Strategy, the largest corporate bitcoin holder, rose in its first session after removal from MSCI indexes, with reported gains of about 6% to 9%, Bitcoin Magazine and Benzinga reported. Forced selling by index-tracking funds is now behind it.",
+   "caveat": "Outlets reported different percentage gains at different times of the session.",
+   "sources": [
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-61000-strategy-msci"
+    },
+    {
+     "name": "Benzinga",
+     "url": "https://benzinga.com/trading-ideas/movers/26/12/63741032/strategy-stock-bounces-as-bitcoin-shakes-off-worst-month-since-2022"
+    }
+   ]
+  },
+  {
+   "section": "UK",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-01",
+   "status": "New",
+   "title": "WisdomTree registered by the FCA as a UK crypto provider",
+   "why": "WisdomTree won registration with the Financial Conduct Authority to operate as a crypto provider in the UK under the current anti-money-laundering regime, CoinDesk reported. It adds another large asset manager to the register ahead of the full UK crypto regime due in October 2027.",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider"
+    },
+    {
+     "name": "Coinpedia",
+     "url": "https://coinpedia.org/news/wisdomtree-wins-fca-crypto-registration-ahead-of-uks-2027-rules/"
     }
    ]
   },
   {
    "section": "ZEC",
-   "impact": "🟠",
+   "impact": "🟢",
    "confidence": "High",
    "date": "2026-12-01",
-   "status": "Developing",
-   "title": "Zcash polls back 20-second blocks; ZEC up about 8% overnight",
-   "why": "The NU7.1 polls closed at 02:59 UTC. CoinDesk said 98.5% of ZEC used in the coinholder vote backed cutting the planned target block time from 25 to 20 seconds, and the forum shows 105 of 145 answering ZCAP members (72.4%) in favour. Foundry opposed for now, citing orphaned-block costs. ZEC rose from about $777 to near $839 on Kraken, peaking at $867.90 in the 02:00 UK hour.",
-   "caveat": "The polls are nonbinding and miner results were still pending; the price rise came as results were posted but other causes cannot be ruled out.",
-   "note": {
-    "horizon": "swing",
-    "read": "Broad holder support makes faster blocks likely in NU7.1, a visible upgrade the market appears to welcome.",
-    "alt": "ZEC has been rising with its own momentum for days; the poll may be a convenient headline rather than the cause.",
-    "change": "Firm miner opposition, or a delay to the NU7.1 timetable, would weaken the case."
-   },
+   "status": "No material change",
+   "title": "ZEC flat near $843 as Zcash Foundation posts poll results",
+   "why": "ZEC traded near $843 on Kraken at 16:30 UK, unchanged from the morning, after this morning's 8% jump. The Zcash Foundation published its write-up of the ZCAP NU7.1 poll results this afternoon; the overnight finding that holders back 20-second blocks still stands.",
    "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first"
-    },
-    {
-     "name": "Zcash Community Forum",
-     "url": "https://forum.zcashcommunity.com/t/nu7-1-polling-results/59819"
-    },
     {
      "name": "Kraken",
      "url": "https://www.kraken.com/prices/zcash"
-    }
-   ]
-  },
-  {
-   "section": "BTC",
-   "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-01",
-   "status": "New",
-   "title": "Trump Media borrows against bitcoin and may sell some",
-   "why": "Trump Media borrowed about $450 million against its bitcoin and used it with cash to buy back $883.5 million of convertible notes, CoinDesk reported. Interim CEO Kevin McGurn said it would seek to convert unencumbered bitcoin to cash; it held about 15,649 BTC at the end of September.",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc"
     },
     {
-     "name": "Bitcoin Magazine",
-     "url": "https://bitcoinmagazine.com/news/trump-media-pays-off-debt-bitcoin-loan"
+     "name": "Zcash Foundation",
+     "url": "https://zfnd.org/zcap-polling-results-nu7-1/"
     }
    ]
   },
   {
-   "section": "Whales",
-   "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-11-30",
-   "status": "New",
-   "title": "Binance moves last 7,500 SAFU bitcoin into USDC",
-   "why": "Binance moved the final 7,500 BTC from its SAFU emergency fund to its treasury and added 500 million USDC, calling it an internal reallocation, not a sale, and citing an unnamed regulatory requirement, Bitcoin Magazine reported. The coins were not reported as sold on the market.",
-   "sources": [
-    {
-     "name": "Bitcoin Magazine",
-     "url": "https://bitcoinmagazine.com/news/binance-safu-fund-bitcoin-usdc-swap"
-    }
-   ]
-  },
-  {
-   "section": "Policy",
+   "section": "Beyond",
    "impact": "🟢",
    "confidence": "Medium",
    "date": "2026-12-01",
    "status": "New",
-   "title": "Russia bars buyers from UK and other 'unfriendly' states",
-   "why": "The Bank of Russia said non-residents from 'unfriendly' countries, including the UK, US and EU, cannot buy crypto through Russian intermediaries from 1 December to 31 May 2027, Bitcoin Magazine reported. Moscow and SPB exchanges begin bitcoin, ether and USDT trading today.",
+   "title": "Abu Dhabi exchange to list Grayscale's bitcoin ETF from 9 December",
+   "why": "Abu Dhabi's securities exchange will list Grayscale's bitcoin trust from 9 December, Bitcoin Magazine reported, adding a Gulf venue for regulated bitcoin exposure the same day as the Fed decision.",
    "sources": [
     {
      "name": "Bitcoin Magazine",
-     "url": "https://bitcoinmagazine.com/news/russia-bars-unfriendly-foreigners-bitcoin"
+     "url": "https://bitcoinmagazine.com/news/abu-dhabi-exchange-bitcoin-etf-gbtc"
     }
    ]
   }
  ],
  "explained": {
-  "title": "Block time",
+  "title": "Index exclusion",
   "body": [
-   "Block time is how often a blockchain adds a new batch of transactions. Zcash's upgrade plans had targeted 25 seconds between blocks; holders now back 20 seconds, which would mean faster confirmations for payments.",
-   "The trade-off is that shorter gaps give miners less time to hear about each other's blocks, so more blocks get 'orphaned' and wasted. That is why Foundry, a large mining pool, wants fixes first."
+   "Index providers such as MSCI decide which companies sit in the benchmarks that trillions of dollars of funds track. When a company is removed, tracker funds must sell its shares on a set date, which often pushes the price down beforehand.",
+   "Once the removal takes effect, that forced selling is over. That is one reason a share can rise right after being dropped, as Strategy's did on Tuesday."
   ]
  },
  "investigating": [
-  "What was Monday's ETF flow, and does December open with inflows? Evidence: Farside or SoSoValue daily data, published later today.",
-  "How did miners vote in the NU7.1 poll? Evidence: the miner results post on the Zcash Community Forum.",
+  "Does the ETF outflow streak end this week? Evidence: Tuesday's and Wednesday's daily flows from Farside or SoSoValue.",
+  "How did miners vote in the NU7.1 poll? Evidence: the Zcash Foundation results post and the forum miner thread.",
   "Will Trump Media actually sell bitcoin? Evidence: its next filing or on-chain transfers from its known wallets."
  ],
  "corrections": [],
  "ahead": [
-  {
-   "when": "Tue 1 Dec 15:00 UK",
-   "impact": "🟢",
-   "what": "US ISM manufacturing (November)"
-  },
   {
    "when": "Wed 2 Dec",
    "impact": "🟢",
@@ -183,10 +205,20 @@
    "what": "US jobs report (November)"
   },
   {
+   "when": "Wed 9 Dec",
+   "impact": "🟢",
+   "what": "Grayscale bitcoin ETF lists in Abu Dhabi"
+  },
+  {
    "when": "Wed 9 Dec 19:00 UK",
    "impact": "🔴",
    "what": "Fed rate decision and projections"
+  },
+  {
+   "when": "Thu 10 Dec 13:30 UK",
+   "impact": "🔴",
+   "what": "US CPI (November)"
   }
  ],
- "id": "2026-12-01-0632"
+ "id": "2026-12-01-1633"
 }
