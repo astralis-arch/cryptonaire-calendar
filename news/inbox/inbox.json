@@ -1,5 +1,15 @@
 [
 {
+"id": "6500b17534eeb0b3",
+"title": "Consensus Branch ID Needs an Overhaul",
+"link": "https://forum.zcashcommunity.com/t/consensus-branch-id-needs-an-overhaul/59826",
+"published": "2026-12-01T04:42:53Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-01T05:07:09Z"
+},
+{
 "id": "0fdf8bdbb042a3a8",
 "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
 "link": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -8,6 +18,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-01T04:37:11Z"
+},
+{
+"id": "803c49d65133baa3",
+"title": "Bitcoin, Ethereum appear safe from Anthropic result, TD Cowen sees Democrats probing World Liberty, and more",
+"link": "https://www.theblock.co/newsletters/the-daily/2026-11-30-bitcoin-ethereum-anthropic-democrats-world-liberty-more-crypto-news-448147",
+"published": "2026-12-01T04:30:00Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T05:07:09Z"
 },
 {
 "id": "4264cfab7221969a",
