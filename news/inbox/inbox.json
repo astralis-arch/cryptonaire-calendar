@@ -1,5 +1,15 @@
 [
 {
+"id": "343a4a4ad06e455d",
+"title": "Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be “Unlike Anything We’ve Ever Seen”",
+"link": "https://bitcoinmagazine.com/videos/chris-kline-bitcoin-inflow-from-retirement-accounts-could-be-unlike-anything-weve-ever-seen",
+"published": "2026-12-01T21:00:01Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-01T21:37:09Z"
+},
+{
 "id": "cbcaa1ffd1177ac5",
 "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
 "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
@@ -4818,46 +4828,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-11-24T22:37:11Z"
-},
-{
-"id": "16e6b076083bdf6e",
-"title": "The not-so-fine print: making consumer contracts fair",
-"link": "https://www.fca.org.uk/news/blogs/not-so-fine-print-making-consumer-contracts-fair",
-"published": null,
-"source": "FCA",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-11-24T21:07:11Z"
-},
-{
-"id": "37d94926fa634c92",
-"title": "Act now to be resilient in the quantum future",
-"link": "https://www.fca.org.uk/news/blogs/act-now-be-resilient-quantum-future",
-"published": null,
-"source": "FCA",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-11-24T21:07:11Z"
-},
-{
-"id": "54660523431aa159",
-"title": "SEC staff gives Molecule no-action relief for scientific research tokens",
-"link": "https://www.theblock.co/news/regulation/2026-11-24-sec-staff-gives-molecule-no-action-relief-scientific-research-tokens-446067",
-"published": "2026-11-24T20:53:14Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T21:07:11Z"
-},
-{
-"id": "7ae7fa8774589470",
-"title": "Utah moves to dismiss criminal charges against Kalshi after trading halt",
-"link": "https://cointelegraph.com/news/utah-moves-to-dismiss-criminal-charges-against-kalshi-after-trading-halt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-24T20:48:27Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T21:07:11Z"
 },
 {
 "id": "7bc97fef11c3b64a",
