@@ -1,5 +1,45 @@
 [
 {
+"id": "c911d325043c1c08",
+"title": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
+"link": "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
+"published": "2026-12-01T17:00:54Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T17:07:13Z"
+},
+{
+"id": "420aa6aa1ec3e672",
+"title": "Zinder: one index for every wallet, explorer, and operator",
+"link": "https://zfnd.org/zinder-one-index-for-every-wallet-explorer-and-operator/",
+"published": "2026-12-01T16:54:57Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-01T17:07:13Z"
+},
+{
+"id": "048bee184f557757",
+"title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
+"link": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
+"published": "2026-12-01T16:50:53Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T17:07:13Z"
+},
+{
+"id": "71233c6b6736e7e1",
+"title": "World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%",
+"link": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
+"published": "2026-12-01T16:45:47Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T17:07:13Z"
+},
+{
 "id": "bffd899372f59ada",
 "title": "Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans",
 "link": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
@@ -4748,56 +4788,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-24T17:37:11Z"
-},
-{
-"id": "5d1b4886d8278a63",
-"title": "Robinhood co-leads $5 million seed round for onchain trading platform Rialto",
-"link": "https://www.theblock.co/news/deals/2026-11-24-robinhood-onchain-trading-platform-rialto-funding-446030",
-"published": "2026-11-24T17:00:02Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T17:07:11Z"
-},
-{
-"id": "6e6c0ef303c0b057",
-"title": "Ansem denies involvement in $2.57 million wallet drain; Black Bull creator coin plummets 55%",
-"link": "https://www.theblock.co/news/defi/2026-11-24-ansem-denies-involvement-2-57-million-wallet-drain-black-bull-creator-coin-plummets-55-445705",
-"published": "2026-11-24T16:51:21Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T17:07:11Z"
-},
-{
-"id": "a7a39b7de850b643",
-"title": "Europol operation involving Binance, Coinbase and Chainalysis traces more than $28.5 million in crypto behind illegal streaming services",
-"link": "https://www.theblock.co/news/regulation/2026-11-24-europol-operation-binance-coinbase-chainalysis-traces-28-5-million-crypto-illegal-streaming-services-446019",
-"published": "2026-11-24T16:45:33Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T17:07:11Z"
-},
-{
-"id": "29e1de87b74db034",
-"title": "How South Korea’s proposed 20% cap could change who runs Upbit",
-"link": "https://cointelegraph.com/news/how-south-koreas-proposed-20-cap-could-change-who-runs-upbit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-24T16:33:26Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-24T16:37:10Z"
-},
-{
-"id": "47500d1b3b25200e",
-"title": "Coldcard Postmortem Says Weak Seeds, Not Hacked Devices, Drove Bitcoin Thefts",
-"link": "https://bitcoinmagazine.com/news/coldcard-postmortem-seed-flaw",
-"published": "2026-11-24T16:20:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-24T16:37:10Z"
 },
 {
 "id": "e76ddea322a59b2d",
