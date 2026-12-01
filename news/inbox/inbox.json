@@ -1,5 +1,15 @@
 [
 {
+"id": "e5663874d7a54329",
+"title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+"link": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-01T23:23:33Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-01T23:37:09Z"
+},
+{
 "id": "386ee25aa5c7f8d8",
 "title": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
 "link": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
@@ -5058,6 +5068,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-01T16:07:11Z"
+},
+{
+"id": "9619fd0641e4c940",
+"title": "Bitcoin Optech Newsletter #431 Recap Podcast",
+"link": "https://bitcoinops.org/en/podcast/2026/11/17/",
+"published": "2026-11-17T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-01T23:37:09Z"
 },
 {
 "id": "790d27d634733615",
