@@ -1,5 +1,15 @@
 [
 {
+"id": "dc46f5ca8cd38415",
+"title": "What is a realistic timeline for Tachyon mainnet activation?",
+"link": "https://forum.zcashcommunity.com/t/what-is-a-realistic-timeline-for-tachyon-mainnet-activation/59877",
+"published": "2026-12-02T18:40:03Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-02T19:07:13Z"
+},
+{
 "id": "8cd1d09a3c8de8a2",
 "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
 "link": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
@@ -4748,56 +4758,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-25T19:37:09Z"
-},
-{
-"id": "b1be3292cc9468b6",
-"title": "Ethereum Foundation backs Keccak-256 to counter quantum, AI threats",
-"link": "https://cointelegraph.com/news/ethereum-foundation-keccak-256-counter-quantum-ai-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-25T18:54:51Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T19:07:10Z"
-},
-{
-"id": "ec2b40c3101ded6a",
-"title": "Switzerland Picks 57 Countries for Crypto Tax Data Sharing Starting in 2028",
-"link": "https://bitcoinmagazine.com/news/switzerland-57-countries-crypto-tax",
-"published": "2026-11-25T18:40:05Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-25T19:07:10Z"
-},
-{
-"id": "d56d784a77393253",
-"title": "French Senate blocks new crypto tax and wallet list critics called a kidnapping risk",
-"link": "https://www.coindesk.com/business/2026/11/25/french-senate-blocks-new-crypto-tax-and-wallet-list-critics-called-a-kidnapping-risk",
-"published": "2026-11-25T18:24:47Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T18:37:10Z"
-},
-{
-"id": "4e177e293dc76e02",
-"title": "Elon Musk’s SpaceX Gets FCC Approval to Launch AI Data Centers in Space",
-"link": "https://decrypt.co/383991/elon-musk-spacex-fcc-approval-ai-data-centers-space",
-"published": "2026-11-25T18:18:10Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T18:37:10Z"
-},
-{
-"id": "587fcf0cba5a7ebc",
-"title": "Bithumb Says October Hack Exposed Passports, Bank Accounts and Wallet Addresses",
-"link": "https://bitcoinmagazine.com/news/bithumb-hack-exposed-passports-wallet-addresses",
-"published": "2026-11-25T18:15:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-25T18:37:10Z"
 },
 {
 "id": "2b18d7f027ec521c",
