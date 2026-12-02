@@ -1,5 +1,15 @@
 [
 {
+"id": "8d07aa67b8b5cbdd",
+"title": "Paolo Ardoino on Tether’s $20 billion-plus investment portfolio and what’s next",
+"link": "https://www.theblock.co/newsletters/the-funding/2026-12-01-tether-ceo-paolo-ardoino-20-billion-investment-portfolio-whats-next-447630",
+"published": "2026-12-02T02:19:17Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T03:37:10Z"
+},
+{
 "id": "1e4fd3a44d472373",
 "title": "Rezining in sapling",
 "link": "https://forum.zcashcommunity.com/t/rezining-in-sapling/59857",
@@ -4818,16 +4828,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-25T04:07:12Z"
-},
-{
-"id": "adc7421c0f740dd7",
-"title": "Trump says he's willing to give Nvidia's Huang a pardon, doesn't think he needs one",
-"link": "https://www.coindesk.com/policy/2026/11/24/trump-says-he-s-willing-to-give-nvidia-s-huang-a-pardon-doesn-t-think-he-needs-one",
-"published": "2026-11-25T03:35:20Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T03:37:09Z"
 },
 {
 "id": "c0576e11c5917623",
