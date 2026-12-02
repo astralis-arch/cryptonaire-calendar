@@ -1,5 +1,45 @@
 [
 {
+"id": "4eeb18ecff30f3b7",
+"title": "FBI Warns Fake European Investors Are Draining Startups’ Crypto",
+"link": "https://bitcoinmagazine.com/news/fbi-fake-european-investors-startups",
+"published": "2026-12-02T21:50:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-02T22:07:19Z"
+},
+{
+"id": "0969019d1cdb544d",
+"title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
+"link": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-02T21:46:10Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T22:07:19Z"
+},
+{
+"id": "d7a719d0f5c45092",
+"title": "‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy",
+"link": "https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554",
+"published": "2026-12-02T21:42:20Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T22:07:19Z"
+},
+{
+"id": "79335d3456881135",
+"title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
+"link": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-02T21:33:40Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T22:07:19Z"
+},
+{
 "id": "5ab3129c3bac2428",
 "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
 "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
@@ -4738,26 +4778,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-11-25T23:35:34Z"
-},
-{
-"id": "4f9911a878d65923",
-"title": "Switzerland clears 57 jurisdictions for crypto tax data sharing",
-"link": "https://cointelegraph.com/news/switzerland-clears-57-jurisdictions-crypto-tax-data-sharing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-25T21:53:38Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T22:07:10Z"
-},
-{
-"id": "02b8088468663805",
-"title": "What Happened to Alice Huang, the Woman at the Center of Nvidia’s Scandal?",
-"link": "https://decrypt.co/384001/what-happened-alice-huang-nvidia-spy-scandal",
-"published": "2026-11-25T21:46:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T22:07:10Z"
 },
 {
 "id": "8f8ce4d1b1e2fb8b",
