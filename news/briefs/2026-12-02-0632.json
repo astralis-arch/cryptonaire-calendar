@@ -1,0 +1,160 @@
+{
+  "generated": "2026-12-02T06:32:00Z",
+  "mood": "risk-off",
+  "briefing": {
+    "developments": [
+      "Bitcoin slipped back under $60,000 overnight, trading near $59,800 on Kraken at 06:30 UK after an overnight low of about $59,450.",
+      "US spot bitcoin ETFs ended November with a record $6.2 billion of net outflows, according to SoSoValue figures reported by The Block, beating June's $4.51 billion.",
+      "ZEC fell about 5.5% overnight to near $800, and the Zcash Foundation urged node operators to upgrade to Zebra 7.2.0 before the old version shuts down around 10 December."
+    ],
+    "changed": "Last night bitcoin held $60,000; this morning it is just below it, down about 0.8% since the evening edition. ZEC was the weaker coin overnight, giving back about $47. The November ETF record confirms the selling story rather than changing it.",
+    "question": "Will Tuesday's ETF flow figure, still not published, extend the outflow run into a sixth week?",
+    "watch": "Tuesday's ETF flows during the UK day, then the US jobs report on Friday 4 December at 13:30 UK. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
+  },
+  "lead": {
+    "headline": "Bitcoin slips under $60,000 after record month of ETF selling",
+    "standfirst": "Bitcoin dipped below $60,000 in Asian trading as figures confirmed US spot bitcoin funds lost a record $6.2 billion in November.",
+    "body": [
+      "Bitcoin traded at about $59,800 on Kraken at 06:30 UK on Wednesday, down about 0.8% from Tuesday evening, after touching roughly $59,450 overnight, Kraken data showed.",
+      "US spot bitcoin exchange-traded funds recorded $6.2 billion of net outflows in November, a monthly record, according to SoSoValue data reported by The Block. BlackRock's IBIT accounted for $5.24 billion. The previous record was $4.51 billion in June.",
+      "Analysts quoted by The Block linked the selling to persistent inflation and expectations of a Fed rate rise in December. CoinDesk reported that bitcoin swung between $59,500 and $61,400 over 24 hours, and that a rebound in AI shares stalled after US lawmakers accused Nvidia's chief executive of wilful blindness on chip security.",
+      "CoinDesk separately reported that hedge funds' net short in CME bitcoin futures had shrunk to about 5,000 BTC, from a record 118,000, which it attributed to the unwinding of a basis trade rather than bullish bets.",
+      "In Zcash, ZEC fell about 5.5% overnight to near $800 on Kraken. The Zcash Foundation released Zebra 7.2.0 with three security fixes and said operators should upgrade before Zebra 7.1.0 shuts down around 10 December.",
+      "Attention turns to Friday's US jobs report at 13:30 UK and the Fed's decision on 9 December."
+    ]
+  },
+  "headline": "Bitcoin slipped to about $59,800 overnight as November's record $6.2 billion of ETF outflows was confirmed. ZEC fell about 5.5% to near $800.",
+  "spoken": "Cryptonaire Post, morning edition. Bitcoin slipped just below sixty thousand dollars overnight and is near fifty nine thousand eight hundred, down a little since last night. Figures confirmed that US spot bitcoin funds lost a record six point two billion dollars in November. Zcash fell about five and a half percent to around eight hundred dollars, and Zcash node operators were told to upgrade their software before about the tenth of December. Next, Friday's US jobs report at half past one UK time, then the Fed on the ninth. Information only, not advice.",
+  "stories": [
+    {
+      "section": "ETFs",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-12-02",
+      "status": "Developing",
+      "title": "Bitcoin ETFs lost a record $6.2 billion in November",
+      "why": "US spot bitcoin ETFs had $6.2 billion of net outflows in November, a record, beating June's $4.51 billion, per SoSoValue data reported by The Block. IBIT alone lost $5.24 billion. CoinDesk, quoting sFOX, described five straight weeks of outflows but said the data did not show a stampede. Tuesday's daily figure was not yet available.",
+      "caveat": "CoinDesk cited $5.78 billion of outflows through Friday; the $6.2 billion total includes Monday 30 November.",
+      "note": {
+        "horizon": "swing",
+        "read": "The record month confirms institutional demand has stalled ahead of an expected Fed hike; it is the main weight on price.",
+        "alt": "Much of the drop in fund assets came from falling prices rather than withdrawals, and a basis-trade unwind may explain part of the outflow.",
+        "change": "A run of daily inflows in December would suggest the selling has exhausted itself."
+      },
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336"},
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound"}
+      ]
+    },
+    {
+      "section": "BTC",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-12-02",
+      "status": "Developing",
+      "title": "Bitcoin dips just under $60,000 in Asian trading",
+      "why": "Kraken data show bitcoin near $59,800 at 06:30 UK, against $60,270 at the evening edition, with an overnight low of about $59,450. CoinDesk reported a 24-hour range of $59,500 to $61,400 and said a stall in AI shares after US lawmakers criticised Nvidia's chief executive weighed on risk appetite.",
+      "note": {
+        "horizon": "intraday",
+        "read": "The $60,000 level is being tested rather than broken; the overnight move is small.",
+        "alt": "Thin Asian trade often drifts; the London and US opens matter more.",
+        "change": "A sustained move below $59,000 would reopen the late-November lows near $58,000 and $55,000; a return above $61,500 would resume the bounce."
+      },
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"},
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound"}
+      ]
+    },
+    {
+      "section": "ZEC",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-12-02",
+      "status": "Developing",
+      "title": "ZEC falls 5.5% to near $800; Zebra node upgrade urged before 10 December",
+      "why": "ZEC traded near $800 on Kraken at 06:30 UK, down from about $847 last night, with a low of about $789. We found no specific news behind the drop. The Zcash Foundation released Zebra 7.2.0, fixing three peer-to-peer flaws that could stall sync or crash a node, and said all operators should upgrade before Zebra 7.1.0 automatically shuts down around 10 December. It also speeds block-template delivery to miners.",
+      "note": {
+        "horizon": "intraday",
+        "read": "ZEC is moving more than bitcoin in both directions; the overnight fall looks like volatility rather than a reaction to the upgrade.",
+        "alt": "Concern over mining concentration after Cypherpunk's site purchase, or node-upgrade friction, could be weighing.",
+        "change": "Any report of node outages or exchange deposit pauses around 10 December would make the upgrade a market story."
+      },
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"},
+        {"name": "Zcash Foundation", "url": "https://zfnd.org/zebra-7-2-0-new-block-template-delivery-and-three-security-fixes/"}
+      ]
+    },
+    {
+      "section": "Markets",
+      "impact": "🟢",
+      "confidence": "Medium",
+      "date": "2026-12-02",
+      "status": "New",
+      "title": "Hedge funds have almost closed their bitcoin futures shorts",
+      "why": "Leveraged funds were net short about 5,000 BTC in CME bitcoin futures in the week to 24 November, against a record 118,000 BTC about two years ago, CFTC data cited by CoinDesk showed. CoinDesk said this reflects funds unwinding the cash-and-carry trade, which pairs ETF holdings with short futures, so it is not a bullish bet.",
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish"}
+      ]
+    },
+    {
+      "section": "Policy",
+      "impact": "🟢",
+      "confidence": "Medium",
+      "date": "2026-12-01",
+      "status": "New",
+      "title": "Fed's Bowman says stablecoin rules may miss the GENIUS Act start",
+      "why": "Fed Vice Chair for Supervision Michelle Bowman told a House hearing the Fed would struggle to finish its stablecoin rules before the GENIUS Act takes effect on 18 January 2027, Cointelegraph reported. The OCC said its main rule is already final.",
+      "sources": [
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date"}
+      ]
+    },
+    {
+      "section": "Policy",
+      "impact": "🟢",
+      "confidence": "Medium",
+      "date": "2026-12-01",
+      "status": "New",
+      "title": "Binance admits it was slow to fire an executive over suspicious transfers",
+      "why": "Binance said firing a Latin America executive took longer than it should have, after a New York Times report that he swapped funds with users linked to drug traffickers, Cointelegraph reported. Binance denied its compliance has weakened. It adds to scrutiny of the exchange after its $6.4 billion October hack.",
+      "sources": [
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers"}
+      ]
+    },
+    {
+      "section": "Beyond",
+      "impact": "🟢",
+      "confidence": "Medium",
+      "date": "2026-12-01",
+      "status": "New",
+      "title": "Warren Buffett dies at 96",
+      "why": "Berkshire Hathaway announced the death of Warren Buffett, who built it into a $1 trillion company and was a prominent bitcoin critic, Cointelegraph reported. Greg Abel became chief executive in January.",
+      "sources": [
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96"}
+      ]
+    }
+  ],
+  "explained": {
+    "title": "The basis trade",
+    "body": [
+      "A basis trade buys bitcoin, often through a spot ETF, and sells bitcoin futures at the same time, earning the small gap between the two prices without betting on direction.",
+      "When that gap shrinks, funds close both sides: they sell ETF shares and buy back futures. That shows up as ETF outflows and falling short positions, even though nobody has changed their view on bitcoin."
+    ]
+  },
+  "investigating": [
+    "Did the ETF outflow run continue on Tuesday? Evidence: Tuesday's daily flows from Farside or SoSoValue, due during the UK day.",
+    "What drove ZEC's overnight fall? Evidence: exchange order books, derivatives funding and any Zcash-specific news during the UK morning.",
+    "Will the hacked Binance bitcoin move after the court notices? Evidence: on-chain transfers from the 19 large addresses."
+  ],
+  "corrections": [
+    "The evening edition of 1 December said, citing RootData, that Zebra 7.2.0 adds block pruning. The Zcash Foundation's release post says 7.2.0 will not start if the beta-only pruning option is set; its main changes are three security fixes and faster block-template delivery."
+  ],
+  "ahead": [
+    {"when": "Wed 2 Dec", "impact": "🟢", "what": "Malaysia's first spot bitcoin ETF lists on Bursa Malaysia"},
+    {"when": "Fri 4 Dec 08:00 UK", "impact": "🟠", "what": "Weekly bitcoin options expiry"},
+    {"when": "Fri 4 Dec 13:30 UK", "impact": "🟠", "what": "US jobs report (November)"},
+    {"when": "Wed 9 Dec", "impact": "🟢", "what": "Grayscale bitcoin ETF lists in Abu Dhabi"},
+    {"when": "Wed 9 Dec 19:00 UK", "impact": "🔴", "what": "Fed rate decision and projections"},
+    {"when": "About Thu 10 Dec", "impact": "🟠", "what": "Zebra 7.1.0 Zcash nodes shut down; operators must be on 7.2.0"},
+    {"when": "Thu 10 Dec 13:30 UK", "impact": "🔴", "what": "US CPI (November)"}
+  ]
+}
