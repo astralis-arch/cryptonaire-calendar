@@ -1,5 +1,35 @@
 [
 {
+"id": "39f1bceaccd577b4",
+"title": "Grant Application - Small-Pool Block Propagation & Notification Toolkit",
+"link": "https://forum.zcashcommunity.com/t/grant-application-small-pool-block-propagation-notification-toolkit/59869",
+"published": "2026-12-02T14:33:32Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-02T14:37:24Z"
+},
+{
+"id": "a6172ad18c54416c",
+"title": "Shielded on-chain. Mixed off-chain. Private end to end. 🛡️",
+"link": "https://forum.zcashcommunity.com/t/shielded-on-chain-mixed-off-chain-private-end-to-end/59868",
+"published": "2026-12-02T14:31:30Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-02T14:37:24Z"
+},
+{
+"id": "5280f0d70aa230f8",
+"title": "Congress Sends Trump a Bill Making Bitcoin Miners and Data Centers Pay Their Grid Costs",
+"link": "https://bitcoinmagazine.com/news/congress-bill-bitcoin-miners-grid-costs",
+"published": "2026-12-02T14:14:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-02T14:37:24Z"
+},
+{
 "id": "ee77a05ffcce93e9",
 "title": "Malaysia’s First Spot Bitcoin ETF Closes Debut Up 2.4% on Thin Trading",
 "link": "https://bitcoinmagazine.com/news/malaysia-bitcoin-etf-debut-thin-trading",
@@ -4808,36 +4838,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-25T15:37:14Z"
-},
-{
-"id": "95efabb59e814e16",
-"title": "Ukraine passes crypto market law, with $332 million revenue target",
-"link": "https://www.theblock.co/news/regulation/2026-11-25-ukraine-passes-crypto-market-law-with-332-million-revenue-target-446182",
-"published": "2026-11-25T14:35:20Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T14:37:10Z"
-},
-{
-"id": "b5c6f3fde5fd3313",
-"title": "Ex-FTX COO calls out Netflix over CZ’s ‘Asian mafia’ portrayal",
-"link": "https://cointelegraph.com/news/ftx-coo-netflix-portrayal-binance-founder-racist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-25T14:21:36Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T14:37:10Z"
-},
-{
-"id": "a9e60de81ca9c2dc",
-"title": "Bit Digital repays $50 million to Galaxy after selling 29,825 ETH",
-"link": "https://www.theblock.co/news/business/2026-11-25-bit-digital-repays-50-million-to-galaxy-after-selling-29825-eth-446164",
-"published": "2026-11-25T14:15:44Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T14:37:10Z"
 },
 {
 "id": "d7ab0029cc21de16",
