@@ -1,5 +1,35 @@
 [
 {
+"id": "0e4638778c9a84c8",
+"title": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
+"link": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
+"published": "2026-12-02T20:36:04Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T20:37:15Z"
+},
+{
+"id": "3385de1901aec98b",
+"title": "Why Coinbase took its stablecoin rewards case to the Fed",
+"link": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-02T20:18:37Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T20:37:15Z"
+},
+{
+"id": "8c23988d1722aca4",
+"title": "BitGo’s Ben Choy: Gulf Money “Very Serious” About Leading Bitcoin & Digital Assets",
+"link": "https://bitcoinmagazine.com/videos/bitgos-ben-choy-gulf-money-very-serious-about-leading-bitcoin-digital-assets",
+"published": "2026-12-02T20:05:45Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-02T20:37:15Z"
+},
+{
 "id": "0b478f3d8d668bfe",
 "title": "NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research",
 "link": "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
@@ -4750,76 +4780,6 @@
 "first_seen": "2026-11-25T21:37:09Z"
 },
 {
-"id": "73ecb62e87ae2a54",
-"title": "Another Bitcoin Mining Firm Flags 'Hashrate Hijacking' Attacks That Reroute Rewards",
-"link": "https://decrypt.co/383999/another-bitcoin-mining-firm-hashrate-hijacking-attacks",
-"published": "2026-11-25T20:36:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T20:37:09Z"
-},
-{
-"id": "4355b7984f8eb0f9",
-"title": "What Is Artex? The AI Hacking Tool Linked to the US Spy Agency Breach",
-"link": "https://decrypt.co/383997/what-is-artex-ai-hacking-tool-us-spy-agency-breach",
-"published": "2026-11-25T20:06:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T20:07:10Z"
-},
-{
-"id": "f0784a636c3b35c0",
-"title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-"published": "2026-11-25T20:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-11-25T20:07:10Z"
-},
-{
-"id": "7486b0f51365d676",
-"title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-"published": "2026-11-25T20:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-11-25T20:07:10Z"
-},
-{
-"id": "97306355d9e7522e",
-"title": "Ladale (Lowo) for ZCG, December 2026",
-"link": "https://forum.zcashcommunity.com/t/ladale-lowo-for-zcg-december-2026/59658",
-"published": "2026-11-25T19:57:40Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-25T20:07:10Z"
-},
-{
-"id": "5a5b6a070cf8e413",
-"title": "Strategic Bitcoin Reserve Bill Clears House Committee, Heads to Floor",
-"link": "https://bitcoinmagazine.com/news/strategic-bitcoin-reserve-bill-house-floor",
-"published": "2026-11-25T19:50:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-25T20:07:10Z"
-},
-{
-"id": "676a93d5845b1c5d",
-"title": "Bitcoin miners hit by hashrate hijacking attack exploiting unencrypted connections",
-"link": "https://www.theblock.co/news/ecosystems/2026-11-25-bitcoin-miners-hit-hashrate-hijacking-attack-exploiting-unencrypted-connections-446723",
-"published": "2026-11-25T19:37:10Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T20:07:10Z"
-},
-{
 "id": "2b18d7f027ec521c",
 "title": "US inflation rises to 3.8% ahead of December Fed meeting, clouding crypto outlook",
 "link": "https://cointelegraph.com/markets/us-inflation-rises-december-fed-meeting-clouding-crypto-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5058,16 +5018,6 @@
 "desk": "ZEC",
 "kind": "protocol",
 "first_seen": "2026-11-26T00:37:09Z"
-},
-{
-"id": "dbea10a75a84833c",
-"title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-"published": "2026-11-18T19:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-11-25T20:07:10Z"
 },
 {
 "id": "8a3dc2d04dd62c08",
