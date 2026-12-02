@@ -1,5 +1,35 @@
 [
 {
+"id": "b6126972e863fbb4",
+"title": "OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress",
+"link": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
+"published": "2026-12-02T10:53:15Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T11:07:13Z"
+},
+{
+"id": "369141119c2ed5d9",
+"title": "FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures",
+"link": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
+"published": "2026-12-02T10:37:26Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T11:07:13Z"
+},
+{
+"id": "513937de960f0142",
+"title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
+"link": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-02T10:32:23Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T11:07:13Z"
+},
+{
 "id": "2897f238dd23a30d",
 "title": "New York court adopts Kalshi’s proposal limiting sports prediction markets to users 21 and older",
 "link": "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999",
@@ -4748,46 +4778,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-25T11:37:10Z"
-},
-{
-"id": "c03d381c9a88dd76",
-"title": "EU proposes $54.7 billion fund for AI, quantum startups alongside post-quantum security push",
-"link": "https://www.coindesk.com/business/2026/11/25/eu-proposes-usd54-7-billion-fund-for-ai-quantum-startups-alongside-post-quantum-security-push",
-"published": "2026-11-25T11:00:27Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T11:07:09Z"
-},
-{
-"id": "0fd0afdf634a6956",
-"title": "HYPE drops 8% as Trump bump gives way to 40% slide from peak",
-"link": "https://cointelegraph.com/markets/hyperliquid-hype-price-falls-abraxas-capital-wallets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-25T10:57:52Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T11:07:09Z"
-},
-{
-"id": "11a82ff1de5feb59",
-"title": "Take-Two Hits GTA 6 PC Port Leonida With DMCA, Taking Down 3,007 GitHub Repos",
-"link": "https://decrypt.co/383935/take-two-hits-gta-6-pc-port-leonida-with-dmca-taking-down-3007-github-repos",
-"published": "2026-11-25T10:35:57Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T10:37:18Z"
-},
-{
-"id": "db4b24dc0e93174e",
-"title": "Japan’s SBI, SMFG launch Solana joint venture for stablecoin payments and tokenization",
-"link": "https://www.theblock.co/news/business/2026-11-25-japans-sbi-smfg-tap-solana-stablecoin-tokenization-joint-venture-446131",
-"published": "2026-11-25T10:23:10Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T10:37:18Z"
 },
 {
 "id": "c0576e11c5917623",
