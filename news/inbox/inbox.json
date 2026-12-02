@@ -1,5 +1,15 @@
 [
 {
+"id": "c2c909c0b1cdb986",
+"title": "California AG sues Kalshi, accusing the prediction market of putting ‘a casino inside consumers’ pockets’",
+"link": "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540",
+"published": "2026-12-02T20:58:16Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T21:07:11Z"
+},
+{
 "id": "0e4638778c9a84c8",
 "title": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
 "link": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
@@ -4780,6 +4790,26 @@
 "first_seen": "2026-11-25T21:37:09Z"
 },
 {
+"id": "7486b0f51365d676",
+"title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+"published": "2026-11-25T20:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-02T21:07:11Z"
+},
+{
+"id": "f0784a636c3b35c0",
+"title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+"published": "2026-11-25T20:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-02T21:07:11Z"
+},
+{
 "id": "2b18d7f027ec521c",
 "title": "US inflation rises to 3.8% ahead of December Fed meeting, clouding crypto outlook",
 "link": "https://cointelegraph.com/markets/us-inflation-rises-december-fed-meeting-clouding-crypto-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5018,6 +5048,16 @@
 "desk": "ZEC",
 "kind": "protocol",
 "first_seen": "2026-11-26T00:37:09Z"
+},
+{
+"id": "dbea10a75a84833c",
+"title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+"published": "2026-11-18T19:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-02T21:07:11Z"
 },
 {
 "id": "8a3dc2d04dd62c08",
