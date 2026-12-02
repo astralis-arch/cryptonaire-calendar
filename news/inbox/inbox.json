@@ -1,5 +1,45 @@
 [
 {
+"id": "b298b730f083ef27",
+"title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
+"link": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
+"published": "2026-12-02T17:36:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T17:37:17Z"
+},
+{
+"id": "6c9a532ef7d5900d",
+"title": "White House and NSA Say AI Isn’t an Immediate Threat to Cryptography",
+"link": "https://bitcoinmagazine.com/news/white-house-nsa-ai-cryptography-not-threat",
+"published": "2026-12-02T17:33:54Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-02T17:37:17Z"
+},
+{
+"id": "74518ea01dc189c6",
+"title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
+"link": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-02T17:10:07Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T17:37:17Z"
+},
+{
+"id": "f82c94ac88a7ccc8",
+"title": "GoMining buys first wholly owned US Bitcoin mine in Texas for $7 million",
+"link": "https://www.theblock.co/news/business/2026-12-02-gomining-buys-texas-bitcoin-mining-facility-reeves-county-449514",
+"published": "2026-12-02T17:10:01Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T17:37:17Z"
+},
+{
 "id": "b44a3ef53ad7200f",
 "title": "ZCG just became a finite fund, what does the 2026 data say we need to change?",
 "link": "https://forum.zcashcommunity.com/t/zcg-just-became-a-finite-fund-what-does-the-2026-data-say-we-need-to-change/59873",
@@ -4778,76 +4818,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-25T18:07:17Z"
-},
-{
-"id": "c0f4c246fda53664",
-"title": "Bitcoin falls toward $57K amid US tariff fears, hot PCE data as Nasdaq drops 4%",
-"link": "https://cointelegraph.com/markets/bitcoin-falls-57k-us-tariff-pce-data-nasdaq-drops?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-25T17:33:22Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T17:37:09Z"
-},
-{
-"id": "7705bdbc02f455fb",
-"title": "Bitcoin falls below $58,000 as CoinShares’ Butterfill sees ‘tail end of the bear market’",
-"link": "https://www.theblock.co/news/markets/2026-11-25-bitcoin-falls-below-58000-coinshares-butterfill-sees-tail-end-bear-market-446678",
-"published": "2026-11-25T17:26:55Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T17:37:09Z"
-},
-{
-"id": "42e8ec811a38ead6",
-"title": "HRF Announces Funding of Seven Bitcoin Projects for People Living Under Authoritarian Regimes",
-"link": "https://bitcoinmagazine.com/news/hrf-bitcoin-development-seven-projects",
-"published": "2026-11-25T17:22:30Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-25T17:37:09Z"
-},
-{
-"id": "a5d0a6786937d94b",
-"title": "Nvidia agrees to $290M settlement over crypto mining revenue disclosures",
-"link": "https://cointelegraph.com/news/nvidia-agrees-290m-settlement-crypto-mining-revenue-disclosures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-25T17:19:33Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T17:37:09Z"
-},
-{
-"id": "d28306d8ed872470",
-"title": "Elon Musk’s X Wins Court Judgment Against Alleged Bitcoin Bot Farm Operators",
-"link": "https://decrypt.co/383985/elon-musk-x-court-judgment-bitcoin-bot-farm-operators",
-"published": "2026-11-25T17:16:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T17:37:09Z"
-},
-{
-"id": "6a2dc2c1aa6ea62d",
-"title": "CleanSpark Weighs Selling More Bitcoin Than It Mines After $987M Loss",
-"link": "https://bitcoinmagazine.com/news/cleanspark-987-million-loss-fiscal-2026",
-"published": "2026-11-25T17:13:10Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-25T17:37:09Z"
-},
-{
-"id": "8c158a2db0e9f4b5",
-"title": "FCC authorizes SpaceX to deploy 1M satellites for orbital AI data centers",
-"link": "https://cointelegraph.com/news/fcc-authorizes-spacex-1m-satellites-orbital-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-25T17:10:53Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T17:37:09Z"
 },
 {
 "id": "d7ab0029cc21de16",
