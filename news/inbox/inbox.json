@@ -4830,16 +4830,6 @@
 "first_seen": "2026-11-25T03:37:09Z"
 },
 {
-"id": "8929d058d8c302f9",
-"title": "New York senator proposes 10% tax on prediction market fees to fund universal pre-K",
-"link": "https://www.theblock.co/news/regulation/2026-11-24-new-york-proposal-prediction-market-tax-446082",
-"published": "2026-11-25T02:46:14Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T03:07:08Z"
-},
-{
 "id": "c0576e11c5917623",
 "title": "Zcash Ecosystem Continuous Fuzzing Campaign in cloud servers (producing results already)",
 "link": "https://forum.zcashcommunity.com/t/zcash-ecosystem-continuous-fuzzing-campaign-in-cloud-servers-producing-results-already/59631",
@@ -5260,6 +5250,16 @@
 "first_seen": "2026-11-26T22:07:09Z"
 },
 {
+"id": "2b7b524d13f1a180",
+"title": "Bowman, The U.S. Economy and Considerations for Monetary Policy",
+"link": "https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm",
+"published": "2026-11-10T20:30:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-02T03:07:09Z"
+},
+{
 "id": "8cdfc14340a44d52",
 "title": "Waller, The Economic Outlook and Some Thoughts on Labor Market Dynamism",
 "link": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
@@ -5268,6 +5268,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-01T11:07:11Z"
+},
+{
+"id": "de3144e9ce900fd2",
+"title": "Bitcoin Optech Newsletter #430 Recap Podcast",
+"link": "https://bitcoinops.org/en/podcast/2026/11/10/",
+"published": "2026-11-10T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-02T03:07:09Z"
 },
 {
 "id": "6e4cb5ab08bc01e5",
