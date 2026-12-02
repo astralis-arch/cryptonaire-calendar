@@ -1,5 +1,25 @@
 [
 {
+"id": "16c03ea1549e82e0",
+"title": "‘I am not going away’: AMC CEO Adam Aron targets Robinhood with new SEC letter regarding tokenized stocks",
+"link": "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992",
+"published": "2026-12-02T08:51:11Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T09:07:12Z"
+},
+{
+"id": "9be2c23f7d5c150e",
+"title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
+"link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-02T08:32:09Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T09:07:12Z"
+},
+{
 "id": "602fd88e124e1ca3",
 "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
 "link": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
@@ -4788,26 +4808,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-25T10:07:12Z"
-},
-{
-"id": "977cf49dafb65c48",
-"title": "EU seeks up to $55B for AI and quantum computing fund: Report",
-"link": "https://cointelegraph.com/news/eu-55-billion-ai-quantum-computing-investment-fund?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-25T08:40:28Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T09:07:10Z"
-},
-{
-"id": "76c91e67d3ae3743",
-"title": "Live updates: Bitcoin slips back under $60,000 as HYPE leads altcoins lower",
-"link": "https://www.coindesk.com/business/2026/11/25/live-updates-bitcoin-slips-back-under-usd60-000-as-hype-leads-altcoins-lower",
-"published": "2026-11-25T08:35:47Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T09:07:10Z"
 },
 {
 "id": "c0576e11c5917623",
