@@ -1,5 +1,25 @@
 [
 {
+"id": "720969c59a3bd460",
+"title": "Shielded Labs: Transparency Statement",
+"link": "https://forum.zcashcommunity.com/t/shielded-labs-transparency-statement/59871",
+"published": "2026-12-02T16:26:40Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-02T16:37:17Z"
+},
+{
+"id": "4f6efa975e2b42fd",
+"title": "South Korea Starts Tracking Bitcoin Sent to Personal Wallets Thursday",
+"link": "https://bitcoinmagazine.com/news/south-korea-bitcoin-transfers-personal",
+"published": "2026-12-02T16:10:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-02T16:37:17Z"
+},
+{
 "id": "9fff2ec8716d270a",
 "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
 "link": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
@@ -4800,74 +4820,14 @@
 "first_seen": "2026-11-25T17:07:10Z"
 },
 {
-"id": "4be3484ede26b1b7",
-"title": "Ukraine Passes Law to Legalize and Tax Its Crypto Market From July 2027",
-"link": "https://decrypt.co/383962/ukraine-passes-law-to-legalize-and-tax-its-crypto-market-from-july-2027",
-"published": "2026-11-25T16:07:35Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T16:37:11Z"
-},
-{
-"id": "d1314fa3e08e3b78",
-"title": "EU bank watchdog seeks European Commission rules for crypto firms offering DeFi lending",
-"link": "https://www.coindesk.com/policy/2026/11/25/eu-bank-watchdog-seeks-european-commission-rules-for-crypto-firms-offering-defi-lending",
-"published": "2026-11-25T16:02:31Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T16:37:11Z"
-},
-{
-"id": "61c247b514ac1f16",
-"title": "Ukrainian lawmakers pass crypto tax and regulation bill expected to bring in $330 million",
-"link": "https://www.coindesk.com/business/2026/11/25/ukrainian-lawmakers-pass-crypto-tax-and-regulation-bill-expected-to-bring-in-usd330-million",
-"published": "2026-11-25T16:02:07Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T16:37:11Z"
-},
-{
-"id": "a7aa03023c17b426",
-"title": "Aave Labs publicly launches savings app as balances top $63 million",
-"link": "https://www.theblock.co/news/defi/2026-11-25-aave-labs-publicly-launches-savings-app-as-balances-top-63-million-446674",
-"published": "2026-11-25T16:00:00Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T16:37:11Z"
-},
-{
-"id": "dff5612e55f1fce7",
-"title": "Crypto Long & Short: Bitcoin investors can’t keep ignoring Japan",
-"link": "https://www.coindesk.com/coindesk-indices/2026/11/25/crypto-long-and-short-bitcoin-investors-can-t-keep-ignoring-japan",
-"published": "2026-11-25T15:59:44Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T16:37:11Z"
-},
-{
-"id": "901e0d6aeb8068a6",
-"title": "One Click Cashback Program for Zcash",
-"link": "https://forum.zcashcommunity.com/t/one-click-cashback-program-for-zcash/59653",
-"published": "2026-11-25T15:50:56Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-25T16:37:11Z"
-},
-{
-"id": "5707d00e624405ac",
-"title": "Square’s NATIONWIDE Bitcoin Payments Rollout: What People Are Actually Buying",
-"link": "https://bitcoinmagazine.com/videos/squares-nationwide-bitcoin-payments-rollout-what-people-are-actually-buying",
-"published": "2026-11-25T15:15:01Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-25T16:37:11Z"
+"id": "d7ab0029cc21de16",
+"title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
+"link": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
+"published": "2026-11-25T14:10:24Z",
+"source": "SEC (press)",
+"desk": "Policy",
+"kind": "official",
+"first_seen": "2026-12-02T16:37:17Z"
 },
 {
 "id": "c7e293a85e523b2a",
