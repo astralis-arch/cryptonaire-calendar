@@ -1,5 +1,35 @@
 [
 {
+"id": "05ddc0030fcf179e",
+"title": "Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence",
+"link": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
+"published": "2026-12-02T19:18:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T19:37:11Z"
+},
+{
+"id": "9e9646aff8755bfc",
+"title": "South Korean parliament passes bill delaying crypto tax until 2029",
+"link": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-02T19:13:27Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T19:37:11Z"
+},
+{
+"id": "ea6d0ed04aa53dd3",
+"title": "Telegram adds Gram staking and AI agent, backs TON prediction market in ‘new era’ overhaul",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524",
+"published": "2026-12-02T19:10:50Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T19:37:11Z"
+},
+{
 "id": "dc46f5ca8cd38415",
 "title": "What is a realistic timeline for Tachyon mainnet activation?",
 "link": "https://forum.zcashcommunity.com/t/what-is-a-realistic-timeline-for-tachyon-mainnet-activation/59877",
@@ -4740,26 +4770,6 @@
 "first_seen": "2026-11-25T20:07:10Z"
 },
 {
-"id": "b3f8cc0c2a8b06a3",
-"title": "Fidelity files for spot Chainlink ETF with planned Nasdaq listing",
-"link": "https://www.theblock.co/news/business/2026-11-25-fidelity-chainlink-etf-nasdaq-listing-446735",
-"published": "2026-11-25T19:32:42Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T19:37:09Z"
-},
-{
-"id": "76699ec43e3258b2",
-"title": "Nvidia to Pay $290 Million to Settle Long-Running Crypto Mining Revenue Lawsuit",
-"link": "https://decrypt.co/383994/nvidia-290-million-settle-crypto-mining-disclosure-lawsuit",
-"published": "2026-11-25T19:28:54Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T19:37:09Z"
-},
-{
 "id": "2b18d7f027ec521c",
 "title": "US inflation rises to 3.8% ahead of December Fed meeting, clouding crypto outlook",
 "link": "https://cointelegraph.com/markets/us-inflation-rises-december-fed-meeting-clouding-crypto-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5008,16 +5018,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-11-25T20:07:10Z"
-},
-{
-"id": "8a3dc2d04dd62c08",
-"title": "Barr, Investing in America’s Underserved Communities",
-"link": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
-"published": "2026-11-18T18:35:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-11-25T19:37:09Z"
 },
 {
 "id": "64aad33a1b6b741d",
