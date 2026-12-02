@@ -1,5 +1,25 @@
 [
 {
+"id": "67fb4d2368320760",
+"title": "FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams",
+"link": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
+"published": "2026-12-02T11:56:48Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T12:07:11Z"
+},
+{
+"id": "572dd60bd5fdea1c",
+"title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
+"link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+"published": "2026-12-02T11:45:51Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T12:07:11Z"
+},
+{
 "id": "38c5918d211bd837",
 "title": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
 "link": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
@@ -4768,36 +4788,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-25T12:07:17Z"
-},
-{
-"id": "4316e03c9dffd238",
-"title": "Hyperliquid Leads Altcoin Losses as Bitcoin Slips Below $59K",
-"link": "https://decrypt.co/383938/hyperliquid-leads-altcoin-losses-as-bitcoin-slips-below-59k",
-"published": "2026-11-25T11:23:57Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T11:37:10Z"
-},
-{
-"id": "d498c64616677d31",
-"title": "Bitcoin ETFs near $5B in record monthly outflows amid AI stock rout",
-"link": "https://cointelegraph.com/markets/bitcoin-etfs-near-record-5-billion-monthly-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-25T11:12:26Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T11:37:10Z"
-},
-{
-"id": "5c448d6a197d04f7",
-"title": "Bitcoin price may fall below $53K if bear-market history repeats",
-"link": "https://cointelegraph.com/markets/bitcoin-price-bear-market-history-repeats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-25T11:09:38Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T11:37:10Z"
 },
 {
 "id": "c0576e11c5917623",
