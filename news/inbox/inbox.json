@@ -1,5 +1,35 @@
 [
 {
+"id": "9db96cefb66fc209",
+"title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
+"link": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
+"published": "2026-12-02T12:33:53Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T12:37:11Z"
+},
+{
+"id": "39574e0040005420",
+"title": "Dutch cop Dutch cop jailed for stealing crypto using police records",
+"link": "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-02T12:13:07Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T12:37:11Z"
+},
+{
+"id": "f0682bc9746bee1a",
+"title": "Russia's top stock exchange logs only 50 crypto trades on first day",
+"link": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
+"published": "2026-12-02T12:09:21Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T12:37:11Z"
+},
+{
 "id": "67fb4d2368320760",
 "title": "FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams",
 "link": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
@@ -4688,106 +4718,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-25T13:37:14Z"
-},
-{
-"id": "c7e293a85e523b2a",
-"title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
-"link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
-"published": "2026-11-25T12:25:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-11-25T12:37:10Z"
-},
-{
-"id": "91eed3714f518d51",
-"title": "UniCredit offers bitcoin exposure to Italian retail clients with capital protection at maturity",
-"link": "https://www.theblock.co/news/business/2026-11-25-unicredit-offers-bitcoin-exposure-to-italian-retail-clients-with-capital-protection-at-maturity-446150",
-"published": "2026-11-25T12:24:32Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T12:37:10Z"
-},
-{
-"id": "deb32053db52d7a1",
-"title": "Fed’s preferred inflation gauge lands with a December rate increase already priced in",
-"link": "https://www.coindesk.com/daybook-us/2026/11/25/fed-s-preferred-inflation-gauge-lands-with-a-december-rate-increase-already-priced-in",
-"published": "2026-11-25T12:18:46Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T12:37:10Z"
-},
-{
-"id": "21339eb31baef724",
-"title": "‘Don’t mess with X,’ Elon Musk says after platform secures default judgment in alleged bitcoin content-farm case",
-"link": "https://www.theblock.co/news/regulation/2026-11-25-dont-mess-with-x-elon-musk-says-after-platform-secures-default-judgment-in-alleged-bitcoin-content-farm-case-446151",
-"published": "2026-11-25T12:14:27Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T12:37:10Z"
-},
-{
-"id": "9de0957d72f816db",
-"title": "Ether, DeFi fall twice as hard as bitcoin as equities selloff resumes",
-"link": "https://www.coindesk.com/markets/2026/11/25/ether-defi-fall-twice-as-hard-as-bitcoin-as-equities-selloff-resumes",
-"published": "2026-11-25T11:57:50Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T12:07:17Z"
-},
-{
-"id": "cabb1eb64bf17a77",
-"title": "Florida Man Jailed for Using AI to Pose as Streamer N3ON in $260K Crypto Scam",
-"link": "https://decrypt.co/383941/florida-man-jailed-for-using-ai-to-pose-as-streamer-n3on-in-260k-crypto-scam",
-"published": "2026-11-25T11:52:06Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T12:07:17Z"
-},
-{
-"id": "832b59fd38834106",
-"title": "Italy’s UniCredit launches six-year bitcoin certificate with gains capped at 65%",
-"link": "https://www.coindesk.com/business/2026/11/25/italy-s-unicredit-debuts-six-year-bitcoin-certificate-with-100-capital-protection-and-65-cap",
-"published": "2026-11-25T11:51:54Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T12:37:10Z"
-},
-{
-"id": "14ac887a85af74ed",
-"title": "Japan’s SBI, SMFG launch Solana venture for stablecoins, tokenization",
-"link": "https://cointelegraph.com/news/sbi-smfg-solana-global-stablecoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-25T11:49:54Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T12:07:17Z"
-},
-{
-"id": "6741a594a7f6248c",
-"title": "Hong Kong launches tokenized debt platform with 24-hour settlement",
-"link": "https://cointelegraph.com/news/hong-kong-central-bank-platform-tokenized-debt-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-25T11:31:10Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T12:07:17Z"
-},
-{
-"id": "2e866d99f7f90169",
-"title": "Gold's haven status has lost its edge over bitcoin, and the Fed's to blame",
-"link": "https://www.coindesk.com/markets/2026/11/25/bitcoin-hasn-t-paid-its-holders-for-the-risk-it-carries-and-now-gold-is-doing-the-same",
-"published": "2026-11-25T11:30:32Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T12:07:17Z"
 },
 {
 "id": "c0576e11c5917623",
