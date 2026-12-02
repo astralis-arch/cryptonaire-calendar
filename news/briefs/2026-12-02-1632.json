@@ -1,0 +1,160 @@
+{
+  "generated": "2026-12-02T16:32:00Z",
+  "mood": "risk-off",
+  "briefing": {
+    "developments": [
+      "US spot bitcoin ETFs lost $314 million on Tuesday, a tenth straight day of outflows totalling about $4.2 billion, just short of June's record $4.4 billion run, CoinDesk reported from SoSoValue data.",
+      "The US 10-year Treasury yield held above 5% and traders priced more than a 90% chance of a Fed rate rise on 9 December, Bitcoin Magazine reported, after a soft ADP jobs figure of 76,000.",
+      "Bitcoin stayed under $60,000, near $59,550 on Kraken at 16:30 UK with a 24-hour low of about $59,150; ZEC slipped about 2% since the morning to near $785."
+    ],
+    "changed": "This morning's open question is answered: Tuesday's ETF figure extended the outflow run to ten days. Bitcoin is about $250 lower than at the morning edition and ZEC about $15 lower. Rate-rise pricing firmed, so the picture is the same, only heavier.",
+    "question": "Will the ETF outflow run beat June's 13-day, $4.4 billion record before the Fed meets on 9 December?",
+    "watch": "Wednesday's ETF flow figure, due overnight UK time, then the US jobs report on Friday 4 December at 13:30 UK. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
+  },
+  "lead": {
+    "headline": "Bitcoin ETF outflows reach ten days as rate-rise bets harden",
+    "standfirst": "US spot bitcoin funds lost another $314 million on Tuesday, taking their losing streak to ten days, while a 5% Treasury yield kept bitcoin pinned below $60,000.",
+    "body": [
+      "US spot bitcoin exchange-traded funds recorded $314 million of net outflows on Tuesday, their tenth consecutive day of withdrawals, CoinDesk reported, citing SoSoValue data. The run totals about $4.2 billion, just short of the roughly $4.4 billion that left during June's record 13-day streak.",
+      "Bitcoin traded at about $59,550 on Kraken at 16:30 UK, down from about $59,800 at the morning edition, after touching roughly $59,150, Kraken data showed. CoinDesk said the Crypto Fear and Greed Index stood at 11, extreme fear.",
+      "Rates were the main pressure. The US 10-year Treasury yield was about 5.07% early on Wednesday, according to CNBC figures cited by Bitcoin Magazine, which reported traders pricing more than a 90% chance of a quarter-point Fed rise on 9 December. ADP said private employers added 76,000 jobs in November, below the 80,000 expected. CoinDesk said the dollar index was near its highest since March 2025.",
+      "In its 2027 outlook, CoinShares said bitcoin should trade broadly between $60,000 and $90,000 until inflation is clearly falling, The Block reported. Glassnode put support at $54,000 to $59,000.",
+      "In Washington, Congress sent President Trump a bill that makes crypto miners and data centres pay more of their grid costs, Bitcoin Magazine reported.",
+      "ZEC eased about 2% since the morning to near $785. Attention turns to Friday's US jobs report at 13:30 UK."
+    ]
+  },
+  "headline": "Bitcoin ETFs lost $314 million on Tuesday, a tenth straight day of outflows, as a 5% Treasury yield and near-certain Fed hike bets kept bitcoin near $59,550. ZEC eased to about $785.",
+  "spoken": "Cryptonaire Post, afternoon edition. US spot bitcoin funds lost another three hundred and fourteen million dollars on Tuesday, their tenth losing day in a row, about four point two billion dollars in all. Bitcoin is just under sixty thousand, near fifty nine thousand five hundred and fifty. The US ten year yield is above five percent and traders see a Fed rate rise on the ninth as almost certain. Zcash eased about two percent to around seven hundred and eighty five dollars. Next, Friday's US jobs report at half past one UK time. Information only, not advice.",
+  "stories": [
+    {
+      "section": "ETFs",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-12-02",
+      "status": "Developing",
+      "title": "Bitcoin ETF outflows hit ten straight days, near June's record",
+      "why": "Tuesday brought $314 million of net outflows, making ten days in a row and about $4.2 billion in total, CoinDesk reported from SoSoValue; Bitcoin Magazine cited $314.4 million. June's record run was 13 days and about $4.4 billion. K33 counted a record 105,584 BTC of net outflows from global bitcoin funds in November, The Block reported.",
+      "note": {
+        "horizon": "swing",
+        "read": "The streak is now close to a record, so steady fund selling remains the main weight on price into the Fed meeting.",
+        "alt": "Part of it may be basis-trade unwinding rather than fresh bearish views, and K33 found little sign of unusual selling by long-term holders.",
+        "change": "Two or three days of net inflows would break the streak and suggest the selling is tiring."
+      },
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades"},
+        {"name": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-02-bitcoin-could-trade-between-60000-and-90000-in-2027-coinshares-says-as-analysts-flag-recovery-hurdles-449016"}
+      ]
+    },
+    {
+      "section": "Macro",
+      "impact": "🔴",
+      "confidence": "High",
+      "date": "2026-12-02",
+      "status": "Developing",
+      "title": "10-year yield above 5% as Fed hike bets pass 90%",
+      "why": "The US 10-year yield was about 5.07% early Wednesday, per CNBC figures cited by Bitcoin Magazine, up from 4.8% a week ago, CoinDesk said. Traders price more than a 90% chance of a quarter-point rise on 9 December, with about 10% odds of a half-point. ADP private payrolls rose 76,000 in November against 80,000 expected. CoinDesk said markets also price further rises in January and March, and the dollar index is near 104.8, its highest since March 2025.",
+      "caveat": "The 90% figure is from Bitcoin Magazine, not read directly from CME FedWatch.",
+      "note": {
+        "horizon": "swing",
+        "read": "Higher yields and a strong dollar are the clearest macro headwind for bitcoin, and a December hike looks fully expected.",
+        "alt": "Because the hike is priced in, the reaction on 9 December may hinge on guidance for January rather than the decision.",
+        "change": "A weak jobs report on Friday that pulls hike odds sharply lower would ease the pressure."
+      },
+      "sources": [
+        {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/markets/bitcoin-price-under-60000-rate-hike"},
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize"}
+      ]
+    },
+    {
+      "section": "BTC",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-12-02",
+      "status": "Developing",
+      "title": "Bitcoin stays under $60,000; CoinShares sees $60,000 to $90,000 range in 2027",
+      "why": "Kraken shows bitcoin near $59,550 at 16:30 UK, against $59,800 this morning, with a 24-hour range of about $59,150 to $60,900. CoinShares' 2027 outlook sees a broad $60,000 to $90,000 range until inflation clearly falls. Glassnode puts support at $54,000 to $59,000 and warned a weekly close below $54,000 could open a deeper downtrend, The Block reported. LMAX's Joel Kruger named $61,420 then $64,450 as upside tests.",
+      "note": {
+        "horizon": "intraday",
+        "read": "Price is drifting lower inside the $59,000 to $61,500 band rather than breaking down.",
+        "alt": "With fear at extreme levels and spot volume up sharply in November, sellers may already be largely done.",
+        "change": "A daily close under $59,000 would put the November low near $55,000 back in view; above $61,500 would restart the bounce."
+      },
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"},
+        {"name": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-02-bitcoin-could-trade-between-60000-and-90000-in-2027-coinshares-says-as-analysts-flag-recovery-hurdles-449016"}
+      ]
+    },
+    {
+      "section": "ZEC",
+      "impact": "🟢",
+      "confidence": "High",
+      "date": "2026-12-02",
+      "status": "No material change",
+      "title": "ZEC eases about 2% to near $785",
+      "why": "ZEC traded near $785 on Kraken at 16:30 UK, down from about $800 this morning, with a 24-hour low of about $781. We found no new Zcash-specific news; the Zebra 7.2.0 upgrade deadline of about 10 December still stands.",
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"},
+        {"name": "Zcash Foundation", "url": "https://zfnd.org/zebra-7-2-0-new-block-template-delivery-and-three-security-fixes/"}
+      ]
+    },
+    {
+      "section": "Policy",
+      "impact": "🟢",
+      "confidence": "Medium",
+      "date": "2026-12-01",
+      "status": "New",
+      "title": "Congress sends Trump a bill making miners pay more grid costs",
+      "why": "The House voted 249 to 176 to accept the Senate's version of H.R. 2347, which names crypto mining as one kind of large computing load that must carry more of its grid costs, Bitcoin Magazine reported. Trump is expected to sign it. US miners are already squeezed, with hashprice at a record low of $25.93 on 29 November.",
+      "sources": [
+        {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/news/congress-bill-bitcoin-miners-grid-costs"}
+      ]
+    },
+    {
+      "section": "Policy",
+      "impact": "🟢",
+      "confidence": "High",
+      "date": "2026-12-01",
+      "status": "New",
+      "title": "US bank regulator to look into Trump-linked USD1 stablecoin after depeg",
+      "why": "Comptroller Jonathan Gould told a House hearing the OCC plans to look into USD1's issuer after it briefly traded near $0.94 over the weekend, The Block reported. Separately, about $28 million of USD1 was moved out of a wallet tied to Binance's October hack to a Binance deposit address, CoinDesk reported; the 18,270 stolen BTC remained unmoved.",
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986"},
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet"}
+      ]
+    },
+    {
+      "section": "ETFs",
+      "impact": "🟢",
+      "confidence": "Medium",
+      "date": "2026-12-02",
+      "status": "New",
+      "title": "Malaysia's first spot bitcoin ETF debuts on thin trading",
+      "why": "The Halogen Shariah Bitcoin ETF closed its Bursa Malaysia debut up 2.4%, but only about $81,000 changed hands, Bitcoin Magazine reported. A small sign that new markets are not yet adding meaningful demand.",
+      "sources": [
+        {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/news/malaysia-bitcoin-etf-debut-thin-trading"}
+      ]
+    }
+  ],
+  "explained": {
+    "title": "Why a 5% Treasury yield weighs on bitcoin",
+    "body": [
+      "The 10-year US Treasury yield is what investors can earn, with almost no risk, by lending to the US government for ten years. When it rises to 5%, holding something that pays nothing, like bitcoin, has a higher opportunity cost.",
+      "Higher yields also tend to lift the dollar and tighten financial conditions, which usually hurts riskier assets. That is why bond markets and the Fed are driving bitcoin as much as crypto news is right now."
+    ]
+  },
+  "investigating": [
+    "Will the ETF outflow streak break June's 13-day record? Evidence: daily flows from SoSoValue or Farside for Wednesday to Friday.",
+    "Does Friday's jobs report shift Fed pricing? Evidence: CME FedWatch odds before and after 13:30 UK on 4 December.",
+    "Will the hacked Binance bitcoin move now that USD1 has been pulled from the hacker's wallet? Evidence: on-chain transfers from the 19 tracked addresses."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Thu 3 Dec", "impact": "🟢", "what": "Metaplanet's Superplanet lists on Nasdaq"},
+    {"when": "Fri 4 Dec 08:00 UK", "impact": "🟠", "what": "Weekly bitcoin options expiry"},
+    {"when": "Fri 4 Dec 13:30 UK", "impact": "🟠", "what": "US jobs report (November)"},
+    {"when": "Wed 9 Dec", "impact": "🟢", "what": "Grayscale bitcoin ETF lists in Abu Dhabi"},
+    {"when": "Wed 9 Dec 19:00 UK", "impact": "🔴", "what": "Fed rate decision and projections"},
+    {"when": "About Thu 10 Dec", "impact": "🟠", "what": "Zebra 7.1.0 Zcash nodes shut down; operators must be on 7.2.0"},
+    {"when": "Thu 10 Dec 13:30 UK", "impact": "🔴", "what": "US CPI (November)"}
+  ]
+}
