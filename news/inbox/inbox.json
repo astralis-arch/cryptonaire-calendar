@@ -120,6 +120,16 @@
 "first_seen": "2026-12-01T21:07:10Z"
 },
 {
+"id": "258b2c8bb8bf3aef",
+"title": "Zebra 7.2.0: New Block Template Delivery and Three Security Fixes",
+"link": "https://zfnd.org/zebra-7-2-0-new-block-template-delivery-and-three-security-fixes/",
+"published": "2026-12-01T20:42:41Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-02T00:07:10Z"
+},
+{
 "id": "cd61f237ca341dba",
 "title": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
 "link": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
@@ -4830,16 +4840,6 @@
 "first_seen": "2026-11-25T00:07:10Z"
 },
 {
-"id": "ba2448daa89d9b0b",
-"title": "Bitcoin Faces 6-Year Moving Average Test Only Seen During FTX Collapse",
-"link": "https://bitcoinmagazine.com/videos/bitcoin-faces-6-year-moving-average-test-only-seen-during-ftx-collapse",
-"published": "2026-11-24T22:30:03Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-24T23:37:10Z"
-},
-{
 "id": "04af64fc022b2902",
 "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
 "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
@@ -5330,6 +5330,16 @@
 "first_seen": "2026-12-01T23:07:12Z"
 },
 {
+"id": "c7fc98affff21c9e",
+"title": "Zebra Ándale: The Fastest Zebra Yet",
+"link": "https://zfnd.org/zebra-andale-the-fastest-zebra-yet/",
+"published": "2026-10-31T03:40:49Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-02T00:07:10Z"
+},
+{
 "id": "f79a04b985522737",
 "title": "Bitcoin Optech Newsletter #429",
 "link": "https://bitcoinops.org/en/newsletters/2026/10/30/",
@@ -5428,6 +5438,16 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-01T23:07:12Z"
+},
+{
+"id": "9bc5452fd88d8b78",
+"title": "Zebra 7.0.0 Release",
+"link": "https://zfnd.org/zebra-7-0-0-release/",
+"published": "2026-10-22T16:21:28Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-02T00:07:10Z"
 },
 {
 "id": "14dd3431a02bdb2d",
