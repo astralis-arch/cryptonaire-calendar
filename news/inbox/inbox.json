@@ -1,5 +1,35 @@
 [
 {
+"id": "9fff2ec8716d270a",
+"title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+"link": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+"published": "2026-12-02T16:00:00Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T16:07:11Z"
+},
+{
+"id": "504bfe0d1e70b637",
+"title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
+"link": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
+"published": "2026-12-02T15:52:58Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T16:07:11Z"
+},
+{
+"id": "94319aea42999e01",
+"title": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
+"link": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street",
+"published": "2026-12-02T15:36:49Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T16:07:11Z"
+},
+{
 "id": "21086ce5f767cad2",
 "title": "Digital Real Estate Launches Extended Appendix As Online Library",
 "link": "https://bitcoinmagazine.com/bitcoin-books/digital-real-estate-launches-extended-appendix-as-online-library",
@@ -4830,16 +4860,6 @@
 "first_seen": "2026-11-25T16:37:11Z"
 },
 {
-"id": "a6912a01382ffd93",
-"title": "Next Technology (NXTT) Sells 500 Bitcoin to Fund AI Push",
-"link": "https://bitcoinmagazine.com/news/next-technology-nxtt-sells-500-bitcoin",
-"published": "2026-11-25T15:30:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-25T15:37:14Z"
-},
-{
 "id": "5707d00e624405ac",
 "title": "Square’s NATIONWIDE Bitcoin Payments Rollout: What People Are Actually Buying",
 "link": "https://bitcoinmagazine.com/videos/squares-nationwide-bitcoin-payments-rollout-what-people-are-actually-buying",
@@ -4848,36 +4868,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-11-25T16:37:11Z"
-},
-{
-"id": "edb6e15d1c8cbc1f",
-"title": "Zcash Community Grants (ZCG) Meeting Minutes 11/23/2026",
-"link": "https://forum.zcashcommunity.com/t/zcash-community-grants-zcg-meeting-minutes-11-23-2026/59650",
-"published": "2026-11-25T15:04:45Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-25T15:37:14Z"
-},
-{
-"id": "dfef5a706a044a25",
-"title": "South Korean crypto exchange Bithumb warns of phishing after deeper October breach probe",
-"link": "https://www.coindesk.com/tech/2026/11/25/south-korean-crypto-exchange-bithumb-warns-of-phishing-after-deeper-october-breach-probe",
-"published": "2026-11-25T14:47:17Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T15:37:14Z"
-},
-{
-"id": "d7ab0029cc21de16",
-"title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
-"link": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
-"published": "2026-11-25T14:10:24Z",
-"source": "SEC (press)",
-"desk": "Policy",
-"kind": "official",
-"first_seen": "2026-11-25T15:37:14Z"
 },
 {
 "id": "c7e293a85e523b2a",
