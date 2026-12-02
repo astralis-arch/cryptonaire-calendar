@@ -1,5 +1,15 @@
 [
 {
+"id": "8cd1d09a3c8de8a2",
+"title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
+"link": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
+"published": "2026-12-02T18:36:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-02T18:37:10Z"
+},
+{
 "id": "4dc69a7d82245198",
 "title": "Zksnarks_ transparency",
 "link": "https://forum.zcashcommunity.com/t/zksnarks-transparency/59874",
@@ -4790,36 +4800,6 @@
 "first_seen": "2026-11-25T18:37:10Z"
 },
 {
-"id": "21c5556dbd5e0d64",
-"title": "Justice Department takes aim at billions in crypto fraud proceeds in historic ‘largest ever crackdown’",
-"link": "https://www.theblock.co/news/regulation/2026-11-25-justice-department-takes-aim-billions-crypto-fraud-proceeds-largest-ever-crackdown-446711",
-"published": "2026-11-25T18:05:18Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T18:07:17Z"
-},
-{
-"id": "3c58be93bda51347",
-"title": "Nvidia agrees to $290 million settlement over crypto mining disclosures amid Jensen Huang turmoil",
-"link": "https://www.theblock.co/news/regulation/2026-11-25-nvidia-290-million-settlement-crypto-mining-class-action-446709",
-"published": "2026-11-25T18:00:13Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T18:07:17Z"
-},
-{
-"id": "88fb75dcb5fee954",
-"title": "US inflation rises to 3.8% ahead of December Fed meeting, clouding crypto outlook",
-"link": "https://cointelegraph.com/news/us-inflation-rises-december-fed-meeting-clouding-crypto-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-25T17:53:10Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T18:07:17Z"
-},
-{
 "id": "2b18d7f027ec521c",
 "title": "US inflation rises to 3.8% ahead of December Fed meeting, clouding crypto outlook",
 "link": "https://cointelegraph.com/markets/us-inflation-rises-december-fed-meeting-clouding-crypto-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4828,36 +4808,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-26T08:07:09Z"
-},
-{
-"id": "a1b2624b036cc780",
-"title": "DOJ Targets 800 Defendants in Largest-Ever Scam Crackdown, Including Crypto Fraud",
-"link": "https://bitcoinmagazine.com/news/doj-largest-ever-scam-crackdown-crypto",
-"published": "2026-11-25T17:50:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-25T18:07:17Z"
-},
-{
-"id": "3f2c948653b39264",
-"title": "OpenAI’s Changes to ChatGPT Could Drastically Cut Usage Limits for Paying Subscribers",
-"link": "https://decrypt.co/383963/openai-changes-chatgpt-drastically-cut-usage-limits",
-"published": "2026-11-25T17:46:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T18:07:17Z"
-},
-{
-"id": "a789f667ba83f7d1",
-"title": "'This time actually seems different': Crypto veterans brace for more pain as bitcoin tumbles",
-"link": "https://www.coindesk.com/markets/2026/11/25/this-time-actually-seems-different-crypto-veterans-brace-for-more-pain-as-bitcoin-tumbles",
-"published": "2026-11-25T17:38:33Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-25T18:07:17Z"
 },
 {
 "id": "d7ab0029cc21de16",
