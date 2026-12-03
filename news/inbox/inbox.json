@@ -10,6 +10,16 @@
 "first_seen": "2026-12-02T23:37:10Z"
 },
 {
+"id": "83c55e7f41bdeb3b",
+"title": "Fundstrat’s Sean Farrell BTC Market Outlook: “I Don’t Want to be a Late Bear”",
+"link": "https://bitcoinmagazine.com/videos/fundstrats-sean-farrell-btc-market-outlook-i-dont-want-to-be-a-late-bear",
+"published": "2026-12-02T23:00:15Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-03T00:37:10Z"
+},
+{
 "id": "c8c6182ee7788ff5",
 "title": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
 "link": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
@@ -4790,16 +4800,6 @@
 "first_seen": "2026-11-26T02:07:09Z"
 },
 {
-"id": "cd6623eca6082e6f",
-"title": "Bitcoin is Vanishing into “Deep Storage” Faster than Miners Make It",
-"link": "https://bitcoinmagazine.com/videos/bitcoin-is-vanishing-into-deep-storage-faster-than-miners-make-it",
-"published": "2026-11-25T23:30:12Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-26T00:37:09Z"
-},
-{
 "id": "7486b0f51365d676",
 "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
 "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
@@ -5048,16 +5048,6 @@
 "desk": "ZEC",
 "kind": "protocol",
 "first_seen": "2026-11-26T05:07:18Z"
-},
-{
-"id": "3f87d7737693330f",
-"title": "Zebra 7.2.0-beta.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/v7.2.0-beta.0",
-"published": "2026-11-18T23:29:52Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-11-26T00:37:09Z"
 },
 {
 "id": "dbea10a75a84833c",
