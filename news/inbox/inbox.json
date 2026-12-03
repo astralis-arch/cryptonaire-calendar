@@ -1,5 +1,75 @@
 [
 {
+"id": "a17c382ca04fdbab",
+"title": "Authorities complete 2026 review of payments Memorandum of Understanding",
+"link": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026",
+"published": null,
+"source": "FCA",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-03T15:37:10Z"
+},
+{
+"id": "b7a5c8cf54ef4dd3",
+"title": "ZIP: We Can Agree on Post-Quantum",
+"link": "https://forum.zcashcommunity.com/t/zip-we-can-agree-on-post-quantum/59895",
+"published": "2026-12-03T15:33:18Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-03T15:37:10Z"
+},
+{
+"id": "9c3e7841475426dc",
+"title": "ZCAP Poll Now Open: ZCG Election – December 2026",
+"link": "https://forum.zcashcommunity.com/t/zcap-poll-now-open-zcg-election-december-2026/59894",
+"published": "2026-12-03T15:32:33Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-03T15:37:10Z"
+},
+{
+"id": "4ac2cf27587adb72",
+"title": "21shares and Bullish Return as Stacks Bond 4 Fills at 1,045 BTC",
+"link": "https://bitcoinmagazine.com/press-releases/21shares-and-bullish-return-as-stacks-bond-4-fills-at-1045-btc",
+"published": "2026-12-03T15:30:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-03T15:37:10Z"
+},
+{
+"id": "59970acdf4966bf7",
+"title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
+"link": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
+"published": "2026-12-03T15:26:36Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T15:37:10Z"
+},
+{
+"id": "a050109ea05618ad",
+"title": "Before You Sell Bitcoin, Consider More Than the Price",
+"link": "https://bitcoinmagazine.com/markets/before-you-sell-bitcoin-consider-more",
+"published": "2026-12-03T15:18:10Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-03T15:37:10Z"
+},
+{
+"id": "0940400b6b66900e",
+"title": "BlackRock says blockchain adoption alone does not guarantee value for native crypto assets",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-03-blackrock-says-blockchain-adoption-alone-does-not-guarantee-value-for-native-crypto-assets-449667",
+"published": "2026-12-03T15:17:46Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T15:37:10Z"
+},
+{
 "id": "2329947413746730",
 "title": "Strategy, Coinbase shares plunge as bitcoin hits realized price for first time since 2023",
 "link": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
@@ -4860,26 +4930,6 @@
 "first_seen": "2026-11-26T16:07:17Z"
 },
 {
-"id": "ddcc7ee5a1142cfa",
-"title": "Augusto Martín for ZCG (December 2026)",
-"link": "https://forum.zcashcommunity.com/t/augusto-martin-for-zcg-december-2026/59689",
-"published": "2026-11-26T15:17:54Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-26T15:37:09Z"
-},
-{
-"id": "70252589c060642b",
-"title": "OpenAI Fixes ChatGPT Billing Error, Promises to Make it 40% Worse",
-"link": "https://decrypt.co/384053/openai-fixes-chatgpt-billing-error-promises-to-make-it-40-worse",
-"published": "2026-11-26T15:11:14Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T15:37:09Z"
-},
-{
 "id": "e6520a247e2b33f9",
 "title": "Financial Policy Committee Record – November 2026",
 "link": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
@@ -5098,6 +5148,16 @@
 "desk": "Policy",
 "kind": "official",
 "first_seen": "2026-11-26T18:07:09Z"
+},
+{
+"id": "c8279dbe23763a7a",
+"title": "Jefferson, Monetary Policy amid Frequent and Complex Shocks",
+"link": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
+"published": "2026-11-19T14:25:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-03T15:37:10Z"
 },
 {
 "id": "2d9adea4acffddf4",
@@ -5378,6 +5438,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-11-27T02:37:08Z"
+},
+{
+"id": "26d3012260db32ae",
+"title": "Bank rate increased to 4% - November 2026 Monetary Policy Summary and Minutes",
+"link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
+"published": "2026-11-05T12:00:00Z",
+"source": "Bank of England",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-03T15:37:10Z"
 },
 {
 "id": "8d5a24149ad723ae",
