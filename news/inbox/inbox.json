@@ -1,5 +1,35 @@
 [
 {
+"id": "621f31b024451723",
+"title": "This Week, Crypto Remembered What Its Name Means",
+"link": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
+"published": "2026-12-03T16:31:02Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T16:37:09Z"
+},
+{
+"id": "e10a9e83141160e6",
+"title": "StarkWare pitches quantum-resistant ‘vault’ to replace Ethereum as Starknet’s settlement layer",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
+"published": "2026-12-03T16:30:00Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T16:37:09Z"
+},
+{
+"id": "7c125631c9bb1f86",
+"title": "Sky co-founder Rune Christensen resigns from foundation board, stays on as advisor",
+"link": "https://www.theblock.co/news/defi/2026-12-03-sky-co-founder-rune-christensen-resigns-from-foundation-board-stays-on-advisor-449690",
+"published": "2026-12-03T16:14:36Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T16:37:09Z"
+},
+{
 "id": "aadb1a15fc309016",
 "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
 "link": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
@@ -8,6 +38,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-03T16:07:29Z"
+},
+{
+"id": "7741cf1aa748121a",
+"title": "Tokenized Gold Keeps Adding Ounces as the Price Falls",
+"link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-03-tokenized-gold-keeps-adding-ounces-price-falls-448304",
+"published": "2026-12-03T16:00:00Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T16:37:09Z"
 },
 {
 "id": "3b802bfa09d202d5",
@@ -5118,6 +5158,26 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-11-26T16:37:09Z"
+},
+{
+"id": "9dab85eacea85e24",
+"title": "Miners: Have Your Say on NU7.1",
+"link": "https://zfnd.org/miners-have-your-say-on-nu7-1/",
+"published": "2026-11-19T15:03:24Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-03T16:37:09Z"
+},
+{
+"id": "ccaef4d0b7581413",
+"title": "Zebra 7.2.0-beta.1 Release",
+"link": "https://zfnd.org/zebra-7-2-0-beta-1-release/",
+"published": "2026-11-19T14:58:46Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-03T16:37:09Z"
 },
 {
 "id": "3a68823c8daed0c3",
