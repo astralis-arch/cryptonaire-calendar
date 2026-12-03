@@ -1,5 +1,15 @@
 [
 {
+"id": "102f8d285c1e8cf3",
+"title": "Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash",
+"link": "https://bitcoinmagazine.com/news/elon-musk-bitcoin-long-term-future",
+"published": "2026-12-03T23:10:11Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-03T23:37:11Z"
+},
+{
 "id": "fe5641a87a4fca4d",
 "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
 "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5278,16 +5288,6 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-11-27T13:37:10Z"
-},
-{
-"id": "bdec67220450b3d4",
-"title": "Zebra 7.2.0-beta.2",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/v7.2.0-beta.2",
-"published": "2026-11-19T22:49:01Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-11-26T23:37:09Z"
 },
 {
 "id": "241d9c35f2a8e1cf",
