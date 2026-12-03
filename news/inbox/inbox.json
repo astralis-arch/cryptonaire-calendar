@@ -1,5 +1,55 @@
 [
 {
+"id": "860c9bc1c43e887e",
+"title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+"link": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+"published": "2026-12-03T17:03:38Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T17:07:11Z"
+},
+{
+"id": "54e7846cf76098b6",
+"title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
+"link": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+"published": "2026-12-03T16:58:47Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T17:07:11Z"
+},
+{
+"id": "c8a6634c1832f65b",
+"title": "Zcash at confluence",
+"link": "https://forum.zcashcommunity.com/t/zcash-at-confluence/59896",
+"published": "2026-12-03T16:57:35Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-03T17:07:11Z"
+},
+{
+"id": "dfffdcd307ad5268",
+"title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
+"link": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-03T16:54:43Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T17:07:11Z"
+},
+{
+"id": "6e0fb707b260cb38",
+"title": "Cloudflare Speeds Up Quantum Deadline as Saylor Says Bitcoin Can Upgrade",
+"link": "https://bitcoinmagazine.com/news/cloudflare-quantum-deadline-bitcoin",
+"published": "2026-12-03T16:50:49Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-03T17:07:11Z"
+},
+{
 "id": "621f31b024451723",
 "title": "This Week, Crypto Remembered What Its Name Means",
 "link": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
@@ -4910,46 +4960,6 @@
 "first_seen": "2026-11-26T17:37:09Z"
 },
 {
-"id": "ed835f1611834668",
-"title": "Qibly — Zcash Community Commerce & Adoption Pilot ($20,000 Grant Proposal)",
-"link": "https://forum.zcashcommunity.com/t/qibly-zcash-community-commerce-adoption-pilot-20-000-grant-proposal/59692",
-"published": "2026-11-26T17:05:13Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-26T17:07:10Z"
-},
-{
-"id": "c0d0c221efe1a65d",
-"title": "Bitcoin’s dormant supply rises, a behavior seen during previous bear-market bottoming phases",
-"link": "https://www.coindesk.com/markets/2026/11/26/bitcoin-s-dormant-supply-rises-a-behavior-seen-during-previous-bear-market-bottoming-phases",
-"published": "2026-11-26T16:50:23Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T17:07:10Z"
-},
-{
-"id": "9c2f28e0f640290a",
-"title": "Spain Lets Its Financial Intelligence Unit Freeze Crypto Accounts Without a Court Order",
-"link": "https://decrypt.co/384063/spain-lets-its-financial-intelligence-unit-freeze-crypto-accounts-without-a-court-order",
-"published": "2026-11-26T16:43:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T17:07:10Z"
-},
-{
-"id": "d173c9a60c8051f5",
-"title": "BIS chief Pablo Hernández de Cos set to become next ECB president: FT",
-"link": "https://cointelegraph.com/news/bis-chief-pablo-hernndez-de-cos-next-ecb-president?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-26T16:40:44Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T17:07:10Z"
-},
-{
 "id": "a30b05d11c9aa7ce",
 "title": "The Agentic Economy Is WAY Bigger Than You Think | Xen Baynham-Herd",
 "link": "https://bitcoinmagazine.com/videos/the-agentic-economy-is-way-bigger-than-you-think-xen-baynham-herd",
@@ -4958,16 +4968,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-11-26T17:37:09Z"
-},
-{
-"id": "bc03be175dca72c8",
-"title": "JPMorgan says bitcoin ‘capitulation’ signaled by Strategy’s record-low NAV multiple",
-"link": "https://www.theblock.co/news/markets/2026-11-26-jpmorgan-bitcoin-capitulation-strategy-low-nav-multiple-447007",
-"published": "2026-11-26T16:18:24Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T16:37:09Z"
 },
 {
 "id": "e6520a247e2b33f9",
@@ -5148,16 +5148,6 @@
 "desk": "ZEC",
 "kind": "protocol",
 "first_seen": "2026-11-26T23:37:09Z"
-},
-{
-"id": "241d9c35f2a8e1cf",
-"title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
-"published": "2026-11-19T16:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-11-26T16:37:09Z"
 },
 {
 "id": "9dab85eacea85e24",
