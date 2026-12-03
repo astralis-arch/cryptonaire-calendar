@@ -1,5 +1,65 @@
 [
 {
+"id": "9dc8d68a8274694b",
+"title": "Delta Execution Arguments: Adding programmability to Zcash, now formally verified!",
+"link": "https://forum.zcashcommunity.com/t/delta-execution-arguments-adding-programmability-to-zcash-now-formally-verified/59893",
+"published": "2026-12-03T14:33:13Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-03T14:37:11Z"
+},
+{
+"id": "3bea004dd4055744",
+"title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+"link": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
+"published": "2026-12-03T14:32:11Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T14:37:11Z"
+},
+{
+"id": "3909e17a92b8eee7",
+"title": "Conflicts of Interest",
+"link": "https://forum.zcashcommunity.com/t/conflicts-of-interest/59892",
+"published": "2026-12-03T14:26:59Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-03T14:37:11Z"
+},
+{
+"id": "73c0ab7a1c8e5704",
+"title": "Serving Zcash wallets globally, and across continents",
+"link": "https://forum.zcashcommunity.com/t/serving-zcash-wallets-globally-and-across-continents/59891",
+"published": "2026-12-03T14:22:20Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-03T14:37:11Z"
+},
+{
+"id": "e740523609152dd3",
+"title": "Sky co-founder resigns as foundation director after liquidity crunch",
+"link": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-03T14:19:39Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T14:37:11Z"
+},
+{
+"id": "fc49047d6901a02b",
+"title": "Bitcoin Wallets Dormant Since 2009 Move 800 BTC Amid Quantum Fears",
+"link": "https://bitcoinmagazine.com/news/dormant-2009-bitcoin-wallets-move-800-btc",
+"published": "2026-12-03T14:15:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-03T14:37:11Z"
+},
+{
 "id": "f7e086b7f02950c8",
 "title": "Wintermute joins Alpaca network to mint and redeem tokenized US equities 24/7",
 "link": "https://www.theblock.co/news/business/2026-12-03-wintermute-joins-alpaca-network-to-mint-and-redeem-tokenized-us-equities-24-7-449634",
@@ -4818,36 +4878,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-26T14:37:11Z"
-},
-{
-"id": "b908de63b7dcb1c9",
-"title": "Spain gives anti-laundering unit power to freeze crypto accounts without a judge",
-"link": "https://www.coindesk.com/business/2026/11/26/spain-gives-anti-laundering-unit-power-to-freeze-crypto-accounts-without-a-judge",
-"published": "2026-11-26T14:05:58Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T14:07:10Z"
-},
-{
-"id": "df32601320d5d504",
-"title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
-"link": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
-"published": "2026-11-26T14:01:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T14:07:10Z"
-},
-{
-"id": "54cd52d9a8d2aa90",
-"title": "Nasdaq exec pushes for common EU rules on tokenized securities",
-"link": "https://cointelegraph.com/news/nasdaq-exec-eu-wide-legal-framework-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-26T13:47:56Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T14:07:10Z"
 },
 {
 "id": "e6520a247e2b33f9",
