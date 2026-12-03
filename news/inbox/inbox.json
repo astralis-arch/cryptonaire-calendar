@@ -1,5 +1,25 @@
 [
 {
+"id": "3af5304973afb288",
+"title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
+"link": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+"published": "2026-12-03T10:27:34Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T10:37:10Z"
+},
+{
+"id": "7924c557324f7913",
+"title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
+"link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
+"published": "2026-12-03T10:12:22Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T10:37:10Z"
+},
+{
 "id": "9741c381a7298e40",
 "title": "Litigation funding: access to justice does not justify breaking the law",
 "link": "https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law",
