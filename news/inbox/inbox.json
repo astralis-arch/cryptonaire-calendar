@@ -1,5 +1,15 @@
 [
 {
+"id": "5ac21375c16e1223",
+"title": "Who gets paid when stablecoins reach Jamaica?",
+"link": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-03T17:21:49Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T17:37:10Z"
+},
+{
 "id": "860c9bc1c43e887e",
 "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
 "link": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
@@ -4940,36 +4950,6 @@
 "first_seen": "2026-11-26T18:37:09Z"
 },
 {
-"id": "7c4c0f4cf79f40d3",
-"title": "A tiny payment can expose the IP address behind a bitcoin wallet, developer finds",
-"link": "https://www.coindesk.com/tech/2026/11/26/a-tiny-payment-can-expose-the-ip-address-behind-a-bitcoin-wallet-developer-finds",
-"published": "2026-11-26T17:30:00Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T17:37:09Z"
-},
-{
-"id": "a06f75fc581cdfcb",
-"title": "Notes for Zcash developers from building Zignal: mainnet crowd numbers, the light server's clock, Tor coverage",
-"link": "https://forum.zcashcommunity.com/t/notes-for-zcash-developers-from-building-zignal-mainnet-crowd-numbers-the-light-servers-clock-tor-coverage/59694",
-"published": "2026-11-26T17:17:50Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-26T17:37:09Z"
-},
-{
-"id": "a30b05d11c9aa7ce",
-"title": "The Agentic Economy Is WAY Bigger Than You Think | Xen Baynham-Herd",
-"link": "https://bitcoinmagazine.com/videos/the-agentic-economy-is-way-bigger-than-you-think-xen-baynham-herd",
-"published": "2026-11-26T16:30:12Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-26T17:37:09Z"
-},
-{
 "id": "e6520a247e2b33f9",
 "title": "Financial Policy Committee Record – November 2026",
 "link": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
@@ -5148,6 +5128,16 @@
 "desk": "ZEC",
 "kind": "protocol",
 "first_seen": "2026-11-26T23:37:09Z"
+},
+{
+"id": "241d9c35f2a8e1cf",
+"title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+"published": "2026-11-19T16:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-03T17:37:10Z"
 },
 {
 "id": "9dab85eacea85e24",
