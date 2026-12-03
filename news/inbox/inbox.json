@@ -1,5 +1,35 @@
 [
 {
+"id": "07d2a5aa7412f80b",
+"title": "UTXO Management Locks Bitcoin in First Post-Quantum Vault by an Asset Manager",
+"link": "https://bitcoinmagazine.com/news/utxo-management-locks-bitcoin-in-first-post-quantum-vault-by-an-asset-manager",
+"published": "2026-12-03T20:05:42Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-03T20:07:09Z"
+},
+{
+"id": "36be3420d042ee67",
+"title": "Twenty One Capital (XXI) Buys $5 Million of Bitcoin Into Selloff",
+"link": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-buys-bitcoin-selloff",
+"published": "2026-12-03T20:00:01Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-03T20:07:09Z"
+},
+{
+"id": "0f0703a693d8a037",
+"title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
+"link": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
+"published": "2026-12-03T19:38:02Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T20:07:09Z"
+},
+{
 "id": "f4a418d3be63f77a",
 "title": "Zcash ($ZEC) Amid Market Volatility: Looking Beyond the Fear",
 "link": "https://forum.zcashcommunity.com/t/zcash-zec-amid-market-volatility-looking-beyond-the-fear/59899",
