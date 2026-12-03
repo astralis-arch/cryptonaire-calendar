@@ -1,5 +1,15 @@
 [
 {
+"id": "6c0a6be31716a9fc",
+"title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
+"link": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
+"published": "2026-12-03T05:14:43Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T05:37:12Z"
+},
+{
 "id": "158dfeece7b1641f",
 "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
 "link": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
@@ -4720,56 +4730,6 @@
 "first_seen": "2026-11-26T06:37:10Z"
 },
 {
-"id": "f784cd182bdd3281",
-"title": "Ripple is worth $90 a share to one fund and $300 to another, SEC filings show",
-"link": "https://www.coindesk.com/markets/2026/11/26/ripple-is-worth-usd90-a-share-to-one-fund-and-usd300-to-another-sec-filings-show",
-"published": "2026-11-26T05:30:38Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T05:37:10Z"
-},
-{
-"id": "06c934d53205aeae",
-"title": "Sky proposes emergency vote on $25M transfer amid liquidity stress",
-"link": "https://cointelegraph.com/news/sky-emergency-vote-25m-transfer-stusds-liquidity-stress?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-26T05:29:26Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T05:37:10Z"
-},
-{
-"id": "7f7b9c3a8a05212b",
-"title": "Galaxy walks back bitcoin’s June-bottom call, warns of deeper losses below $58,525",
-"link": "https://www.theblock.co/news/markets/2026-11-26-galaxy-walks-back-bitcoin-bottom-call-446786",
-"published": "2026-11-26T05:16:11Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T05:28:51Z"
-},
-{
-"id": "5c5c8149f73d55f3",
-"title": "1Password hacker stole customer names and emails, but vaults safe",
-"link": "https://cointelegraph.com/news/1password-hacker-stole-customer-names-and-emails-but-vaults-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-26T04:55:16Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T05:07:18Z"
-},
-{
-"id": "90c96db823e24f01",
-"title": "Bill to lock up U.S. government bitcoin for 20 years advances to full House",
-"link": "https://www.coindesk.com/policy/2026/11/26/strategic-bitcoin-reserve-bill-to-lock-up-u-s-government-held-bitcoin-for-20-years-goes-to-full-house",
-"published": "2026-11-26T04:46:01Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T05:07:18Z"
-},
-{
 "id": "7486b0f51365d676",
 "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
 "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
@@ -5008,16 +4968,6 @@
 "desk": "UK",
 "kind": "official",
 "first_seen": "2026-11-26T08:37:10Z"
-},
-{
-"id": "cf2fd5feb2beb341",
-"title": "Zebra 7.2.0-beta.1",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/v7.2.0-beta.1",
-"published": "2026-11-19T03:54:54Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-11-26T05:07:18Z"
 },
 {
 "id": "dbea10a75a84833c",
