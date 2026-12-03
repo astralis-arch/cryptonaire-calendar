@@ -1,5 +1,35 @@
 [
 {
+"id": "0768f5a05f497f85",
+"title": "Upbit co-founder to resign over ‘excessive’ regulations blocking innovation in South Korea: report",
+"link": "https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619",
+"published": "2026-12-03T11:03:30Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T11:07:22Z"
+},
+{
+"id": "02469e22b047fccb",
+"title": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
+"published": "2026-12-03T10:45:13Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T11:07:22Z"
+},
+{
+"id": "06f31233bcba50f4",
+"title": "Donation matching as a promotion vehicle",
+"link": "https://forum.zcashcommunity.com/t/donation-matching-as-a-promotion-vehicle/59889",
+"published": "2026-12-03T10:44:45Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-03T11:07:22Z"
+},
+{
 "id": "3af5304973afb288",
 "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
 "link": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
@@ -4708,76 +4738,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-26T11:37:10Z"
-},
-{
-"id": "f01fe271c65428b7",
-"title": "Engineering-first guide to building private applications, wallets, and zero-knowledge infra on Zcash",
-"link": "https://forum.zcashcommunity.com/t/engineering-first-guide-to-building-private-applications-wallets-and-zero-knowledge-infra-on-zcash/59673",
-"published": "2026-11-26T11:03:31Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-26T11:07:09Z"
-},
-{
-"id": "5a92f3828ec8bb4e",
-"title": "Riemann is solved. Zcash adapts",
-"link": "https://forum.zcashcommunity.com/t/riemann-is-solved-zcash-adapts/59672",
-"published": "2026-11-26T11:02:10Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-26T11:07:09Z"
-},
-{
-"id": "1242c31866980b5d",
-"title": "Zunker Post: building mailbox servers for Wallet-to-Wallet Messaging (ZIP draft #1435)",
-"link": "https://forum.zcashcommunity.com/t/zunker-post-building-mailbox-servers-for-wallet-to-wallet-messaging-zip-draft-1435/59671",
-"published": "2026-11-26T10:59:05Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-26T11:07:09Z"
-},
-{
-"id": "4fae0ccc95f80e88",
-"title": "Nvidia shipment freeze and U.S. chip curbs put AI stocks under pressure",
-"link": "https://www.coindesk.com/markets/2026/11/26/nvidia-shipment-freeze-and-u-s-chip-curbs-put-ai-stocks-under-pressure",
-"published": "2026-11-26T10:56:08Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T11:07:09Z"
-},
-{
-"id": "deee04713ab5ec7e",
-"title": "New York Attorney General wins $1.4 billion ruling against founders of crypto trading firm NovaTech",
-"link": "https://www.coindesk.com/policy/2026/11/26/new-york-attorney-general-wins-usd1-4-billion-ruling-against-founders-of-crypto-trading-firm-novatech",
-"published": "2026-11-26T10:40:33Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T11:07:09Z"
-},
-{
-"id": "e6520a247e2b33f9",
-"title": "Financial Policy Committee Record – November 2026",
-"link": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-"published": "2026-11-26T10:30:00Z",
-"source": "Bank of England",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-11-26T10:37:11Z"
-},
-{
-"id": "c1a2787678d080f9",
-"title": "Zcash devs urge users to migrate 2% of ZEC supply to accelerate Sapling pool retirement",
-"link": "https://cointelegraph.com/news/zcash-users-migrate-zec-supply-sapling-pool-retirement?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-26T10:15:28Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T10:37:11Z"
 },
 {
 "id": "7486b0f51365d676",
