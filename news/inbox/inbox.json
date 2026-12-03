@@ -1,5 +1,45 @@
 [
 {
+"id": "9741c381a7298e40",
+"title": "Litigation funding: access to justice does not justify breaking the law",
+"link": "https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law",
+"published": null,
+"source": "FCA",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-03T10:07:23Z"
+},
+{
+"id": "bc12c1108f13b87c",
+"title": "UK financial watchdogs clarify cyber expectations as attacks rise",
+"link": "https://www.fca.org.uk/news/press-releases/uk-financial-watchdogs-clarify-cyber-expectations-attacks-rise",
+"published": null,
+"source": "FCA",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-03T10:07:23Z"
+},
+{
+"id": "340d07be819c8674",
+"title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
+"link": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+"published": "2026-12-03T10:00:49Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T10:07:23Z"
+},
+{
+"id": "f3ecafd40685c57c",
+"title": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns",
+"link": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
+"published": "2026-12-03T09:55:28Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T10:07:23Z"
+},
+{
 "id": "c61b161ad9b08486",
 "title": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
 "link": "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
@@ -4718,36 +4758,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-26T10:37:11Z"
-},
-{
-"id": "9d308e3cf1172d1e",
-"title": "Bitcoin ETF November outflows top $5B, Morgan Stanley bucks trend",
-"link": "https://cointelegraph.com/markets/morgan-stanley-bitcoin-etf-trend-outflows-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-26T09:42:34Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T10:07:16Z"
-},
-{
-"id": "219d4c577e851dea",
-"title": "Switzerland approves 57 jurisdictions for crypto data exchange from 2028",
-"link": "https://www.theblock.co/news/regulation/2026-11-26-switzerland-approves-57-jurisdictions-for-crypto-data-exchange-from-2028-446821",
-"published": "2026-11-26T09:40:41Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T10:07:16Z"
-},
-{
-"id": "25592a29c6f7b482",
-"title": "Switzerland’s first spot Bitcoin ETF ticks up 0.6% in opening hour",
-"link": "https://cointelegraph.com/markets/bit-debuts-switzerlands-first-spot-bitcoin-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-26T09:18:15Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T09:37:16Z"
 },
 {
 "id": "7486b0f51365d676",
