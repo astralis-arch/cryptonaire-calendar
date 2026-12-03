@@ -1,5 +1,35 @@
 [
 {
+"id": "aadb1a15fc309016",
+"title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
+"link": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
+"published": "2026-12-03T16:00:00Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T16:07:29Z"
+},
+{
+"id": "3b802bfa09d202d5",
+"title": "ZCAP Poll Now Open: ZCG Election – December 2026",
+"link": "https://zfnd.org/zcap-poll-now-open-zcg-election-december-2026/",
+"published": "2026-12-03T15:54:51Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-03T16:07:29Z"
+},
+{
+"id": "e49a6fa771652139",
+"title": "Figure stock trades at 40% discount to fintech peers, William Blair says in Outperform initiation",
+"link": "https://www.theblock.co/news/business/2026-12-03-william-blair-initiates-figure-technology-figr-outperform-35-target-449670",
+"published": "2026-12-03T15:43:24Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T16:07:29Z"
+},
+{
 "id": "a17c382ca04fdbab",
 "title": "Authorities complete 2026 review of payments Memorandum of Understanding",
 "link": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026",
@@ -4900,36 +4930,6 @@
 "first_seen": "2026-11-26T16:37:09Z"
 },
 {
-"id": "bdf1460648e821d5",
-"title": "Bitcoin Has Become Boring, Finally",
-"link": "https://bitcoinmagazine.com/culture/bitcoin-has-become-boring-finally",
-"published": "2026-11-26T15:51:27Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-26T16:07:17Z"
-},
-{
-"id": "c473b46240747147",
-"title": "How EU brokers could lose access to Kyrgyz crypto exchanges",
-"link": "https://cointelegraph.com/news/how-eu-brokers-could-lose-access-to-kyrgyz-crypto-exchanges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-26T15:45:07Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T16:07:17Z"
-},
-{
-"id": "ba064325848dfe10",
-"title": "Crypto for Advisors: Four questions to ask before trusting a crypto exchange",
-"link": "https://www.coindesk.com/coindesk-indices/2026/11/26/crypto-for-advisors-four-questions-to-ask-before-trusting-a-crypto-exchange",
-"published": "2026-11-26T15:42:43Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T16:07:17Z"
-},
-{
 "id": "e6520a247e2b33f9",
 "title": "Financial Policy Committee Record – November 2026",
 "link": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
@@ -5118,26 +5118,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-11-26T16:37:09Z"
-},
-{
-"id": "9dab85eacea85e24",
-"title": "Miners: Have Your Say on NU7.1",
-"link": "https://zfnd.org/miners-have-your-say-on-nu7-1/",
-"published": "2026-11-19T15:03:24Z",
-"source": "Zcash Foundation",
-"desk": "ZEC",
-"kind": "official",
-"first_seen": "2026-11-26T16:07:17Z"
-},
-{
-"id": "ccaef4d0b7581413",
-"title": "Zebra 7.2.0-beta.1 Release",
-"link": "https://zfnd.org/zebra-7-2-0-beta-1-release/",
-"published": "2026-11-19T14:58:46Z",
-"source": "Zcash Foundation",
-"desk": "ZEC",
-"kind": "official",
-"first_seen": "2026-11-26T16:07:17Z"
 },
 {
 "id": "3a68823c8daed0c3",
