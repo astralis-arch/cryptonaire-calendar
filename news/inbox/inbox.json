@@ -1,5 +1,25 @@
 [
 {
+"id": "454093d3826e9ce3",
+"title": "Bitcoin Price Slips Near $52,000 as Quantum Fears Sink Crypto Stocks",
+"link": "https://bitcoinmagazine.com/markets/bitcoin-price-quantum-crypto-stocks",
+"published": "2026-12-03T20:58:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-03T21:07:10Z"
+},
+{
+"id": "1730097ebdfe8120",
+"title": "JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning",
+"link": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739",
+"published": "2026-12-03T20:46:17Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T21:07:10Z"
+},
+{
 "id": "58b29ccfc4540552",
 "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
 "link": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
@@ -5058,16 +5078,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-26T21:37:10Z"
-},
-{
-"id": "d3c6e946e02ea19d",
-"title": "What Is Self-Custody? How to Hold Your Own Crypto Keys",
-"link": "https://decrypt.co/resources/what-is-self-custody-how-to-hold-your-own-crypto-keys",
-"published": "2026-11-26T21:01:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T21:07:09Z"
 },
 {
 "id": "e6520a247e2b33f9",
