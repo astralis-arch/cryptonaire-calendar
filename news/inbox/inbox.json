@@ -1,5 +1,15 @@
 [
 {
+"id": "8e2bfda309657f4f",
+"title": "Four 'Satoshi-era' wallets move 50 BTC each after nearly 17 years",
+"link": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
+"published": "2026-12-03T08:56:27Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T09:07:11Z"
+},
+{
 "id": "9eb4d399fea295e2",
 "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
 "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4958,6 +4968,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-11-26T15:07:10Z"
+},
+{
+"id": "2d9adea4acffddf4",
+"title": "Minutes of the Market Participants Group meeting – 18 November 2026",
+"link": "https://www.bankofengland.co.uk/minutes/2026/november/market-participants-group-meeting-18-november-2026",
+"published": "2026-11-19T07:30:00Z",
+"source": "Bank of England",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-03T09:07:11Z"
 },
 {
 "id": "dbea10a75a84833c",
