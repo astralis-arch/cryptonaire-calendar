@@ -1,5 +1,35 @@
 [
 {
+"id": "fe5641a87a4fca4d",
+"title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+"link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-03T22:27:13Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T22:37:11Z"
+},
+{
+"id": "9f23e5ded5a5be9c",
+"title": "Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust",
+"link": "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720",
+"published": "2026-12-03T22:13:44Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T22:37:11Z"
+},
+{
+"id": "de0296dabe6aa896",
+"title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
+"link": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-03T22:10:02Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T22:37:11Z"
+},
+{
 "id": "df65d9e305244a0c",
 "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
 "link": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
@@ -5498,6 +5528,46 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-11-27T18:37:10Z"
+},
+{
+"id": "82ba770a292c7512",
+"title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+"published": "2026-11-12T18:30:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-03T22:37:11Z"
+},
+{
+"id": "b8182560b02548a6",
+"title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+"published": "2026-11-12T17:45:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-03T22:37:11Z"
+},
+{
+"id": "6baae670e70b3489",
+"title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
+"published": "2026-11-12T16:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-03T22:37:11Z"
+},
+{
+"id": "c726a8b2b0e3c236",
+"title": "Barr, American Inequality and the Future of AI",
+"link": "https://www.federalreserve.gov/newsevents/speech/barr20261112a.htm",
+"published": "2026-11-12T15:00:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-03T22:37:11Z"
 },
 {
 "id": "2b7b524d13f1a180",
