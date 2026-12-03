@@ -1,5 +1,25 @@
 [
 {
+"id": "9aa8f58181c4e76b",
+"title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
+"link": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-03T12:02:13Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T12:07:11Z"
+},
+{
+"id": "7b430bd297c978ee",
+"title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+"link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+"published": "2026-12-03T11:48:26Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T12:07:11Z"
+},
+{
 "id": "8ef577ee64c1be9e",
 "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
 "link": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
@@ -4738,46 +4758,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-26T12:07:11Z"
-},
-{
-"id": "ed0e4cd4a3904032",
-"title": "Hong Kong-based crypto trading firm Auros is winding down operations: Sources",
-"link": "https://www.coindesk.com/markets/2026/11/26/major-crypto-trading-firm-auros-is-winding-down-operations-sources",
-"published": "2026-11-26T11:27:50Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T11:37:10Z"
-},
-{
-"id": "d12dc6d90fd6c9b3",
-"title": "New York Wins $1.37B Judgment Against NovaTech Founders Who Fled the US",
-"link": "https://decrypt.co/384025/new-york-wins-1-37b-judgment-against-novatech-founders-who-fled-the-us",
-"published": "2026-11-26T11:25:58Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T11:37:10Z"
-},
-{
-"id": "376c88ef3127ea67",
-"title": "Bitcoin price eyes $61K as Talos warns of thin Thanksgiving liquidity",
-"link": "https://cointelegraph.com/markets/bitcoin-price-talos-warns-thin-thanksgiving-liquidity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-26T11:22:59Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T11:37:10Z"
-},
-{
-"id": "680bb2da2af7b95e",
-"title": "Bitcoin little changed, DeFi tokens lead the bounce as U.S. marks Thanksgiving",
-"link": "https://www.coindesk.com/markets/2026/11/26/bitcoin-little-changed-defi-tokens-lead-the-bounce-as-u-s-marks-thanksgiving",
-"published": "2026-11-26T11:17:22Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T11:37:10Z"
 },
 {
 "id": "e6520a247e2b33f9",
