@@ -1,5 +1,35 @@
 [
 {
+"id": "d9687ed63876b4ff",
+"title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
+"link": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
+"published": "2026-12-03T18:04:54Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T18:07:12Z"
+},
+{
+"id": "56aacdec0114e0b6",
+"title": "‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
+"published": "2026-12-03T17:56:30Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T18:07:12Z"
+},
+{
+"id": "add194d221f4de37",
+"title": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
+"link": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+"published": "2026-12-03T17:50:49Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T18:07:12Z"
+},
+{
 "id": "5ac21375c16e1223",
 "title": "Who gets paid when stablecoins reach Jamaica?",
 "link": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4930,16 +4960,6 @@
 "first_seen": "2026-11-26T18:37:09Z"
 },
 {
-"id": "66d9661fb4b2e47f",
-"title": "Crypto on notice as hawkish Fed risks December ‘meltdown’",
-"link": "https://cointelegraph.com/markets/crypto-hawkish-fed-risks-december-meltdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-26T17:39:53Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T18:07:09Z"
-},
-{
 "id": "b064c2b2c510bc2a",
 "title": "Tokenized Anthropic Holders Doubled in 3 Days",
 "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-11-26-tokenized-anthropic-holders-doubled-in-3-days-446013",
@@ -5158,16 +5178,6 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-12-03T16:37:09Z"
-},
-{
-"id": "3a68823c8daed0c3",
-"title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
-"link": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
-"published": "2026-11-19T14:39:02Z",
-"source": "SEC (press)",
-"desk": "Policy",
-"kind": "official",
-"first_seen": "2026-11-26T18:07:09Z"
 },
 {
 "id": "c8279dbe23763a7a",
