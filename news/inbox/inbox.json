@@ -1,5 +1,35 @@
 [
 {
+"id": "df65d9e305244a0c",
+"title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
+"link": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
+"published": "2026-12-03T22:06:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T22:07:11Z"
+},
+{
+"id": "7bdb6eede510347d",
+"title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+"link": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-03T21:58:24Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T22:07:11Z"
+},
+{
+"id": "89a541c1c515f71b",
+"title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+"link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+"published": "2026-12-03T21:42:27Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T22:07:11Z"
+},
+{
 "id": "e7bc1a6d404e2e91",
 "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
 "link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
@@ -5060,56 +5090,6 @@
 "first_seen": "2026-11-26T23:07:09Z"
 },
 {
-"id": "6e6225f8e361aa44",
-"title": "Vibecoded GTA 6 PC Ports Are Now Rendering In-Game Graphics Despite Take-Two Crackdown",
-"link": "https://decrypt.co/384061/vibecoded-gta-6-pc-ports-are-now-rendering-in-game-graphics-despite-take-two-crackdown",
-"published": "2026-11-26T22:01:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T22:07:09Z"
-},
-{
-"id": "3e6838fe9439e8e6",
-"title": "If I Ran the Circus",
-"link": "https://forum.zcashcommunity.com/t/if-i-ran-the-circus/59698",
-"published": "2026-11-26T21:42:55Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-26T22:07:09Z"
-},
-{
-"id": "99cba55e29d04481",
-"title": "BNB Chain details new layer-1 for trading, private finance and AI",
-"link": "https://cointelegraph.com/news/bnb-chain-details-new-layer-1-trading-private-finance-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-26T21:42:43Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T22:07:09Z"
-},
-{
-"id": "95b0c39c88ffe4a5",
-"title": "Binance completes withdrawal recovery four weeks after $6.3B hack",
-"link": "https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-26T21:33:47Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T22:07:09Z"
-},
-{
-"id": "b1727d9315e0df11",
-"title": "UK is ‘getting it wrong’ on DeFi regulation, says Coinbase",
-"link": "https://cointelegraph.com/news/uk-wrong-defi-regulation-coinbase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-26T21:13:53Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T21:37:10Z"
-},
-{
 "id": "e6520a247e2b33f9",
 "title": "Financial Policy Committee Record – November 2026",
 "link": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
@@ -5518,46 +5498,6 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-11-27T18:37:10Z"
-},
-{
-"id": "82ba770a292c7512",
-"title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
-"published": "2026-11-12T18:30:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-11-26T22:07:09Z"
-},
-{
-"id": "b8182560b02548a6",
-"title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-"published": "2026-11-12T17:45:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-11-26T22:07:09Z"
-},
-{
-"id": "6baae670e70b3489",
-"title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
-"published": "2026-11-12T16:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-11-26T22:07:09Z"
-},
-{
-"id": "c726a8b2b0e3c236",
-"title": "Barr, American Inequality and the Future of AI",
-"link": "https://www.federalreserve.gov/newsevents/speech/barr20261112a.htm",
-"published": "2026-11-12T15:00:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-11-26T22:07:09Z"
 },
 {
 "id": "2b7b524d13f1a180",
