@@ -1,5 +1,25 @@
 [
 {
+"id": "c61b161ad9b08486",
+"title": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
+"link": "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
+"published": "2026-12-03T09:20:35Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T09:37:12Z"
+},
+{
+"id": "6c60e151f19aa686",
+"title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
+"link": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-03T09:13:18Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T09:37:12Z"
+},
+{
 "id": "8e2bfda309657f4f",
 "title": "Four 'Satoshi-era' wallets move 50 BTC each after nearly 17 years",
 "link": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
@@ -608,6 +628,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-02T15:07:10Z"
+},
+{
+"id": "5327e312fd92ac78",
+"title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
+"link": "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-02T15:00:00Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T09:37:12Z"
 },
 {
 "id": "97b86269485978ce",
@@ -4718,36 +4748,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-26T09:37:16Z"
-},
-{
-"id": "bc12c1108f13b87c",
-"title": "UK financial watchdogs clarify cyber expectations as attacks rise",
-"link": "https://www.fca.org.uk/news/press-releases/uk-financial-watchdogs-clarify-cyber-expectations-attacks-rise",
-"published": null,
-"source": "FCA",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-11-26T09:07:16Z"
-},
-{
-"id": "6d95215986a7ca0b",
-"title": "Happy Thanksgiving! 2026",
-"link": "https://forum.zcashcommunity.com/t/happy-thanksgiving-2026/59668",
-"published": "2026-11-26T08:59:26Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-26T09:07:16Z"
-},
-{
-"id": "a72d57d42f381a23",
-"title": "Spot bitcoin ETFs on track for worst month on record as bear market drags on",
-"link": "https://www.theblock.co/news/markets/2026-11-26-spot-bitcoin-etfs-worst-month-november-446814",
-"published": "2026-11-26T08:50:46Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T09:07:16Z"
 },
 {
 "id": "7486b0f51365d676",
