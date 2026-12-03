@@ -1,136 +1,141 @@
 {
- "generated": "2026-12-02T21:32:00Z",
+ "generated": "2026-12-03T06:34:00Z",
  "mood": "risk-off",
  "briefing": {
   "developments": [
-   "Bitcoin ended the US session near $59,300 on Kraken at 21:30 UK, about $250 below the afternoon edition and down about 0.6% on the day, after a low near $59,150.",
-   "Nvidia fell about 4% at the Wall Street open after a congressman said chief executive Jensen Huang agreed some of its chips had been diverted to China, Cointelegraph reported, dragging tech and crypto with it.",
-   "CryptoQuant said bitcoin could fall toward $50,000 if demand stays weak, naming $53,000 as main support, while US spot ETFs are 89,700 BTC net sellers this year, The Block reported."
+   "Bitcoin fell overnight to a low of about $56,000 on Kraken and stood near $57,300 at 06:34 UK, about $2,000 below last night's edition.",
+   "About $225 million of crypto positions were liquidated in one hour to 05:44 UK, $142 million of it bitcoin and mostly longs, TokenPost reported.",
+   "US spot bitcoin ETFs took in a net $190 million on Wednesday, ending a ten-day outflow streak, according to SoSoValue data reported by crypto.news."
   ],
-  "changed": "Little moved after the afternoon edition. Bitcoin is about $250 lower and ZEC is flat near $785, but the drivers are the same: 5% Treasury yields, ETF outflows and a near-certain Fed rise. New this evening is the Nvidia selloff weighing on tech.",
-  "question": "Will Wednesday's ETF figure make it eleven straight days of outflows, putting June's 13-day record within reach?",
-  "watch": "Wednesday's ETF flow figure, due overnight UK time; then the US jobs report on Friday 4 December at 13:30 UK. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
+  "changed": "The picture is weaker than last night. Bitcoin broke below $58,000 in Asian trading as talk of a half-point Fed rise resurfaced, and ZEC fell about 6% to near $740. The ETF outflow streak, last night's main question, ended with a small inflow that the market ignored.",
+  "question": "Does bitcoin hold the $56,000 area, or does the drop run on toward CryptoQuant's $53,000 support?",
+  "watch": "Tonight's ETF flow figure, then the US jobs report on Friday 4 December at 13:30 UK. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
  },
  "lead": {
-  "headline": "Bitcoin ends US session under $60,000 as Nvidia drags tech",
-  "standfirst": "Bitcoin closed out Wednesday's US session near $59,300, held down by an Nvidia selloff, a 5% Treasury yield and a warning from CryptoQuant that demand remains weak.",
+  "headline": "Bitcoin slides to $56,000 as half-point Fed rise talk returns",
+  "standfirst": "Bitcoin lost about $2,000 overnight as traders again weighed a larger Fed rise next week, setting off a burst of forced selling in early UK hours.",
   "body": [
-   "Bitcoin traded at about $59,300 on Kraken at 21:30 UK, down about 0.6% on the day and roughly $250 below the afternoon edition, Kraken data showed. It touched about $59,150 during the session.",
-   "Nvidia shares fell about 4% to a low of $149.80 at the Wall Street open, Cointelegraph reported, after Representative Gregory Meeks said chief executive Jensen Huang had agreed in congressional testimony that some Nvidia chips had been diverted to China. The 10-year Treasury yield reached 5.09% and Brent crude $96.55, the outlet said.",
-   "CryptoQuant said bitcoin could fall toward $50,000 if demand stayed weak, with $53,000, the average cost of coins on chain, as its main support, The Block reported. It said US spot ETFs had sold a net 89,700 BTC so far this year, against net buying of 184,200 BTC by the same point in 2025.",
-   "Decrypt reported the Crypto Fear and Greed Index near 12, extreme fear, and said Glassnode estimated up to 40% of ETF outflows since early October may be hedge funds unwinding basis trades.",
-   "ZEC was near $785, little changed from the afternoon. Attention turns to the next ETF flow figure overnight and Friday's US jobs report at 13:30 UK, ahead of the Fed decision on 9 December."
+   "Bitcoin fell to about $56,000 on Kraken during Asian trading on Thursday and was near $57,300 at 06:34 UK, down from about $59,300 at Wednesday's close of US trading.",
+   "CoinDesk reported that markets were again assigning a small chance to a half-point Fed rate rise this month. Polymarket traders on Wednesday priced a quarter-point rise at about 95%, Cointelegraph reported, with the decision due on 9 December.",
+   "The drop triggered about $225 million of liquidations in the hour to 05:44 UK, $142 million of it in bitcoin and mostly long positions, according to TokenPost.",
+   "The fall came despite US spot bitcoin ETFs taking in a net $190 million on Wednesday, SoSoValue data showed according to crypto.news, ending ten straight days of outflows worth about $4.2 billion.",
+   "CoinDesk also reported that Trump Media had given Blockchain.com the right to sell or lend the bitcoin backing a $200 million loan, part of $450 million the company borrowed against its coins this week.",
+   "Attention now turns to Friday's US jobs report at 13:30 UK, the last major data before the Fed meets."
   ]
  },
- "headline": "Bitcoin ended the US session near $59,300 as an Nvidia selloff and 5% yields weighed, and CryptoQuant warned of a slide toward $50,000 if demand stays weak. ZEC was flat near $785.",
- "spoken": "Cryptonaire Post, evening edition. Bitcoin ended the US session near fifty nine thousand three hundred dollars, a little lower than this afternoon. Nvidia fell about four percent after questions over chips reaching China, pulling tech down, and the ten year Treasury yield is still above five percent. CryptoQuant warned bitcoin could slide toward fifty thousand if demand stays weak. Zcash was flat near seven hundred and eighty five. Overnight, watch the next ETF flow figure. The Fed decides on Wednesday the ninth at seven in the evening UK time. Information only, not advice.",
+ "headline": "Bitcoin dropped to about $56,000 overnight as half-point Fed rise talk returned and $225 million of positions were liquidated in an hour. A first ETF inflow in eleven days did not stop the slide.",
+ "spoken": "Cryptonaire Post, morning edition. Bitcoin fell to about fifty six thousand dollars overnight and is near fifty seven thousand three hundred, around two thousand dollars below last night. Talk of a half point Fed rise next week returned, and about two hundred and twenty five million dollars of leveraged positions were wiped out in an hour before six in the morning UK time. US bitcoin funds took in about one hundred and ninety million dollars on Wednesday, ending a ten day run of outflows. Zcash fell about six percent to near seven hundred and forty dollars. Next up is Friday's US jobs report at one thirty in the afternoon. Information only, not advice.",
  "stories": [
+  {
+   "section": "BTC",
+   "impact": "🔴",
+   "confidence": "High",
+   "date": "2026-12-03",
+   "status": "Outlook changed",
+   "title": "Bitcoin falls to $56,000 overnight on half-point Fed talk",
+   "why": "Kraken shows a low of about $56,000 and a price near $57,300 at 06:34 UK, against about $59,300 at last night's edition and a 00:00 UTC open of $58,866. CoinDesk tied the drop to renewed talk of a 50 basis point Fed rise this month. This breaks below Decrypt's $55,500 to $60,000 support zone cited last night and moves closer to CryptoQuant's $53,000 realised-price support.",
+   "caveat": "No source gave odds for a half-point rise; Polymarket priced a quarter-point rise at about 95% on Wednesday.",
+   "note": {
+    "horizon": "swing",
+    "read": "The bounce above $60,000 has failed and the market is pricing a harsher Fed before the decision is known.",
+    "alt": "Thin Asian liquidity and forced selling may have exaggerated the move, as the ETF inflow shows some buyers returning.",
+    "change": "A strong close back above $59,000, or a soft jobs report on Friday that cools rise talk."
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares"
+    },
+    {
+     "name": "Kraken",
+     "url": "https://www.kraken.com/prices/bitcoin"
+    }
+   ]
+  },
+  {
+   "section": "BTC",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2026-12-03",
+   "status": "New",
+   "title": "$225 million liquidated in one hour, mostly bitcoin longs",
+   "why": "TokenPost reported $225 million of liquidations in the hour to 05:44 UK, including $142 million in bitcoin and $47 million in ether, mostly long positions. CoinGlass data cited by crypto.news showed about $290 million liquidated across 24 hours before that.",
+   "caveat": "Figures moved quickly; TokenPost's total rose from $144 million to $225 million within about 20 minutes.",
+   "note": {
+    "horizon": "intraday",
+    "read": "Forced selling of leveraged longs added to the overnight drop.",
+    "alt": "A flush of longs can leave less leverage to unwind, which sometimes steadies price.",
+    "change": "Another wave of liquidations below $56,000."
+   },
+   "sources": [
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/67534"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/why-bitcoin-price-down-today-etf-inflows-whale-selling/"
+    }
+   ]
+  },
+  {
+   "section": "ETFs",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2026-12-03",
+   "status": "Outlook changed",
+   "title": "ETF outflow streak ends at ten days with $190 million inflow",
+   "why": "US spot bitcoin ETFs took in a net $190.24 million on Wednesday, SoSoValue data showed according to crypto.news, ending a streak that began on 17 November and drained about $4.18 billion. Glassnode and Bitfinex estimated about 40% of the recent outflows were hedge funds unwinding the basis trade rather than bearish selling, Decrypt reported.",
+   "caveat": "Only one outlet carried Wednesday's figure at time of writing; an earlier Investing.com report described continued outflows intraday.",
+   "note": {
+    "horizon": "swing",
+    "read": "Fund selling may be easing, but the inflow was small against the streak and did not lift price.",
+    "alt": "One inflow day can be noise; a basis-trade unwind could resume.",
+    "change": "Several days of inflows in a row, or a return to large outflows."
+   },
+   "sources": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/why-bitcoin-price-down-today-etf-inflows-whale-selling/"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts"
+    }
+   ]
+  },
   {
    "section": "BTC",
    "impact": "🟠",
    "confidence": "High",
-   "date": "2026-12-02",
-   "status": "Developing",
-   "title": "Bitcoin ends US session near $59,300, still under $60,000",
-   "why": "Kraken shows about $59,300 at 21:30 UK, against $59,550 at the afternoon edition and a day open of about $59,640, with a 24-hour range of about $59,150 to $60,680. Decrypt put support near $55,500 and resistance at $63,165; the 50-day average is about $69,000.",
-   "note": {
-    "horizon": "intraday",
-    "read": "Another slow drift lower inside the same band, not a breakdown.",
-    "alt": "Extreme fear readings and basis-trade unwinds may mean much of the selling is mechanical and nearly done.",
-    "change": "A daily close under $59,000 would put the November low near $55,000 back in view; above $61,500 would restart the bounce."
-   },
-   "sources": [
-    {
-     "name": "Kraken",
-     "url": "https://www.kraken.com/prices/bitcoin"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms"
-    }
-   ]
-  },
-  {
-   "section": "Markets",
-   "impact": "🟠",
-   "confidence": "Medium",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "status": "New",
-   "title": "Nvidia falls about 4% over chips diverted to China",
-   "why": "Nvidia dropped about 4% to a low of $149.80 at the open after Rep. Gregory Meeks said Jensen Huang agreed in testimony that some chips had been diverted to China, Cointelegraph reported; Piper Sandler's Craig Johnson told CNBC chip stocks are in a bear market. Bitcoin has been moving with tech, so a chip selloff adds pressure.",
-   "caveat": "We could not confirm closing levels for the Nasdaq or S&P 500 at the time of writing.",
-   "note": {
-    "horizon": "swing",
-    "read": "A fresh shock to the AI trade adds to the rates pressure already on risk assets.",
-    "alt": "It may stay a single-stock story if the testimony brings no sanctions or export penalties.",
-    "change": "A second day of heavy chip losses, or a broad Nasdaq slide, would make this a wider risk-off driver."
-   },
-   "sources": [
-    {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks"
-    }
-   ]
-  },
-  {
-   "section": "BTC",
-   "impact": "🟠",
-   "confidence": "Medium",
-   "date": "2026-12-02",
-   "status": "New",
-   "title": "CryptoQuant: weak demand could take bitcoin toward $50,000",
-   "why": "CryptoQuant's Julio Moreno named $53,000 (realised price) as main support and $71,600 (200-day average) as resistance, The Block reported. Its 30-day apparent demand was -331,000 BTC on 29 November after -521,000 on 22 November, the weakest since January 2022, and the Coinbase premium has been negative for 86 days. Large holders of 1,000 to 10,000 BTC turned net buyers on a yearly basis on 22 November.",
-   "caveat": "An analyst scenario, not a forecast; Glassnode earlier put support at $54,000 to $59,000.",
-   "sources": [
-    {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/markets/2026-12-02-cryptoquant-bitcoin-price-could-fall-50000-if-demand-stays-weak-449531"
-    }
-   ]
-  },
-  {
-   "section": "Macro",
-   "impact": "🔴",
-   "confidence": "Medium",
-   "date": "2026-12-02",
-   "status": "No material change",
-   "title": "Yields stay above 5% ahead of Friday's jobs report",
-   "why": "The 10-year yield reached 5.09% and Brent crude $96.55, Cointelegraph reported; Fed rise odds for 9 December remain above 90%, as in the afternoon edition. Friday's payrolls at 13:30 UK are the next test.",
-   "sources": [
-    {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms"
-    }
-   ]
-  },
-  {
-   "section": "Whales",
-   "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-02",
-   "status": "Developing",
-   "title": "Binance apologises for $6.3 billion hack; safety fund half refilled",
-   "why": "Co-CEO Richard Teng apologised for the 29 October hack attributed to North Korea, CoinDesk reported. Binance says customers were made whole and withdrawals restored on 26 November; $2.7 billion to $3 billion of stolen funds were frozen. The SAFU fund holds $500 million in USDC, half its $1 billion target, with no date to refill it. The 18,270 stolen BTC remain a possible source of future selling if moved.",
+   "title": "Trump Media lets lender sell bitcoin behind $200 million loan",
+   "why": "Trump Media borrowed $450 million against its bitcoin from Coinbase ($250 million) and Blockchain.com ($200 million) to repurchase notes, according to its 2 December SEC filing summarised by TradingView. CoinDesk reported the Blockchain.com deal lets the lender sell or lend the pledged coins without asking, leaving Trump Media an unsecured claim if the lender failed.",
+   "caveat": "The amount of bitcoin pledged and any margin-call levels were not in the sources read.",
    "sources": [
     {
      "name": "CoinDesk",
-     "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open"
+     "url": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan"
+    },
+    {
+     "name": "TradingView",
+     "url": "https://www.tradingview.com/news/tradingview:47d6f39b8120a:0-trump-media-borrows-450-million-from-coinbase-and-blockchain-com-to-repurchase-notes/"
     }
    ]
   },
   {
    "section": "ZEC",
-   "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-02",
-   "status": "New",
-   "title": "ZEC flat near $785; grants fund debate heats up",
-   "why": "ZEC was about $785 on Kraken at 21:30 UK, unchanged from the afternoon and about 5% below the day open of $826. On the Zcash forum, a post argued Zcash Community Grants should become a finite fund after coinholders voted against continuing its stream; replies noted the relevant proposal is still a draft and the 8% stream still flows.",
-   "caveat": "Forum discussion, not a decision.",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-03",
+   "status": "Developing",
+   "title": "ZEC drops about 6% to near $740",
+   "why": "Kraken shows ZEC near $740 at 06:34 UK, down from about $785 at last night's edition, after a low of about $714. On the Zcash forum, a team posted a testnet demo of Zcrypt, private liquidity for shielded ZEC on Solana markets, seeking testers from 6 to 13 December.",
    "sources": [
     {
      "name": "Kraken",
@@ -138,56 +143,37 @@
     },
     {
      "name": "Zcash Community Forum",
-     "url": "https://forum.zcashcommunity.com/t/zcg-just-became-a-finite-fund-what-does-the-2026-data-say-we-need-to-change/59873"
+     "url": "https://forum.zcashcommunity.com/t/zcrypt-private-liquidity-for-shielded-zec-on-solana-markets-testnet-demo-looking-for-testers-dec-6-13"
     }
    ]
   },
   {
-   "section": "Policy",
-   "impact": "🟢",
+   "section": "Macro",
+   "impact": "🟠",
    "confidence": "Medium",
    "date": "2026-12-02",
    "status": "New",
-   "title": "South Korea delays crypto tax to 2029; wallet transfer reporting starts Thursday",
-   "why": "South Korea's parliament delayed its 22% crypto gains tax to January 2029, Cointelegraph reported, while from 3 December exchanges must report bitcoin sent abroad or to personal wallets to the Bank of Korea, Bitcoin Magazine reported. A reminder that tax reporting is tightening globally, as CARF does for UK holders from 2026.",
+   "title": "CoinShares sees bitcoin in a $60,000 to $90,000 range until inflation eases",
+   "why": "CoinShares' 2027 outlook said further Fed rises could cap bitcoin between $60,000 and $90,000 until inflation clearly falls, and that a sharp AI-stock selloff could weigh on bitcoin first, Cointelegraph reported. Bitcoin is now trading below the bottom of that range.",
    "sources": [
     {
      "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029"
-    },
-    {
-     "name": "Bitcoin Magazine",
-     "url": "https://bitcoinmagazine.com/news/south-korea-bitcoin-transfers-personal"
-    }
-   ]
-  },
-  {
-   "section": "Beyond",
-   "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-02",
-   "status": "New",
-   "title": "NSA urges faster shift to post-quantum cryptography",
-   "why": "The NSA told US national security system operators to speed up moving to post-quantum cryptography, The Block reported, while the White House said AI advances pose no immediate threat to current encryption. Coinbase said recent lattice research does not threaten Bitcoin today. A long-run issue for Bitcoin's signature scheme, not a near-term price driver.",
-   "sources": [
-    {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534"
+     "url": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares"
     }
    ]
   }
  ],
  "explained": {
-  "title": "What realised price means",
+  "title": "What a liquidation cascade is",
   "body": [
-   "Realised price is the average price at which every bitcoin last moved on chain, a rough measure of what the market as a whole paid. CryptoQuant puts it near $53,000.",
-   "When the price falls towards it, the average holder is close to break-even, which has often been where selling dries up. Below it, most holders are at a loss, and past bear markets have sometimes spent months there."
+   "Traders who borrow to bet on a rise post collateral. If price falls far enough, the exchange closes the position automatically by selling. Those forced sales push price lower, which can trigger the next batch of closures, so a fall feeds on itself for a short time.",
+   "That is why moves in thin overnight trading can be sharp. Once the leverage is cleared, the forced selling stops."
   ]
  },
  "investigating": [
-  "Will the ETF outflow streak reach eleven days? Evidence: Wednesday's figure from SoSoValue or Farside, due overnight.",
-  "Does the Nvidia testimony turn into a wider tech selloff? Evidence: Nasdaq and chip stocks on Thursday, and any US export action.",
-  "Does Friday's jobs report shift Fed pricing? Evidence: CME FedWatch odds before and after 13:30 UK on 4 December."
+  "Was Wednesday's ETF inflow real and lasting? Evidence: Farside's figure for 2 December and Thursday's flow, due overnight.",
+  "How much bitcoin does Trump Media's Blockchain.com loan rest on? Evidence: the full 8-K text on SEC EDGAR.",
+  "Does half-point Fed talk gain ground? Evidence: CME FedWatch odds before and after Friday's jobs report at 13:30 UK."
  ],
  "corrections": [],
  "ahead": [
@@ -222,5 +208,5 @@
    "what": "Zebra 7.1.0 Zcash nodes shut down; operators must be on 7.2.0"
   }
  ],
- "id": "2026-12-02-2132"
+ "id": "2026-12-03-0634"
 }
