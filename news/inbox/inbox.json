@@ -1,5 +1,25 @@
 [
 {
+"id": "2329947413746730",
+"title": "Strategy, Coinbase shares plunge as bitcoin hits realized price for first time since 2023",
+"link": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
+"published": "2026-12-03T14:49:09Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T15:07:26Z"
+},
+{
+"id": "fdea5cd3d8346890",
+"title": "GoMining Buys First Company-Owned Bitcoin Mine in Texas for $7 Million",
+"link": "https://bitcoinmagazine.com/news/gomining-buys-texas-bitcoin-mine",
+"published": "2026-12-03T14:45:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-03T15:07:26Z"
+},
+{
 "id": "9dc8d68a8274694b",
 "title": "Delta Execution Arguments: Adding programmability to Zcash, now formally verified!",
 "link": "https://forum.zcashcommunity.com/t/delta-execution-arguments-adding-programmability-to-zcash-now-formally-verified/59893",
@@ -68,6 +88,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-03T14:07:09Z"
+},
+{
+"id": "df32601320d5d504",
+"title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
+"link": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
+"published": "2026-12-03T14:01:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T15:07:26Z"
 },
 {
 "id": "2173375fb9339074",
@@ -4850,36 +4880,6 @@
 "first_seen": "2026-11-26T15:37:09Z"
 },
 {
-"id": "a17c382ca04fdbab",
-"title": "Authorities complete 2026 review of payments Memorandum of Understanding",
-"link": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026",
-"published": null,
-"source": "FCA",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-11-26T15:07:10Z"
-},
-{
-"id": "9609640c6d907be7",
-"title": "Elon Musk Says ‘Multiplanetary’ SpaceX Could Be Worth $118 Quintillion. Yes, Quintillion",
-"link": "https://decrypt.co/384043/elon-musk-says-multiplanetary-spacex-could-be-worth-118-quintillion-yes-quintillion",
-"published": "2026-11-26T14:38:55Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T15:07:10Z"
-},
-{
-"id": "9779dd534dfeb905",
-"title": "Cournot Raises $5M to Build AI-Native Oracle for Verifiable Intelligence",
-"link": "https://decrypt.co/384036/cournot-raises-5m-to-build-ai-native-oracle-for-verifiable-intelligence",
-"published": "2026-11-26T14:26:22Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T14:37:11Z"
-},
-{
 "id": "e6520a247e2b33f9",
 "title": "Financial Policy Committee Record – November 2026",
 "link": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
@@ -5098,16 +5098,6 @@
 "desk": "Policy",
 "kind": "official",
 "first_seen": "2026-11-26T18:07:09Z"
-},
-{
-"id": "c8279dbe23763a7a",
-"title": "Jefferson, Monetary Policy amid Frequent and Complex Shocks",
-"link": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
-"published": "2026-11-19T14:25:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-11-26T15:07:10Z"
 },
 {
 "id": "2d9adea4acffddf4",
@@ -5388,16 +5378,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-11-27T02:37:08Z"
-},
-{
-"id": "26d3012260db32ae",
-"title": "Bank rate increased to 4% - November 2026 Monetary Policy Summary and Minutes",
-"link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
-"published": "2026-11-05T12:00:00Z",
-"source": "Bank of England",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-11-26T15:07:10Z"
 },
 {
 "id": "8d5a24149ad723ae",
