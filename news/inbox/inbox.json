@@ -1,5 +1,25 @@
 [
 {
+"id": "370f087b539e40ab",
+"title": "Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion",
+"link": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
+"published": "2026-12-03T12:21:24Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T12:37:11Z"
+},
+{
+"id": "f47a804929a36463",
+"title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
+"link": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
+"published": "2026-12-03T12:10:56Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T12:37:11Z"
+},
+{
 "id": "9aa8f58181c4e76b",
 "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
 "link": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4728,36 +4748,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-26T12:37:17Z"
-},
-{
-"id": "915c8c3637250033",
-"title": "The courage to change",
-"link": "https://www.fca.org.uk/news/speeches/courage-change",
-"published": null,
-"source": "FCA",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-11-26T12:07:11Z"
-},
-{
-"id": "c7a7d067386ed010",
-"title": "UK Regulator Cites Binance Hack as It Plans Tougher DeFi Rules Than US and EU: Report",
-"link": "https://decrypt.co/384027/uk-regulator-cites-binance-hack-as-it-plans-tougher-defi-rules-than-us-and-eu-report",
-"published": "2026-11-26T11:50:23Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T12:07:11Z"
-},
-{
-"id": "e203303e80fb1129",
-"title": "Standard Chartered’s Zodia Custody suffers data breach: Report",
-"link": "https://cointelegraph.com/news/standard-chartered-zodia-suffers-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-26T11:37:06Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T12:07:11Z"
 },
 {
 "id": "e6520a247e2b33f9",
