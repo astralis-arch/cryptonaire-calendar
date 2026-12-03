@@ -1,5 +1,35 @@
 [
 {
+"id": "e39bf56333befc9d",
+"title": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
+"link": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
+"published": "2026-12-03T18:36:02Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T18:37:10Z"
+},
+{
+"id": "770038017757e637",
+"title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
+"link": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+"published": "2026-12-03T18:27:37Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T18:37:10Z"
+},
+{
+"id": "074fa49dda48c063",
+"title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+"link": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-03T18:06:57Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T18:37:10Z"
+},
+{
 "id": "d9687ed63876b4ff",
 "title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
 "link": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
@@ -4940,36 +4970,6 @@
 "first_seen": "2026-11-26T19:07:11Z"
 },
 {
-"id": "719568056a2ea4be",
-"title": "Spain moves to grant financial watchdog power to freeze crypto accounts",
-"link": "https://cointelegraph.com/news/spain-moves-grant-financial-watchdog-power-freeze-crypto-accounts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-26T18:26:31Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T18:37:09Z"
-},
-{
-"id": "48e81f6caab228d3",
-"title": "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
-"link": "https://decrypt.co/384079/bitcoin-holds-above-60k-as-death-cross-clouds-thanksgiving-recovery",
-"published": "2026-11-26T18:15:29Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T18:37:09Z"
-},
-{
-"id": "b064c2b2c510bc2a",
-"title": "Tokenized Anthropic Holders Doubled in 3 Days",
-"link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-11-26-tokenized-anthropic-holders-doubled-in-3-days-446013",
-"published": "2026-11-26T17:32:00Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T18:37:09Z"
-},
-{
 "id": "e6520a247e2b33f9",
 "title": "Financial Policy Committee Record – November 2026",
 "link": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
@@ -5178,6 +5178,16 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-12-03T16:37:09Z"
+},
+{
+"id": "3a68823c8daed0c3",
+"title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
+"link": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
+"published": "2026-11-19T14:39:02Z",
+"source": "SEC (press)",
+"desk": "Policy",
+"kind": "official",
+"first_seen": "2026-12-03T18:37:10Z"
 },
 {
 "id": "c8279dbe23763a7a",
