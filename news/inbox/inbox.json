@@ -1,5 +1,55 @@
 [
 {
+"id": "58b29ccfc4540552",
+"title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
+"link": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
+"published": "2026-12-03T20:36:28Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T20:37:11Z"
+},
+{
+"id": "8919ba3d0ad8a93e",
+"title": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
+"published": "2026-12-03T20:25:42Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T20:37:11Z"
+},
+{
+"id": "cf3193f8645bcc00",
+"title": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
+"link": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-03T20:19:09Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T20:37:11Z"
+},
+{
+"id": "86efdc0eccd07cdc",
+"title": "Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears",
+"link": "https://bitcoinmagazine.com/markets/strive-asst-stock-crypto-stocks-crash",
+"published": "2026-12-03T20:15:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-03T20:37:11Z"
+},
+{
+"id": "7b5641c394ca53f5",
+"title": "CFTC targets influencer marketing, gambling-like trading in proposed prediction market rules",
+"link": "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724",
+"published": "2026-12-03T20:12:56Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T20:37:11Z"
+},
+{
 "id": "07d2a5aa7412f80b",
 "title": "UTXO Management Locks Bitcoin in First Post-Quantum Vault by an Asset Manager",
 "link": "https://bitcoinmagazine.com/news/utxo-management-locks-bitcoin-in-first-post-quantum-vault-by-an-asset-manager",
@@ -8,6 +58,16 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-03T20:07:09Z"
+},
+{
+"id": "58868e8444c98f84",
+"title": "Brandon Green: Bitcoin Faces A “Final Boss” Moment in AI Breaking Cryptography",
+"link": "https://bitcoinmagazine.com/videos/brandon-green-bitcoin-faces-a-final-boss-moment-in-ai-breaking-cryptography",
+"published": "2026-12-03T20:00:30Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-03T20:37:11Z"
 },
 {
 "id": "36be3420d042ee67",
@@ -5008,26 +5068,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-26T21:07:09Z"
-},
-{
-"id": "9161092f585744e2",
-"title": "Japan weighs tighter oversight of DeFi, self-custodial wallets",
-"link": "https://cointelegraph.com/news/japan-tighter-oversight-defi-self-custodial-wallets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-26T20:05:18Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T20:37:08Z"
-},
-{
-"id": "de8d0e4b4528d21c",
-"title": "T.S. for ZCG Committee (December 2026)",
-"link": "https://forum.zcashcommunity.com/t/t-s-for-zcg-committee-december-2026/59695",
-"published": "2026-11-26T19:43:30Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-26T20:07:11Z"
 },
 {
 "id": "e6520a247e2b33f9",
