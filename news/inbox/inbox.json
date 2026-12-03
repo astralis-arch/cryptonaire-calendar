@@ -1,5 +1,65 @@
 [
 {
+"id": "915c8c3637250033",
+"title": "The courage to change",
+"link": "https://www.fca.org.uk/news/speeches/courage-change",
+"published": null,
+"source": "FCA",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-03T13:07:10Z"
+},
+{
+"id": "6e2ed4879df4ac66",
+"title": "Strategy Stock Plunges 18% to Lowest Since Early 2024 as Bitcoin Crashes",
+"link": "https://bitcoinmagazine.com/news/strategy-stock-plunges-18-bitcoin-crash",
+"published": "2026-12-03T12:55:28Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-03T13:07:10Z"
+},
+{
+"id": "41a498601c502595",
+"title": "AI, Quantum Computing & The Future of Zcash",
+"link": "https://forum.zcashcommunity.com/t/ai-quantum-computing-the-future-of-zcash/59890",
+"published": "2026-12-03T12:54:47Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-03T13:07:10Z"
+},
+{
+"id": "27904a883b055d18",
+"title": "Apple, Google and OpenAI Back NSA’s Urgent Push for Post-Quantum Encryption",
+"link": "https://bitcoinmagazine.com/news/tech-giants-back-nsa-post-quantum-push",
+"published": "2026-12-03T12:46:07Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-03T13:07:10Z"
+},
+{
+"id": "d440dc8e7ef65eb4",
+"title": "Bitcoin Price Crashes 15% to $50,800 as Quantum Fears Spread",
+"link": "https://bitcoinmagazine.com/markets/bitcoin-price-crashes-quantum-fears",
+"published": "2026-12-03T12:41:09Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-03T13:07:10Z"
+},
+{
+"id": "3620a124fdc2cb0c",
+"title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
+"link": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
+"published": "2026-12-03T12:38:49Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T13:07:10Z"
+},
+{
 "id": "370f087b539e40ab",
 "title": "Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion",
 "link": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
@@ -4718,36 +4778,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-26T13:07:10Z"
-},
-{
-"id": "08cf4c604dedaf14",
-"title": "Galaxy Research Withdraws Call That Bitcoin's Bear Market Is Over",
-"link": "https://decrypt.co/384030/galaxy-research-withdraws-call-that-bitcoins-bear-market-is-over",
-"published": "2026-11-26T12:26:08Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T12:37:17Z"
-},
-{
-"id": "b85d1add0a843679",
-"title": "Bitcoin ETFs are bleeding cash and the Fed is unlikely to help",
-"link": "https://www.coindesk.com/daybook-us/2026/11/26/bitcoin-etfs-are-bleeding-cash-and-the-fed-is-unlikely-to-help",
-"published": "2026-11-26T12:14:46Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T12:37:17Z"
-},
-{
-"id": "aec551095b6cd62d",
-"title": "Vitalik Buterin calls for verifiable chips as hardware wallet threats evolve",
-"link": "https://cointelegraph.com/news/vitalik-buterin-verifiable-chips-hardware-wallet-threats-evolve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-26T12:13:59Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T12:37:17Z"
 },
 {
 "id": "e6520a247e2b33f9",
