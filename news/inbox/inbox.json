@@ -1,5 +1,15 @@
 [
 {
+"id": "ac8d036ed28674b0",
+"title": "U.S. says AI discoveries affect cryptography in use. Is bitcoin's math at risk",
+"link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+"published": "2026-12-03T07:28:07Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-03T07:37:11Z"
+},
+{
 "id": "f9517e3f4250b540",
 "title": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing",
 "link": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
@@ -4728,16 +4738,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-26T08:07:09Z"
-},
-{
-"id": "325f2640907b4442",
-"title": "Zcash developers want users to move $300 million out of an older privacy system",
-"link": "https://www.coindesk.com/tech/2026/11/26/zcash-developers-want-users-to-move-usd300-million-out-of-an-older-privacy-system",
-"published": "2026-11-26T07:09:25Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-26T07:37:10Z"
 },
 {
 "id": "7486b0f51365d676",
