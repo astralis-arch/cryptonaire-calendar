@@ -1,5 +1,25 @@
 [
 {
+"id": "5c685d9e5389a86e",
+"title": "Federal Reserve Board announces approval of application by First Bancorp",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+"published": "2026-12-04T21:30:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-04T21:37:09Z"
+},
+{
+"id": "c40adbec8101067c",
+"title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
+"link": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-04T21:18:52Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T21:37:09Z"
+},
+{
 "id": "7d46a19398c48262",
 "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
 "link": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
@@ -38,6 +58,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-04T21:07:09Z"
+},
+{
+"id": "34c5240c116ee10d",
+"title": "Mark Moss: “All Signs Point to a Bottom” with Bitcoin Post-Quantum Fix Underway",
+"link": "https://bitcoinmagazine.com/videos/mark-moss-all-signs-point-to-a-bottom-with-bitcoin-post-quantum-fix-underway",
+"published": "2026-12-04T20:27:22Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-04T21:37:09Z"
 },
 {
 "id": "0aba0cc549c4e40f",
@@ -5258,26 +5288,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-27T22:07:08Z"
-},
-{
-"id": "1e5683fe07925969",
-"title": "Franklin Templeton makes room for HYPE in crypto index ETF",
-"link": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-27T21:15:29Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-27T21:37:07Z"
-},
-{
-"id": "4655f2966ead6c51",
-"title": "Could AI Break Bitcoin? Not Yet, Research Firm K33 Says",
-"link": "https://decrypt.co/384218/could-ai-break-bitcoin-not-yet-research-firm-k33-says",
-"published": "2026-11-27T20:46:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-27T21:07:09Z"
 },
 {
 "id": "2120f68b597f2294",
