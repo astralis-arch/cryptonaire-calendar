@@ -1,0 +1,219 @@
+{
+ "generated": "2026-12-04T16:32:00Z",
+ "mood": "risk-off",
+ "briefing": {
+  "developments": [
+   "Bitcoin briefly touched about $50,020 on Kraken and was near $50,800 at 16:30 UK, down about 2% since the morning edition and on course for a ninth straight weekly loss, CoinDesk reported.",
+   "The US unexpectedly lost 6,000 jobs in November against forecasts of a 90,000 gain, though unemployment fell to 4.0%; Treasury yields and the dollar eased on the news.",
+   "A global AI stock selloff, after a Wall Street Journal report that OpenAI missed its revenue target, sent Nasdaq 100 futures down about 2% and dragged bitcoin with it."
+  ],
+  "changed": "The pressure has broadened. This morning it was quantum fears and ETF selling; now an AI stock rout has joined in, and bitcoin has tested $50,000. The weak jobs report gave only a brief lift. ZEC is unchanged since the morning near $899.",
+  "question": "Does $50,000 hold into the weekend, and did ETF holders keep selling on Friday?",
+  "watch": "Friday's US spot bitcoin ETF flows, due after the US close tonight. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
+ },
+ "lead": {
+  "headline": "Bitcoin tests $50,000 as AI selloff joins quantum fears",
+  "standfirst": "Bitcoin fell to its lowest level since 2024 on Friday as a slump in AI shares added to the cryptography scare, while a surprise fall in US jobs gave only brief relief.",
+  "body": [
+   "Bitcoin dropped to about $50,020 on Kraken on Friday afternoon, its lowest since August 2024, and traded near $50,800 at 16:30 UK. CoinDesk reported it was down about 15% on the week and on course for a ninth straight weekly loss, matching the longest losing run on record.",
+   "The latest leg came as technology shares sold off worldwide. The Wall Street Journal reported that OpenAI ended November about 20% below its internal revenue target, according to CoinDesk. Nasdaq 100 futures fell about 2.2%, South Korea's Kospi lost 4.6% and gold fell 2.5%.",
+   "At 13:30 UK, the US Bureau of Labor Statistics reported that the economy lost 6,000 jobs in November, against forecasts of a 90,000 gain, CoinDesk reported. Unemployment fell to 4.0% as fewer people sought work. Bitcoin rose about $500 on the news before slipping back.",
+   "Glassnode called Thursday bitcoin's \"largest capitulation day ever\", with about $4 billion of losses locked in by holders, The Block reported. Standard Chartered halved its long-term bitcoin forecasts, citing AI and quantum risks to older wallets, Decrypt reported.",
+   "Friday's ETF flow figures are due after the US close. The Federal Reserve announces its rate decision on Wednesday at 19:00 UK."
+  ]
+ },
+ "headline": "Bitcoin tested $50,000 as an AI stock selloff piled onto quantum fears, and was near $50,800 by 16:30 UK. A surprise fall in US jobs gave only brief relief; Friday's ETF flows and next week's Fed decision are next.",
+ "spoken": "Cryptonaire Post, afternoon edition. Bitcoin briefly touched fifty thousand dollars, its lowest since August twenty twenty-four, and was near fifty thousand eight hundred at half past four, down about two per cent since this morning. A worldwide slump in AI shares, after a report that OpenAI missed its revenue target, added to the quantum worries. The US unexpectedly lost six thousand jobs in November, which gave bitcoin only a brief lift. Standard Chartered halved its long-term bitcoin forecasts. Zcash is little changed near nine hundred dollars. Next, Friday's fund flows tonight and the Fed decision on Wednesday at seven in the evening. Information only, not advice.",
+ "stories": [
+  {
+   "section": "BTC",
+   "impact": "🔴",
+   "confidence": "High",
+   "date": "2026-12-04",
+   "status": "Developing",
+   "title": "Bitcoin tests $50,000, lowest since August 2024",
+   "why": "Kraken shows a low of about $50,020 on Friday and a price near $50,800 at 16:30 UK, down about 2% since the morning edition and below Thursday's low of about $50,730. CoinDesk said bitcoin is down about 15% on the week, heading for a ninth straight weekly loss, and has fallen below its realised price of about $52,900 (the average price at which coins last moved). Liquidations eased about 20% to $1.5 billion over 24 hours, per CoinDesk.",
+   "caveat": "Reported intraday lows differ by venue and time, from about $50,000 to $51,100.",
+   "note": {
+    "horizon": "swing",
+    "read": "The morning's question was whether selling would ease once the quantum headlines quietened; instead a second, unrelated shock (AI shares) arrived, and bitcoin traded as a risk asset alongside tech.",
+    "alt": "Falling open interest alongside high volume suggests churn and forced selling rather than fresh bets against bitcoin, which can exhaust itself quickly.",
+    "change": "A daily close back above about $52,900 (the realised price) would ease the picture; a clean break below $50,000 would mark a new leg down."
+   },
+   "sources": [
+    {
+     "name": "Kraken",
+     "url": "https://www.kraken.com/prices/bitcoin"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally"
+    }
+   ]
+  },
+  {
+   "section": "Markets",
+   "impact": "🔴",
+   "confidence": "Medium",
+   "date": "2026-12-04",
+   "status": "New",
+   "title": "OpenAI revenue miss sparks global AI share selloff",
+   "why": "The Wall Street Journal reported that OpenAI ended November with about $50 billion of annualised revenue, roughly 20% below its internal target, and has pushed its stock-market debut into the new year, CoinDesk reported. Nasdaq 100 futures fell about 2.2%, Samsung and SK Hynix lost more than 6%, and gold and silver also fell. The dollar index rose above 105.",
+   "note": {
+    "horizon": "intraday",
+    "read": "Bitcoin is now trading with tech shares, so an AI-led equity slump adds a second source of selling on top of the quantum story.",
+    "alt": "Gold and silver falling too suggests broad de-risking and margin calls rather than a verdict on crypto specifically.",
+    "change": "A recovery in Nasdaq at or after the US open would remove one source of pressure."
+   },
+   "sources": [
+    {
+     "name": "CoinDesk (WSJ report)",
+     "url": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff"
+    }
+   ]
+  },
+  {
+   "section": "Macro",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-04",
+   "status": "Outlook changed",
+   "title": "US unexpectedly loses 6,000 jobs in November",
+   "why": "Payrolls fell by 6,000 against a forecast gain of 90,000, and September was revised down to just 3,000, CoinDesk reported. Unemployment fell to 4.0% as fewer people sought work, and pay rose 0.2%, below forecasts. The 10-year Treasury yield fell to 5.04% and the dollar slipped 0.3%; a quarter-point Fed hike next week is still widely expected.",
+   "note": {
+    "horizon": "swing",
+    "read": "A weak jobs report with softer pay makes a bigger, half-point Fed hike less likely, which removes one tail risk before Wednesday.",
+    "alt": "Lower unemployment and continued inflation may let the Fed stick to its tightening path regardless.",
+    "change": "Fed officials or CPI next Thursday signalling a pause would change the rate outlook."
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4"
+    }
+   ]
+  },
+  {
+   "section": "ETFs",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-03",
+   "status": "Developing",
+   "title": "Glassnode calls Thursday the largest capitulation day ever",
+   "why": "Holders locked in about $4 billion of losses on Thursday, above the $3.2 billion peak of June 2022, almost all from coins bought in the past two years, Glassnode said via The Block. Spot bitcoin ETFs traded more than $10 billion that day alongside the $716 million outflow. Friday's flows are not yet published.",
+   "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks"
+    }
+   ]
+  },
+  {
+   "section": "Protocol",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-04",
+   "status": "Developing",
+   "title": "Industry pushes back on quantum fears as rivals reprioritise",
+   "why": "The Bitcoin Security Consortium, backed by BlackRock, Coinbase, Fidelity Digital Assets and Strategy, said it knows of no public practical attack on bitcoin's curve and asked for the undisclosed findings to be shared, Bitcoin Magazine reported. Ethereum developers shelved a planned feature to put quantum-safe accounts first, CoinDesk reported. Espresso Systems published an unaudited method for quantum-safe bitcoin payments that needs no rule change, The Block reported.",
+   "caveat": "Experts still disagree: cryptographer Filippo Valsorda read the official warning as meaning such curves may be weaker than thought; former NSA official Rob Joyce disagreed.",
+   "sources": [
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/bitcoin-security-consortium-valsorda"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625"
+    }
+   ]
+  },
+  {
+   "section": "BTC",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-04",
+   "status": "New",
+   "title": "Standard Chartered halves long-term bitcoin forecasts",
+   "why": "The bank's Geoffrey Kendrick halved forecasts for 2027 to 2030 and cut end-2026 to $60,000, citing AI and quantum risk to about 2 million BTC held in wallets with exposed public keys, Decrypt reported. He called fears of the network itself being broken largely a misconception. It is a sign of how far big-bank sentiment has shifted, not a guide to price.",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks"
+    }
+   ]
+  },
+  {
+   "section": "ZEC",
+   "impact": "🟢",
+   "confidence": "High",
+   "date": "2026-12-04",
+   "status": "Developing",
+   "title": "ZEC steady near $899; quantum recovery plan for transparent coins drafted",
+   "why": "Kraken shows ZEC near $899 at 16:30 UK, flat since the morning after a dip to about $861. On the Zcash forum, a draft proposal (Amber, for ZIP 2007) set out how transparent ZEC could be recovered if today's signatures were ever switched off after an attack. It is an unadopted draft asking for review.",
+   "sources": [
+    {
+     "name": "Kraken",
+     "url": "https://www.kraken.com/prices/zcash"
+    },
+    {
+     "name": "Zcash Community Forum",
+     "url": "https://forum.zcashcommunity.com/t/zip-proposal-amber-quantum-recoverability-for-transparent-funds-draft-text-for-zip-2007/59912"
+    }
+   ]
+  }
+ ],
+ "explained": {
+  "title": "What the realised price is",
+  "body": [
+   "The realised price is the average price at which every bitcoin last moved on the blockchain, a rough guide to what holders paid. CoinDesk put it near $52,900.",
+   "When the market price falls below it, the average holder is sitting on a loss. In past cycles that has coincided with heavy loss-taking and capitulation, though it does not mark a bottom on its own."
+  ]
+ },
+ "investigating": [
+  "Did ETF holders keep selling on Friday? Evidence: Farside and SoSoValue figures after the US close.",
+  "Will the Fed soften its message after a weak jobs report? Evidence: the statement and projections on Wednesday 9 December.",
+  "What did the AI labs actually find? Evidence: a technical paper or official statement naming the algorithms affected."
+ ],
+ "corrections": [],
+ "ahead": [
+  {
+   "when": "Wed 9 Dec",
+   "impact": "🟢",
+   "what": "Grayscale bitcoin ETF lists in Abu Dhabi"
+  },
+  {
+   "when": "Wed 9 Dec 19:00 UK",
+   "impact": "🔴",
+   "what": "Fed rate decision and projections"
+  },
+  {
+   "when": "Thu 10 Dec 13:30 UK",
+   "impact": "🔴",
+   "what": "US CPI (November)"
+  },
+  {
+   "when": "About Thu 10 Dec",
+   "impact": "🟠",
+   "what": "Zebra 7.1.0 Zcash nodes shut down; operators must be on 7.2.0"
+  },
+  {
+   "when": "Fri 11 Dec",
+   "impact": "🟠",
+   "what": "US government funding deadline (shutdown risk, unconfirmed)"
+  },
+  {
+   "when": "About Fri 11 Dec",
+   "impact": "🟢",
+   "what": "Bitcoin difficulty adjustment, about 5% lower expected"
+  }
+ ]
+}
