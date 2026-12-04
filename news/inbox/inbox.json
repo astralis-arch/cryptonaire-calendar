@@ -1,5 +1,35 @@
 [
 {
+"id": "faa3bfe3725b46ea",
+"title": "Metaplanet Opens Door to Selling 15% of Its Bitcoin, Drops 100,000 BTC Goal",
+"link": "https://bitcoinmagazine.com/news/metaplanet-sell-15-percent-bitcoin",
+"published": "2026-12-04T13:02:01Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-04T13:07:10Z"
+},
+{
+"id": "4a98c164c61c5f15",
+"title": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
+"published": "2026-12-04T12:39:57Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T13:07:10Z"
+},
+{
+"id": "2b83ef5e6a3bf45e",
+"title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+"link": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-04T12:38:40Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T13:07:10Z"
+},
+{
 "id": "6b4e1bc2f2219d03",
 "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
 "link": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
@@ -268,6 +298,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-04T01:07:28Z"
+},
+{
+"id": "7d4f77f99c89df88",
+"title": "Bitcoin Optech Newsletter #434",
+"link": "https://bitcoinops.org/en/newsletters/2026/12/04/",
+"published": "2026-12-04T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-04T13:07:10Z"
 },
 {
 "id": "102f8d285c1e8cf3",
