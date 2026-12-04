@@ -1,5 +1,55 @@
 [
 {
+"id": "0ab0b8b59d8114da",
+"title": "Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi",
+"link": "https://bitcoinmagazine.com/news/open-source-bitcoin-mining-lab-nairobi",
+"published": "2026-12-04T17:30:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-04T17:37:11Z"
+},
+{
+"id": "9636ff37fa747f2b",
+"title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+"link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-04T17:18:57Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T17:37:11Z"
+},
+{
+"id": "de217c20ba902392",
+"title": "Strategy (MSTR), Strive (ASST) Slide Again As Bitcoin Flirts with Below $50,000",
+"link": "https://bitcoinmagazine.com/markets/crypto-stocks-strategy-strive-slide",
+"published": "2026-12-04T17:18:36Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-04T17:37:11Z"
+},
+{
+"id": "a557843c428e27ce",
+"title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+"link": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+"published": "2026-12-04T17:11:04Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T17:37:11Z"
+},
+{
+"id": "de73e3d12a67f359",
+"title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+"link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-04T17:02:57Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T17:37:11Z"
+},
+{
 "id": "cd308209977b9106",
 "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
 "link": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
