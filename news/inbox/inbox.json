@@ -1,5 +1,15 @@
 [
 {
+"id": "928d192134844c98",
+"title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+"link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+"published": "2026-12-04T18:44:59Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T19:07:17Z"
+},
+{
 "id": "fa3272bc3326d404",
 "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
 "link": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
@@ -5190,26 +5200,6 @@
 "first_seen": "2026-11-27T19:37:11Z"
 },
 {
-"id": "8dc1f076e45c0302",
-"title": "$7 Billion in Bitcoin Options Just Expired: Here’s What It Means",
-"link": "https://decrypt.co/384154/7-billion-bitcoin-options-just-expired-what-it-means",
-"published": "2026-11-27T18:16:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-27T18:37:10Z"
-},
-{
-"id": "4ff74dbbccd96ef2",
-"title": "CryptoQuant says bitcoin price recovery needs USDT supply growth",
-"link": "https://www.theblock.co/news/markets/2026-11-27-cryptoquant-bitcoin-price-recovery-usdt-supply-growth-447560",
-"published": "2026-11-27T18:13:45Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-27T18:37:10Z"
-},
-{
 "id": "2120f68b597f2294",
 "title": "Bitcoin Optech Newsletter #433",
 "link": "https://bitcoinops.org/en/newsletters/2026/11/27/",
@@ -5598,16 +5588,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-11-28T00:37:15Z"
-},
-{
-"id": "9c459691928d5f6a",
-"title": "Bitcoin Optech Newsletter #431",
-"link": "https://bitcoinops.org/en/newsletters/2026/11/13/",
-"published": "2026-11-13T00:00:00Z",
-"source": "Bitcoin Optech",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-11-27T18:37:10Z"
 },
 {
 "id": "82ba770a292c7512",
