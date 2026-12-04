@@ -1,5 +1,25 @@
 [
 {
+"id": "6b4e1bc2f2219d03",
+"title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
+"link": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
+"published": "2026-12-04T12:27:35Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T12:37:19Z"
+},
+{
+"id": "2080d81b4589b8d9",
+"title": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
+"link": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
+"published": "2026-12-04T12:17:26Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T12:37:19Z"
+},
+{
 "id": "bf5e020607fca818",
 "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
 "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
@@ -5048,56 +5068,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-27T13:07:10Z"
-},
-{
-"id": "0aaa1f98bb3e988d",
-"title": "Austria-supervised crypto firms report 20.4B euros in H1 trading volume",
-"link": "https://cointelegraph.com/news/austria-supervised-crypto-firms-report-204b-h1-volume?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-27T12:20:00Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-27T12:37:10Z"
-},
-{
-"id": "1dffcb635d585b6a",
-"title": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
-"link": "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13",
-"published": "2026-11-27T12:16:07Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-27T12:37:10Z"
-},
-{
-"id": "d8bcea19df5549bc",
-"title": "Grant Application: BlaBlaWatt: Open-Source R&D Lab for Converting Solar Energy Surplus into Zcash (ZEC)",
-"link": "https://forum.zcashcommunity.com/t/grant-application-blablawatt-open-source-r-d-lab-for-converting-solar-energy-surplus-into-zcash-zec/59712",
-"published": "2026-11-27T12:14:26Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-27T12:37:10Z"
-},
-{
-"id": "da51f2da58eae8dc",
-"title": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
-"link": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound",
-"published": "2026-11-27T11:45:47Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-27T12:07:15Z"
-},
-{
-"id": "1c75fb617e685292",
-"title": "Live news: Bitcoin rebounds above $61,000 as AI stocks lead premarket gains",
-"link": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
-"published": "2026-11-27T11:34:37Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-27T12:07:15Z"
 },
 {
 "id": "2120f68b597f2294",
