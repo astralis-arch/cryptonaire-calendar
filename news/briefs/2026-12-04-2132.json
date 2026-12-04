@@ -1,0 +1,161 @@
+{
+ "generated": "2026-12-04T21:32:00Z",
+ "mood": "risk-off",
+ "briefing": {
+  "developments": [
+   "Bitcoin broke below $50,000 after 18:00 UK, touched about $47,420 on Kraken and was near $48,050 at 21:30 UK, down about 5% since the afternoon edition and about 9% on the day.",
+   "Fear gauges hit records: CoinMarketCap's Fear and Greed Index read 4, its lowest ever, and Deribit's 30-day implied volatility jumped to 95.6, the highest since the FTX collapse, CoinDesk and Decrypt reported.",
+   "Zcash developers set out a three-step plan to move Zcash to post-quantum cryptography; ZEC rose about 6% since the afternoon to near $957 on Kraken."
+  ],
+  "changed": "The afternoon's question was whether $50,000 would hold; it did not. Bitcoin is about $2,750 lower than at 16:30 UK and has given up all its gains since the US spot ETFs launched, CoinDesk said. ZEC has moved the other way, up from about $899.",
+  "question": "Is this forced selling close to exhausted, or the start of a new leg lower over the weekend, when markets are thinner?",
+  "watch": "Friday's US spot bitcoin ETF flows (Farside, overnight). The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
+ },
+ "lead": {
+  "headline": "Bitcoin breaks $50,000 as fear gauge hits record low",
+  "standfirst": "Bitcoin fell below $50,000 for the first time since 2024 on Friday evening, as AI and quantum fears, a tech-share slump and heavy exchange inflows combined.",
+  "body": [
+   "Bitcoin fell through $50,000 on Friday evening and touched about $47,420 on Kraken, before trading near $48,050 at 21:30 UK. That was down about 9% on the day and about 18% over the week, according to The Block, and left bitcoin below the level at which the US spot ETFs launched, CoinDesk reported.",
+   "The drop came as US technology shares slid. The Nasdaq was down about 2% and the S&P 500 about 1% late in the session, CoinDesk reported, with Nvidia off more than 7%. Liquidations of leveraged positions topped $1 billion over 24 hours, mostly bets on rising prices, according to CoinGlass data cited by The Block.",
+   "About 133,000 bitcoin, worth roughly $6.9 billion, moved onto exchanges by Friday morning, the most in a day since the FTX collapse in 2022, CryptoQuant data cited by Cointelegraph showed. Inflows can signal intent to sell but are not proof of sales.",
+   "CoinMarketCap's Fear and Greed Index read 4 out of 100, its lowest on record, Decrypt reported. Deribit's implied volatility index nearly doubled in two days to 95.6, CoinDesk said.",
+   "Friday's ETF flow figures are due overnight. The Federal Reserve announces its rate decision on Wednesday at 19:00 UK, followed by US inflation data on Thursday."
+  ]
+ },
+ "headline": "Bitcoin broke below $50,000, touching about $47,400, as fear gauges hit record lows and exchange inflows reached a four-year high. ZEC rose about 6% after Zcash developers set out a post-quantum plan.",
+ "spoken": "Cryptonaire Post, evening edition. Bitcoin broke below fifty thousand dollars this evening for the first time since twenty twenty-four, touching about forty-seven thousand four hundred and sitting near forty-eight thousand at half past nine, down about nine per cent on the day. US tech shares fell again, liquidations topped a billion dollars, and a widely watched fear gauge hit its lowest reading ever. Zcash went the other way, up about six per cent to near nine hundred and fifty-seven dollars, after its developers set out a plan to move to quantum-safe cryptography. Next, Friday's fund flows overnight and the Fed decision on Wednesday at seven in the evening. Information only, not advice.",
+ "stories": [
+  {
+   "section": "BTC",
+   "impact": "🔴",
+   "confidence": "High",
+   "date": "2026-12-04",
+   "status": "Outlook changed",
+   "title": "Bitcoin breaks below $50,000, touches about $47,400",
+   "why": "Kraken shows a low of about $47,420 and a price near $48,050 at 21:30 UK, down about 5% since the afternoon edition and about 9% from the day's open of $52,760. The Block put the weekly fall near 18% and 24-hour liquidations above $1 billion, about $706 million of them long positions (CoinGlass). CoinDesk said bitcoin is about 30% below its 200-week average, which has happened only once before, in the March 2020 crash.",
+   "caveat": "Reported lows differ by venue and time, from about $47,400 to $48,900; The Block's own article gives both February and August 2024 as the last time bitcoin was this low.",
+   "note": {
+    "horizon": "swing",
+    "read": "The afternoon's line in the sand ($50,000) gave way after the US jobs bounce faded and tech shares slid into the close; the realised price near $53,000 is now well above, so the average holder is under water.",
+    "alt": "Record-low sentiment, a very oversold reading (Decrypt put RSI near 15) and spiking implied volatility often come near the end of forced selling rather than the start.",
+    "change": "Recovering $50,000 and holding it through the weekend would point to exhaustion; a move towards the $45,600 area Decrypt flagged as next support would mark a new leg."
+   },
+   "sources": [
+    {"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"},
+    {"name": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679"},
+    {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"}
+   ]
+  },
+  {
+   "section": "Markets",
+   "impact": "🔴",
+   "confidence": "High",
+   "date": "2026-12-04",
+   "status": "Developing",
+   "title": "Fear gauges at records as volatility jumps to FTX-era levels",
+   "why": "CoinMarketCap's Fear and Greed Index hit 4 out of 100, its lowest on record, and Alternative.me's bitcoin index fell to 6, near its all-time low of 5, Decrypt reported. Deribit's 30-day implied volatility (DVOL) rose to 95.6 from 45.6 two days earlier, its highest since November 2022, CoinDesk reported.",
+   "note": {
+    "horizon": "intraday",
+    "read": "Options traders are now paying up for protection, which means sharp moves in either direction are priced in over the weekend.",
+    "alt": "Extreme fear readings have marked bottoms before, but they can stay extreme for weeks in a bear market.",
+    "change": "Implied volatility falling back while price holds would suggest the panic is passing."
+   },
+   "sources": [
+    {"name": "Decrypt", "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low"},
+    {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"}
+   ]
+  },
+  {
+   "section": "Whales",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2026-12-04",
+   "status": "New",
+   "title": "Exchange inflows highest since FTX collapse",
+   "why": "About 133,000 BTC (roughly $6.9 billion) moved onto exchanges by Friday morning, the largest daily inflow since November 2022, when it peaked near 160,000 BTC, CryptoQuant data cited by Cointelegraph showed. On Base, about $101 million of cbBTC collateral was liquidated on Morpho on Thursday across 3,187 wallets (Bitquery).",
+   "caveat": "Coins sent to an exchange are not necessarily sold.",
+   "sources": [
+    {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses"}
+   ]
+  },
+  {
+   "section": "ZEC",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-04",
+   "status": "Outlook changed",
+   "title": "Zcash sets out faster post-quantum plan; ZEC up about 6%",
+   "why": "ZODL (Zcash Open Development Lab), in a statement reposted on the Zcash forum, said three network upgrades will bring post-quantum signatures for transparent coins and begin retiring older shielded pools, then add post-quantum encryption, then a new post-quantum shielded pool. It said there is no known active exploitation of Zcash, and that specs and dates are not final. Kraken shows ZEC near $957 at 21:30 UK, up from about $899 at the afternoon edition, while bitcoin fell.",
+   "caveat": "No activation dates are set; the plan involves several teams working on different approaches.",
+   "note": {
+    "horizon": "swing",
+    "read": "ZEC is being treated as a relative haven within crypto on the quantum story, as it already has a recovery mechanism (Ironwood) and now a published path.",
+    "alt": "A small, thinly traded market can rise on a headline and give it back quickly once bitcoin stabilises.",
+    "change": "Published specs and dates would firm up the plan; ZEC falling back with bitcoin would show the move was short-lived."
+   },
+   "sources": [
+    {"name": "Zcash Community Forum", "url": "https://forum.zcashcommunity.com/t/zcash-s-transition-to-post-quantum-security/59915"},
+    {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"}
+   ]
+  },
+  {
+   "section": "Markets",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2026-12-04",
+   "status": "Developing",
+   "title": "Nasdaq down about 2% as Nvidia slides more than 7%",
+   "why": "Late in the US session the Nasdaq was down about 2% and the S&P 500 about 1%, CoinDesk reported. Nvidia fell more than 7% after chief executive Jensen Huang's contested Senate testimony on Thursday and a report it would miss the deadline for its quarterly filing, adding to Friday's OpenAI-led AI selloff.",
+   "caveat": "Figures were taken shortly before the 21:00 UK close; final closing levels not yet confirmed.",
+   "sources": [
+    {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"}
+   ]
+  },
+  {
+   "section": "ETFs",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-04",
+   "status": "New",
+   "title": "Trump Media's bitcoin-backed loan comes under pressure",
+   "why": "Trump Media's $200 million Blockchain.com loan started at 74% loan-to-value and can be liquidated at 87%, about a 15% bitcoin fall, CoinDesk calculated. The company has not said whether it posted more collateral. DJT shares fell 10.3%. A forced sale would be small next to ETF flows but shows the pressure on bitcoin-holding companies.",
+   "sources": [
+    {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan"}
+   ]
+  },
+  {
+   "section": "Protocol",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-04",
+   "status": "No material change",
+   "title": "Bitcoin developers still target January for quantum proposals",
+   "why": "Nine bitcoin developers called post-quantum signatures their top priority, aiming to publish proposals by the end of January, The Block reported. Nothing new since the afternoon edition beyond more commentary, including Elon Musk saying he sees no immediate risk from AI.",
+   "sources": [
+    {"name": "The Block", "url": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176"}
+   ]
+  }
+ ],
+ "explained": {
+  "title": "What implied volatility tells you",
+  "body": [
+   "Implied volatility is the size of price swings that options traders are paying for, worked out from option prices. Deribit's DVOL index expresses it as an expected yearly move: a reading of 95 implies daily moves of roughly 5% are being priced.",
+   "It rises when traders rush to buy protection, so spikes tend to come during panics. It says how big moves might be, not which way."
+  ]
+ },
+ "investigating": [
+  "Did ETF holders sell again on Friday after Thursday's $716 million outflow? Evidence: Farside and SoSoValue figures overnight.",
+  "Has Trump Media posted more collateral or had bitcoin sold? Evidence: a company filing or statement.",
+  "Will ZEC's move against bitcoin hold? Evidence: price over the weekend and any published upgrade specs or dates."
+ ],
+ "corrections": [],
+ "ahead": [
+  {"when": "Sat 5 to Sun 6 Dec", "impact": "🟠", "what": "Weekend trading: thinner markets, no ETF flows"},
+  {"when": "Wed 9 Dec", "impact": "🟢", "what": "Grayscale bitcoin ETF lists in Abu Dhabi"},
+  {"when": "Wed 9 Dec 19:00 UK", "impact": "🔴", "what": "Fed rate decision and projections"},
+  {"when": "Thu 10 Dec 13:30 UK", "impact": "🔴", "what": "US CPI (November)"},
+  {"when": "About Thu 10 Dec", "impact": "🟠", "what": "Zebra 7.1.0 Zcash nodes shut down; operators must be on 7.2.0"},
+  {"when": "Fri 11 Dec", "impact": "🟠", "what": "US government funding deadline (shutdown risk, unconfirmed)"},
+  {"when": "About Fri 11 Dec", "impact": "🟢", "what": "Bitcoin difficulty adjustment, about 5% lower expected"}
+ ]
+}
