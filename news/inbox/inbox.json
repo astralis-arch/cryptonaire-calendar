@@ -1,5 +1,35 @@
 [
 {
+"id": "1b2ba1475d2b75c0",
+"title": "Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears",
+"link": "https://bitcoinmagazine.com/news/standard-chartered-bitcoin-forecast-60000",
+"published": "2026-12-04T19:56:15Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-04T20:07:11Z"
+},
+{
+"id": "c8ffcf1e82cea0a3",
+"title": "Token Terminal to acquire Artemis’ crypto data business",
+"link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-04T19:52:10Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T20:07:11Z"
+},
+{
+"id": "27d5cb337d6152c2",
+"title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
+"published": "2026-12-04T19:40:40Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T20:07:11Z"
+},
+{
 "id": "ac7713f21ddd0ce6",
 "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
 "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
@@ -5178,36 +5208,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-27T21:07:09Z"
-},
-{
-"id": "6aa9470303fff809",
-"title": "Did Tachyon \"break\" public auditing? No, and I want to correct how I framed this",
-"link": "https://forum.zcashcommunity.com/t/did-tachyon-break-public-auditing-no-and-i-want-to-correct-how-i-framed-this/59726",
-"published": "2026-11-27T20:04:12Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-27T20:07:10Z"
-},
-{
-"id": "509835f86ae73a97",
-"title": "Price Predictions Page",
-"link": "https://forum.zcashcommunity.com/t/price-predictions-page/59725",
-"published": "2026-11-27T19:54:13Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-27T20:07:10Z"
-},
-{
-"id": "dc5658eb878e674a",
-"title": "4 Scary Bitcoin Charts That Suggest This Bear Market Is Different",
-"link": "https://decrypt.co/384177/bitcoin-4-scary-charts-crypto-winter-bear-market",
-"published": "2026-11-27T19:46:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-27T20:07:10Z"
 },
 {
 "id": "2120f68b597f2294",
