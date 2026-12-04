@@ -1,5 +1,45 @@
 [
 {
+"id": "0165a4590addbc74",
+"title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+"link": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+"published": "2026-12-04T13:32:32Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T13:37:09Z"
+},
+{
+"id": "3652e4f1945aab59",
+"title": "Bitcoin Security Consortium Says No Public Attack Threatens Bitcoin’s Curve",
+"link": "https://bitcoinmagazine.com/news/bitcoin-security-consortium-valsorda",
+"published": "2026-12-04T13:30:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-04T13:37:09Z"
+},
+{
+"id": "9c88485b7b144b48",
+"title": "Bitcoin Price Holds Near $52,000 After Overnight Test of $50,000",
+"link": "https://bitcoinmagazine.com/markets/bitcoin-price-50000-test-jobs-report",
+"published": "2026-12-04T13:26:57Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-04T13:37:09Z"
+},
+{
+"id": "9e8bd37849be77e6",
+"title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
+"link": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
+"published": "2026-12-04T13:17:47Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T13:37:09Z"
+},
+{
 "id": "faa3bfe3725b46ea",
 "title": "Metaplanet Opens Door to Selling 15% of Its Bitcoin, Drops 100,000 BTC Goal",
 "link": "https://bitcoinmagazine.com/news/metaplanet-sell-15-percent-bitcoin",
@@ -8,6 +48,16 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-04T13:07:10Z"
+},
+{
+"id": "c52eaf8e5fec4bbb",
+"title": "BlackRock says L2 fee sharing may improve Ether value accrual",
+"link": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-04T13:01:00Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T13:37:09Z"
 },
 {
 "id": "4a98c164c61c5f15",
@@ -5098,16 +5148,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-11-27T13:37:10Z"
-},
-{
-"id": "ed7583ca5958f9e2",
-"title": "Brazil’s stock exchange pushes stablecoin launch back to 2027",
-"link": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-27T12:39:54Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-27T13:07:10Z"
 },
 {
 "id": "2120f68b597f2294",
