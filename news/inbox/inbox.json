@@ -5110,16 +5110,6 @@
 "first_seen": "2026-11-27T15:07:09Z"
 },
 {
-"id": "101a6c5bdb2500fc",
-"title": "AI math breakthroughs revive Bitcoin security fears, but practical threat remains unproven: K33",
-"link": "https://www.theblock.co/news/ecosystems/2026-11-27-ai-math-breakthroughs-revive-bitcoin-security-fears-but-practical-threat-remains-unproven-k33-447549",
-"published": "2026-11-27T14:24:21Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-27T14:37:10Z"
-},
-{
 "id": "2120f68b597f2294",
 "title": "Bitcoin Optech Newsletter #433",
 "link": "https://bitcoinops.org/en/newsletters/2026/11/27/",
@@ -5240,14 +5230,14 @@
 "first_seen": "2026-11-27T16:07:10Z"
 },
 {
-"id": "b31d9867d890f456",
-"title": "Waller, Opening Remarks",
-"link": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
-"published": "2026-11-20T13:25:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
+"id": "cf7a4b242930c0a0",
+"title": "Zcon7 Recap",
+"link": "https://zfnd.org/zcon7-recap/",
+"published": "2026-11-20T12:46:49Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
 "kind": "official",
-"first_seen": "2026-11-27T14:37:10Z"
+"first_seen": "2026-12-04T14:42:33Z"
 },
 {
 "id": "c768e98272503ad2",
