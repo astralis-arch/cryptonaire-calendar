@@ -1,5 +1,25 @@
 [
 {
+"id": "d787c9296bef8603",
+"title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
+"link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+"published": "2026-12-04T11:31:59Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T11:37:11Z"
+},
+{
+"id": "e2d017d9b2bc118d",
+"title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+"link": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
+"published": "2026-12-04T11:20:46Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T11:37:11Z"
+},
+{
 "id": "0f25b973d5180718",
 "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
 "link": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
@@ -5068,66 +5088,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-27T12:07:15Z"
-},
-{
-"id": "320e6c3419def542",
-"title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-"link": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
-"published": "2026-11-27T11:22:42Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-27T11:37:09Z"
-},
-{
-"id": "981f15dd50f8d688",
-"title": "Kalshi Courts Small Businesses With 'Microinsurance' as State Crackdowns Bite",
-"link": "https://decrypt.co/384118/kalshi-courts-small-businesses-with-microinsurance-as-state-crackdowns-bite",
-"published": "2026-11-27T11:19:47Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-27T11:37:09Z"
-},
-{
-"id": "03b8bfa58bc7e332",
-"title": "Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives",
-"link": "https://cointelegraph.com/markets/bitcoin-supply-metric-new-capitulation-signal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-27T11:14:28Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-27T11:37:09Z"
-},
-{
-"id": "851aff3d99e2f477",
-"title": "Injective asks SEC to allow order books for tokenized stock trading",
-"link": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
-"published": "2026-11-27T11:07:17Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-27T11:37:09Z"
-},
-{
-"id": "ec46fa9b480f244c",
-"title": "Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin",
-"link": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
-"published": "2026-11-27T10:51:27Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-27T11:07:09Z"
-},
-{
-"id": "898e3c1f8e9537d5",
-"title": "Bank of Japan official says stablecoins need reserve rules to preserve ‘singleness of money’",
-"link": "https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059",
-"published": "2026-11-27T10:45:02Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-27T11:07:09Z"
 },
 {
 "id": "2120f68b597f2294",
