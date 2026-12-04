@@ -1,5 +1,15 @@
 [
 {
+"id": "ce86788a492624a9",
+"title": "Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals",
+"link": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
+"published": "2026-12-04T02:39:51Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-04T03:07:09Z"
+},
+{
 "id": "e64d76c842088bdd",
 "title": "Trump signs law making data centers pay their own grid costs",
 "link": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5578,6 +5588,16 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-11-27T10:07:09Z"
+},
+{
+"id": "0224349908e0b1c1",
+"title": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
+"published": "2026-11-05T16:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-04T03:07:09Z"
 },
 {
 "id": "26d3012260db32ae",
