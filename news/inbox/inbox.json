@@ -1,5 +1,65 @@
 [
 {
+"id": "261b8d8740cd4ba1",
+"title": "ZIP proposal: Amber, quantum recoverability for transparent funds (draft text for ZIP 2007)",
+"link": "https://forum.zcashcommunity.com/t/zip-proposal-amber-quantum-recoverability-for-transparent-funds-draft-text-for-zip-2007/59912",
+"published": "2026-12-04T16:06:13Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-04T16:07:10Z"
+},
+{
+"id": "1bdfa1a614f27532",
+"title": "Espresso Systems Says Bitcoin Can Go Quantum-Safe Today, No Upgrade Needed",
+"link": "https://bitcoinmagazine.com/news/espresso-systems-quantum-safe-bitcoin-pqsb",
+"published": "2026-12-04T16:05:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-04T16:07:10Z"
+},
+{
+"id": "02e7c16fa1bf9c69",
+"title": "Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625",
+"published": "2026-12-04T16:00:00Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T16:07:10Z"
+},
+{
+"id": "7ce51aa2f310289c",
+"title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+"link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-04T16:00:00Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T16:07:10Z"
+},
+{
+"id": "f5af080bde8c534b",
+"title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
+"link": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
+"published": "2026-12-04T15:45:42Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T16:07:10Z"
+},
+{
+"id": "2fedaf0730179fdb",
+"title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
+"link": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
+"published": "2026-12-04T15:41:36Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T16:07:10Z"
+},
+{
 "id": "4cbfb820f55ea202",
 "title": "Trump Signs Law Making Bitcoin Miners Pay Their Own Grid Costs",
 "link": "https://bitcoinmagazine.com/politics/trump-signs-law-bitcoin-grid-costs",
