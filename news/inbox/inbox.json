@@ -1,5 +1,35 @@
 [
 {
+"id": "fa3272bc3326d404",
+"title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+"link": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+"published": "2026-12-04T18:22:11Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T18:37:08Z"
+},
+{
+"id": "ba07020cf25aec52",
+"title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+"link": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+"published": "2026-12-04T18:15:47Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T18:37:08Z"
+},
+{
+"id": "fe56e679bbbd59ad",
+"title": "Bitcoin Price Crashes Below $50,000 for First Time Since 2024",
+"link": "https://bitcoinmagazine.com/markets/bitcoin-price-below-50000",
+"published": "2026-12-04T18:13:21Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-04T18:37:08Z"
+},
+{
 "id": "2faf7900ed965d1a",
 "title": "CFTC sets out public-interest test for prediction markets",
 "link": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -88,6 +118,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-04T17:07:10Z"
+},
+{
+"id": "a337a577e64b8d88",
+"title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+"link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+"published": "2026-12-04T16:40:07Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T18:37:08Z"
 },
 {
 "id": "bcbcdbe7156488d6",
@@ -5268,6 +5308,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-11-27T22:37:08Z"
+},
+{
+"id": "da9cc5ebd5f30535",
+"title": "Cook, The U.S. Economy in Global Context",
+"link": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
+"published": "2026-11-20T17:15:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-04T18:37:08Z"
 },
 {
 "id": "62496b2db1339ced",
