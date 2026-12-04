@@ -5060,26 +5060,6 @@
 "first_seen": "2026-11-27T16:37:09Z"
 },
 {
-"id": "294d1c94e2f3aa92",
-"title": "Tether buys $10 million of Bitdeer shares as stock hovers near all-time low",
-"link": "https://www.theblock.co/news/business/2026-11-27-tether-buys-10-million-of-bitdeer-shares-as-stock-hovers-near-all-time-low-447554",
-"published": "2026-11-27T15:00:21Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-27T15:07:09Z"
-},
-{
-"id": "01a689e089e5d672",
-"title": "Spain Lets Anti-Money Laundering Unit Freeze Crypto Accounts Without a Judge",
-"link": "https://bitcoinmagazine.com/news/spain-sepblac-freeze-crypto-accounts",
-"published": "2026-11-27T15:00:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-27T15:07:09Z"
-},
-{
 "id": "c6a464312509b006",
 "title": "Peter St. Onge: “Massively Bullish” for Bitcoin if Fed Abandons 2% Inflation Target",
 "link": "https://bitcoinmagazine.com/videos/peter-st-onge-massively-bullish-for-bitcoin-if-fed-abandons-2-inflation-target",
@@ -5088,26 +5068,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-11-27T15:37:11Z"
-},
-{
-"id": "0bdbf94a7b28c3b9",
-"title": "The Forge Report #005: Motion!",
-"link": "https://forum.zcashcommunity.com/t/the-forge-report-005-motion/59718",
-"published": "2026-11-27T14:42:51Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-27T15:07:09Z"
-},
-{
-"id": "84d16355a4657640",
-"title": "What was Coinbase worth while Nasdaq was closed?",
-"link": "https://cointelegraph.com/news/what-was-coinbase-worth-while-nasdaq-was-closed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-27T14:40:54Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-27T15:07:09Z"
 },
 {
 "id": "2120f68b597f2294",
@@ -5228,6 +5188,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-11-27T16:07:10Z"
+},
+{
+"id": "b31d9867d890f456",
+"title": "Waller, Opening Remarks",
+"link": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
+"published": "2026-11-20T13:25:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-04T15:07:10Z"
 },
 {
 "id": "cf7a4b242930c0a0",
