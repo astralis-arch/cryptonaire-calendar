@@ -1,5 +1,25 @@
 [
 {
+"id": "0aa53900ca3197da",
+"title": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
+"link": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
+"published": "2026-12-04T09:41:21Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T10:07:18Z"
+},
+{
+"id": "125ba3a64261d78f",
+"title": "Hardware wallet implants may share a source, Mark Karpelès says",
+"link": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-04T09:40:24Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T10:07:18Z"
+},
+{
 "id": "2a5c3615ae12b27e",
 "title": "Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin",
 "link": "https://bitcoinmagazine.com/news/netherlands-bitcoin",
@@ -5060,26 +5080,6 @@
 "first_seen": "2026-11-27T10:37:10Z"
 },
 {
-"id": "72634380a990891e",
-"title": "Tether can freeze stolen crypto in minutes. Getting it back can take years.",
-"link": "https://www.coindesk.com/business/2026/11/27/tether-can-freeze-stolen-crypto-in-minutes-getting-it-back-can-take-years",
-"published": "2026-11-27T10:00:00Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-27T10:07:09Z"
-},
-{
-"id": "3784e54368040810",
-"title": "Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound",
-"link": "https://www.coindesk.com/markets/2026/11/27/bitcoin-tops-usd61-000-as-nasdaq-futures-extend-wednesday-s-rebound",
-"published": "2026-11-27T09:49:55Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-27T10:07:09Z"
-},
-{
 "id": "2120f68b597f2294",
 "title": "Bitcoin Optech Newsletter #433",
 "link": "https://bitcoinops.org/en/newsletters/2026/11/27/",
@@ -5568,16 +5568,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-01T11:07:11Z"
-},
-{
-"id": "523fcaffe803342d",
-"title": "Bitcoin Optech Newsletter #430",
-"link": "https://bitcoinops.org/en/newsletters/2026/11/06/",
-"published": "2026-11-06T00:00:00Z",
-"source": "Bitcoin Optech",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-11-27T10:07:09Z"
 },
 {
 "id": "0224349908e0b1c1",
