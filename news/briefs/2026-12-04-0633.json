@@ -1,0 +1,230 @@
+{
+ "generated": "2026-12-04T06:33:00Z",
+ "mood": "risk-off",
+ "briefing": {
+  "developments": [
+   "Bitcoin drifted lower overnight to about $51,900 on Kraken, down about 3.6% since last night's edition, after an overnight low of about $51,300.",
+   "US spot bitcoin ETFs lost about $716 million on Thursday, the largest daily outflow since late May, led by BlackRock's IBIT ($420 million) and Fidelity's FBTC ($204 million), according to SoSoValue data.",
+   "The quantum story moved on: nine Bitcoin developers made post-quantum signatures their top priority with proposals due by end of January, while at least 2,300 Satoshi-era BTC have now moved."
+  ],
+  "changed": "Last night's rebound has faded rather than held. The ETF figures answered last night's question: fund holders did sell heavily on Thursday. ZEC has given back about 5%. Attention now turns to the US jobs report at 13:30 UK.",
+  "question": "Does the selling ease once the quantum headlines stop, or does Thursday's ETF exodus continue into Friday?",
+  "watch": "US jobs report for November at 13:30 UK today, consensus about 90,000. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
+ },
+ "lead": {
+  "headline": "Bitcoin funds bleed $716 million as quantum fears linger",
+  "standfirst": "US spot bitcoin ETFs saw their heaviest withdrawals since May on Thursday, and bitcoin slipped back towards $51,000 overnight as last night's rebound faded.",
+  "body": [
+   "US spot bitcoin exchange-traded funds recorded net outflows of about $716 million on Thursday, the largest single day of withdrawals since late May, according to SoSoValue data reported by Bloomingbit and TokenPost. BlackRock's iShares Bitcoin Trust lost about $420 million and Fidelity's fund about $204 million. Morgan Stanley's fund was the only one to take in money.",
+   "The outflow came on the day bitcoin fell to its lowest level since 2024 after reports that AI laboratories had found weaknesses in widely used cryptography. Overnight, bitcoin eased to about $51,900 on Kraken at 06:30 UK, from about $53,800 at Thursday's US close, after touching about $51,300.",
+   "Fresh reporting added to the picture. Bitcoin Magazine, relaying a New York Times report, said the US National Security Agency had asked OpenAI and Anthropic to pause cryptography research. A Financial Times report, cited by Decrypt, said the findings did not compromise RSA-2048, and the UK's National Cyber Security Centre said there was no immediate threat.",
+   "Nine Bitcoin developers, including Pieter Wuille and Matt Corallo, said post-quantum signatures were now their top priority and that they would draft proposals by the end of January, Bitcoin Magazine reported. Cointelegraph said at least 2,300 BTC from before 2011 had moved in just over a day.",
+   "In Tokyo, Metaplanet changed its policy to allow the sale of up to about 15% of its bitcoin, roughly $400 million, CoinDesk reported. Markets now turn to the US jobs report at 13:30 UK, ahead of the Fed decision on 9 December."
+  ]
+ },
+ "headline": "Bitcoin slipped to about $51,900 overnight as US bitcoin funds reported their biggest daily outflow since May, about $716 million. The quantum scare is now shaping developer plans and corporate treasuries, with US jobs data at 13:30 UK next.",
+ "spoken": "Cryptonaire Post, morning edition. Bitcoin drifted lower overnight to about fifty-one thousand nine hundred dollars, down nearly four per cent since last night, giving back the late rebound. US bitcoin funds lost about seven hundred and sixteen million dollars on Thursday, their biggest daily outflow since May. Nine Bitcoin developers say quantum-safe signatures are now their top priority, with proposals due by the end of January, and more very old coins have moved. Japan's Metaplanet may sell up to fifteen per cent of its bitcoin. Zcash eased about five per cent to near nine hundred dollars. Next, the US jobs report at half past one this afternoon. Information only, not advice.",
+ "stories": [
+  {
+   "section": "ETFs",
+   "impact": "🔴",
+   "confidence": "High",
+   "date": "2026-12-03",
+   "status": "New",
+   "title": "Bitcoin ETFs lose about $716 million, most since late May",
+   "why": "US spot bitcoin ETFs saw about $715.6 million of net outflows on Thursday, according to SoSoValue data, the largest daily withdrawal since late May and the third-largest this year. IBIT lost about $420 million and FBTC about $204 million; Morgan Stanley's MSBT was the only fund with an inflow. It reverses Wednesday's $190 million inflow, which had ended a ten-day outflow streak.",
+   "note": {
+    "horizon": "swing",
+    "read": "Fund holders did not sit through the quantum scare: Thursday's selling came from the two biggest, most mainstream funds, which points to institutional de-risking rather than a few large traders.",
+    "alt": "Some of the outflow may be hedge funds unwinding basis trades as futures premiums shrank, which is less of a verdict on bitcoin itself.",
+    "change": "A return to inflows on Friday or Monday, or Thursday's figure being revised down, would suggest the selling was a one-day reaction."
+   },
+   "sources": [
+    {
+     "name": "TokenPost (SoSoValue data)",
+     "url": "https://www.tokenpost.com/news/investing/68117"
+    },
+    {
+     "name": "Bloomingbit",
+     "url": "https://en.bloomingbit.io/feed/news/125872"
+    }
+   ]
+  },
+  {
+   "section": "BTC",
+   "impact": "🔴",
+   "confidence": "High",
+   "date": "2026-12-04",
+   "status": "Developing",
+   "title": "Bitcoin slips to about $51,900 overnight as rebound fades",
+   "why": "Kraken shows bitcoin near $51,900 at 06:30 UK, down about 3.6% from about $53,800 at last night's edition, after an overnight low of about $51,300. Thursday's low of about $50,730 is still the level to hold. Cointelegraph put the 24-hour fall at about 12.6%.",
+   "caveat": "Cointelegraph's illustrative liquidation range for Trump Media's bitcoin-backed loan, about $49,200 to $51,500, sits just below the current price, so a further drop could bring that into focus.",
+   "note": {
+    "horizon": "intraday",
+    "read": "Last night's bounce looked like short covering rather than fresh buying; with heavy ETF selling confirmed, buyers have not yet returned in size.",
+    "alt": "Asian hours are often thin, and the drift may simply reflect quiet trading before the US jobs data.",
+    "change": "A move back above about $54,000, or a fresh low under $50,730, would change the picture."
+   },
+   "sources": [
+    {
+     "name": "Kraken",
+     "url": "https://www.kraken.com/prices/bitcoin"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode"
+    }
+   ]
+  },
+  {
+   "section": "Policy",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2026-12-03",
+   "status": "Developing",
+   "title": "NSA asked OpenAI and Anthropic to pause cryptography work, report says",
+   "why": "Bitcoin Magazine, relaying a New York Times report, said the NSA asked OpenAI and Anthropic in recent weeks to pause cryptography research, with further work limited to a small team. A Financial Times report, cited by Decrypt, said the labs' findings did not compromise RSA-2048; bitcoin uses different signature schemes. The UK NCSC's Ollie Whitehouse said the finding was valid but posed no immediate threat. None of the three organisations had commented publicly.",
+   "note": {
+    "horizon": "swing",
+    "read": "The new detail suggests the agency took the findings seriously, but every on-record expert still says there is no practical attack on bitcoin's keys.",
+    "alt": "The pause may be routine caution around sensitive research rather than a sign of a deeper break.",
+    "change": "A technical paper or official statement naming the affected algorithms."
+   },
+   "sources": [
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption"
+    }
+   ]
+  },
+  {
+   "section": "Protocol",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-03",
+   "status": "New",
+   "title": "Bitcoin developers make quantum-safe signatures top priority",
+   "why": "Nine Bitcoin developers, including Pieter Wuille and Matt Corallo, said post-quantum signatures are now their top priority and that they plan to draft proposals by the end of January 2027, Bitcoin Magazine and CoinDesk reported. They said they were not aware of any concrete attacks and are looking at a hash-based scheme. Any change would still need wide adoption by users and miners.",
+   "sources": [
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027"
+    }
+   ]
+  },
+  {
+   "section": "Whales",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2026-12-04",
+   "status": "Developing",
+   "title": "Satoshi-era coin moves rise to at least 2,300 BTC",
+   "why": "At least 2,300 BTC (about $119 million) from before 2011 moved in just over 24 hours, up from 800 BTC counted last night, Cointelegraph reported. Chainalysis called it the largest such movement in at least two years and said the coins moved to address types that hide their public keys, which suggests owners protecting coins rather than selling.",
+   "caveat": "Moving coins is not proof of a sale.",
+   "sources": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode"
+    }
+   ]
+  },
+  {
+   "section": "BTC",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2026-12-04",
+   "status": "New",
+   "title": "Metaplanet may sell up to about $400 million of bitcoin",
+   "why": "Japan's Metaplanet changed its policy to allow sales of about 15% of its holdings, roughly 6,600 BTC or about $400 million, and dropped its 100,000 BTC year-end target, CoinDesk reported. It has not decided to sell; buybacks are one possible use. Its shares fell 6.9% in Tokyo. A treasury company preparing to sell adds to supply worries.",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target"
+    }
+   ]
+  },
+  {
+   "section": "Macro",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2026-12-04",
+   "status": "Developing",
+   "title": "US jobs report at 13:30 UK, with a Fed hike already priced",
+   "why": "Economists expect about 90,000 new jobs in November and unemployment at 4.1%, with pay up 0.3% on the month, TokenPost reported. It put the odds of a quarter-point Fed hike on 9 December at 92.5% and a half-point move at 7.5%. A strong report could feed talk of a bigger hike; a weak one could ease pressure on risk assets.",
+   "sources": [
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/68124"
+    }
+   ]
+  },
+  {
+   "section": "ZEC",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-04",
+   "status": "Developing",
+   "title": "ZEC gives back about 5% overnight to near $899",
+   "why": "Kraken shows ZEC near $899 at 06:30 UK, down about 4.8% from about $944 last night and below Thursday's high of about $967. There was no fresh Zcash news overnight; the Bonsai quantum-resistant upgrade plan reported on Thursday is unchanged.",
+   "sources": [
+    {
+     "name": "Kraken",
+     "url": "https://www.kraken.com/prices/zcash"
+    }
+   ]
+  }
+ ],
+ "explained": {
+  "title": "Why hiding a public key matters for quantum risk",
+  "body": [
+   "A bitcoin address is a fingerprint (a hash) of a public key. Older coin types, including many Satoshi-era rewards, show the full public key on the blockchain. A powerful enough quantum computer could in theory work backwards from a visible public key to the private key, but not from a hash alone.",
+   "That is why owners of very old coins moving them to modern address types is read as a defensive step: the public key stays hidden until the coins are next spent."
+  ]
+ },
+ "investigating": [
+  "Do ETF outflows continue on Friday? Evidence: Farside and SoSoValue figures overnight.",
+  "Will Metaplanet actually sell? Evidence: a company filing or announcement of a sale or buyback.",
+  "What did the AI labs actually find? Evidence: a technical paper or official statement naming the algorithms affected."
+ ],
+ "corrections": [],
+ "ahead": [
+  {
+   "when": "Fri 4 Dec 08:00 UK",
+   "impact": "🟠",
+   "what": "Weekly bitcoin options expiry"
+  },
+  {
+   "when": "Fri 4 Dec 13:30 UK",
+   "impact": "🟠",
+   "what": "US jobs report (November)"
+  },
+  {
+   "when": "Wed 9 Dec",
+   "impact": "🟢",
+   "what": "Grayscale bitcoin ETF lists in Abu Dhabi"
+  },
+  {
+   "when": "Wed 9 Dec 19:00 UK",
+   "impact": "🔴",
+   "what": "Fed rate decision and projections"
+  },
+  {
+   "when": "About Thu 10 Dec",
+   "impact": "🟠",
+   "what": "Zebra 7.1.0 Zcash nodes shut down; operators must be on 7.2.0"
+  },
+  {
+   "when": "About Fri 11 Dec",
+   "impact": "🟢",
+   "what": "Bitcoin difficulty adjustment, about 5% lower expected"
+  }
+ ]
+}
