@@ -1,5 +1,25 @@
 [
 {
+"id": "16a3fd395f1e02ab",
+"title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
+"link": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
+"published": "2026-12-04T10:36:15Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T10:37:10Z"
+},
+{
+"id": "6d873e0e9df8ff3a",
+"title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
+"link": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
+"published": "2026-12-04T10:27:10Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-04T10:37:10Z"
+},
+{
 "id": "0aa53900ca3197da",
 "title": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
 "link": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
@@ -5568,6 +5588,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-01T11:07:11Z"
+},
+{
+"id": "523fcaffe803342d",
+"title": "Bitcoin Optech Newsletter #430",
+"link": "https://bitcoinops.org/en/newsletters/2026/11/06/",
+"published": "2026-11-06T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-04T10:37:10Z"
 },
 {
 "id": "0224349908e0b1c1",
