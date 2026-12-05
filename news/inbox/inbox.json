@@ -1,5 +1,25 @@
 [
 {
+"id": "7e1800f33f375e21",
+"title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
+"link": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin",
+"published": "2026-12-05T02:30:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-05T02:37:09Z"
+},
+{
+"id": "2902711742928e07",
+"title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+"link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+"published": "2026-12-05T02:11:09Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-05T02:37:09Z"
+},
+{
 "id": "f87602b5a4695673",
 "title": "Adam Back Says Bitcoin’s Quantum Response Is ‘Under Control’ After Selloff",
 "link": "https://bitcoinmagazine.com/news/adam-back-bitcoin-quantum-under-control",
