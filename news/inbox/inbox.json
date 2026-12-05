@@ -1,5 +1,15 @@
 [
 {
+"id": "7e442898978c6130",
+"title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+"link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+"published": "2026-12-05T14:01:04Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-05T14:07:17Z"
+},
+{
 "id": "f23cb435bfad4975",
 "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
 "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
@@ -5398,36 +5408,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-11-29T09:07:09Z"
-},
-{
-"id": "f0444da2e9b0960e",
-"title": "Russia Is Turning Pigeons Into Cyborg Drones—and You Can Now Hire Them",
-"link": "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
-"published": "2026-11-28T14:01:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-28T14:07:15Z"
-},
-{
-"id": "201a8598655310f3",
-"title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-"link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
-"published": "2026-11-28T14:00:00Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-28T14:07:15Z"
-},
-{
-"id": "aeeed7b25a1a5f28",
-"title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
-"link": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-28T13:28:00Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-28T13:37:09Z"
 },
 {
 "id": "2120f68b597f2294",
