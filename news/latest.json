@@ -1,44 +1,70 @@
 {
- "generated": "2026-12-05T16:31:00Z",
- "mood": "risk-off",
+ "generated": "2026-12-05T21:31:00Z",
+ "mood": "mixed",
  "briefing": {
   "developments": [
-   "Bitcoin slid to a fresh low near $40,700 on Kraken during Saturday trading, about $1,300 under Friday night's flash-crash low, and was near $42,400 at 16:30 UK.",
-   "Liquidations over 24 hours rose to $4.34 billion, but the hourly pace fell about 87% from Friday evening's record, Bitcoin.com reported, citing CoinGlass.",
-   "Old 2009 and 2010 mining rewards worth about $385 million moved for the first time in about 17 years; analysts and Arkham said they were not Satoshi's coins and no exchange deposits were seen."
+   "OpenAI and Anthropic said in a joint statement that the encryption weaknesses their AI models found are not an immediate public threat and do not affect NIST's post-quantum standards; bitcoin jumped from about $43,300 to near $44,900 within an hour.",
+   "Bitcoin gave back part of the bounce and was near $43,500 on Kraken at 21:30 UK, about 3% above the afternoon edition, while ZEC rebounded about 12% to near $845.",
+   "The early-miner coin moves grew to 9,450 BTC, about $414 million, with the latest transfer at 17:42 UK; The Block reported no sign of exchange deposits."
   ],
-  "changed": "The morning edition asked whether the weekend would test $40,000; it came within about $700. Bitcoin is about 5% lower than at 06:30 UK and ZEC about 10% lower, near $753, but forced selling has slowed sharply.",
-  "question": "Does $40,000 hold into Monday, when US ETF flows and equity markets return?",
-  "watch": "The Sunday night and Asia open, then Monday's US ETF flow figures. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
+  "changed": "The afternoon edition was a grind lower with $40,000 in sight. Since then a direct statement from the two AI labs at the centre of the quantum scare took some heat out of it: bitcoin is up about 3% and ZEC about 12% since 16:30 UK, though bitcoin remains roughly 25% down on the week.",
+  "question": "Did the joint statement end the quantum scare, or only pause it, given that neither lab named the affected algorithms or said whether bitcoin's signatures are among them?",
+  "watch": "CME bitcoin futures reopen Sunday at 23:00 UK, then Monday's US ETF flows. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
  },
  "lead": {
-  "headline": "Bitcoin brushes $40,700 as weekend selling grinds on",
-  "standfirst": "Bitcoin fell to a fresh near three-year low on Saturday, just above $40,000, though forced selling slowed sharply from Friday night's record pace.",
+  "headline": "AI labs calm quantum fears, bitcoin bounces off its lows",
+  "standfirst": "OpenAI and Anthropic said the encryption weaknesses their models found pose no immediate public threat, lifting bitcoin about 3% from the afternoon, though it remains about a quarter lower on the week.",
   "body": [
-   "Bitcoin dropped to about $40,700 on Kraken during Saturday trading, below Friday night's flash-crash low, and was near $42,400 at 16:30 UK, about 5% lower than at the morning edition. Bitcoin.com News put the Bitstamp low at $40,782 and said bitcoin's market value had fallen below $1 trillion.",
-   "Liquidations over 24 hours reached $4.34 billion, 85% of them bets on rising prices, according to CoinGlass data cited by Bitcoin.com News. But one-hour liquidations were about 87% below Friday evening's record, and open interest fell 15% to $87.5 billion, suggesting much of the leverage had already been cleared.",
-   "US spot bitcoin ETFs lost about $536 million on Friday, nearly all from BlackRock's IBIT, after about $716 million on Thursday, according to SoSoValue figures reported by Bitcoin.com News.",
-   "Coins mined in 2009 and 2010, about 9,000 BTC worth roughly $385 million, moved for the first time in about 17 years, GNcrypto reported. Arkham, after briefly labelling one wallet as Satoshi Nakamoto's, said the moves were likely by another early miner; no exchange deposits were observed, Bitcoin.com News reported.",
-   "Binance announced a post-quantum security upgrade on Saturday, moving cold-wallet coins to fresh addresses, Cointelegraph reported. ZEC fell about 10% to near $753 on Kraken. The Fed decides rates on Wednesday at 19:00 UK."
+   "OpenAI and Anthropic said on Saturday that weaknesses in internet encryption found by their unreleased AI models \"are in the underlying mathematics and have always existed\" and \"aren't an immediate threat to the public\", Bitcoin Magazine and CoinDesk reported. The labs said the findings do not affect NIST's post-quantum standards.",
+   "Bitcoin rose from about $43,300 to near $44,700 within three minutes of the statement, posted at about 17:21 UK, and touched about $44,900, Bitcoin Magazine reported. It later eased and was near $43,500 on Kraken at 21:30 UK, after a Saturday low of about $40,700. ZEC rebounded to near $845 from about $753 at the afternoon edition.",
+   "The labs did not name the affected algorithms or say whether the elliptic-curve signatures that secure bitcoin are among them. OpenAI's Dan Roberts and Mark Chen denied investor Martin Shkreli's claim that the company had briefed US intelligence on a breakthrough, CoinDesk reported.",
+   "The sell-off began after the NSA urged faster adoption of quantum-safe encryption on 2 December. CoinDesk said bitcoin was down about 25% for the week and that liquidations over 24 hours passed $4.48 billion, according to CoinGlass. Standard Chartered cut its year-end bitcoin target to $60,000 from $100,000.",
+   "Separately, 9,450 BTC of 2009 and 2010 mining rewards, worth about $414 million, have now moved for the first time, The Block reported, with no sign so far of exchange deposits. CME futures reopen on Sunday night, and the Fed decides rates on Wednesday at 19:00 UK."
   ]
  },
- "headline": "Bitcoin touched about $40,700 on Saturday, a fresh near three-year low, and trades near $42,400, while ZEC fell about 10% to $753. Forced selling has slowed sharply, and old 2009 coins that moved were not Satoshi's, analysts said.",
- "spoken": "Cryptonaire Post, afternoon edition. Bitcoin slipped to a new low of about forty thousand seven hundred dollars during Saturday trading, just above forty thousand, and now sits near forty-two thousand four hundred, about five per cent below this morning. Zcash is down about ten per cent, near seven hundred and fifty dollars. The good news is that forced selling has slowed sharply from Friday night. About three hundred and eighty-five million dollars of very old bitcoin moved today, but analysts say it was an early miner, not Satoshi, and none went to exchanges. The next big event is the Fed decision on Wednesday at seven in the evening. Information only, not advice.",
+ "headline": "OpenAI and Anthropic said the encryption flaws their AI found are no immediate threat, and bitcoin bounced to near $43,500 from a $40,700 low while ZEC rebounded about 12% to $845. The labs did not say whether bitcoin's signatures are affected, so the scare may only be paused.",
+ "spoken": "Cryptonaire Post, evening edition. OpenAI and Anthropic said this evening that the encryption weaknesses their AI models found are not an immediate threat to the public. Bitcoin jumped to almost forty-five thousand dollars on the news, then eased, and is now near forty-three thousand five hundred, about three per cent above this afternoon but still about a quarter down on the week. Zcash bounced about twelve per cent, to around eight hundred and forty-five dollars. The labs did not say whether bitcoin's own signatures are affected. Watch the futures reopen on Sunday at eleven at night, and the Fed decision on Wednesday at seven in the evening. Information only, not advice.",
  "stories": [
   {
    "section": "BTC",
    "impact": "🔴",
    "confidence": "High",
    "date": "2026-12-05",
-   "status": "Developing",
-   "title": "Bitcoin sets a fresh low near $40,700, trades near $42,400",
-   "why": "Kraken shows a Saturday low of about $40,700 and a price near $42,400 at 16:30 UK, about 5% below the morning edition and about $1,300 under Friday night's flash-crash low. Bitcoin.com News put the Bitstamp low at $40,782 and said bitcoin's market value fell below $1 trillion, about two-thirds below its October 2025 high.",
-   "caveat": "Lows differ by venue: Kraken about $40,700, Bitstamp $40,782.",
+   "status": "Outlook changed",
+   "title": "OpenAI and Anthropic say AI-found encryption flaws are no immediate threat",
+   "why": "In a joint statement at about 17:21 UK, the labs said the weaknesses their unreleased models found separately \"have always existed\" in the underlying mathematics, do not affect NIST's post-quantum standards and \"aren't an immediate threat to the public\". Both plan to move their own systems to post-quantum cryptography by the first half of 2027. OpenAI's Dan Roberts and Mark Chen denied Martin Shkreli's claim of a secret breakthrough, CoinDesk and Bitcoin Magazine reported.",
+   "caveat": "Neither lab named the affected algorithms or said whether bitcoin's elliptic-curve signatures are among them, and both withheld their methods. Reuters reported earlier that the NSA called the AI discoveries a \"significant threat\".",
    "note": {
     "horizon": "swing",
-    "read": "The morning edition said holding $42,000 would support the flush reading; that level broke, so the decline looks like a grind rather than a one-off flush, though $40,000 has held so far.",
-    "alt": "Thin weekend order books exaggerate moves; a low set on a Saturday with slowing liquidations may say little about Monday's direction.",
-    "change": "A break below $40,000, with leveraged longs clustered near $38,000, would point to another leg; a recovery above $45,000, which Bitcoin.com called a stabilisation signal, would ease it."
+    "read": "This is the first direct answer from the source of the scare, and it removes the worst-case reading that a break was imminent, which fits the quick bounce.",
+    "alt": "Because the statement leaves bitcoin's exposure unaddressed, the bounce may be short covering in thin weekend trade rather than a change in how big holders see the risk.",
+    "change": "Any named disclosure that bitcoin's signature scheme is affected would revive the scare; a quiet Monday with ETF outflows easing would suggest it is fading."
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
+    },
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat"
+    }
+   ]
+  },
+  {
+   "section": "BTC",
+   "impact": "🔴",
+   "confidence": "High",
+   "date": "2026-12-05",
+   "status": "Developing",
+   "title": "Bitcoin bounces to near $43,500 after a $40,700 low",
+   "why": "Kraken shows bitcoin near $43,500 at 21:30 UK, about 3% above the afternoon edition, after a 24-hour range of about $40,700 to $48,700. It touched about $44,900 after the AI labs' statement, Bitcoin Magazine reported. CoinDesk put the weekly fall at about 25% and 24-hour liquidations at more than $4.48 billion, per CoinGlass.",
+   "caveat": "Saturday lows differ by venue: Kraken about $40,700, Bitstamp $40,782, Bitcoin Magazine about $40,900.",
+   "note": {
+    "horizon": "intraday",
+    "read": "$40,000 held and the bounce came on news rather than drift, but bitcoin gave back about half of the jump within hours.",
+    "alt": "Weekend order books are thin; Sunday night's futures reopen and Monday's ETF flows are a truer test of demand.",
+    "change": "A move back above $45,000, which Bitcoin.com called a stabilisation signal, would ease the picture; a return below $41,000 would reopen the $40,000 question."
    },
    "sources": [
     {
@@ -46,64 +72,8 @@
      "url": "https://www.kraken.com/prices/bitcoin"
     },
     {
-     "name": "Bitcoin.com News",
-     "url": "https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/"
-    }
-   ]
-  },
-  {
-   "section": "Markets",
-   "impact": "🟠",
-   "confidence": "Medium",
-   "date": "2026-12-05",
-   "status": "Outlook changed",
-   "title": "Liquidations reach $4.34 billion but the pace has slowed sharply",
-   "why": "24-hour liquidations rose to $4.34 billion across 591,000 traders, $3.71 billion of them longs, per CoinGlass data cited by Bitcoin.com News. One-hour liquidations were down 86.7% from Friday evening's record, and derivatives open interest fell 15.2% to $87.5 billion.",
-   "note": {
-    "horizon": "intraday",
-    "read": "Falling open interest with slowing liquidations means fewer forced sellers remain near current prices.",
-    "alt": "Spot selling, including ETF redemptions, can keep pushing prices down even without leverage.",
-    "change": "Open interest rebuilding quickly while price falls would mean new leveraged shorts or longs are back in play."
-   },
-   "sources": [
-    {
-     "name": "Bitcoin.com News",
-     "url": "https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/"
-    }
-   ]
-  },
-  {
-   "section": "ETFs",
-   "impact": "🟠",
-   "confidence": "Medium",
-   "date": "2026-12-04",
-   "status": "New",
-   "title": "US spot bitcoin ETFs lost about $536 million on Friday",
-   "why": "Friday's outflows were about $536 million, of which about $528 million came from BlackRock's IBIT, after about $716 million on Thursday, roughly $1.25 billion over two sessions, according to SoSoValue figures reported by Bitcoin.com News. This answers the morning edition's open question; Farside figures were not checked.",
-   "sources": [
-    {
-     "name": "Bitcoin.com News",
-     "url": "https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/"
-    }
-   ]
-  },
-  {
-   "section": "Whales",
-   "impact": "🟠",
-   "confidence": "High",
-   "date": "2026-12-05",
-   "status": "New",
-   "title": "9,000 BTC of 2009-2010 mining rewards move; not Satoshi, analysts say",
-   "why": "About 9,000 BTC from 180 early block rewards, worth about $385 million, moved to new SegWit wallets after about 17 years, GNcrypto reported. Arkham first labelled one wallet as Satoshi's, then said the moves were likely by another early miner; Kairos Research said the block was not in the Patoshi set. No exchange deposits were observed, Bitcoin.com News said.",
-   "caveat": "Moving to new wallet formats is consistent with quantum-safety housekeeping, but a later sale cannot be ruled out. Analysts estimate the miner may hold another 12,050 BTC unmoved.",
-   "sources": [
-    {
-     "name": "Bitcoin.com News",
-     "url": "https://news.bitcoin.com/featured/bitcoins-false-satoshi-movement-scare-unravels-as-arkham-debunks-hack-claims/"
-    },
-    {
-     "name": "GNcrypto",
-     "url": "https://www.gncrypto.news/news/bitcoin-holders-move-9000-btc-mined-in-2009-and-2010/"
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
     }
    ]
   },
@@ -112,9 +82,9 @@
    "impact": "🟠",
    "confidence": "High",
    "date": "2026-12-05",
-   "status": "Developing",
-   "title": "ZEC falls another 10% to near $753",
-   "why": "Kraken shows ZEC near $753 at 16:30 UK, down from about $838 at the morning edition, with a 24-hour low of about $741. It is now about 21% below its level near $957 at Friday evening's edition. No new Zcash-specific news was found in this window.",
+   "status": "Outlook changed",
+   "title": "ZEC rebounds about 12% to near $845",
+   "why": "Kraken shows ZEC near $845 at 21:30 UK, up from about $753 at the afternoon edition and a 24-hour low of about $741, but still below about $914 a day earlier. No Zcash-specific news was found in this window, so the move looks tied to the wider bounce.",
    "sources": [
     {
      "name": "Kraken",
@@ -123,17 +93,33 @@
    ]
   },
   {
-   "section": "Protocol",
-   "impact": "🟢",
-   "confidence": "Medium",
+   "section": "Whales",
+   "impact": "🟠",
+   "confidence": "High",
    "date": "2026-12-05",
-   "status": "New",
-   "title": "Binance announces post-quantum move for its cold wallets",
-   "why": "Binance said it will move cold-wallet holdings to previously unused addresses whose public keys have never been exposed, update its proof of reserves afterwards, and fund a $10 million-plus programme for Bitcoin Core, Ethereum and cryptography work, Cointelegraph reported. It said it has seen no public evidence that quantum computers can break major blockchain signatures. No timetable was given.",
+   "status": "Developing",
+   "title": "Early-miner moves reach 9,450 BTC, about $414 million",
+   "why": "189 untouched 2009-2010 block rewards have now moved, the latest at 17:42 UK, The Block reported, up from about 9,000 BTC at the afternoon edition. Arkham said most likely belong to one entity, not Satoshi; most went to new, possibly multisig, addresses. The Block said there was no sign yet of exchange deposits.",
+   "caveat": "Six transfers used different settings and higher fees and may come from a separate holder. A later sale cannot be ruled out.",
    "sources": [
     {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security"
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781"
+    }
+   ]
+  },
+  {
+   "section": "ETFs",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-04",
+   "status": "No material change",
+   "title": "Standard Chartered cuts year-end bitcoin target to $60,000",
+   "why": "The bank cut its year-end figure from $100,000, CoinDesk reported; its Geoffrey Kendrick estimated about 2 million BTC sit in wallets whose public keys are already visible. No new ETF flow data until Monday; Friday's outflows were about $536 million.",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
     }
    ]
   },
@@ -141,36 +127,36 @@
    "section": "Policy",
    "impact": "🟢",
    "confidence": "Medium",
-   "date": "2026-12-05",
+   "date": "2026-12-04",
    "status": "New",
-   "title": "FinCEN delays US ban on MEXC by 30 days",
-   "why": "FinCEN pushed back its order cutting US financial institutions off from exchange MEXC to 9 January 2027 from 10 December, CoinDesk reported. Treasury alleges MEXC handled at least $16 billion of illicit transactions; MEXC said it will publish sanctions controls and proof of reserves.",
+   "title": "Kraken's parent wins conditional US trust bank approval",
+   "why": "The OCC conditionally approved Payward's national trust bank for digital-asset custody, The Block reported; it cannot open until it meets remaining conditions and no launch date is set. Kraken said existing clients need take no action.",
    "sources": [
     {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns"
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777"
     }
    ]
   }
  ],
  "explained": {
-  "title": "Why old bitcoin addresses worry quantum researchers",
+  "title": "Why the labs mentioned NIST's post-quantum standards",
   "body": [
-   "The earliest bitcoin rewards were paid to a format that shows the owner's public key on the blockchain. A large enough quantum computer could, in theory, work backwards from a public key to the private key.",
-   "Moving coins to a fresh modern address hides the public key until the coins are next spent. That is why Binance and some early miners are shifting coins now, even though no such attack has been shown."
+   "NIST, the US standards body, has approved new encryption and signature schemes designed to resist quantum computers. Saying the AI findings do not affect them means the planned replacements still look safe.",
+   "That is not the same as saying today's schemes, including the elliptic-curve signatures used by bitcoin, are unaffected. The statement did not address those directly."
   ]
  },
  "investigating": [
-  "Will the early miner who moved 9,000 BTC send any to exchanges? Evidence: Arkham or on-chain trackers showing deposits.",
-  "Will US spot ETF outflows continue on Monday? Evidence: Farside and SoSoValue figures for Monday 7 December.",
-  "Did Metaplanet sell any bitcoin under its new policy? Evidence: a company filing or confirmed exchange deposits."
+  "Is bitcoin's signature scheme among the weaknesses the AI labs found? Evidence: a named disclosure from the labs, NIST, NSA or Bitcoin Core developers.",
+  "Will the early miner who moved 9,450 BTC send any to exchanges? Evidence: Arkham or on-chain trackers showing deposits.",
+  "Will US spot ETF outflows continue on Monday? Evidence: Farside and SoSoValue figures for Monday 7 December."
  ],
  "corrections": [],
  "ahead": [
   {
    "when": "Sun 6 Dec 23:00 UK",
    "impact": "🟠",
-   "what": "CME bitcoin futures reopen after the weekend sell-off"
+   "what": "CME bitcoin futures reopen after the weekend moves"
   },
   {
    "when": "Mon 7 Dec",
@@ -203,5 +189,5 @@
    "what": "US government funding deadline (shutdown risk, unconfirmed)"
   }
  ],
- "id": "2026-12-05-1631"
+ "id": "2026-12-05-2131"
 }
