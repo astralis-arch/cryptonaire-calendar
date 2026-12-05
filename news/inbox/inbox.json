@@ -1,5 +1,35 @@
 [
 {
+"id": "8c6c897f6bbf1e61",
+"title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+"link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+"published": "2026-12-05T17:01:02Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-05T17:07:11Z"
+},
+{
+"id": "5f0b07371bdf7782",
+"title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+"link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+"published": "2026-12-05T16:46:36Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-05T17:07:11Z"
+},
+{
+"id": "19e10b89b0850c53",
+"title": "[Grant idea] Shielded Evidence Attestations — verifiable evidence bundles anchored in Zcash shielded memos",
+"link": "https://forum.zcashcommunity.com/t/grant-idea-shielded-evidence-attestations-verifiable-evidence-bundles-anchored-in-zcash-shielded-memos/59928",
+"published": "2026-12-05T16:40:13Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-05T17:07:11Z"
+},
+{
 "id": "d7b7c78dacda5fea",
 "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
 "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
@@ -5398,16 +5428,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-28T17:07:16Z"
-},
-{
-"id": "45e68fd860ac5730",
-"title": "Zcash Grant Accountability Tracker — Weekly Reports",
-"link": "https://forum.zcashcommunity.com/t/zcash-grant-accountability-tracker-weekly-reports/59737",
-"published": "2026-11-28T16:32:08Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-28T16:37:11Z"
 },
 {
 "id": "97ce54937f2f5f0d",
