@@ -1,0 +1,151 @@
+{
+ "generated": "2026-12-05T16:31:00Z",
+ "mood": "risk-off",
+ "briefing": {
+  "developments": [
+   "Bitcoin slid to a fresh low near $40,700 on Kraken during Saturday trading, about $1,300 under Friday night's flash-crash low, and was near $42,400 at 16:30 UK.",
+   "Liquidations over 24 hours rose to $4.34 billion, but the hourly pace fell about 87% from Friday evening's record, Bitcoin.com reported, citing CoinGlass.",
+   "Old 2009 and 2010 mining rewards worth about $385 million moved for the first time in about 17 years; analysts and Arkham said they were not Satoshi's coins and no exchange deposits were seen."
+  ],
+  "changed": "The morning edition asked whether the weekend would test $40,000; it came within about $700. Bitcoin is about 5% lower than at 06:30 UK and ZEC about 10% lower, near $753, but forced selling has slowed sharply.",
+  "question": "Does $40,000 hold into Monday, when US ETF flows and equity markets return?",
+  "watch": "The Sunday night and Asia open, then Monday's US ETF flow figures. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
+ },
+ "lead": {
+  "headline": "Bitcoin brushes $40,700 as weekend selling grinds on",
+  "standfirst": "Bitcoin fell to a fresh near three-year low on Saturday, just above $40,000, though forced selling slowed sharply from Friday night's record pace.",
+  "body": [
+   "Bitcoin dropped to about $40,700 on Kraken during Saturday trading, below Friday night's flash-crash low, and was near $42,400 at 16:30 UK, about 5% lower than at the morning edition. Bitcoin.com News put the Bitstamp low at $40,782 and said bitcoin's market value had fallen below $1 trillion.",
+   "Liquidations over 24 hours reached $4.34 billion, 85% of them bets on rising prices, according to CoinGlass data cited by Bitcoin.com News. But one-hour liquidations were about 87% below Friday evening's record, and open interest fell 15% to $87.5 billion, suggesting much of the leverage had already been cleared.",
+   "US spot bitcoin ETFs lost about $536 million on Friday, nearly all from BlackRock's IBIT, after about $716 million on Thursday, according to SoSoValue figures reported by Bitcoin.com News.",
+   "Coins mined in 2009 and 2010, about 9,000 BTC worth roughly $385 million, moved for the first time in about 17 years, GNcrypto reported. Arkham, after briefly labelling one wallet as Satoshi Nakamoto's, said the moves were likely by another early miner; no exchange deposits were observed, Bitcoin.com News reported.",
+   "Binance announced a post-quantum security upgrade on Saturday, moving cold-wallet coins to fresh addresses, Cointelegraph reported. ZEC fell about 10% to near $753 on Kraken. The Fed decides rates on Wednesday at 19:00 UK."
+  ]
+ },
+ "headline": "Bitcoin touched about $40,700 on Saturday, a fresh near three-year low, and trades near $42,400, while ZEC fell about 10% to $753. Forced selling has slowed sharply, and old 2009 coins that moved were not Satoshi's, analysts said.",
+ "spoken": "Cryptonaire Post, afternoon edition. Bitcoin slipped to a new low of about forty thousand seven hundred dollars during Saturday trading, just above forty thousand, and now sits near forty-two thousand four hundred, about five per cent below this morning. Zcash is down about ten per cent, near seven hundred and fifty dollars. The good news is that forced selling has slowed sharply from Friday night. About three hundred and eighty-five million dollars of very old bitcoin moved today, but analysts say it was an early miner, not Satoshi, and none went to exchanges. The next big event is the Fed decision on Wednesday at seven in the evening. Information only, not advice.",
+ "stories": [
+  {
+   "section": "BTC",
+   "impact": "🔴",
+   "confidence": "High",
+   "date": "2026-12-05",
+   "status": "Developing",
+   "title": "Bitcoin sets a fresh low near $40,700, trades near $42,400",
+   "why": "Kraken shows a Saturday low of about $40,700 and a price near $42,400 at 16:30 UK, about 5% below the morning edition and about $1,300 under Friday night's flash-crash low. Bitcoin.com News put the Bitstamp low at $40,782 and said bitcoin's market value fell below $1 trillion, about two-thirds below its October 2025 high.",
+   "caveat": "Lows differ by venue: Kraken about $40,700, Bitstamp $40,782.",
+   "note": {
+    "horizon": "swing",
+    "read": "The morning edition said holding $42,000 would support the flush reading; that level broke, so the decline looks like a grind rather than a one-off flush, though $40,000 has held so far.",
+    "alt": "Thin weekend order books exaggerate moves; a low set on a Saturday with slowing liquidations may say little about Monday's direction.",
+    "change": "A break below $40,000, with leveraged longs clustered near $38,000, would point to another leg; a recovery above $45,000, which Bitcoin.com called a stabilisation signal, would ease it."
+   },
+   "sources": [
+    {"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"},
+    {"name": "Bitcoin.com News", "url": "https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/"}
+   ]
+  },
+  {
+   "section": "Markets",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2026-12-05",
+   "status": "Outlook changed",
+   "title": "Liquidations reach $4.34 billion but the pace has slowed sharply",
+   "why": "24-hour liquidations rose to $4.34 billion across 591,000 traders, $3.71 billion of them longs, per CoinGlass data cited by Bitcoin.com News. One-hour liquidations were down 86.7% from Friday evening's record, and derivatives open interest fell 15.2% to $87.5 billion.",
+   "note": {
+    "horizon": "intraday",
+    "read": "Falling open interest with slowing liquidations means fewer forced sellers remain near current prices.",
+    "alt": "Spot selling, including ETF redemptions, can keep pushing prices down even without leverage.",
+    "change": "Open interest rebuilding quickly while price falls would mean new leveraged shorts or longs are back in play."
+   },
+   "sources": [
+    {"name": "Bitcoin.com News", "url": "https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/"}
+   ]
+  },
+  {
+   "section": "ETFs",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2026-12-04",
+   "status": "New",
+   "title": "US spot bitcoin ETFs lost about $536 million on Friday",
+   "why": "Friday's outflows were about $536 million, of which about $528 million came from BlackRock's IBIT, after about $716 million on Thursday, roughly $1.25 billion over two sessions, according to SoSoValue figures reported by Bitcoin.com News. This answers the morning edition's open question; Farside figures were not checked.",
+   "sources": [
+    {"name": "Bitcoin.com News", "url": "https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/"}
+   ]
+  },
+  {
+   "section": "Whales",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-05",
+   "status": "New",
+   "title": "9,000 BTC of 2009-2010 mining rewards move; not Satoshi, analysts say",
+   "why": "About 9,000 BTC from 180 early block rewards, worth about $385 million, moved to new SegWit wallets after about 17 years, GNcrypto reported. Arkham first labelled one wallet as Satoshi's, then said the moves were likely by another early miner; Kairos Research said the block was not in the Patoshi set. No exchange deposits were observed, Bitcoin.com News said.",
+   "caveat": "Moving to new wallet formats is consistent with quantum-safety housekeeping, but a later sale cannot be ruled out. Analysts estimate the miner may hold another 12,050 BTC unmoved.",
+   "sources": [
+    {"name": "Bitcoin.com News", "url": "https://news.bitcoin.com/featured/bitcoins-false-satoshi-movement-scare-unravels-as-arkham-debunks-hack-claims/"},
+    {"name": "GNcrypto", "url": "https://www.gncrypto.news/news/bitcoin-holders-move-9000-btc-mined-in-2009-and-2010/"}
+   ]
+  },
+  {
+   "section": "ZEC",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-05",
+   "status": "Developing",
+   "title": "ZEC falls another 10% to near $753",
+   "why": "Kraken shows ZEC near $753 at 16:30 UK, down from about $838 at the morning edition, with a 24-hour low of about $741. It is now about 21% below its level near $957 at Friday evening's edition. No new Zcash-specific news was found in this window.",
+   "sources": [
+    {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"}
+   ]
+  },
+  {
+   "section": "Protocol",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-05",
+   "status": "New",
+   "title": "Binance announces post-quantum move for its cold wallets",
+   "why": "Binance said it will move cold-wallet holdings to previously unused addresses whose public keys have never been exposed, update its proof of reserves afterwards, and fund a $10 million-plus programme for Bitcoin Core, Ethereum and cryptography work, Cointelegraph reported. It said it has seen no public evidence that quantum computers can break major blockchain signatures. No timetable was given.",
+   "sources": [
+    {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security"}
+   ]
+  },
+  {
+   "section": "Policy",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-05",
+   "status": "New",
+   "title": "FinCEN delays US ban on MEXC by 30 days",
+   "why": "FinCEN pushed back its order cutting US financial institutions off from exchange MEXC to 9 January 2027 from 10 December, CoinDesk reported. Treasury alleges MEXC handled at least $16 billion of illicit transactions; MEXC said it will publish sanctions controls and proof of reserves.",
+   "sources": [
+    {"name": "CoinDesk", "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns"}
+   ]
+  }
+ ],
+ "explained": {
+  "title": "Why old bitcoin addresses worry quantum researchers",
+  "body": [
+   "The earliest bitcoin rewards were paid to a format that shows the owner's public key on the blockchain. A large enough quantum computer could, in theory, work backwards from a public key to the private key.",
+   "Moving coins to a fresh modern address hides the public key until the coins are next spent. That is why Binance and some early miners are shifting coins now, even though no such attack has been shown."
+  ]
+ },
+ "investigating": [
+  "Will the early miner who moved 9,000 BTC send any to exchanges? Evidence: Arkham or on-chain trackers showing deposits.",
+  "Will US spot ETF outflows continue on Monday? Evidence: Farside and SoSoValue figures for Monday 7 December.",
+  "Did Metaplanet sell any bitcoin under its new policy? Evidence: a company filing or confirmed exchange deposits."
+ ],
+ "corrections": [],
+ "ahead": [
+  {"when": "Sun 6 Dec 23:00 UK", "impact": "🟠", "what": "CME bitcoin futures reopen after the weekend sell-off"},
+  {"when": "Mon 7 Dec", "impact": "🟠", "what": "US spot bitcoin ETF flows resume"},
+  {"when": "Wed 9 Dec", "impact": "🟢", "what": "Grayscale bitcoin ETF lists in Abu Dhabi"},
+  {"when": "Wed 9 Dec 19:00 UK", "impact": "🔴", "what": "Fed rate decision and projections"},
+  {"when": "Thu 10 Dec 13:30 UK", "impact": "🔴", "what": "US CPI (November)"},
+  {"when": "About Thu 10 Dec", "impact": "🟠", "what": "Zebra 7.1.0 Zcash nodes shut down; operators must be on 7.2.0"},
+  {"when": "Fri 11 Dec", "impact": "🟠", "what": "US government funding deadline (shutdown risk, unconfirmed)"}
+ ]
+}
