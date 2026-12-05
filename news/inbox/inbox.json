@@ -1,5 +1,25 @@
 [
 {
+"id": "5626d5695ed5668b",
+"title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+"link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+"published": "2026-12-05T14:28:51Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-05T14:37:08Z"
+},
+{
+"id": "7aa4fcbe960387de",
+"title": "Binance announces post-quantum upgrade for blockchain security",
+"link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-05T14:23:00Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-05T14:37:08Z"
+},
+{
 "id": "7e442898978c6130",
 "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
 "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
