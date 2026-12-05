@@ -1,5 +1,25 @@
 [
 {
+"id": "3fea09f015696301",
+"title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+"link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+"published": "2026-12-05T17:56:00Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-05T18:07:08Z"
+},
+{
+"id": "0ae2de932d22bbe7",
+"title": "Zecwear: a watch-only Zcash companion for Wear OS (viewing key, no spending key)",
+"link": "https://forum.zcashcommunity.com/t/zecwear-a-watch-only-zcash-companion-for-wear-os-viewing-key-no-spending-key/59933",
+"published": "2026-12-05T17:41:38Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-05T18:07:08Z"
+},
+{
 "id": "8c6c897f6bbf1e61",
 "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
 "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
@@ -5408,26 +5428,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-11-28T18:07:10Z"
-},
-{
-"id": "60311ac13731b2f6",
-"title": "Team update: ZECsy Community Building grant",
-"link": "https://forum.zcashcommunity.com/t/team-update-zecsy-community-building-grant/59743",
-"published": "2026-11-28T17:35:17Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-28T17:37:10Z"
-},
-{
-"id": "97ce54937f2f5f0d",
-"title": "Zcash Grant Accountability Tracker",
-"link": "https://forum.zcashcommunity.com/t/zcash-grant-accountability-tracker/59737",
-"published": "2026-11-28T16:32:08Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-28T17:37:10Z"
 },
 {
 "id": "0f8ba7c075811ee9",
