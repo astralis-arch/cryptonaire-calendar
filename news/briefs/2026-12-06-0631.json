@@ -1,0 +1,144 @@
+{
+ "generated": "2026-12-06T06:31:00Z",
+ "mood": "mixed",
+ "briefing": {
+  "developments": [
+   "Bitcoin dipped to about $41,750 on Kraken just before midnight UK, then recovered to near $43,950 by 06:30 UK, about 1% above the evening edition.",
+   "River is moving about 32,231 BTC out of its public cold-storage address because its public keys are visible on-chain, The Block reported, joining Binance's cold-wallet migration as a quantum precaution.",
+   "ZEC drifted about 4% lower overnight to near $810, giving back part of Saturday evening's rebound."
+  ],
+  "changed": "A quiet night after the AI labs' statement. Bitcoin held the bounce despite one more dip towards $41,700, and the story has moved from fear of a break to big holders quietly re-housing coins. Little else has moved.",
+  "question": "Will the cold-wallet migrations by River and Binance read to the market as prudence, or as confirmation that visible public keys are a real near-term risk?",
+  "watch": "CME bitcoin futures reopen tonight at 23:00 UK, then Monday's US ETF flows. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
+ },
+ "lead": {
+  "headline": "Exchanges re-house bitcoin as quantum scare cools overnight",
+  "standfirst": "River and Binance are moving cold-storage coins to addresses whose public keys have never been seen, while bitcoin held near $44,000 after a late dip.",
+  "body": [
+   "River is moving about 32,231 BTC out of its public cold-storage address into a custody system it built over the past year, The Block reported, citing a post by chief executive Alexander Leishman. River said it would no longer hold cold coins in addresses where public keys have been revealed.",
+   "Binance said it would move cold-wallet assets in batches to new addresses whose public keys have never appeared on-chain, and committed at least $10 million to a post-quantum support programme, according to The Block and Cointelegraph. The exchange said there was no public evidence that a quantum computer can break bitcoin's signatures and that users need not move anything.",
+   "The moves followed Saturday's statement from OpenAI and Anthropic that the encryption weaknesses their AI models found are no immediate public threat. Neither lab said whether bitcoin's signature scheme is affected.",
+   "Bitcoin fell to about $41,750 on Kraken shortly before midnight UK, then recovered to near $43,950 by 06:30 UK, about 1% above Saturday evening. ZEC slipped about 4% overnight to near $810.",
+   "CME bitcoin futures reopen at 23:00 UK on Sunday, and US spot ETF flows resume on Monday. The Federal Reserve announces its rate decision on Wednesday at 19:00 UK."
+  ]
+ },
+ "headline": "A quiet night: bitcoin held near $43,950 after a dip to $41,750, while River and Binance began moving cold-storage coins to fresh addresses as a quantum precaution. ZEC eased about 4% to $810.",
+ "spoken": "Cryptonaire Post, morning edition. A quiet night. Bitcoin dipped to about forty-one thousand seven hundred dollars just before midnight, then recovered and is near forty-four thousand, about one per cent above last night. Zcash eased about four per cent, to around eight hundred and ten dollars. The quantum story has shifted to precautions: the exchange River is moving about thirty-two thousand bitcoin out of an address whose keys are visible on-chain, and Binance is doing the same with its cold wallets. Watch the futures reopen tonight at eleven, Monday's ETF flows, and the Fed decision on Wednesday at seven in the evening. Information only, not advice.",
+ "stories": [
+  {
+   "section": "Whales",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2026-12-05",
+   "status": "New",
+   "title": "River moves about 32,231 BTC out of a public-key-exposed cold address",
+   "why": "River's chief executive Alexander Leishman said the firm is moving about 32,231 BTC from its public cold-storage address into a custody system built over the past year, and will no longer keep cold coins where public keys have been revealed, The Block reported. This is an internal move, not a sale.",
+   "caveat": "Single outlet report of an X post; the on-chain transfer size was not independently checked here.",
+   "note": {
+    "horizon": "swing",
+    "read": "Large custodians are treating visible public keys as a risk worth fixing now, which reduces the pool of exposed coins without any selling.",
+    "alt": "Heavy, well-publicised migrations could also keep the quantum story alive and make it look more urgent than the labs suggested.",
+    "change": "Other large holders, such as ETF custodians or Strategy, announcing similar moves would turn this into an industry shift; silence would keep it a precaution by a few."
+   },
+   "sources": [
+    {"name": "The Block", "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"}
+   ]
+  },
+  {
+   "section": "BTC",
+   "impact": "🔴",
+   "confidence": "High",
+   "date": "2026-12-06",
+   "status": "Developing",
+   "title": "Bitcoin holds near $43,950 after a late dip to $41,750",
+   "why": "Kraken shows bitcoin fell to about $41,750 in the hour before midnight UK, rose to about $44,500 around 03:00 UK and was near $43,950 at 06:30 UK, about 1% above the evening edition. The Block put it near $43,560 on Saturday evening, down 9.8% in 24 hours.",
+   "note": {
+    "horizon": "intraday",
+    "read": "The bounce survived a second test of the low $40,000s in thin weekend trade, which is mildly steadier than Saturday.",
+    "alt": "Weekend moves are easily reversed; the CME reopen and Monday's ETF flows are the first test with full market depth.",
+    "change": "A move back above $45,000 would ease the picture; a return below $41,000 would reopen the $40,000 question."
+   },
+   "sources": [
+    {"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"},
+    {"name": "The Block", "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"}
+   ]
+  },
+  {
+   "section": "BTC",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-05",
+   "status": "Developing",
+   "title": "Binance starts cold-wallet migration and pledges $10 million to post-quantum work",
+   "why": "Binance said it will move cold-wallet assets in batches to addresses whose public keys have never appeared on-chain, and committed at least $10 million to a post-quantum support programme, The Block and Cointelegraph reported. It said there is no public evidence a quantum computer can break bitcoin's signatures and users need not act. OKX said it is ready to commit $10 million or more to a similar industry fund.",
+   "note": {
+    "horizon": "longer",
+    "read": "The industry response is moving from reassurance to funded migration, which supports the bitcoin developers' aim of drafting quantum-resistant signature proposals by end of January.",
+    "alt": "Pledges cost little next to exchange balances and may be partly reputational.",
+    "change": "Concrete Bitcoin Improvement Proposal drafts, or a timetable from Bitcoin Core, would show the work is real."
+   },
+   "sources": [
+    {"name": "The Block", "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"},
+    {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security"}
+   ]
+  },
+  {
+   "section": "ZEC",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-06",
+   "status": "Developing",
+   "title": "ZEC eases about 4% overnight to near $810",
+   "why": "Kraken shows ZEC near $810 at 06:30 UK, down from about $845 at the evening edition after touching about $868 around 21:00 UK. No Zcash-specific news was found overnight, so the move looks like part of the wider weekend chop.",
+   "sources": [
+    {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"}
+   ]
+  },
+  {
+   "section": "ETFs",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-04",
+   "status": "New",
+   "title": "Strategy's paper loss on bitcoin near $27 billion",
+   "why": "TheStreet calculated that Strategy's 852,500 BTC, bought at an average of about $75,424, were worth about $37.4 billion at Friday night's price, a paper loss of about $26.9 billion. It listed about $3.7 billion in US dollar reserves against about $1.4 billion a year in interest and dividends. Strategy usually reports any new buying on Mondays.",
+   "sources": [
+    {"name": "TheStreet", "url": "https://www.thestreet.com/crypto/markets/saylors-paper-loss-on-bitcoin-hits-27-billion"}
+   ]
+  },
+  {
+   "section": "Whales",
+   "impact": "🟢",
+   "confidence": "High",
+   "date": "2026-12-05",
+   "status": "No material change",
+   "title": "Early-miner coins: no new reports overnight",
+   "why": "No update since The Block's count of 9,450 BTC of 2009-2010 rewards moved, with no exchange deposits reported.",
+   "sources": [
+    {"name": "The Block", "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781"}
+   ]
+  }
+ ],
+ "explained": {
+  "title": "Why a revealed public key matters",
+  "body": [
+   "A bitcoin address normally shows only a hash of its public key. The full public key appears on-chain once coins are spent from that address, or for some very old address types from the start.",
+   "A future quantum computer would need the public key to try to work out the private key. Moving coins to a fresh, never-spent address hides the key again, which is what River and Binance are doing."
+  ]
+ },
+ "investigating": [
+  "Is bitcoin's signature scheme among the weaknesses the AI labs found? Evidence: a named disclosure from the labs, NIST, NSA or Bitcoin Core developers.",
+  "Do ETF custodians or Strategy follow River and Binance in moving coins? Evidence: company statements or on-chain trackers such as Arkham.",
+  "Will US spot ETF outflows continue on Monday? Evidence: Farside and SoSoValue figures for Monday 7 December."
+ ],
+ "corrections": [],
+ "ahead": [
+  {"when": "Sun 6 Dec 23:00 UK", "impact": "🟠", "what": "CME bitcoin futures reopen after the weekend moves"},
+  {"when": "Mon 7 Dec", "impact": "🟠", "what": "US spot bitcoin ETF flows resume; Strategy weekly update likely"},
+  {"when": "Wed 9 Dec", "impact": "🟢", "what": "Grayscale bitcoin ETF lists in Abu Dhabi"},
+  {"when": "Wed 9 Dec 19:00 UK", "impact": "🔴", "what": "Fed rate decision and projections"},
+  {"when": "Thu 10 Dec 13:30 UK", "impact": "🔴", "what": "US CPI (November)"},
+  {"when": "About Thu 10 Dec", "impact": "🟠", "what": "Zebra 7.1.0 Zcash nodes shut down; operators must be on 7.2.0"},
+  {"when": "Fri 11 Dec", "impact": "🟠", "what": "US government funding deadline (shutdown risk, unconfirmed)"}
+ ]
+}
