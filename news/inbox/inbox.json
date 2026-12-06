@@ -1,5 +1,15 @@
 [
 {
+"id": "400d20e94308a07c",
+"title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+"link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+"published": "2026-12-06T22:39:01Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-06T23:07:08Z"
+},
+{
 "id": "27479bbb88ee5600",
 "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
 "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
@@ -5398,26 +5408,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-29T23:37:09Z"
-},
-{
-"id": "a545a9a1315f32eb",
-"title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-"link": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
-"published": "2026-11-29T22:37:00Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-29T22:52:47Z"
-},
-{
-"id": "c49a7ea55a664d4f",
-"title": "Prediction market court moves will take some time: State of Crypto",
-"link": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
-"published": "2026-11-29T22:22:44Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-29T22:37:09Z"
 },
 {
 "id": "c593f4bf9ac634bc",
