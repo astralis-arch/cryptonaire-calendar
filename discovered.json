@@ -6,8 +6,8 @@
     "tz": "America/New_York",
     "mins": 30,
     "tier": "🟠",
-    "note": "Stopgap law (Continuing Appropriations and Extensions Act, 2027) funds the government to the end of 11 Dec; a lapse would start 12 Dec. As of 24 Nov, no new stopgap passed; another short-term extension (into January or March) is seen as most likely, but Senate Democrats are threatening to withhold votes. A shutdown can delay BLS data (CPI, jobs) and SEC work, and tends to add risk-off noise.",
-    "source": "https://www.nerdwallet.com/finance/news/government-shutdown-news",
+    "note": "Stopgap law (Continuing Appropriations and Extensions Act, 2027) funds the government to the end of 11 Dec; a lapse would start 12 Dec. As of 2 Dec, no deal and no vote scheduled; lawmakers are discussing an extension into February or March 2027. A shutdown can delay BLS data (CPI, jobs) and SEC work, and tends to add risk-off noise.",
+    "source": "https://www.yahoo.com/news/politics/articles/government-shutdown-2026-latest-updates-181031414.html",
     "confirmed": false
   },
   {
@@ -19,6 +19,17 @@
     "tier": "🟢",
     "note": "120th Congress convenes with Democrats taking the House majority. Bills not passed, including the CLARITY Act crypto market structure bill (failed Senate vote 49-50 on 15 Sep), lapse and must be reintroduced. Expect US crypto regulation to lean on SEC/CFTC rulemaking for now. Background: crypto.news, 16 Nov 2026.",
     "source": "https://constitution.congress.gov/constitution/amendment-20/",
+    "confirmed": true
+  },
+  {
+    "title": "GENIUS Act stablecoin rules take effect (US)",
+    "date": "2027-01-18",
+    "time": null,
+    "tz": "America/New_York",
+    "mins": 0,
+    "tier": "🟢",
+    "note": "OCC final rule for US payment stablecoin issuers (reserves, redemption, custody, capital) takes effect, 18 months after the GENIUS Act was signed. Relevant to USDT/USDC supply the Cube tracks. AML/sanctions rules come separately with Treasury.",
+    "source": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html",
     "confirmed": true
   }
 ]
