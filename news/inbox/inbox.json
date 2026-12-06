@@ -1,5 +1,25 @@
 [
 {
+"id": "27479bbb88ee5600",
+"title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+"link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+"published": "2026-12-06T21:53:21Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-06T22:07:10Z"
+},
+{
+"id": "1e3156abd6d85eb5",
+"title": "Club Zcash Guayaquil: Our First Meetup",
+"link": "https://forum.zcashcommunity.com/t/club-zcash-guayaquil-our-first-meetup/59962",
+"published": "2026-12-06T21:52:28Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-06T22:07:10Z"
+},
+{
 "id": "ee2d2bc764cbe86b",
 "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
 "link": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
@@ -5398,16 +5418,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-29T22:37:09Z"
-},
-{
-"id": "826114e4e13aa58e",
-"title": "Zerodartz for ZCG (December 2026)",
-"link": "https://forum.zcashcommunity.com/t/zerodartz-for-zcg-december-2026/59771",
-"published": "2026-11-29T21:50:10Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-29T22:07:09Z"
 },
 {
 "id": "c593f4bf9ac634bc",
