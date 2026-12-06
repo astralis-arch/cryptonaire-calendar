@@ -1,5 +1,15 @@
 [
 {
+"id": "90899eb27b8da9c1",
+"title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+"link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+"published": "2026-12-06T16:01:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-06T16:07:09Z"
+},
+{
 "id": "043549a482c6e670",
 "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
 "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
@@ -5388,26 +5398,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-11-29T17:07:10Z"
-},
-{
-"id": "fc9fe829ca485193",
-"title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
-"link": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
-"published": "2026-11-29T16:01:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-29T16:07:08Z"
-},
-{
-"id": "aa810bfd0245cdd9",
-"title": "Grant Application - ShieldGive: Private Donations via Shielded Zcash + Proof-of-Donation NFTs",
-"link": "https://forum.zcashcommunity.com/t/grant-application-shieldgive-private-donations-via-shielded-zcash-proof-of-donation-nfts/59761",
-"published": "2026-11-29T15:53:01Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-29T16:07:08Z"
 },
 {
 "id": "c593f4bf9ac634bc",
