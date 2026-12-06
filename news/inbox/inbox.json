@@ -1,5 +1,15 @@
 [
 {
+"id": "ee2d2bc764cbe86b",
+"title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
+"link": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+"published": "2026-12-06T20:13:40Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-06T20:23:35Z"
+},
+{
 "id": "a9ee107d6ba41446",
 "title": "Real-World Zcash Adoption in Türkiye: Our Second Business Now Accepts $ZEC!",
 "link": "https://forum.zcashcommunity.com/t/real-world-zcash-adoption-in-turkiye-our-second-business-now-accepts-zec/59958",
@@ -5408,16 +5418,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-29T21:37:08Z"
-},
-{
-"id": "804eac7ea06ec41d",
-"title": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
-"link": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
-"published": "2026-11-29T19:53:07Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-29T20:07:10Z"
 },
 {
 "id": "c593f4bf9ac634bc",
