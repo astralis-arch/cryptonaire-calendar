@@ -1,5 +1,15 @@
 [
 {
+"id": "b41344e9a81596d6",
+"title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+"published": "2026-12-06T17:14:44Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-06T17:37:09Z"
+},
+{
 "id": "c1ee9d2678832541",
 "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
 "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
@@ -5388,16 +5398,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-29T18:37:10Z"
-},
-{
-"id": "9d654d0ff16a8321",
-"title": "Introducing ZecGlobe Explore the Zcash Network",
-"link": "https://forum.zcashcommunity.com/t/introducing-zecglobe-explore-the-zcash-network/59767",
-"published": "2026-11-29T17:21:04Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-29T17:37:08Z"
 },
 {
 "id": "c593f4bf9ac634bc",
