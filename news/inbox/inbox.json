@@ -1,5 +1,55 @@
 [
 {
+"id": "1ce1ee625f21af2c",
+"title": "Tesla ends SpaceX merger talks after failing to agree on valuation; Hyperliquid TSLA perp drops 9%",
+"link": "https://www.coindesk.com/markets/2026/12/07/tesla-ends-spacex-merger-talks-after-failing-to-agree-on-valuation-hyperliquid-tsla-perp-drops-9",
+"published": "2026-12-07T12:00:36Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T12:07:09Z"
+},
+{
+"id": "b78e61f554d92668",
+"title": "Live news: bitcoin recovers from weekend rout as Tesla slides 8% after Spacex merger talks end",
+"link": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
+"published": "2026-12-07T11:49:40Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T12:07:09Z"
+},
+{
+"id": "aa53615051ff4df6",
+"title": "Bitcoin bounces after hitting two-year low as AI firms play down encryption threat",
+"link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
+"published": "2026-12-07T11:41:50Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T12:07:09Z"
+},
+{
+"id": "1d8e5c22eab86992",
+"title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
+"link": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
+"published": "2026-12-07T11:40:49Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T12:07:09Z"
+},
+{
+"id": "2cf3b811c9d7e133",
+"title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
+"link": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-07T11:38:28Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T12:07:09Z"
+},
+{
 "id": "936733e5e21484b9",
 "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
 "link": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
@@ -5488,36 +5538,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-30T12:37:10Z"
-},
-{
-"id": "1134560857db5cb3",
-"title": "Lagging Governments Risk Becoming 'Part of the Threat' on Crypto Crime: RUSI",
-"link": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
-"published": "2026-11-30T11:34:13Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T11:37:11Z"
-},
-{
-"id": "8858b120a94f347d",
-"title": "Bitcoin set for November drop as stocks rebound, options traders turn to puts",
-"link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
-"published": "2026-11-30T11:30:00Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T11:37:11Z"
-},
-{
-"id": "e7dfcb780c513509",
-"title": "YZi Labs invested more in robotics than crypto in 2025 and 2026",
-"link": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-30T11:16:39Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T11:37:11Z"
 },
 {
 "id": "2120f68b597f2294",
