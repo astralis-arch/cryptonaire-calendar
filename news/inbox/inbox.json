@@ -1,5 +1,55 @@
 [
 {
+"id": "53a528a524904cb8",
+"title": "Bitcoin’s volatility is down, but extreme moves aren't going away. Here's why it matters",
+"link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-s-volatility-is-down-but-tail-risk-isn-t-going-away-here-s-why-it-matters",
+"published": "2026-12-07T16:04:35Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T16:07:21Z"
+},
+{
+"id": "52c7e8b3021f70da",
+"title": "DTCC's tokenized stocks are getting shareholder voting, with Broadridge's help",
+"link": "https://www.coindesk.com/business/2026/12/07/dtcc-s-tokenized-stocks-are-getting-shareholder-voting-with-broadridge-s-help",
+"published": "2026-12-07T16:00:01Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T16:07:21Z"
+},
+{
+"id": "4a0f800a00784c0e",
+"title": "Tesla (TSLA) Calls Off SpaceX (SPCX) Merger as Musk Spends Weekend Defending Bitcoin",
+"link": "https://bitcoinmagazine.com/news/tesla-tsla-calls-off-spacex-spcx-merger",
+"published": "2026-12-07T15:50:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-07T16:07:21Z"
+},
+{
+"id": "275208ceb6ac79ab",
+"title": "Zcash Wallet Adapter — Milestones 2–6 Completion Report and Funding Request",
+"link": "https://forum.zcashcommunity.com/t/zcash-wallet-adapter-milestones-2-6-completion-report-and-funding-request/59982",
+"published": "2026-12-07T15:41:51Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-07T16:07:21Z"
+},
+{
+"id": "6fc4e4cb3b9d42ea",
+"title": "Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
+"published": "2026-12-07T15:38:54Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T16:07:21Z"
+},
+{
 "id": "32af1558a508c8d7",
 "title": "BlackRock, Coinbase, Strategy Back Developer Push for Post-Quantum Bitcoin Signatures",
 "link": "https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum",
@@ -5468,56 +5518,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-30T16:08:14Z"
-},
-{
-"id": "cf3d72bdc47664cf",
-"title": "DATs are attracting activist investors. Here’s what shareholders can expect",
-"link": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
-"published": "2026-11-30T15:53:47Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T16:07:09Z"
-},
-{
-"id": "6ef728f80e1690e6",
-"title": "DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks",
-"link": "https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106",
-"published": "2026-11-30T15:50:02Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T16:07:09Z"
-},
-{
-"id": "7cc7ab96ed30fcdd",
-"title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
-"link": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
-"published": "2026-11-30T15:25:16Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T15:37:10Z"
-},
-{
-"id": "b390c34c6a2f5e28",
-"title": "RFC: Shielded Dollar Protocol, a design for private dollars and shielded DeFi on Zcash",
-"link": "https://forum.zcashcommunity.com/t/rfc-shielded-dollar-protocol-a-design-for-private-dollars-and-shielded-defi-on-zcash/59793",
-"published": "2026-11-30T15:10:10Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-30T15:37:10Z"
-},
-{
-"id": "4f5298cb40cd2102",
-"title": "Crypto powers daily payments across Latin America, frequently without users knowing",
-"link": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
-"published": "2026-11-30T15:08:11Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T15:37:10Z"
 },
 {
 "id": "2120f68b597f2294",
