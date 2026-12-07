@@ -1,5 +1,25 @@
 [
 {
+"id": "3d7b3f3260957ff3",
+"title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+"link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-07T21:21:48Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T21:37:10Z"
+},
+{
+"id": "f9836409a1161761",
+"title": "Coinbase Gives $1 Million to Localhost Research for Quantum-Resistant Bitcoin Signatures",
+"link": "https://bitcoinmagazine.com/news/coinbase-gives-million-quantum-resistant",
+"published": "2026-12-07T21:10:16Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-07T21:37:10Z"
+},
+{
 "id": "bf3690aaa301105a",
 "title": "Kalshi urges Supreme Court to pump the brakes on New Jersey’s prediction market challenge",
 "link": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152",
@@ -48,6 +68,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-07T20:37:10Z"
+},
+{
+"id": "a1da2276191b9027",
+"title": "Rob Hamilton: Why Freezing Satoshi’s Coins Would be a Mistake",
+"link": "https://bitcoinmagazine.com/videos/rob-hamilton-why-freezing-satoshis-coins-would-be-a-mistake",
+"published": "2026-12-07T20:15:01Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-07T21:37:10Z"
 },
 {
 "id": "81788969626e8ecc",
@@ -5508,16 +5538,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-30T21:37:10Z"
-},
-{
-"id": "539f08d68fd999ff",
-"title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-"link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
-"published": "2026-11-30T20:38:01Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T21:07:10Z"
 },
 {
 "id": "952c2560c611730a",
