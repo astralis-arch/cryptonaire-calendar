@@ -1,5 +1,15 @@
 [
 {
+"id": "15afab1aaf28438f",
+"title": "Bitcoin’s price crash may be nearing bottom as it drops through key Fibonacci level",
+"link": "https://www.coindesk.com/daybook-us/2026/12/07/bitcoin-s-price-crash-may-be-nearing-bottom-as-it-drops-through-key-fibonacci-level",
+"published": "2026-12-07T12:27:04Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T12:37:10Z"
+},
+{
 "id": "1ce1ee625f21af2c",
 "title": "Tesla ends SpaceX merger talks after failing to agree on valuation; Hyperliquid TSLA perp drops 9%",
 "link": "https://www.coindesk.com/markets/2026/12/07/tesla-ends-spacex-merger-talks-after-failing-to-agree-on-valuation-hyperliquid-tsla-perp-drops-9",
@@ -4858,6 +4868,16 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-01T00:07:11Z"
+},
+{
+"id": "7293d7f00be96f55",
+"title": "Bitcoin Optech Newsletter #433 Recap Podcast",
+"link": "https://bitcoinops.org/en/podcast/2026/12/01/",
+"published": "2026-12-01T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-07T12:37:10Z"
 },
 {
 "id": "c207b5aa4bfe34fe",
