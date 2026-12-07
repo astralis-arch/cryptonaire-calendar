@@ -1,5 +1,25 @@
 [
 {
+"id": "32af1558a508c8d7",
+"title": "BlackRock, Coinbase, Strategy Back Developer Push for Post-Quantum Bitcoin Signatures",
+"link": "https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum",
+"published": "2026-12-07T15:23:36Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-07T15:37:10Z"
+},
+{
+"id": "65a5b331ffecd972",
+"title": "H100 Loses 92.8 Bitcoin in Deribit Liquidations Days After Launching Active Trading Pool",
+"link": "https://bitcoinmagazine.com/news/h100-loses-92-8-bitcoin-in-deribit",
+"published": "2026-12-07T15:15:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-07T15:37:10Z"
+},
+{
 "id": "ab0fafc53504f8b3",
 "title": "Tom Lee calls crypto selloff over AI and quantum fears a ‘fire, ready, aim’ reaction as Bitmine adds 8,623 ETH",
 "link": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
@@ -5498,26 +5518,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-30T15:37:10Z"
-},
-{
-"id": "c4ff38f33be79fad",
-"title": "Bitcoin Price Trades Near $59,000 as November Closes With Worst Monthly Loss Since 2022",
-"link": "https://bitcoinmagazine.com/markets/bitcoin-price-trades-november-closes",
-"published": "2026-11-30T14:49:14Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-30T15:07:20Z"
-},
-{
-"id": "c57a40a7ca59eb8b",
-"title": "Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift",
-"link": "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095",
-"published": "2026-11-30T14:47:51Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T15:07:20Z"
 },
 {
 "id": "2120f68b597f2294",
