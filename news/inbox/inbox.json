@@ -1,5 +1,45 @@
 [
 {
+"id": "8d329654274c5c57",
+"title": "Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC",
+"link": "https://bitcoinmagazine.com/news/strategy-buys-500-bitcoin-at-48270",
+"published": "2026-12-07T13:36:39Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-07T13:37:11Z"
+},
+{
+"id": "04cf8b9758264965",
+"title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
+"link": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-07T13:29:45Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T13:37:11Z"
+},
+{
+"id": "486ff6b4adfdbaf5",
+"title": "Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
+"link": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
+"published": "2026-12-07T13:09:43Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T13:37:11Z"
+},
+{
+"id": "9d1ff58f4811a5cf",
+"title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
+"link": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-07T13:08:46Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T13:37:11Z"
+},
+{
 "id": "e5f6142d06b81e7f",
 "title": "Coinbase to move European cash accounts to Luxembourg, uniting fiat and crypto arms",
 "link": "https://www.coindesk.com/business/2026/12/07/coinbase-to-move-european-cash-accounts-to-luxembourg-uniting-fiat-and-crypto-arms",
@@ -5508,46 +5548,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-30T13:37:16Z"
-},
-{
-"id": "b1c251037c1f3532",
-"title": "Morning Minute: AI Encryption Panic—Real or FUD?",
-"link": "https://decrypt.co/384245/morning-minute-ai-encryption-panic-real-or-fud",
-"published": "2026-11-30T13:05:45Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T13:07:09Z"
-},
-{
-"id": "36c2edc4d8fa9338",
-"title": "DeFi Basics",
-"link": "https://www.theblock.co/learn/defi/defi-basics-444901",
-"published": "2026-11-30T12:48:17Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T13:07:09Z"
-},
-{
-"id": "b0f219b7c8846d21",
-"title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
-"link": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022",
-"published": "2026-11-30T12:42:26Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T13:07:09Z"
-},
-{
-"id": "ba88558c10c395b2",
-"title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
-"link": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
-"published": "2026-11-30T12:37:47Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T13:07:09Z"
 },
 {
 "id": "2120f68b597f2294",
