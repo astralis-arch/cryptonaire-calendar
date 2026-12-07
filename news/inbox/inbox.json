@@ -1,5 +1,35 @@
 [
 {
+"id": "fd958c2996a51811",
+"title": "XRP Ledger tests quantum-safe security without restarting its network",
+"link": "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network",
+"published": "2026-12-07T05:02:08Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T05:07:09Z"
+},
+{
+"id": "bbb1905d22fd8c3a",
+"title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
+"link": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
+"published": "2026-12-07T04:54:08Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T05:07:09Z"
+},
+{
+"id": "0f85946fb4f1f1a0",
+"title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
+"link": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
+"published": "2026-12-07T04:39:32Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T05:07:09Z"
+},
+{
 "id": "5ecb0ed8d0562bc8",
 "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
 "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5428,16 +5458,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-30T05:07:09Z"
-},
-{
-"id": "a8d21a0fcc2b91ac",
-"title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
-"link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
-"published": "2026-11-30T04:15:23Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T04:37:14Z"
 },
 {
 "id": "c593f4bf9ac634bc",
