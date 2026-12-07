@@ -1,5 +1,45 @@
 [
 {
+"id": "f460c761cb56aade",
+"title": "Grant Application - Mosaec: borrow against ZEC without liquidation",
+"link": "https://forum.zcashcommunity.com/t/grant-application-mosaec-borrow-against-zec-without-liquidation/59981",
+"published": "2026-12-07T14:01:51Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-07T14:07:09Z"
+},
+{
+"id": "8b99346b71cab716",
+"title": "Strive (ASST) Buys 758 Bitcoin for $34.6 Million, Claims No. 2 Public Holder Spot",
+"link": "https://bitcoinmagazine.com/news/strive-asst-buys-758-bitcoin",
+"published": "2026-12-07T13:55:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-07T14:07:09Z"
+},
+{
+"id": "62911a3410f9748d",
+"title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
+"link": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
+"published": "2026-12-07T13:51:41Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T14:07:09Z"
+},
+{
+"id": "c64aae91bbc7baaa",
+"title": "UK to extend digital securities sandbox to 2032 under Project Athena",
+"link": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-07T13:51:07Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T14:07:09Z"
+},
+{
 "id": "8d329654274c5c57",
 "title": "Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC",
 "link": "https://bitcoinmagazine.com/news/strategy-buys-500-bitcoin-at-48270",
@@ -5498,56 +5538,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-30T14:07:11Z"
-},
-{
-"id": "1a2b6a8cf2db8c11",
-"title": "Grant Application - Zaino Maintenance and Development (Umbriel Systems)",
-"link": "https://forum.zcashcommunity.com/t/grant-application-zaino-maintenance-and-development-umbriel-systems/59791",
-"published": "2026-11-30T13:27:04Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-30T13:37:16Z"
-},
-{
-"id": "4ea42172017194b2",
-"title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
-"link": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-30T13:21:58Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T13:37:16Z"
-},
-{
-"id": "8f7497cdef2c9571",
-"title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
-"link": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
-"published": "2026-11-30T13:11:34Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T13:37:16Z"
-},
-{
-"id": "d201d0e00535975f",
-"title": "Michael Saylor’s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions",
-"link": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662",
-"published": "2026-11-30T13:09:38Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T13:37:16Z"
-},
-{
-"id": "303afc2c08ba0c92",
-"title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
-"link": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-30T13:07:10Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T13:37:16Z"
 },
 {
 "id": "2120f68b597f2294",
