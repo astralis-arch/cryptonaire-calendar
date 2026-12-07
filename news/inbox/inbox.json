@@ -1,5 +1,15 @@
 [
 {
+"id": "3ee008bc4bfcbbf0",
+"title": "Smarter Web Sells 805 Bitcoin at $44,400 to Clear Coinbase Loan",
+"link": "https://bitcoinmagazine.com/news/smarter-web-sells-805-bitcoin-at-44400",
+"published": "2026-12-07T14:30:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-07T14:37:10Z"
+},
+{
 "id": "f460c761cb56aade",
 "title": "Grant Application - Mosaec: borrow against ZEC without liquidation",
 "link": "https://forum.zcashcommunity.com/t/grant-application-mosaec-borrow-against-zec-without-liquidation/59981",
@@ -5508,36 +5518,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-30T14:37:10Z"
-},
-{
-"id": "64cdd00659148b0c",
-"title": "Strategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI",
-"link": "https://bitcoinmagazine.com/news/strategy-mstr-adds-1195-bitcoin",
-"published": "2026-11-30T14:04:03Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-11-30T14:07:11Z"
-},
-{
-"id": "c2da50dfa147a253",
-"title": "Core Scientific secures $1.125B loan for AI data center expansion",
-"link": "https://cointelegraph.com/news/core-scientific-secures-1125b-credit-ai-data-center?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-30T13:56:04Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T14:07:11Z"
-},
-{
-"id": "be6fca2fe2765fc8",
-"title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
-"link": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
-"published": "2026-11-30T13:37:59Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T14:07:11Z"
 },
 {
 "id": "2120f68b597f2294",
