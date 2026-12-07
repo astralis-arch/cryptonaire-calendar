@@ -1,0 +1,147 @@
+{
+  "generated": "2026-12-07T21:31:00Z",
+  "mood": "mixed",
+  "briefing": {
+    "developments": [
+      "Bitcoin held near $47,580 on Kraken into the US close, unchanged from the afternoon edition, even as the Nasdaq 100 fell about 1.7% with Tesla down about 11% and Nvidia about 6%, Stock Analysis reported.",
+      "Binance finished moving about 340,525 BTC (about $15 billion) to eight new addresses as a post-quantum precaution, and Changpeng Zhao said he had bought bitcoin near-daily for a month and had now run out of stablecoins, Bitcoin Magazine reported.",
+      "ZEC fell to near $742 on Kraken, down about 9% since midnight UTC and touching $721, with no Zcash-specific news found to explain it."
+    ],
+    "changed": "Little moved for bitcoin since 16:30, but it no longer followed tech lower: the Nasdaq slide deepened through the afternoon while bitcoin held flat. ZEC kept falling, about 1% below the afternoon edition. Glassnode data put fresh numbers on the scale of last week's capitulation.",
+    "question": "Is bitcoin holding steady because selling is exhausted, or only pausing before Wednesday's expected Fed hike?",
+    "watch": "Monday's US spot bitcoin ETF flows, out overnight. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
+  },
+  "lead": {
+    "headline": "Bitcoin holds firm as Tesla and Nvidia drag Nasdaq lower",
+    "standfirst": "Bitcoin ended the US session near $47,580, flat on the afternoon, while tech shares slid and Binance completed a $15 billion wallet move.",
+    "body": [
+      "Bitcoin traded near $47,580 on Kraken at 21:30 UK, little changed since the afternoon and about 3% above its level at midnight UTC, after a day's range of $45,508 to $48,737.",
+      "It held steady while US technology shares fell. The Nasdaq 100 was down about 1.7% in the afternoon session, with Tesla down about 11% after ending merger talks with SpaceX and Nvidia down about 6.4%, Stock Analysis reported. Decrypt said Nvidia's fall followed a CBS News report on a confidential 2020 China agreement and a disclosure of weaknesses in its financial controls.",
+      "In crypto, Binance completed moving about 340,525 BTC, worth about $15 billion, into eight new SegWit addresses by 6 December as part of a post-quantum wallet overhaul, Bitcoin Magazine reported, citing Galaxy Research. Binance co-founder Changpeng Zhao said he had bought bitcoin near-daily for about a month, spot only, and had run out of stablecoins.",
+      "Glassnode data cited by CoinDesk showed the size of the sell-off: futures liquidations of $5.6 billion on both Saturday and Sunday, the most since 2021, and a record 12.5 million BTC held at a loss.",
+      "Zcash did not share bitcoin's calm, falling to near $742 on Kraken. Markets expect a quarter-point Fed rate rise on Wednesday at 19:00 UK, followed by US inflation data on Thursday."
+    ]
+  },
+  "headline": "Bitcoin held near $47,580 into the US close while the Nasdaq slid on Tesla and Nvidia losses. Binance completed a $15 billion post-quantum wallet move and ZEC fell to near $742.",
+  "spoken": "Cryptonaire Post, evening edition. Bitcoin finished the US session near forty-seven thousand six hundred dollars, flat on the afternoon, even as the Nasdaq hundred fell almost two percent with Tesla down about eleven percent and Nvidia about six. Binance finished moving about fifteen billion dollars of bitcoin to new wallets as a quantum precaution, and its co-founder said he had been buying every day for a month. Data from Glassnode showed the weekend's liquidations were the biggest since twenty twenty-one. Zcash fell again to near seven hundred and forty dollars. The Fed decides on Wednesday at seven in the evening. Information only, not advice.",
+  "stories": [
+    {
+      "section": "BTC",
+      "impact": "🔴",
+      "confidence": "High",
+      "date": "2026-12-07",
+      "status": "Outlook changed",
+      "title": "Bitcoin holds near $47,580 into the US close as tech slide deepens",
+      "why": "Kraken shows bitcoin near $47,580 at 21:30 UK, unchanged from the afternoon edition and about 3% above midnight UTC ($46,386), with a day range of $45,508 to $48,737. Over the same hours the Nasdaq 100 slid to about -1.7%, with Tesla about -11% and Nvidia about -6.4%, Stock Analysis reported; this afternoon bitcoin had been moving with tech.",
+      "caveat": "Equity figures are from the afternoon New York session; official closing numbers were not yet published at the time of writing.",
+      "note": {
+        "horizon": "intraday",
+        "read": "Holding flat while tech fell suggests sellers are thinner after last week's capitulation.",
+        "alt": "Thin evening trading and traders waiting for the Fed can make a flat line look stronger than it is.",
+        "change": "A break below $45,000, or Monday's ETF flows showing heavy selling again."
+      },
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"},
+        {"name": "Stock Analysis", "url": "https://stockanalysis.com/news/nasdaq-100-falls-tesla-nvidia-ai-doubts/"},
+        {"name": "Decrypt", "url": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang"}
+      ]
+    },
+    {
+      "section": "Whales",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-12-07",
+      "status": "Developing",
+      "title": "Binance completes $15 billion bitcoin move to new addresses; CZ says he bought daily",
+      "why": "Galaxy Research counted about 340,525 BTC moved into eight new bc1q addresses by 6 December, including single moves of 129,000 and 37,900 BTC; Binance says balances, deposits and withdrawals are unaffected and launched a post-quantum support programme of at least $10 million. River moved about 32,231 BTC too. Changpeng Zhao said he had bought near-daily for a month, spot only, and was out of stablecoins. This settles the differing Binance figures flagged in earlier editions.",
+      "caveat": "A wallet move by an exchange is housekeeping, not buying or selling. Zhao gave no amounts.",
+      "note": {
+        "horizon": "swing",
+        "read": "Large custodians moving coins out of quantum-exposed addresses shrinks the 'exposed supply' worry that drove last week's selling.",
+        "alt": "Big wallet moves can also unsettle traders who read them as exchange selling.",
+        "change": "Other large custodians refusing to migrate, or evidence the new address type is itself a weak point."
+      },
+      "sources": [
+        {"name": "Bitcoin Magazine (citing Galaxy Research)", "url": "https://bitcoinmagazine.com/news/binance-moves-15b-in-bitcoin-to-quantum"},
+        {"name": "Decrypt", "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears"},
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption"}
+      ]
+    },
+    {
+      "section": "BTC",
+      "impact": "🟠",
+      "confidence": "Medium",
+      "date": "2026-12-07",
+      "status": "Developing",
+      "title": "Glassnode: biggest liquidations since 2021 and a record 12.5 million BTC held at a loss",
+      "why": "CoinDesk, citing Glassnode, said futures liquidations were $5.6 billion on each of Saturday and Sunday, over three-quarters longs, and on-chain realised losses hit a record $8.1 billion on Thursday. A record 12.5 million BTC is held below its purchase price, over 2 million more than at any previous bear-market bottom.",
+      "note": {
+        "horizon": "swing",
+        "read": "Forced selling of this size usually clears out leverage, which can leave fewer sellers left.",
+        "alt": "So many coins at a loss also means many holders waiting to sell on any recovery.",
+        "change": "Open interest rebuilding quickly with traders leaning long again."
+      },
+      "sources": [
+        {"name": "CoinDesk (citing Glassnode)", "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records"}
+      ]
+    },
+    {
+      "section": "ZEC",
+      "impact": "🟠",
+      "confidence": "Medium",
+      "date": "2026-12-07",
+      "status": "Developing",
+      "title": "ZEC slides to near $742, down about 9% since midnight UTC",
+      "why": "Kraken shows ZEC near $742 at 21:30 UK, about 1% below the afternoon edition and down from $818 at midnight UTC, after touching $721. Bitcoin rose over the same day, so the gap between the two widened. No Zcash-specific news explained the move in the sources checked; new forum items were funding reports.",
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"}
+      ]
+    },
+    {
+      "section": "BTC",
+      "impact": "🟢",
+      "confidence": "Medium",
+      "date": "2026-12-07",
+      "status": "New",
+      "title": "Empery Digital sells all its remaining bitcoin to fund AI data centres",
+      "why": "The treasury firm, which last reported 1,018 BTC in October, sold the rest in the week to 4 December, repaid its loan and now holds about $72 million in cash and no bitcoin, The Block reported. It follows Smarter Web's sale in the afternoon edition.",
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139"}
+      ]
+    },
+    {
+      "section": "Markets",
+      "impact": "🟢",
+      "confidence": "High",
+      "date": "2026-12-07",
+      "status": "New",
+      "title": "NYSE owner ICE to accept USDC as margin for crypto futures from 21 December",
+      "why": "ICE Futures U.S. filed a rule change with the CFTC letting firms post Circle's USDC as collateral, with a 2% haircut and regulated custody, as US stock exchanges move to near round-the-clock trading, CoinDesk reported.",
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/07/nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours"},
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures"}
+      ]
+    }
+  ],
+  "explained": {
+    "title": "What 'realised loss' means",
+    "body": [
+      "When a bitcoin moves on-chain, analysts compare today's price with the price when that coin last moved. If it is lower, the difference counts as a realised loss: someone has most likely sold below what they paid.",
+      "Record realised losses, like Thursday's $8.1 billion, show capitulation by people giving up. Coins still unmoved but below their purchase price are 'held at a loss', which is a measure of pain that has not yet been locked in."
+    ]
+  },
+  "investigating": [
+    "Did ETF holders keep selling into Monday's rebound? Monday's US spot bitcoin ETF flows, published overnight, will show it.",
+    "Why is ZEC falling while bitcoin steadies? Exchange flow data, or any statement on Zcash's quantum exposure ahead of Tuesday's coinholder poll result, would help."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Tue 8 Dec", "impact": "🟠", "what": "US spot bitcoin ETF flows for Monday"},
+    {"when": "Tue 8 Dec 13:00 UK", "impact": "🟢", "what": "Zcash independent coinholder poll on post-quantum steps closes"},
+    {"when": "Wed 9 Dec", "impact": "🟢", "what": "Grayscale bitcoin ETF lists in Abu Dhabi"},
+    {"when": "Wed 9 Dec 19:00 UK", "impact": "🔴", "what": "Fed rate decision and projections (quarter-point hike priced)"},
+    {"when": "Thu 10 Dec 13:30 UK", "impact": "🔴", "what": "US CPI (November)"},
+    {"when": "About Thu 10 Dec", "impact": "🟠", "what": "Zebra 7.1.0 Zcash nodes shut down; operators must be on 7.2.0"},
+    {"when": "Fri 11 Dec", "impact": "🟠", "what": "US government funding deadline (shutdown risk, unconfirmed)"}
+  ]
+}
