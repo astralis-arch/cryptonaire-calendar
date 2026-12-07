@@ -1,5 +1,75 @@
 [
 {
+"id": "c7127019b1cb9101",
+"title": "NYSE owner ICE turns to Circle’s USDC for futures collateral as Wall Street embraces longer hours",
+"link": "https://www.coindesk.com/markets/2026/12/07/nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours",
+"published": "2026-12-07T17:02:30Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T17:07:09Z"
+},
+{
+"id": "cb4427b4f2b8b789",
+"title": "Grant Application - Mitsu 3D PUF: Zero-Power Tamper-Responsive Hardware Cold Storage Core (<$2 BOM)",
+"link": "https://forum.zcashcommunity.com/t/grant-application-mitsu-3d-puf-zero-power-tamper-responsive-hardware-cold-storage-core-2-bom/59985",
+"published": "2026-12-07T16:59:20Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-07T17:07:09Z"
+},
+{
+"id": "67fbf44b70b6d215",
+"title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
+"link": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-07T16:52:29Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T17:07:09Z"
+},
+{
+"id": "f0761e8eb441d6aa",
+"title": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
+"link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
+"published": "2026-12-07T16:47:27Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T17:07:09Z"
+},
+{
+"id": "36f91f6753e0532e",
+"title": "DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027",
+"link": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118",
+"published": "2026-12-07T16:46:42Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T17:07:09Z"
+},
+{
+"id": "bd6a4debf4afb046",
+"title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
+"link": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high",
+"published": "2026-12-07T16:46:02Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T17:07:09Z"
+},
+{
+"id": "98e7ddfeaa8cdca6",
+"title": "From Wall Street's trading floors to collateral: 3 tokenization trends for 2027",
+"link": "https://www.coindesk.com/business/2026/12/07/from-wall-street-s-trading-floors-to-collateral-3-tokenization-trends-for-2027",
+"published": "2026-12-07T16:37:24Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T17:07:09Z"
+},
+{
 "id": "a1846bf4a625dc4b",
 "title": "Chainalysis acquires AI-agent crypto payments startup Gen Labs in $100 million deal",
 "link": "https://www.coindesk.com/business/2026/12/07/chainalysis-acquires-ai-agent-crypto-payments-startup-gen-labs-in-usd100-million-deal",
