@@ -1,5 +1,45 @@
 [
 {
+"id": "a1846bf4a625dc4b",
+"title": "Chainalysis acquires AI-agent crypto payments startup Gen Labs in $100 million deal",
+"link": "https://www.coindesk.com/business/2026/12/07/chainalysis-acquires-ai-agent-crypto-payments-startup-gen-labs-in-usd100-million-deal",
+"published": "2026-12-07T16:32:51Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T16:37:19Z"
+},
+{
+"id": "408072e28ad2e3e1",
+"title": "Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy",
+"link": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
+"published": "2026-12-07T16:30:15Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T16:37:19Z"
+},
+{
+"id": "da7803caa523f1cc",
+"title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
+"link": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
+"published": "2026-12-07T16:25:06Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T16:37:19Z"
+},
+{
+"id": "ed5e199ad6389e59",
+"title": "BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
+"published": "2026-12-07T16:17:54Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T16:37:19Z"
+},
+{
 "id": "53a528a524904cb8",
 "title": "Bitcoin’s volatility is down, but extreme moves aren't going away. Here's why it matters",
 "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-s-volatility-is-down-but-tail-risk-isn-t-going-away-here-s-why-it-matters",
@@ -5488,36 +5528,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-30T17:07:19Z"
-},
-{
-"id": "4dcec03cd14de5c5",
-"title": "Galaxy-led investors agree to buy $103 million in SKY to replenish stUSDS pool",
-"link": "https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105",
-"published": "2026-11-30T16:30:24Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T16:37:09Z"
-},
-{
-"id": "283eaa39b7f9e658",
-"title": "1337bytes for ZCG (December 2026)",
-"link": "https://forum.zcashcommunity.com/t/1337bytes-for-zcg-december-2026/59802",
-"published": "2026-11-30T16:25:06Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-30T16:37:09Z"
-},
-{
-"id": "6d2a3ff62cc8ef46",
-"title": "'We're Entering Endgame': GTA 6 PC Ports Are Nearly Playable",
-"link": "https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable",
-"published": "2026-11-30T16:07:17Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T16:08:14Z"
 },
 {
 "id": "2120f68b597f2294",
