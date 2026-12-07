@@ -1,122 +1,147 @@
 {
- "generated": "2026-12-06T21:31:00Z",
+ "generated": "2026-12-07T06:31:00Z",
  "mood": "mixed",
  "briefing": {
   "developments": [
-   "Bitcoin held its rebound through the evening, near $46,670 on Kraken at 21:30 UK, little changed since the afternoon and up about 8.5% on the day.",
-   "Vitalik Buterin said BLS12-381, the cryptography Ethereum validators use to sign blocks, is no longer comfortably safe and may be within nation-state reach, The Block reported.",
-   "Bitcoin's implied volatility index BVIV hit a record 146.56% on Saturday, above the 112% FTX peak, and has eased to about 95%, CoinDesk reported."
+   "Bitcoin rose overnight to about $48,200 on Kraken at 06:30 UK, up about 3% since the evening edition, after its worst week since the Three Arrows collapse in 2022, CoinDesk reported.",
+   "Binance moved about 248,600 bitcoin, worth some $11.7 billion, from an old cold wallet to new addresses as a quantum precaution, and pledged at least $10 million to post-quantum work, CoinDesk reported.",
+   "Reuters reported that the NSA is weighing restrictions on AI-powered cryptography research, and that Google, OpenAI and Anthropic have already paused such work at its request."
   ],
-  "changed": "Price has gone sideways since the afternoon edition, holding between about $45,900 and $47,000. The cryptography story widened again: from one privacy curve (BN254) to Buterin warning about the curve behind Ethereum's validators, though experts publicly disputed how strong the evidence is. ZEC gave back about 2%.",
-  "question": "Will the rebound survive the first full session with CME, ETF desks and US equities open, or was it weekend short covering?",
-  "watch": "CME bitcoin futures reopen at 23:00 UK tonight, then Monday's US ETF flows. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
+  "changed": "Price has extended the weekend rebound rather than fading it after the CME reopen. The cryptography story moved from warnings to responses: exchanges moving coins to fresh addresses and a possible US clampdown on AI code-breaking research. ZEC lagged, slipping about 4% to near $786.",
+  "question": "Will Monday's US ETF flows and the US equity open confirm the rebound, or show institutions still selling into it?",
+  "watch": "US spot bitcoin ETF flows for Friday and Monday, and the US open at 14:30 UK. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
  },
  "lead": {
-  "headline": "Buterin widens crypto cryptography warning as bitcoin holds gains",
-  "standfirst": "Ethereum's co-founder said the curve behind its validators is no longer comfortably safe, while bitcoin held near $46,700 into the CME reopen.",
+  "headline": "Bitcoin extends rebound as Binance moves $11bn to fresh wallets",
+  "standfirst": "Bitcoin climbed to about $48,200 overnight after its worst week since 2022, as exchanges moved coins away from exposed keys and Reuters reported a possible US curb on AI code-breaking research.",
   "body": [
-   "Vitalik Buterin said on Sunday that BLS12-381, the cryptography Ethereum validators use to sign votes on new blocks, is \"no longer comfortably safe\" and may now be within reach of nation-states, The Block reported.",
-   "He cited unconfirmed \"whisper networks\" suggesting elliptic curves had been significantly weakened, saying the weakness was \"not laptop-attackable but also no longer 128-bit\". He said Ethereum plans a bare-bones transition to hash-based, post-quantum consensus, but gave no new target date.",
-   "Others pushed back. Ledger's chief technology officer Charles Guillemet said the estimates rested on unreviewed work, and Buterin himself said he disliked relying on rumours and asked AI labs to disclose the target and severity of known attacks, The Block reported.",
-   "Markets were calmer. Bitcoin traded near $46,670 on Kraken at 21:30 UK, about 8.5% above Sunday's open. CoinDesk reported that Volmex's BVIV volatility index hit a record 146.56% on Saturday, above its FTX peak of 112%, before easing to about 95%.",
-   "CoinDesk also reported that Bitcoin Core developers have promised quantum-resistance proposals by the end of January 2027. CME bitcoin futures reopen at 23:00 UK, and the Federal Reserve announces its rate decision on Wednesday at 19:00 UK."
+   "Bitcoin traded near $48,200 on Kraken at 06:30 UK on Monday, up about 3% since Sunday evening and roughly 4% since midnight. CoinDesk reported that it had fallen about 23% over the previous seven days, its worst week since the collapse of Three Arrows Capital in June 2022, briefly touching $40,844.",
+   "The sell-off followed US security agency guidance on 2 December urging a faster move to quantum-resistant encryption, after AI companies privately disclosed weaknesses in some cryptography. CoinDesk said the rebound began after OpenAI and Anthropic said on Saturday that their findings did not mean widely used encryption had been broken.",
+   "Over the weekend Binance moved about 248,600 bitcoin, worth some $11.7 billion, from a cold wallet whose public key was already visible on the blockchain, according to CoinDesk's count of on-chain records. The exchange called the move a precaution and pledged at least $10 million to post-quantum research. River moved about 32,200 bitcoin a day earlier.",
+   "Reuters reported that the NSA is weighing rules for AI firms' cryptography research, including security clearances and a first look at major findings, and that Google, OpenAI and Anthropic have paused such work at its request, The Block said.",
+   "Strategy chairman Michael Saylor said on Sunday that bitcoin's existing cryptography remains secure and no protocol change is needed today, The Block reported. Traders now turn to US ETF flows and the Federal Reserve's decision on Wednesday."
   ]
  },
- "headline": "A quiet evening for price: bitcoin held near $46,670, up about 8.5% on the day, as record options fear eased. Vitalik Buterin widened the cryptography scare to Ethereum's validator curve, though experts disputed the evidence.",
- "spoken": "Cryptonaire Post, evening edition. A quieter evening. Bitcoin is holding near forty-six thousand seven hundred dollars, about where it was this afternoon and up around eight and a half per cent on the day. Zcash slipped about two per cent to around eight hundred and twenty dollars. Vitalik Buterin says the cryptography behind Ethereum's validators is no longer comfortably safe, though other experts say the evidence is thin. Bitcoin's fear gauge hit a record on Saturday and has since eased. Bitcoin futures reopen at eleven tonight, then watch Monday's ETF flows and the Fed on Wednesday at seven in the evening. Information only, not advice.",
+ "headline": "Bitcoin pushed on to about $48,200 overnight after its worst week since 2022, as Binance moved $11.7 billion of coins to fresh wallets as a quantum precaution. Reuters reported the NSA may restrict AI cryptography research.",
+ "spoken": "Cryptonaire Post, morning edition. Bitcoin rose overnight to about forty-eight thousand two hundred dollars, up around three percent since last night, after its worst week since twenty twenty-two. Binance moved about two hundred and forty-nine thousand bitcoin, worth some eleven point seven billion dollars, to fresh wallets as a quantum precaution. Reuters reported that America's NSA may restrict AI code-breaking research, and that Google, OpenAI and Anthropic have paused that work. Zcash slipped about four percent to near seven hundred and eighty-six dollars. Today, watch US bitcoin fund flows and the US stock open at half past two. The Fed decides on Wednesday at seven in the evening. Information only, not advice.",
  "stories": [
   {
-   "section": "Protocol",
-   "impact": "🟠",
-   "confidence": "Medium",
-   "date": "2026-12-06",
-   "status": "Developing",
-   "title": "Buterin says Ethereum's validator curve is no longer comfortably safe",
-   "why": "Vitalik Buterin said BLS12-381, used by Ethereum validators, may be within nation-state reach, citing unconfirmed reports that elliptic curves have been weakened, The Block reported. He put BN254 at about 78 bits of security before the new findings, possibly near 60 bits now, against a 128-bit target. This widens the afternoon's BN254 story to a curve that secures Ethereum's consensus.",
-   "caveat": "Buterin said his information rests on rumours; Ledger's Charles Guillemet called the estimates unreviewed, and other cryptographers disputed them.",
-   "note": {
-    "horizon": "swing",
-    "read": "The scare is moving from privacy tools to core network security, which keeps cryptography risk the main driver of crypto sentiment this week.",
-    "alt": "It may be second-hand rumour with no confirmed attack; Sunday's rally suggests markets are discounting it.",
-    "change": "A disclosure by the AI labs naming targets and severity would settle it; a statement that secp256k1, bitcoin's curve, is affected would raise the stakes sharply."
-   },
-   "sources": [
-    {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816"
-    }
-   ]
-  },
-  {
    "section": "BTC",
-   "impact": "🟠",
+   "impact": "🔴",
    "confidence": "High",
-   "date": "2026-12-06",
-   "status": "No material change",
-   "title": "Bitcoin holds near $46,670 into the CME reopen",
-   "why": "Kraken shows bitcoin near $46,670 at 21:30 UK, down about 0.4% since the afternoon edition, after trading between about $45,900 and $47,000 this evening. It is up about 8.5% from Sunday's open of $43,030. Bitcoin Magazine reported it briefly topped $47,000 a day after nearly touching $40,000.",
-   "note": {
-    "horizon": "intraday",
-    "read": "The rebound has held through the evening rather than fading, which supports the view that weekend selling has paused.",
-    "alt": "Weekend volumes are thin; Monday's CME, ETF and equity sessions are the first real test.",
-    "change": "A large CME gap or heavy Monday ETF outflows would undercut it; holding above $45,000 into Tuesday would strengthen it."
-   },
-   "sources": [
-    {
-     "name": "Kraken",
-     "url": "https://www.kraken.com/prices/bitcoin"
-    },
-    {
-     "name": "Bitcoin Magazine",
-     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000"
-    }
-   ]
-  },
-  {
-   "section": "Markets",
-   "impact": "🟠",
-   "confidence": "Medium",
-   "date": "2026-12-06",
-   "status": "New",
-   "title": "Bitcoin fear gauge hit a record above its FTX peak",
-   "why": "Volmex's BVIV index, which tracks expected 30-day bitcoin swings from options, hit a record 146.56% on Saturday, above 112% during the FTX collapse in 2022, and has eased to about 95%, CoinDesk reported. Glassnode said crash protection was the most expensive since FTX, and 10x Research said market-maker hedging deepened the fall.",
+   "date": "2026-12-07",
+   "status": "Developing",
+   "title": "Bitcoin extends rebound to about $48,200 after its worst week since 2022",
+   "why": "Kraken shows bitcoin near $48,200 at 06:30 UK, up about 3% since the evening edition's $46,670 and about 4% since midnight. CoinDesk said the prior week's fall of about 23% was the steepest since June 2022, with a low of $40,844, and that the 14-day RSI dropped well below 20.",
+   "caveat": "CoinDesk's own article gives the weekly fall as both 22% and 23%.",
    "note": {
     "horizon": "swing",
-    "read": "Record fear followed by a fast rebound often marks a washout of forced selling.",
-    "alt": "Volatility near 95% is still more than double its 200-day average of 43%, so large swings either way remain likely.",
-    "change": "BVIV falling back towards 60% would signal calm returning; a new spike would mean the scare is not over."
+    "read": "The rebound held through the CME reopen and Asia, which suggests the panic selling has at least paused while the threat is described as theoretical.",
+    "alt": "Weekend and Asia-hours rallies are often thin short covering that fades once US desks and ETF flows return.",
+    "change": "Large ETF outflows on Monday, or new evidence that a widely used signature scheme has been practically broken."
    },
    "sources": [
     {
      "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"
+     "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse"
+    },
+    {
+     "name": "Kraken",
+     "url": "https://www.kraken.com/prices/bitcoin"
+    }
+   ]
+  },
+  {
+   "section": "Whales",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-06",
+   "status": "New",
+   "title": "Binance moves about 248,600 bitcoin to fresh wallets as a quantum precaution",
+   "why": "CoinDesk counted about 248,600 BTC, worth some $11.7 billion, leaving a Binance cold wallet whose public key was already exposed, with a further 16,597 BTC swept later. Binance called it a precaution, pledged at least $10 million to post-quantum work and said it will update proof of reserves. River moved about 32,200 BTC a day earlier.",
+   "caveat": "These are internal moves to new addresses, not sales.",
+   "note": {
+    "horizon": "longer",
+    "read": "Big custodians are tidying up exposed keys now rather than waiting for a protocol fix, which reduces one tail risk without any change to bitcoin itself.",
+    "alt": "Very large on-chain moves can unsettle traders who read them as selling, even when they are housekeeping.",
+    "change": "Coins from these moves arriving at sale venues, or Binance's updated proof of reserves showing a shortfall."
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings"
     }
    ]
   },
   {
    "section": "Policy",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-06",
+   "status": "New",
+   "title": "NSA weighs curbs on AI cryptography research; Google, OpenAI and Anthropic pause work",
+   "why": "Reuters reported, citing two sources, that the NSA is considering security clearances for AI staff doing sensitive cryptography work and a first look at major AI code-breaking findings. Google halted such work in November and Anthropic has been on hold since October, one source said. Reuters could not say whether the rules will become formal.",
+   "note": {
+    "horizon": "longer",
+    "read": "Fewer public disclosures could calm markets in the short run, but also leaves less public evidence on how serious the weaknesses are.",
+    "alt": "The report may simply formalise pauses already in place and change little.",
+    "change": "A formal rule, or an AI firm publishing findings anyway."
+   },
+   "sources": [
+    {
+     "name": "The Block (citing Reuters)",
+     "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
+    },
+    {
+     "name": "Cointelegraph (citing Reuters)",
+     "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters"
+    }
+   ]
+  },
+  {
+   "section": "BTC",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-06",
+   "status": "New",
+   "title": "Saylor says bitcoin's cryptography is secure and hints at another Strategy purchase",
+   "why": "Michael Saylor wrote on Sunday that no protocol change is needed today and backed a years-long \"Quantum Transition\" with draft proposals targeted for end-January 2027, The Block reported. He walked back an earlier post about keeping lost coins out of circulation and posted \"One dot at a time\", usually a sign of a weekly purchase. Strategy holds 852,500 BTC.",
+   "caveat": "No new purchase is confirmed until Strategy's Monday filing.",
+   "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824"
+    }
+   ]
+  },
+  {
+   "section": "Protocol",
    "impact": "🟢",
    "confidence": "Medium",
    "date": "2026-12-06",
    "status": "Developing",
-   "title": "How the AI cryptography warnings were disclosed",
-   "why": "CoinDesk reported that Anthropic, OpenAI and other big tech firms issued a joint statement pointing to CISA guidance that the latest findings are not an immediate, widespread threat, while NIST plans a more aggressive post-quantum timeline. It said Bitcoin Core developers have promised quantum-resistance proposals by the end of January 2027.",
+   "title": "Ethereum Foundation researchers say BN254 curve should be treated as insecure",
+   "why": "Justin Drake and Antonio Sanso said in a Sunday advisory that BN254, which secures Tornado Cash and other privacy tools, \"should be treated as insecure\", Cointelegraph reported. Vitalik Buterin said the warning rests on rumoured breakthroughs rather than a confirmed attack. This adds a formal advisory to last night's story.",
    "sources": [
     {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto"
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says"
     }
    ]
   },
   {
    "section": "ZEC",
    "impact": "🟢",
-   "confidence": "High",
-   "date": "2026-12-06",
+   "confidence": "Medium",
+   "date": "2026-12-07",
    "status": "Developing",
-   "title": "ZEC slips about 2% to near $822",
-   "why": "Kraken shows ZEC near $822 at 21:30 UK, down from about $841 at the afternoon edition, inside Sunday's range of $790 to $858. No new Zcash news drove it; the post-quantum coinholder poll still closes at 13:00 UK on Tuesday.",
+   "title": "ZEC slips about 4% to near $786; quantum recovery proposal posted for transparent funds",
+   "why": "Kraken shows ZEC near $786 at 06:30 UK, down from about $822 at the evening edition and lagging bitcoin's bounce. On the Zcash forum, a draft ZIP called Amber proposes a dormant switch to disable old-style transparent spends after a key-breaking attack, with ways for owners to prove and recover funds. It is open for review, not adopted.",
    "sources": [
+    {
+     "name": "Zcash Community Forum",
+     "url": "https://forum.zcashcommunity.com/t/zip-proposal-amber-quantum-recoverability-for-transparent-funds-zips-1508/59912"
+    },
     {
      "name": "Kraken",
      "url": "https://www.kraken.com/prices/zcash"
@@ -124,44 +149,39 @@
    ]
   },
   {
-   "section": "BTC",
+   "section": "UK",
    "impact": "🟢",
    "confidence": "Medium",
-   "date": "2026-12-06",
+   "date": "2026-12-04",
    "status": "New",
-   "title": "Kiyosaki says he sold all crypto over AI fears, then says he will buy back",
-   "why": "Author Robert Kiyosaki posted on Saturday night that he was 100% out of crypto after being told AI could hack it, then said on Sunday he would buy again, calling it a precaution, Bitcoin Magazine reported. He gave no sale price or size, so the sale cannot be verified. A sign of retail fear rather than a market driver.",
+   "title": "Lloyds Bank joins the FCA's crypto asset register",
+   "why": "Lloyds was added to the FCA crypto register on 4 December, CoinDesk reported, with a person familiar saying it is interested in tokenised funds and yield products. Firms have until the end of February 2027 to apply ahead of the UK regime starting in October 2027.",
    "sources": [
     {
-     "name": "Bitcoin Magazine",
-     "url": "https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai"
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/07/u-k-highstreet-lender-lloyds-bank-joins-the-fca-s-crypto-asset-register"
     }
    ]
   }
  ],
  "explained": {
-  "title": "What \"128-bit security\" means",
+  "title": "Why moving coins to a fresh address helps against quantum risk",
   "body": [
-   "Cryptographers measure strength in bits: 128-bit security means an attacker needs roughly two to the power of 128 steps to break it, far beyond any computer. Each bit lost halves the work.",
-   "So a fall from 128 to about 78 bits, or to 60, is not a small slip: it moves an attack from impossible towards something a government with huge resources might attempt. That is why Buterin spoke of nation-state reach rather than laptops."
+   "A bitcoin address is a hash of a public key, and the public key itself only appears on the blockchain once coins are spent from that address. A future quantum computer would need the public key to work out the private key, so coins sitting on an address that has already revealed its key are the most exposed.",
+   "Moving them to a brand-new address hides the key again until the next spend. That is why Binance and River moved large balances this weekend: it buys time while developers work on post-quantum signatures, but it is not a permanent fix."
   ]
  },
  "investigating": [
-  "Is secp256k1, the curve behind bitcoin signatures, weakened in the same way? Evidence: AI-lab disclosure of targets, or a statement from Bitcoin Core developers.",
-  "Will US spot ETF outflows, about $1.8 billion last week, continue on Monday? Evidence: Farside and SoSoValue figures for 7 December.",
-  "Was the weekend rally driven by short liquidations? Evidence: liquidation and funding data from Coinglass or the Cube's Pi collector."
+  "Did institutions sell into the rebound? Friday's and Monday's US spot ETF flow figures will show it.",
+  "Did Strategy buy last week? Its Monday SEC filing will say.",
+  "Are any ZEC holdings exposed to the BN254 concerns? A statement from Zcash developers on which curves Zcash's shielded pools use would answer it."
  ],
  "corrections": [],
  "ahead": [
   {
-   "when": "Sun 6 Dec 23:00 UK",
-   "impact": "🟠",
-   "what": "CME bitcoin futures reopen; watch for a gap after the weekend rally"
-  },
-  {
    "when": "Mon 7 Dec",
    "impact": "🟠",
-   "what": "US spot bitcoin ETF flows resume; Strategy weekly update likely"
+   "what": "US spot bitcoin ETF flows; Strategy weekly filing likely"
   },
   {
    "when": "Tue 8 Dec 13:00 UK",
@@ -194,5 +214,5 @@
    "what": "US government funding deadline (shutdown risk, unconfirmed)"
   }
  ],
- "id": "2026-12-06-2131"
+ "id": "2026-12-07-0631"
 }
