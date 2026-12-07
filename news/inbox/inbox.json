@@ -1,5 +1,15 @@
 [
 {
+"id": "81788969626e8ecc",
+"title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+"link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-07T19:56:18Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T20:07:12Z"
+},
+{
 "id": "8d2f759798896a10",
 "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
 "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
@@ -5838,6 +5848,26 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-12-01T03:07:10Z"
+},
+{
+"id": "21d2dfd3cfaf6988",
+"title": "Warsh, Opening Remarks",
+"link": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",
+"published": "2026-11-16T17:00:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-07T20:07:12Z"
+},
+{
+"id": "52ffae40888153ea",
+"title": "Barr, Some Potential Financial Stability Implications of Artificial Intelligence",
+"link": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
+"published": "2026-11-16T10:00:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-07T20:07:12Z"
 },
 {
 "id": "9ea03567012702e4",
