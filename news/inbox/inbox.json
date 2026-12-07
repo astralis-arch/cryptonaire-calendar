@@ -1,5 +1,45 @@
 [
 {
+"id": "36735d049a16a57d",
+"title": "Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
+"link": "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877",
+"published": "2026-12-07T10:32:16Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T10:37:15Z"
+},
+{
+"id": "9ca26172f88a64cf",
+"title": "Lloyds launches blockchain wallet for tokenized deposits and money market funds",
+"link": "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872",
+"published": "2026-12-07T10:21:59Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T10:37:15Z"
+},
+{
+"id": "c7e1f24e6c9dc687",
+"title": "UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears",
+"link": "https://www.coindesk.com/policy/2026/12/07/uk-regulators-set-mid-2028-target-for-tokenized-securities-rules-as-digital-gilt-nears",
+"published": "2026-12-07T10:09:20Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T10:37:15Z"
+},
+{
+"id": "c5ee74b2c896107a",
+"title": "UK targets near-final tokenized securities framework by mid-2028",
+"link": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-07T10:08:30Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-07T10:37:15Z"
+},
+{
 "id": "408264305f26706c",
 "title": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead",
 "link": "https://www.coindesk.com/markets/2026/12/07/fed-and-bank-of-canada-rate-decisions-u-s-inflation-data-crypto-week-ahead",
@@ -5438,36 +5478,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-11-30T11:37:11Z"
-},
-{
-"id": "6ad003a0c6113270",
-"title": "Grant Application: ZecGuard — Spend-Policy Firewall & UFVK Audit Trail for AI Agents Paying in Shielded ZEC",
-"link": "https://forum.zcashcommunity.com/t/grant-application-zecguard-spend-policy-firewall-ufvk-audit-trail-for-ai-agents-paying-in-shielded-zec/59784",
-"published": "2026-11-30T10:32:38Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-11-30T10:37:09Z"
-},
-{
-"id": "28a67bcff7b2a97f",
-"title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
-"link": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
-"published": "2026-11-30T10:29:56Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T10:37:09Z"
-},
-{
-"id": "e916bccdcffb2825",
-"title": "Worst November since 2018: Three things to know in Bitcoin this week",
-"link": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-30T10:19:57Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-11-30T10:37:09Z"
 },
 {
 "id": "2120f68b597f2294",
