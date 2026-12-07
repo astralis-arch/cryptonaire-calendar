@@ -1,0 +1,244 @@
+{
+  "generated": "2026-12-07T16:31:00Z",
+  "mood": "mixed",
+  "briefing": {
+    "developments": [
+      "Nine big firms including BlackRock, Coinbase, Fidelity and Strategy formed a Bitcoin Security Consortium to fund and test developers' post-quantum signature plan, with draft proposals due by end-January 2027, Bitcoin Magazine reported.",
+      "US spot bitcoin ETFs lost $1.8 billion last week, the second-largest weekly outflow on record, led by $1.54 billion from BlackRock's IBIT, The Block reported.",
+      "Strategy bought 500 BTC at about $48,270 and Strive 758 BTC, while UK-listed Smarter Web sold 805 BTC, 28% of its holdings, at about $44,400 to clear a Coinbase loan."
+    ],
+    "changed": "The rebound has stalled rather than extended: bitcoin is near $47,570 on Kraken, about 1% below the morning edition, as the Nasdaq fell more than 1% and Tesla slid after ending SpaceX merger talks. The quantum story moved from warnings to an organised industry response. ZEC fell another 4% to near $752.",
+    "question": "Can bitcoin hold the $45,000 area into Wednesday's expected Fed hike, with ETF holders still selling?",
+    "watch": "Monday's US spot bitcoin ETF flows, out overnight. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
+  },
+  "lead": {
+    "headline": "Wall Street giants back bitcoin quantum fix as rebound stalls",
+    "standfirst": "BlackRock, Coinbase and Fidelity joined a consortium to fund post-quantum work on bitcoin, while ETF data showed institutions sold $1.8 billion last week.",
+    "body": [
+      "Nine institutions, including BlackRock, Coinbase, Fidelity Digital Assets, Galaxy and Strategy, said on Monday they would fund, review and test proposals for quantum-resistant bitcoin signatures, Bitcoin Magazine reported. The group, called the Bitcoin Security Consortium, also pledged to prepare its own systems for any change that wins consensus.",
+      "The work follows a 3 December statement by nine Bitcoin Core contributors who said they knew of no concrete attack but that the time to act was now. Draft proposals are due by the end of January 2027; past upgrades such as SegWit and Taproot took about two years from proposal to activation.",
+      "Bitcoin was above $47,000 when the news broke, CoinDesk reported, and traded near $47,570 on Kraken at 16:30 UK, about 1% below the morning edition. CoinDesk said the Nasdaq was down more than 1% and Tesla fell 8% before the open after ending merger talks with SpaceX.",
+      "Fresh data showed the scale of last week's selling. US spot bitcoin ETFs shed $1.8 billion, the second-largest weekly outflow on record, with BlackRock's IBIT losing $1.54 billion, The Block reported.",
+      "Treasury companies split. Strategy bought 500 BTC at an average of $48,270 and Strive 758 BTC, while London-listed Smarter Web sold 805 BTC to repay a Coinbase loan. Markets price a quarter-point Fed rate rise on Wednesday, CoinDesk said."
+    ]
+  },
+  "headline": "Bitcoin's rebound stalled near $47,570 as the Nasdaq fell, even as BlackRock, Coinbase and Fidelity backed a post-quantum fix. Data showed ETFs lost $1.8 billion last week.",
+  "spoken": "Cryptonaire Post, afternoon edition. Bitcoin's rebound has stalled near forty-seven thousand six hundred dollars, about one percent below this morning, as US tech shares fell. Nine big firms including BlackRock, Coinbase and Fidelity formed a consortium to fund and test quantum-resistant signatures for bitcoin, with drafts due by the end of January. Figures showed US bitcoin funds lost one point eight billion dollars last week. Strategy bought five hundred bitcoin, while UK firm Smarter Web sold over a quarter of its holdings to repay a loan. Zcash fell another four percent to near seven hundred and fifty dollars. The Fed decides on Wednesday at seven in the evening. Information only, not advice.",
+  "stories": [
+    {
+      "section": "Protocol",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-12-07",
+      "status": "New",
+      "title": "BlackRock, Coinbase, Fidelity and Strategy back post-quantum bitcoin signature work",
+      "why": "A nine-member Bitcoin Security Consortium (Anchorage, ARK, BlackRock, Block, Blockstream, Coinbase, Fidelity Digital Assets, Galaxy, Strategy) will fund, review and test developers' proposals for a post-quantum signature scheme and new output type, building on drafts such as BIP-360. Drafts are due by end-January 2027; activation would come much later.",
+      "caveat": "The consortium backs the effort, not any single design.",
+      "note": {
+        "horizon": "longer",
+        "read": "Large holders organising behind a fix answers the 'nobody is in charge' worry that fed last week's selling, without changing bitcoin today.",
+        "alt": "Markets may see it as confirmation the threat is real, and a long road to activation leaves months of headline risk.",
+        "change": "Developers disagreeing publicly on the design, or new evidence of a practical attack on bitcoin's signatures."
+      },
+      "sources": [
+        {
+          "name": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum"
+        },
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip"
+        }
+      ]
+    },
+    {
+      "section": "BTC",
+      "impact": "🔴",
+      "confidence": "High",
+      "date": "2026-12-07",
+      "status": "Developing",
+      "title": "Bitcoin's rebound stalls near $47,570 as US tech shares fall",
+      "why": "Kraken shows bitcoin near $47,570 at 16:30 UK, about 1% below the morning's $48,200, after a day range of $45,508 to $48,737. CoinDesk said the Nasdaq was down more than 1% and Tesla fell 8% premarket after ending SpaceX merger talks; weekend futures liquidations were about $5.6 billion on each of Saturday and Sunday, mostly longs.",
+      "note": {
+        "horizon": "intraday",
+        "read": "The bounce is holding most of its gains but has run out of push as US equities turned lower, so crypto is again trading with tech.",
+        "alt": "Quiet consolidation after a 19% rebound from the low is normal and says little about direction.",
+        "change": "A break below the $45,000 support The Block's cited analyst flagged, or a strong Nasdaq recovery into the close."
+      },
+      "sources": [
+        {
+          "name": "Kraken",
+          "url": "https://www.kraken.com/prices/bitcoin"
+        },
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip"
+        }
+      ]
+    },
+    {
+      "section": "ETFs",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-12-07",
+      "status": "New",
+      "title": "Spot bitcoin ETFs lose $1.8 billion in second-largest weekly outflow on record",
+      "why": "The Block reported $1.8 billion of net outflows last week, behind only February 2025's $2.6 billion, with BlackRock's IBIT losing a record $1.54 billion and Thursday's $715.6 million the biggest day since May. Ether ETFs had a tenth straight week of outflows. Cointelegraph said bitcoin ETF assets fell 21% in the week.",
+      "caveat": "Monday's flows are not yet published.",
+      "note": {
+        "horizon": "swing",
+        "read": "Institutions sold the scare rather than bought the dip, so the weekend rebound was driven by other buyers.",
+        "alt": "Much of the outflow came before AI firms played down the threat on Saturday, so it may already be stale.",
+        "change": "Monday and Tuesday flows turning positive."
+      },
+      "sources": [
+        {
+          "name": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864"
+        },
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears"
+        }
+      ]
+    },
+    {
+      "section": "BTC",
+      "impact": "🟢",
+      "confidence": "High",
+      "date": "2026-12-07",
+      "status": "Developing",
+      "title": "Strategy buys 500 BTC and Strive 758 BTC; Strategy's paper loss near $24 billion",
+      "why": "Strategy bought 500 BTC for $24.1 million at about $48,270, taking it to 853,000 BTC at an average cost of $75,409, a paper loss of about $24.4 billion, The Block reported. It also spent $292.7 million buying back STRC preferred shares, funded by selling MSTR stock. Strive bought 758 BTC, taking it to 44,210. This confirms the purchase hinted at in the morning edition.",
+      "sources": [
+        {
+          "name": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894"
+        },
+        {
+          "name": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/news/strive-asst-buys-758-bitcoin"
+        }
+      ]
+    },
+    {
+      "section": "UK",
+      "impact": "🟢",
+      "confidence": "High",
+      "date": "2026-12-07",
+      "status": "New",
+      "title": "UK's Smarter Web sells 805 BTC, 28% of its treasury, to repay Coinbase loan",
+      "why": "The London-listed company sold at an average £34,184 (about $44,400) per coin, far below its £99,270 average cost, and now holds about 2,100 BTC, The Block and Decrypt reported. The loan's liquidation level was near $15,000, but the board repaid early citing volatility and weaker capital flows.",
+      "sources": [
+        {
+          "name": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886"
+        },
+        {
+          "name": "Decrypt",
+          "url": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan"
+        }
+      ]
+    },
+    {
+      "section": "ZEC",
+      "impact": "🟠",
+      "confidence": "Medium",
+      "date": "2026-12-07",
+      "status": "Developing",
+      "title": "ZEC falls another 4% to near $752, extending its lag behind bitcoin",
+      "why": "Kraken shows ZEC near $752 at 16:30 UK, down from about $786 at the morning edition and near the day's low of $747 after a high of $854. No ZEC-specific news explained the fall in the sources checked; the forum's new items were grant and funding requests.",
+      "sources": [
+        {
+          "name": "Kraken",
+          "url": "https://www.kraken.com/prices/zcash"
+        }
+      ]
+    },
+    {
+      "section": "Whales",
+      "impact": "🟢",
+      "confidence": "Medium",
+      "date": "2026-12-07",
+      "status": "Developing",
+      "title": "Quantum-exposed bitcoin supply falls 3.7% as a 2009-era miner moves 15,400 BTC",
+      "why": "Galaxy Research said coins on addresses with visible public keys fell 3.7% last week to under 7 million BTC, Cointelegraph reported. An early miner moved 15,400 BTC (about $714 million) from 2009-10 block rewards untouched for nearly 17 years, and still holds about 5,500 BTC.",
+      "caveat": "Cointelegraph, citing Galaxy, puts Binance's move at about 340,525 BTC; CoinDesk's figure in the morning edition was about 248,600 BTC plus a later 16,597. Moves to new addresses are not sales.",
+      "sources": [
+        {
+          "name": "Cointelegraph (citing Galaxy Research)",
+          "url": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy"
+        }
+      ]
+    },
+    {
+      "section": "UK",
+      "impact": "🟢",
+      "confidence": "High",
+      "date": "2026-12-07",
+      "status": "New",
+      "title": "FCA and Bank of England set mid-2028 target for permanent tokenised securities regime",
+      "why": "A joint roadmap of 18 commitments covers issuing, safeguarding and settling tokenised securities, with settlement in central bank money planned for 2028. It is about wholesale markets, not retail crypto, and does not change the FCA crypto regime timetable.",
+      "sources": [
+        {
+          "name": "FCA",
+          "url": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation"
+        },
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/policy/2026/12/07/uk-regulators-set-mid-2028-target-for-tokenized-securities-rules-as-digital-gilt-nears"
+        }
+      ]
+    }
+  ],
+  "explained": {
+    "title": "Why a bitcoin upgrade takes years, not weeks",
+    "body": [
+      "Bitcoin has no company that can push an update. A change starts as a written proposal (a BIP), is argued over and tested by developers, then shipped in node software, and only takes effect once miners and node operators signal they will enforce it.",
+      "SegWit and Taproot each took about two years from proposal to activation. That is why today's consortium matters for funding and testing, but end-January drafts are only the first step; holders would then need to move coins to new quantum-resistant addresses themselves."
+    ]
+  },
+  "investigating": [
+    "Did ETF holders keep selling into the rebound? Monday's US spot bitcoin ETF flows, published overnight, will show it.",
+    "Why is ZEC lagging bitcoin's bounce? A statement from Zcash developers on quantum exposure, or exchange flow data, would help explain it.",
+    "Will other leveraged treasury companies follow Smarter Web in selling? Their weekly filings will say."
+  ],
+  "corrections": [],
+  "ahead": [
+    {
+      "when": "Tue 8 Dec",
+      "impact": "🟠",
+      "what": "US spot bitcoin ETF flows for Monday"
+    },
+    {
+      "when": "Tue 8 Dec 13:00 UK",
+      "impact": "🟢",
+      "what": "Zcash independent coinholder poll on post-quantum steps closes"
+    },
+    {
+      "when": "Wed 9 Dec",
+      "impact": "🟢",
+      "what": "Grayscale bitcoin ETF lists in Abu Dhabi"
+    },
+    {
+      "when": "Wed 9 Dec 19:00 UK",
+      "impact": "🔴",
+      "what": "Fed rate decision and projections (quarter-point hike priced)"
+    },
+    {
+      "when": "Thu 10 Dec 13:30 UK",
+      "impact": "🔴",
+      "what": "US CPI (November)"
+    },
+    {
+      "when": "About Thu 10 Dec",
+      "impact": "🟠",
+      "what": "Zebra 7.1.0 Zcash nodes shut down; operators must be on 7.2.0"
+    },
+    {
+      "when": "Fri 11 Dec",
+      "impact": "🟠",
+      "what": "US government funding deadline (shutdown risk, unconfirmed)"
+    }
+  ]
+}
