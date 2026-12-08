@@ -1,5 +1,25 @@
 [
 {
+"id": "e2e13c5385cb6b94",
+"title": "Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo",
+"link": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
+"published": "2026-12-08T22:04:15Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T22:07:11Z"
+},
+{
+"id": "332d4c3468b53823",
+"title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+"link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
+"published": "2026-12-08T21:46:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T22:07:11Z"
+},
+{
 "id": "d660b9b01213a6df",
 "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
 "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5410,14 +5430,14 @@
 "first_seen": "2026-12-01T22:37:10Z"
 },
 {
-"id": "29e5f575adb06347",
-"title": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
-"link": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
-"published": "2026-12-01T21:46:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T22:07:09Z"
+"id": "cbcaa1ffd1177ac5",
+"title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+"published": "2026-12-01T21:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-08T22:07:11Z"
 },
 {
 "id": "258b2c8bb8bf3aef",
@@ -5528,6 +5548,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-08T20:37:11Z"
+},
+{
+"id": "e76ddea322a59b2d",
+"title": "Bitcoin Optech Newsletter #432 Recap Podcast",
+"link": "https://bitcoinops.org/en/podcast/2026/11/24/",
+"published": "2026-11-24T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-08T22:07:11Z"
 },
 {
 "id": "137217fbade893d4",
