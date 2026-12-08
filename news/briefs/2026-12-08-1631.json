@@ -1,0 +1,223 @@
+{
+  "generated": "2026-12-08T16:31:00Z",
+  "mood": "risk-off",
+  "briefing": {
+    "developments": [
+      "Bitcoin slid about 2.7% from the morning edition to near $46,300 on Kraken, with most of the drop coming after the US open, as quantum-cryptography worries resurfaced.",
+      "US spot bitcoin ETFs took in a net $214 million on Monday, their first inflow since Wednesday, led by Fidelity's FBTC (+$340 million) while BlackRock's IBIT lost $120 million, Farside data showed via CoinDesk.",
+      "The SEC proposed rules for broker-dealers holding non-security crypto and tokenised securities, and the US Labor Department finalised a rule that eases adding crypto to 401(k) plans."
+    ],
+    "changed": "The morning's calm did not last: bitcoin gave up the overnight hold and ZEC gave back its bounce. ETF flows turned positive, but options still price more downside risk than upside ahead of the Fed.",
+    "question": "Is this afternoon's fall just quantum nerves before the Fed, or the start of a retest of Saturday's low near $41,300?",
+    "watch": "The Fed decision on Wednesday 9 December at 19:00 UK, then the press conference at 19:30 UK; tonight's US close at 21:00 UK."
+  },
+  "lead": {
+    "headline": "Bitcoin slips at US open as quantum fears return",
+    "standfirst": "Bitcoin fell to about $46,300 in the US session, erasing a quiet morning, even as US spot ETFs posted their first net inflow in four sessions.",
+    "body": [
+      "Bitcoin fell about 2.7% from the morning to near $46,300 on Kraken by 16:30 UK, after trading between roughly $47,200 and $48,100 in the European session. Most of the drop came between 14:00 and 16:00 UK, around the US open.",
+      "CoinDesk's live coverage gave no single cause. It linked the move to continuing worry over the elliptic-curve weakness reported by The New York Times, and to a post by Cloudflare chief executive Matthew Prince suggesting bitcoin could be attacked without a quantum computer. CoinDesk said Prince offered no evidence. A source told the Times the weakness appeared to affect only a weaker version of the standard, Decrypt reported; neither lab has said whether secp256k1, bitcoin's curve, is affected.",
+      "The fall came despite a return of ETF demand. US spot bitcoin funds took in a net $214 million on Monday, Farside data showed, according to CoinDesk, with Fidelity's FBTC adding $340 million and BlackRock's IBIT losing $120 million. The funds remain about $1.2 billion down for December.",
+      "Options traders stayed defensive. Short-dated implied volatility was above 80%, above longer-dated contracts, and puts were priced above calls, CoinDesk reported.",
+      "Treasury companies kept selling. Ionic Digital sold its remaining 2,991 BTC for $175 million to fund AI data centres, CoinDesk and The Block reported. The Federal Reserve, which began its two-day meeting on Tuesday, is expected to raise rates by a quarter point on Wednesday at 19:00 UK."
+    ]
+  },
+  "headline": "Bitcoin fell about 2.7% to near $46,300 after the US open as quantum worries returned, despite Monday's $214 million ETF inflow. ZEC gave back its morning bounce, and the SEC proposed crypto custody rules for brokers.",
+  "spoken": "Cryptonaire Post, afternoon edition. Bitcoin slipped after the US open and is near forty-six thousand three hundred dollars, down almost three percent since this morning, as worries about the cryptography scare came back. That came despite US bitcoin funds taking in two hundred and fourteen million dollars on Monday, led by Fidelity. Zcash gave back its overnight bounce and is near seven hundred and forty dollars. In Washington, the SEC proposed rules for brokers holding crypto. The Fed decides tomorrow at seven in the evening. Information only, not advice.",
+  "stories": [
+    {
+      "section": "BTC",
+      "impact": "🔴",
+      "confidence": "High",
+      "date": "2026-12-08",
+      "status": "Outlook changed",
+      "title": "Bitcoin drops about 2.7% to near $46,300 after the US open",
+      "why": "Kraken shows about $46,330 at 16:30 UK against about $47,600 at the morning edition; the day's high was about $48,140 near 12:00 UK and the low about $46,180 just after 16:00 UK. CoinDesk linked the slide to renewed quantum worries, including a Cloudflare CEO post it said offered no evidence, and the Fed meeting.",
+      "caveat": "No single confirmed trigger. CoinDesk's market report said bitcoin was up 1% earlier in the day, before the fall.",
+      "note": {
+        "horizon": "intraday",
+        "read": "With the Fed a day away and options priced for downside, headline noise on cryptography is moving price more than flows are.",
+        "alt": "A routine pre-Fed de-risking in thin December liquidity, with quantum news as the story attached after the fact.",
+        "change": "A clear statement that secp256k1 is unaffected, or a break below Saturday's low near $41,300."
+      },
+      "sources": [
+        {
+          "name": "Kraken",
+          "url": "https://www.kraken.com/prices/bitcoin"
+        },
+        {
+          "name": "CoinDesk (live updates)",
+          "url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated"
+        }
+      ]
+    },
+    {
+      "section": "ETFs",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-12-07",
+      "status": "Outlook changed",
+      "title": "US spot bitcoin ETFs take in $214 million, first inflow since Wednesday",
+      "why": "Fidelity's FBTC added $340 million while BlackRock's IBIT lost $120 million on Monday, Farside data showed, according to CoinDesk; Cointelegraph reported the same Fidelity figure. December outflows still total about $1.2 billion.",
+      "note": {
+        "horizon": "swing",
+        "read": "One day of inflow suggests some buyers see value after the crash, but IBIT, the largest fund, is still losing money.",
+        "alt": "A single large Fidelity allocation, not a broad return of demand.",
+        "change": "Two or three more days of net inflows including IBIT."
+      },
+      "sources": [
+        {
+          "name": "CoinDesk (Farside data)",
+          "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
+        },
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump"
+        }
+      ]
+    },
+    {
+      "section": "Policy",
+      "impact": "🟠",
+      "confidence": "Medium",
+      "date": "2026-12-08",
+      "status": "Developing",
+      "title": "Elliptic-curve weakness said to hit only a 'weaker version'; bitcoin's curve not named",
+      "why": "One source told The New York Times the weakness found by Anthropic and OpenAI appeared to affect only a weaker version of the standard, Decrypt reported. Neither lab has addressed the report beyond its 5 December statement, and nobody has said whether secp256k1 is affected. Cloudflare's CEO suggested bitcoin could be attacked without a quantum computer, which CoinDesk said was unsupported.",
+      "caveat": "All second-hand via unnamed sources; severity is not determined.",
+      "note": {
+        "horizon": "swing",
+        "read": "The 'weaker version' detail leans reassuring, but the gap in official detail leaves room for every new comment to move price.",
+        "alt": "The weaker-version source may be wrong or partial.",
+        "change": "An on-record statement from Anthropic, OpenAI or NIST naming the affected curves."
+      },
+      "sources": [
+        {
+          "name": "Decrypt (citing The New York Times)",
+          "url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report"
+        },
+        {
+          "name": "CoinDesk (live updates)",
+          "url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated"
+        }
+      ]
+    },
+    {
+      "section": "ZEC",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-12-08",
+      "status": "Outlook changed",
+      "title": "ZEC gives back its bounce; coinholder poll backs quantum measures",
+      "why": "ZEC is near $738 on Kraken, down about 5% from $778 at the morning edition and back to Monday's level. An independent coinholder poll run by Zakura drew 1.63 million ZEC, with over 99.8% backing quantum-resistant signatures for transparent transactions, a possible pause of the Ironwood pool if exploited, and closing deposits to Sapling, Cointelegraph reported. ZODL backs the measures but not the poll; no mainnet timeline is set.",
+      "sources": [
+        {
+          "name": "Kraken",
+          "url": "https://www.kraken.com/prices/zcash"
+        },
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures"
+        }
+      ]
+    },
+    {
+      "section": "Policy",
+      "impact": "🟢",
+      "confidence": "High",
+      "date": "2026-12-08",
+      "status": "New",
+      "title": "SEC proposes custody and capital rules for broker-dealers holding crypto",
+      "why": "The SEC proposed a framework covering net capital haircuts for payment stablecoins, tokenised securities and non-security crypto, plus a new customer-protection rule for non-security crypto. Comments run 60 days after Federal Register publication. Separately, the US Labor Department finalised a 401(k) rule giving plan fiduciaries a safe harbour to add alternative assets including crypto, Bitcoin Magazine reported.",
+      "sources": [
+        {
+          "name": "SEC",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
+        },
+        {
+          "name": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto"
+        }
+      ]
+    },
+    {
+      "section": "BTC",
+      "impact": "🟢",
+      "confidence": "High",
+      "date": "2026-12-08",
+      "status": "Developing",
+      "title": "Ionic Digital sells its last 2,991 BTC for $175 million",
+      "why": "The miner sold its whole treasury to fund AI data centres, CoinDesk and The Block reported, adding to the morning's four firms. Empery Digital also confirmed it has sold its last bitcoin, Bitcoin Magazine reported.",
+      "sources": [
+        {
+          "name": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236"
+        },
+        {
+          "name": "CoinDesk (live updates)",
+          "url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated"
+        }
+      ]
+    },
+    {
+      "section": "Beyond",
+      "impact": "🟢",
+      "confidence": "Medium",
+      "date": "2026-12-08",
+      "status": "New",
+      "title": "EU proposes KuCoin transaction ban in Russia sanctions package",
+      "why": "The European Commission named KuCoin among 17 firms in its proposed 22nd sanctions package, Reuters reported via CoinDesk. It needs unanimity among member states, and Austria's regulator has already barred KuCoin's EU entity, which KuCoin is challenging.",
+      "sources": [
+        {
+          "name": "CoinDesk (citing Reuters)",
+          "url": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions"
+        }
+      ]
+    }
+  ],
+  "explained": {
+    "title": "What an inverted volatility curve says",
+    "body": [
+      "Implied volatility is the size of price swings that options prices assume. Normally longer-dated options carry higher implied volatility, because more can happen over more time.",
+      "Today bitcoin's near-dated options imply over 80% annualised volatility against about 60% for later in 2027, CoinDesk reported. That 'inverted' shape means traders are paying up for protection against big moves in the next few days, around the Fed and the cryptography story, rather than further out."
+    ]
+  },
+  "investigating": [
+    "What drove the US-session drop? Liquidation data and Coinbase premium for 14:00 to 16:00 UK would show whether it was forced selling or spot selling.",
+    "Does the elliptic-curve weakness touch secp256k1? An on-record statement from Anthropic, OpenAI or NIST would answer it.",
+    "Did Monday's ETF inflow continue on Tuesday? Farside data for 8 December, due Wednesday morning UK."
+  ],
+  "corrections": [],
+  "ahead": [
+    {
+      "when": "Tue 8 Dec 21:00 UK",
+      "impact": "🟢",
+      "what": "US market close"
+    },
+    {
+      "when": "Wed 9 Dec",
+      "impact": "🟢",
+      "what": "Grayscale bitcoin ETF lists in Abu Dhabi"
+    },
+    {
+      "when": "Wed 9 Dec 19:00 UK",
+      "impact": "🔴",
+      "what": "Fed rate decision and projections (quarter-point hike priced); press conference 19:30 UK"
+    },
+    {
+      "when": "Thu 10 Dec 13:30 UK",
+      "impact": "🔴",
+      "what": "US CPI (November)"
+    },
+    {
+      "when": "About Thu 10 Dec",
+      "impact": "🟠",
+      "what": "Zebra 7.1.0 Zcash nodes shut down; operators must be on 7.2.0 or later"
+    },
+    {
+      "when": "Fri 11 Dec",
+      "impact": "🟠",
+      "what": "US government funding deadline (shutdown risk, unconfirmed)"
+    }
+  ]
+}
