@@ -1,5 +1,25 @@
 [
 {
+"id": "d660b9b01213a6df",
+"title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+"link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-08T21:19:13Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T21:37:10Z"
+},
+{
+"id": "06ccc642d47ebf93",
+"title": "Architect of $62 Million Crypto and Binary Options Fraud Scheme Pleads Guilty to Wire Fraud Conspiracy",
+"link": "https://bitcoinmagazine.com/news/architect-of-62-million-crypto",
+"published": "2026-12-08T21:15:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-08T21:37:10Z"
+},
+{
 "id": "3fe31fe876c79be5",
 "title": "Jordi Visser: Bitcoin Isn’t Going to Zero, but Quantum Fear Will Hit Banks",
 "link": "https://bitcoinmagazine.com/news/jordi-visser-bitcoin-isnt-going-to-zero",
@@ -18,6 +38,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-08T21:07:09Z"
+},
+{
+"id": "e072fa297e2ec2ad",
+"title": "Bitwise’s Bradley Duke: Bitcoin Will Defeat Its “Final Boss”, Investors Bought the Dip at $41K",
+"link": "https://bitcoinmagazine.com/videos/bitwises-bradley-duke-bitcoin-will-defeat-its-final-boss-investors-bought-the-dip-at-41k",
+"published": "2026-12-08T20:30:06Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-08T21:37:10Z"
 },
 {
 "id": "1d0c20639899da78",
@@ -5390,46 +5420,6 @@
 "first_seen": "2026-12-01T22:07:09Z"
 },
 {
-"id": "343a4a4ad06e455d",
-"title": "Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be “Unlike Anything We’ve Ever Seen”",
-"link": "https://bitcoinmagazine.com/videos/chris-kline-bitcoin-inflow-from-retirement-accounts-could-be-unlike-anything-weve-ever-seen",
-"published": "2026-12-01T21:00:01Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-01T21:37:09Z"
-},
-{
-"id": "cbcaa1ffd1177ac5",
-"title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-"published": "2026-12-01T21:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-01T21:07:10Z"
-},
-{
-"id": "7677c5f0e38ac7fe",
-"title": "Nvidia’s Jensen Huang Tells Congress He Didn’t Believe Alice Huang Was a Chinese Spy",
-"link": "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy",
-"published": "2026-12-01T20:57:25Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T21:07:10Z"
-},
-{
-"id": "abc03a04c7a89a0d",
-"title": "Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5%",
-"link": "https://bitcoinmagazine.com/markets/bitcoin-price-60500-treasury-yields",
-"published": "2026-12-01T20:54:59Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-01T21:07:10Z"
-},
-{
 "id": "258b2c8bb8bf3aef",
 "title": "Zebra 7.2.0: New Block Template Delivery and Three Security Fixes",
 "link": "https://zfnd.org/zebra-7-2-0-new-block-template-delivery-and-three-security-fixes/",
@@ -5538,16 +5528,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-08T20:37:11Z"
-},
-{
-"id": "e76ddea322a59b2d",
-"title": "Bitcoin Optech Newsletter #432 Recap Podcast",
-"link": "https://bitcoinops.org/en/podcast/2026/11/24/",
-"published": "2026-11-24T00:00:00Z",
-"source": "Bitcoin Optech",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-12-01T21:07:10Z"
 },
 {
 "id": "137217fbade893d4",
