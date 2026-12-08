@@ -1,0 +1,154 @@
+{
+  "generated": "2026-12-08T06:31:00Z",
+  "mood": "mixed",
+  "briefing": {
+    "developments": [
+      "The New York Times reported that Anthropic found a weakness in elliptic-curve cryptography, the maths behind bitcoin signatures, in October and OpenAI reproduced it in November, with some sources saying it may not need a quantum computer, The Block reported.",
+      "Bitcoin developers including Pieter Wuille and Matt Corallo published a design for a post-quantum upgrade, and the Bitcoin Security Consortium, whose members include BlackRock, Fidelity and Coinbase, pledged support.",
+      "Bitcoin held near $47,600 on Kraken overnight, flat on the evening edition, while ZEC bounced about 5% to near $778."
+    ],
+    "changed": "Little changed in price overnight: bitcoin is where it was at 21:30. The new element is detail on the cryptography scare, which now has a named discovery timeline and a concrete upgrade design on the table. ZEC reversed part of Monday's fall.",
+    "question": "How serious is the elliptic-curve weakness, and does it affect the curve bitcoin uses? Neither lab has said publicly.",
+    "watch": "The Fed decision on Wednesday 9 December at 19:00 UK, with a quarter-point hike about 95% priced; Monday's US spot bitcoin ETF flows are due during the day."
+  },
+  "lead": {
+    "headline": "AI labs found cryptography flaw months ago, New York Times reports",
+    "standfirst": "A report on when Anthropic and OpenAI found a weakness in elliptic-curve maths landed as bitcoin developers unveiled a post-quantum upgrade design.",
+    "body": [
+      "Anthropic identified a weakness in elliptic-curve cryptography in October and OpenAI reproduced it in November, The New York Times reported, according to The Block. Elliptic-curve cryptography secures bitcoin and Ethereum signatures.",
+      "The severity has not been determined, the report said. Some sources described a practical threat that does not need a quantum computer, while one said it only affected a weaker version of the standard. In a joint statement on 5 December, the two companies said their unreleased models had found the weaknesses, that NIST's post-quantum standards were not affected and that there was no immediate public threat.",
+      "Separately, Matt Corallo, Pieter Wuille, Antoine Poinsot and Michael Ford published a high-level design on Monday for a new bitcoin output type built on a hash-based signature scheme, The Block and CoinDesk reported. The Bitcoin Security Consortium, whose members include BlackRock, Fidelity Digital Assets, Coinbase and Strategy, pledged support. Developers aim to draft proposals by the end of January.",
+      "Bitcoin traded near $47,600 on Kraken at 06:30 UK, little changed overnight, after falling to about $41,300 on Saturday. Asian shares edged higher, Reuters reported via MarketScreener.",
+      "Attention now turns to the Federal Reserve, which markets expect to raise rates by a quarter point on Wednesday at 19:00 UK, CoinDesk reported."
+    ]
+  },
+  "headline": "A New York Times report said Anthropic found an elliptic-curve weakness in October, as bitcoin developers unveiled a post-quantum upgrade design. Bitcoin held near $47,600 overnight and ZEC bounced to near $778.",
+  "spoken": "Cryptonaire Post, morning edition. Bitcoin held near forty-seven thousand six hundred dollars overnight, unchanged since last night. The New York Times reported that Anthropic found a weakness in the cryptography behind bitcoin signatures back in October, and that OpenAI reproduced it in November. How serious it is remains unclear. Bitcoin developers have published a design for a quantum-safe upgrade, backed by BlackRock, Fidelity and Coinbase. Zcash bounced about five percent to near seven hundred and eighty dollars. The Fed decides on Wednesday at seven in the evening. Information only, not advice.",
+  "stories": [
+    {
+      "section": "Policy",
+      "impact": "🔴",
+      "confidence": "Medium",
+      "date": "2026-12-08",
+      "status": "Developing",
+      "title": "NYT: Anthropic found elliptic-curve weakness in October, OpenAI reproduced it in November",
+      "why": "The report adds a timeline to the joint 5 December statement that drove last week's sell-off. Some of the Times' sources said the attack may be practical without quantum computers; one said it hits only a weaker version of the standard. Severity is not determined, and US agencies said on 2 December there was no immediate threat.",
+      "caveat": "Second-hand: The Block reporting the New York Times. It is not stated whether secp256k1, the curve bitcoin uses, is affected.",
+      "note": {
+        "horizon": "swing",
+        "read": "Uncertainty, not a confirmed break, is what is pricing in; each new detail can move the market either way.",
+        "alt": "The market may already have priced the worst after Saturday's low near $41,300, so a vague report adds little.",
+        "change": "A public statement that secp256k1 is or is not affected."
+      },
+      "sources": [
+        {"name": "The Block (citing The New York Times)", "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185"}
+      ]
+    },
+    {
+      "section": "Protocol",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-12-07",
+      "status": "New",
+      "title": "Bitcoin developers publish post-quantum upgrade design; BlackRock and Fidelity group pledges support",
+      "why": "Corallo, Wuille, Poinsot and Ford proposed a new output type using the SHRINCS hash-based signature scheme, with an optional P-521 curve path that a 'tripwire' rule can switch off if broken. Draft proposals are targeted for the end of January; users would then decide whether to adopt.",
+      "note": {
+        "horizon": "longer",
+        "read": "A concrete, credible plan with big-holder backing shortens the path out of the cryptography scare.",
+        "alt": "Any bitcoin soft fork has historically taken years, and the debate over old exposed coins is unresolved.",
+        "change": "Prominent developers or miners opposing the design, or a much faster timeline."
+      },
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186"},
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets"},
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography"}
+      ]
+    },
+    {
+      "section": "BTC",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-12-08",
+      "status": "No material change",
+      "title": "Bitcoin flat overnight near $47,600",
+      "why": "Kraken shows about $47,597 at 06:30 UK, against about $47,580 at the evening edition, with an overnight range of roughly $46,500 to $47,700. Nasdaq 100 futures were up about 0.5% in Asia after Monday's tech sell-off, MarketScreener reported.",
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"},
+        {"name": "MarketScreener (Reuters)", "url": "https://www.marketscreener.com/news/asian-shares-edge-higher-as-ai-concerns-weigh-oil-aussie-dollar-fall-ce7851d3de80fe2d"}
+      ]
+    },
+    {
+      "section": "ZEC",
+      "impact": "🟠",
+      "confidence": "Medium",
+      "date": "2026-12-08",
+      "status": "Outlook changed",
+      "title": "ZEC rebounds about 5% to near $778",
+      "why": "Kraken shows ZEC near $778 at 06:30 UK, up from about $740 at midnight UTC and the $742 in the evening edition, reversing about half of Monday's fall. No Zcash-specific news was found to explain the bounce. Separately, Zebra 7.3.0 was released, adding an optional setting for node operators to refuse shielded transactions; it is supported until about 14 December.",
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"},
+        {"name": "Zcash Foundation (GitHub)", "url": "https://github.com/ZcashFoundation/zebra/releases/tag/v7.3.0"}
+      ]
+    },
+    {
+      "section": "Macro",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-12-08",
+      "status": "Developing",
+      "title": "Fed hike about 95% priced; 2027 projections seen as the real test",
+      "why": "CME FedWatch implies about a 95% chance of a quarter-point rise to 4% to 4.25% on Wednesday, CoinDesk reported; futures price two more hikes in 2027. The US 10-year yield eased to about 4.99% and the dollar index was near 104.7 in Asia, Reuters reported.",
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test"},
+        {"name": "MarketScreener (Reuters)", "url": "https://www.marketscreener.com/news/asian-shares-edge-higher-as-ai-concerns-weigh-oil-aussie-dollar-fall-ce7851d3de80fe2d"}
+      ]
+    },
+    {
+      "section": "Whales",
+      "impact": "🟢",
+      "confidence": "Medium",
+      "date": "2026-12-07",
+      "status": "New",
+      "title": "Early miner moves about 15,400 BTC dormant since 2009-10",
+      "why": "Galaxy said an early miner who signed the 2020 message calling Craig Wright a fraud has moved about 15,400 BTC (about $714 million) since 2 December and could move 21,000 to 23,000 in all, Decrypt reported. Destination and any sale are unconfirmed.",
+      "caveat": "Moving coins is not proof of selling; it may be a move to quantum-safer addresses.",
+      "sources": [
+        {"name": "Decrypt (citing Galaxy)", "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc"}
+      ]
+    },
+    {
+      "section": "BTC",
+      "impact": "🟢",
+      "confidence": "High",
+      "date": "2026-12-08",
+      "status": "Developing",
+      "title": "Four firms sold or handed over about 1,100 BTC to repay loans",
+      "why": "UK-listed Smarter Web sold 805 BTC at an average of £34,184, Ledn sold about 164 BTC for Bitcoin Well, Matador handed about 139 BTC to a creditor, and Empery Digital sold the rest of its holdings, CoinDesk reported. Forced treasury-company selling has added to supply in the crash.",
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans"}
+      ]
+    }
+  ],
+  "explained": {
+    "title": "What a hash-based signature is",
+    "body": [
+      "Bitcoin signatures today rely on elliptic-curve maths: it is easy to go from a private key to a public key, but believed to be very hard to go back. If that belief breaks, whether by a quantum computer or a new mathematical attack, coins whose public keys are visible could be stolen.",
+      "Hash-based signatures, like the SHRINCS scheme proposed this week, rely only on hash functions such as SHA-256, which bitcoin already trusts for mining. They are larger, but they do not depend on elliptic-curve maths at all."
+    ]
+  },
+  "investigating": [
+    "Did US spot bitcoin ETF holders keep selling on Monday? Farside and SoSoValue flow data for 7 December had not been published by 06:30 UK.",
+    "Does the elliptic-curve weakness touch secp256k1, bitcoin's curve? A statement from Anthropic, OpenAI or NIST would answer it.",
+    "Why did ZEC bounce overnight? Exchange volume data or a Zcash-specific catalyst would show it."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Tue 8 Dec", "impact": "🟠", "what": "US spot bitcoin ETF flows for Monday"},
+    {"when": "Tue 8 Dec 13:00 UK", "impact": "🟢", "what": "Zcash independent coinholder poll on post-quantum steps closes"},
+    {"when": "Wed 9 Dec", "impact": "🟢", "what": "Grayscale bitcoin ETF lists in Abu Dhabi"},
+    {"when": "Wed 9 Dec 19:00 UK", "impact": "🔴", "what": "Fed rate decision, projections and Warsh press conference (quarter-point hike priced)"},
+    {"when": "Thu 10 Dec 13:30 UK", "impact": "🔴", "what": "US CPI (November)"},
+    {"when": "About Thu 10 Dec", "impact": "🟠", "what": "Zebra 7.1.0 Zcash nodes shut down; operators must be on 7.2.0 or later"},
+    {"when": "Fri 11 Dec", "impact": "🟠", "what": "US government funding deadline (shutdown risk, unconfirmed)"}
+  ]
+}

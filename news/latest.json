@@ -1,108 +1,97 @@
 {
- "generated": "2026-12-07T21:31:00Z",
+ "generated": "2026-12-08T06:31:00Z",
  "mood": "mixed",
  "briefing": {
   "developments": [
-   "Bitcoin held near $47,580 on Kraken into the US close, unchanged from the afternoon edition, even as the Nasdaq 100 fell about 1.7% with Tesla down about 11% and Nvidia about 6%, Stock Analysis reported.",
-   "Binance finished moving about 340,525 BTC (about $15 billion) to eight new addresses as a post-quantum precaution, and Changpeng Zhao said he had bought bitcoin near-daily for a month and had now run out of stablecoins, Bitcoin Magazine reported.",
-   "ZEC fell to near $742 on Kraken, down about 9% since midnight UTC and touching $721, with no Zcash-specific news found to explain it."
+   "The New York Times reported that Anthropic found a weakness in elliptic-curve cryptography, the maths behind bitcoin signatures, in October and OpenAI reproduced it in November, with some sources saying it may not need a quantum computer, The Block reported.",
+   "Bitcoin developers including Pieter Wuille and Matt Corallo published a design for a post-quantum upgrade, and the Bitcoin Security Consortium, whose members include BlackRock, Fidelity and Coinbase, pledged support.",
+   "Bitcoin held near $47,600 on Kraken overnight, flat on the evening edition, while ZEC bounced about 5% to near $778."
   ],
-  "changed": "Little moved for bitcoin since 16:30, but it no longer followed tech lower: the Nasdaq slide deepened through the afternoon while bitcoin held flat. ZEC kept falling, about 1% below the afternoon edition. Glassnode data put fresh numbers on the scale of last week's capitulation.",
-  "question": "Is bitcoin holding steady because selling is exhausted, or only pausing before Wednesday's expected Fed hike?",
-  "watch": "Monday's US spot bitcoin ETF flows, out overnight. The next 🔴 event is the Fed decision on Wednesday 9 December at 19:00 UK."
+  "changed": "Little changed in price overnight: bitcoin is where it was at 21:30. The new element is detail on the cryptography scare, which now has a named discovery timeline and a concrete upgrade design on the table. ZEC reversed part of Monday's fall.",
+  "question": "How serious is the elliptic-curve weakness, and does it affect the curve bitcoin uses? Neither lab has said publicly.",
+  "watch": "The Fed decision on Wednesday 9 December at 19:00 UK, with a quarter-point hike about 95% priced; Monday's US spot bitcoin ETF flows are due during the day."
  },
  "lead": {
-  "headline": "Bitcoin holds firm as Tesla and Nvidia drag Nasdaq lower",
-  "standfirst": "Bitcoin ended the US session near $47,580, flat on the afternoon, while tech shares slid and Binance completed a $15 billion wallet move.",
+  "headline": "AI labs found cryptography flaw months ago, New York Times reports",
+  "standfirst": "A report on when Anthropic and OpenAI found a weakness in elliptic-curve maths landed as bitcoin developers unveiled a post-quantum upgrade design.",
   "body": [
-   "Bitcoin traded near $47,580 on Kraken at 21:30 UK, little changed since the afternoon and about 3% above its level at midnight UTC, after a day's range of $45,508 to $48,737.",
-   "It held steady while US technology shares fell. The Nasdaq 100 was down about 1.7% in the afternoon session, with Tesla down about 11% after ending merger talks with SpaceX and Nvidia down about 6.4%, Stock Analysis reported. Decrypt said Nvidia's fall followed a CBS News report on a confidential 2020 China agreement and a disclosure of weaknesses in its financial controls.",
-   "In crypto, Binance completed moving about 340,525 BTC, worth about $15 billion, into eight new SegWit addresses by 6 December as part of a post-quantum wallet overhaul, Bitcoin Magazine reported, citing Galaxy Research. Binance co-founder Changpeng Zhao said he had bought bitcoin near-daily for about a month, spot only, and had run out of stablecoins.",
-   "Glassnode data cited by CoinDesk showed the size of the sell-off: futures liquidations of $5.6 billion on both Saturday and Sunday, the most since 2021, and a record 12.5 million BTC held at a loss.",
-   "Zcash did not share bitcoin's calm, falling to near $742 on Kraken. Markets expect a quarter-point Fed rate rise on Wednesday at 19:00 UK, followed by US inflation data on Thursday."
+   "Anthropic identified a weakness in elliptic-curve cryptography in October and OpenAI reproduced it in November, The New York Times reported, according to The Block. Elliptic-curve cryptography secures bitcoin and Ethereum signatures.",
+   "The severity has not been determined, the report said. Some sources described a practical threat that does not need a quantum computer, while one said it only affected a weaker version of the standard. In a joint statement on 5 December, the two companies said their unreleased models had found the weaknesses, that NIST's post-quantum standards were not affected and that there was no immediate public threat.",
+   "Separately, Matt Corallo, Pieter Wuille, Antoine Poinsot and Michael Ford published a high-level design on Monday for a new bitcoin output type built on a hash-based signature scheme, The Block and CoinDesk reported. The Bitcoin Security Consortium, whose members include BlackRock, Fidelity Digital Assets, Coinbase and Strategy, pledged support. Developers aim to draft proposals by the end of January.",
+   "Bitcoin traded near $47,600 on Kraken at 06:30 UK, little changed overnight, after falling to about $41,300 on Saturday. Asian shares edged higher, Reuters reported via MarketScreener.",
+   "Attention now turns to the Federal Reserve, which markets expect to raise rates by a quarter point on Wednesday at 19:00 UK, CoinDesk reported."
   ]
  },
- "headline": "Bitcoin held near $47,580 into the US close while the Nasdaq slid on Tesla and Nvidia losses. Binance completed a $15 billion post-quantum wallet move and ZEC fell to near $742.",
- "spoken": "Cryptonaire Post, evening edition. Bitcoin finished the US session near forty-seven thousand six hundred dollars, flat on the afternoon, even as the Nasdaq hundred fell almost two percent with Tesla down about eleven percent and Nvidia about six. Binance finished moving about fifteen billion dollars of bitcoin to new wallets as a quantum precaution, and its co-founder said he had been buying every day for a month. Data from Glassnode showed the weekend's liquidations were the biggest since twenty twenty-one. Zcash fell again to near seven hundred and forty dollars. The Fed decides on Wednesday at seven in the evening. Information only, not advice.",
+ "headline": "A New York Times report said Anthropic found an elliptic-curve weakness in October, as bitcoin developers unveiled a post-quantum upgrade design. Bitcoin held near $47,600 overnight and ZEC bounced to near $778.",
+ "spoken": "Cryptonaire Post, morning edition. Bitcoin held near forty-seven thousand six hundred dollars overnight, unchanged since last night. The New York Times reported that Anthropic found a weakness in the cryptography behind bitcoin signatures back in October, and that OpenAI reproduced it in November. How serious it is remains unclear. Bitcoin developers have published a design for a quantum-safe upgrade, backed by BlackRock, Fidelity and Coinbase. Zcash bounced about five percent to near seven hundred and eighty dollars. The Fed decides on Wednesday at seven in the evening. Information only, not advice.",
  "stories": [
   {
-   "section": "BTC",
+   "section": "Policy",
    "impact": "🔴",
+   "confidence": "Medium",
+   "date": "2026-12-08",
+   "status": "Developing",
+   "title": "NYT: Anthropic found elliptic-curve weakness in October, OpenAI reproduced it in November",
+   "why": "The report adds a timeline to the joint 5 December statement that drove last week's sell-off. Some of the Times' sources said the attack may be practical without quantum computers; one said it hits only a weaker version of the standard. Severity is not determined, and US agencies said on 2 December there was no immediate threat.",
+   "caveat": "Second-hand: The Block reporting the New York Times. It is not stated whether secp256k1, the curve bitcoin uses, is affected.",
+   "note": {
+    "horizon": "swing",
+    "read": "Uncertainty, not a confirmed break, is what is pricing in; each new detail can move the market either way.",
+    "alt": "The market may already have priced the worst after Saturday's low near $41,300, so a vague report adds little.",
+    "change": "A public statement that secp256k1 is or is not affected."
+   },
+   "sources": [
+    {
+     "name": "The Block (citing The New York Times)",
+     "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185"
+    }
+   ]
+  },
+  {
+   "section": "Protocol",
+   "impact": "🟠",
    "confidence": "High",
    "date": "2026-12-07",
-   "status": "Outlook changed",
-   "title": "Bitcoin holds near $47,580 into the US close as tech slide deepens",
-   "why": "Kraken shows bitcoin near $47,580 at 21:30 UK, unchanged from the afternoon edition and about 3% above midnight UTC ($46,386), with a day range of $45,508 to $48,737. Over the same hours the Nasdaq 100 slid to about -1.7%, with Tesla about -11% and Nvidia about -6.4%, Stock Analysis reported; this afternoon bitcoin had been moving with tech.",
-   "caveat": "Equity figures are from the afternoon New York session; official closing numbers were not yet published at the time of writing.",
+   "status": "New",
+   "title": "Bitcoin developers publish post-quantum upgrade design; BlackRock and Fidelity group pledges support",
+   "why": "Corallo, Wuille, Poinsot and Ford proposed a new output type using the SHRINCS hash-based signature scheme, with an optional P-521 curve path that a 'tripwire' rule can switch off if broken. Draft proposals are targeted for the end of January; users would then decide whether to adopt.",
    "note": {
-    "horizon": "intraday",
-    "read": "Holding flat while tech fell suggests sellers are thinner after last week's capitulation.",
-    "alt": "Thin evening trading and traders waiting for the Fed can make a flat line look stronger than it is.",
-    "change": "A break below $45,000, or Monday's ETF flows showing heavy selling again."
+    "horizon": "longer",
+    "read": "A concrete, credible plan with big-holder backing shortens the path out of the cryptography scare.",
+    "alt": "Any bitcoin soft fork has historically taken years, and the debate over old exposed coins is unresolved.",
+    "change": "Prominent developers or miners opposing the design, or a much faster timeline."
    },
+   "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography"
+    }
+   ]
+  },
+  {
+   "section": "BTC",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-08",
+   "status": "No material change",
+   "title": "Bitcoin flat overnight near $47,600",
+   "why": "Kraken shows about $47,597 at 06:30 UK, against about $47,580 at the evening edition, with an overnight range of roughly $46,500 to $47,700. Nasdaq 100 futures were up about 0.5% in Asia after Monday's tech sell-off, MarketScreener reported.",
    "sources": [
     {
      "name": "Kraken",
      "url": "https://www.kraken.com/prices/bitcoin"
     },
     {
-     "name": "Stock Analysis",
-     "url": "https://stockanalysis.com/news/nasdaq-100-falls-tesla-nvidia-ai-doubts/"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang"
-    }
-   ]
-  },
-  {
-   "section": "Whales",
-   "impact": "🟠",
-   "confidence": "High",
-   "date": "2026-12-07",
-   "status": "Developing",
-   "title": "Binance completes $15 billion bitcoin move to new addresses; CZ says he bought daily",
-   "why": "Galaxy Research counted about 340,525 BTC moved into eight new bc1q addresses by 6 December, including single moves of 129,000 and 37,900 BTC; Binance says balances, deposits and withdrawals are unaffected and launched a post-quantum support programme of at least $10 million. River moved about 32,231 BTC too. Changpeng Zhao said he had bought near-daily for a month, spot only, and was out of stablecoins. This settles the differing Binance figures flagged in earlier editions.",
-   "caveat": "A wallet move by an exchange is housekeeping, not buying or selling. Zhao gave no amounts.",
-   "note": {
-    "horizon": "swing",
-    "read": "Large custodians moving coins out of quantum-exposed addresses shrinks the 'exposed supply' worry that drove last week's selling.",
-    "alt": "Big wallet moves can also unsettle traders who read them as exchange selling.",
-    "change": "Other large custodians refusing to migrate, or evidence the new address type is itself a weak point."
-   },
-   "sources": [
-    {
-     "name": "Bitcoin Magazine (citing Galaxy Research)",
-     "url": "https://bitcoinmagazine.com/news/binance-moves-15b-in-bitcoin-to-quantum"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears"
-    },
-    {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption"
-    }
-   ]
-  },
-  {
-   "section": "BTC",
-   "impact": "🟠",
-   "confidence": "Medium",
-   "date": "2026-12-07",
-   "status": "Developing",
-   "title": "Glassnode: biggest liquidations since 2021 and a record 12.5 million BTC held at a loss",
-   "why": "CoinDesk, citing Glassnode, said futures liquidations were $5.6 billion on each of Saturday and Sunday, over three-quarters longs, and on-chain realised losses hit a record $8.1 billion on Thursday. A record 12.5 million BTC is held below its purchase price, over 2 million more than at any previous bear-market bottom.",
-   "note": {
-    "horizon": "swing",
-    "read": "Forced selling of this size usually clears out leverage, which can leave fewer sellers left.",
-    "alt": "So many coins at a loss also means many holders waiting to sell on any recovery.",
-    "change": "Open interest rebuilding quickly with traders leaning long again."
-   },
-   "sources": [
-    {
-     "name": "CoinDesk (citing Glassnode)",
-     "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records"
+     "name": "MarketScreener (Reuters)",
+     "url": "https://www.marketscreener.com/news/asian-shares-edge-higher-as-ai-concerns-weigh-oil-aussie-dollar-fall-ce7851d3de80fe2d"
     }
    ]
   },
@@ -110,62 +99,83 @@
    "section": "ZEC",
    "impact": "🟠",
    "confidence": "Medium",
-   "date": "2026-12-07",
-   "status": "Developing",
-   "title": "ZEC slides to near $742, down about 9% since midnight UTC",
-   "why": "Kraken shows ZEC near $742 at 21:30 UK, about 1% below the afternoon edition and down from $818 at midnight UTC, after touching $721. Bitcoin rose over the same day, so the gap between the two widened. No Zcash-specific news explained the move in the sources checked; new forum items were funding reports.",
+   "date": "2026-12-08",
+   "status": "Outlook changed",
+   "title": "ZEC rebounds about 5% to near $778",
+   "why": "Kraken shows ZEC near $778 at 06:30 UK, up from about $740 at midnight UTC and the $742 in the evening edition, reversing about half of Monday's fall. No Zcash-specific news was found to explain the bounce. Separately, Zebra 7.3.0 was released, adding an optional setting for node operators to refuse shielded transactions; it is supported until about 14 December.",
    "sources": [
     {
      "name": "Kraken",
      "url": "https://www.kraken.com/prices/zcash"
+    },
+    {
+     "name": "Zcash Foundation (GitHub)",
+     "url": "https://github.com/ZcashFoundation/zebra/releases/tag/v7.3.0"
+    }
+   ]
+  },
+  {
+   "section": "Macro",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-08",
+   "status": "Developing",
+   "title": "Fed hike about 95% priced; 2027 projections seen as the real test",
+   "why": "CME FedWatch implies about a 95% chance of a quarter-point rise to 4% to 4.25% on Wednesday, CoinDesk reported; futures price two more hikes in 2027. The US 10-year yield eased to about 4.99% and the dollar index was near 104.7 in Asia, Reuters reported.",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test"
+    },
+    {
+     "name": "MarketScreener (Reuters)",
+     "url": "https://www.marketscreener.com/news/asian-shares-edge-higher-as-ai-concerns-weigh-oil-aussie-dollar-fall-ce7851d3de80fe2d"
+    }
+   ]
+  },
+  {
+   "section": "Whales",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-07",
+   "status": "New",
+   "title": "Early miner moves about 15,400 BTC dormant since 2009-10",
+   "why": "Galaxy said an early miner who signed the 2020 message calling Craig Wright a fraud has moved about 15,400 BTC (about $714 million) since 2 December and could move 21,000 to 23,000 in all, Decrypt reported. Destination and any sale are unconfirmed.",
+   "caveat": "Moving coins is not proof of selling; it may be a move to quantum-safer addresses.",
+   "sources": [
+    {
+     "name": "Decrypt (citing Galaxy)",
+     "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc"
     }
    ]
   },
   {
    "section": "BTC",
    "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-07",
-   "status": "New",
-   "title": "Empery Digital sells all its remaining bitcoin to fund AI data centres",
-   "why": "The treasury firm, which last reported 1,018 BTC in October, sold the rest in the week to 4 December, repaid its loan and now holds about $72 million in cash and no bitcoin, The Block reported. It follows Smarter Web's sale in the afternoon edition.",
-   "sources": [
-    {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139"
-    }
-   ]
-  },
-  {
-   "section": "Markets",
-   "impact": "🟢",
    "confidence": "High",
-   "date": "2026-12-07",
-   "status": "New",
-   "title": "NYSE owner ICE to accept USDC as margin for crypto futures from 21 December",
-   "why": "ICE Futures U.S. filed a rule change with the CFTC letting firms post Circle's USDC as collateral, with a 2% haircut and regulated custody, as US stock exchanges move to near round-the-clock trading, CoinDesk reported.",
+   "date": "2026-12-08",
+   "status": "Developing",
+   "title": "Four firms sold or handed over about 1,100 BTC to repay loans",
+   "why": "UK-listed Smarter Web sold 805 BTC at an average of £34,184, Ledn sold about 164 BTC for Bitcoin Well, Matador handed about 139 BTC to a creditor, and Empery Digital sold the rest of its holdings, CoinDesk reported. Forced treasury-company selling has added to supply in the crash.",
    "sources": [
     {
      "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/07/nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours"
-    },
-    {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures"
+     "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans"
     }
    ]
   }
  ],
  "explained": {
-  "title": "What 'realised loss' means",
+  "title": "What a hash-based signature is",
   "body": [
-   "When a bitcoin moves on-chain, analysts compare today's price with the price when that coin last moved. If it is lower, the difference counts as a realised loss: someone has most likely sold below what they paid.",
-   "Record realised losses, like Thursday's $8.1 billion, show capitulation by people giving up. Coins still unmoved but below their purchase price are 'held at a loss', which is a measure of pain that has not yet been locked in."
+   "Bitcoin signatures today rely on elliptic-curve maths: it is easy to go from a private key to a public key, but believed to be very hard to go back. If that belief breaks, whether by a quantum computer or a new mathematical attack, coins whose public keys are visible could be stolen.",
+   "Hash-based signatures, like the SHRINCS scheme proposed this week, rely only on hash functions such as SHA-256, which bitcoin already trusts for mining. They are larger, but they do not depend on elliptic-curve maths at all."
   ]
  },
  "investigating": [
-  "Did ETF holders keep selling into Monday's rebound? Monday's US spot bitcoin ETF flows, published overnight, will show it.",
-  "Why is ZEC falling while bitcoin steadies? Exchange flow data, or any statement on Zcash's quantum exposure ahead of Tuesday's coinholder poll result, would help."
+  "Did US spot bitcoin ETF holders keep selling on Monday? Farside and SoSoValue flow data for 7 December had not been published by 06:30 UK.",
+  "Does the elliptic-curve weakness touch secp256k1, bitcoin's curve? A statement from Anthropic, OpenAI or NIST would answer it.",
+  "Why did ZEC bounce overnight? Exchange volume data or a Zcash-specific catalyst would show it."
  ],
  "corrections": [],
  "ahead": [
@@ -187,7 +197,7 @@
   {
    "when": "Wed 9 Dec 19:00 UK",
    "impact": "🔴",
-   "what": "Fed rate decision and projections (quarter-point hike priced)"
+   "what": "Fed rate decision, projections and Warsh press conference (quarter-point hike priced)"
   },
   {
    "when": "Thu 10 Dec 13:30 UK",
@@ -197,7 +207,7 @@
   {
    "when": "About Thu 10 Dec",
    "impact": "🟠",
-   "what": "Zebra 7.1.0 Zcash nodes shut down; operators must be on 7.2.0"
+   "what": "Zebra 7.1.0 Zcash nodes shut down; operators must be on 7.2.0 or later"
   },
   {
    "when": "Fri 11 Dec",
@@ -205,5 +215,5 @@
    "what": "US government funding deadline (shutdown risk, unconfirmed)"
   }
  ],
- "id": "2026-12-07-2131"
+ "id": "2026-12-08-0631"
 }
