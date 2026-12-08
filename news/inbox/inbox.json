@@ -1,5 +1,35 @@
 [
 {
+"id": "28d56da4bb9cb4ae",
+"title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
+"link": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
+"published": "2026-12-08T15:52:56Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T16:07:11Z"
+},
+{
+"id": "83fcc339bf089b9e",
+"title": "SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks",
+"link": "https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers",
+"published": "2026-12-08T15:47:50Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-08T16:07:11Z"
+},
+{
+"id": "e06a0efb2a0b0d2a",
+"title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+"link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-08T15:43:28Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T16:07:11Z"
+},
+{
 "id": "79aaaa3b8b49a15a",
 "title": "Labor Department Finalizes 401(k) Rule Clearing Path for Bitcoin, Crypto and Private Assets",
 "link": "https://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto",
@@ -18,6 +48,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-08T15:37:11Z"
+},
+{
+"id": "d928cce93065cc5a",
+"title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+"link": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-08T15:29:27Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T16:07:11Z"
 },
 {
 "id": "87078ed50941bf4f",
@@ -5508,6 +5548,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-01T16:37:10Z"
+},
+{
+"id": "088e9f84d27f09ff",
+"title": "ZCAP Polling Results: NU7.1",
+"link": "https://zfnd.org/zcap-polling-results-nu7-1/",
+"published": "2026-12-01T16:03:12Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-08T16:07:11Z"
 },
 {
 "id": "f746d905c62441f4",
