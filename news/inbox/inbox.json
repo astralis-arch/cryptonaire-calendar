@@ -40,6 +40,16 @@
 "first_seen": "2026-12-08T19:37:10Z"
 },
 {
+"id": "1d59a33d1f4839f9",
+"title": "Jordi Visser: Bitcoin & Crypto Are the Quantum High Ground",
+"link": "https://bitcoinmagazine.com/videos/jordi-visser-bitcoin-crypto-are-the-quantum-high-ground",
+"published": "2026-12-08T19:18:13Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-08T20:37:11Z"
+},
+{
 "id": "f70e40288036ae02",
 "title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
 "link": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
@@ -5568,6 +5578,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-02T13:07:11Z"
+},
+{
+"id": "04af64fc022b2902",
+"title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+"published": "2026-11-24T19:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-08T20:37:11Z"
 },
 {
 "id": "e76ddea322a59b2d",
