@@ -1,5 +1,15 @@
 [
 {
+"id": "8952831a2600dbc8",
+"title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
+"link": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+"published": "2026-12-08T22:50:56Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T23:07:10Z"
+},
+{
 "id": "70378e80ebdf709a",
 "title": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
 "link": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
@@ -5398,66 +5408,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-01T23:37:09Z"
-},
-{
-"id": "386ee25aa5c7f8d8",
-"title": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
-"link": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
-"published": "2026-12-01T22:36:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T22:37:10Z"
-},
-{
-"id": "8ae27c0dc4cc3128",
-"title": "NU7.1: Was that really \"Rough Consensus\"?",
-"link": "https://forum.zcashcommunity.com/t/nu7-1-was-that-really-rough-consensus/59851",
-"published": "2026-12-01T22:34:13Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-01T22:37:10Z"
-},
-{
-"id": "e05b0c42e095ee64",
-"title": "Grant Application - Zcash Wallet Spendability Test Kit",
-"link": "https://forum.zcashcommunity.com/t/grant-application-zcash-wallet-spendability-test-kit/59850",
-"published": "2026-12-01T22:27:36Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-01T22:37:10Z"
-},
-{
-"id": "eca0f22d79ebc4b0",
-"title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
-"link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-01T22:25:41Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T22:37:10Z"
-},
-{
-"id": "0a4300d79733a1af",
-"title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
-"link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
-"published": "2026-12-01T22:21:42Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T22:37:10Z"
-},
-{
-"id": "a0756dbd06b2c304",
-"title": "Binance admits delay in firing executive over suspicious transfers",
-"link": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-01T22:13:01Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T22:37:10Z"
 },
 {
 "id": "cbcaa1ffd1177ac5",
