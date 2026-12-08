@@ -1,5 +1,35 @@
 [
 {
+"id": "79aaaa3b8b49a15a",
+"title": "Labor Department Finalizes 401(k) Rule Clearing Path for Bitcoin, Crypto and Private Assets",
+"link": "https://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto",
+"published": "2026-12-08T15:35:47Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-08T15:37:11Z"
+},
+{
+"id": "9fe87d77f83bb82c",
+"title": "Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027",
+"link": "https://www.coindesk.com/business/2026/12/08/beyond-bitcoin-how-wall-street-s-biggest-firms-are-shaping-their-crypto-plans-for-2027",
+"published": "2026-12-08T15:30:25Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T15:37:11Z"
+},
+{
+"id": "87078ed50941bf4f",
+"title": "Empery Digital (EMPD) Sells Its Last Bitcoin to Fund AI Data Center, Ending 17-Month Treasury Run",
+"link": "https://bitcoinmagazine.com/news/empery-digital-empd-sells-its-last-bitcoin",
+"published": "2026-12-08T15:22:27Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-08T15:37:11Z"
+},
+{
 "id": "314e04183bebab19",
 "title": "Zcash Community Grants (ZCG) Meeting Minutes 12/8/2026",
 "link": "https://forum.zcashcommunity.com/t/zcash-community-grants-zcg-meeting-minutes-12-8-2026/60015",
@@ -58,6 +88,16 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-08T14:37:09Z"
+},
+{
+"id": "eb73433af6acc707",
+"title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+"link": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+"published": "2026-12-08T14:06:33Z",
+"source": "SEC (press)",
+"desk": "Policy",
+"kind": "official",
+"first_seen": "2026-12-08T15:37:11Z"
 },
 {
 "id": "75ee1370b5295c51",
@@ -5508,16 +5548,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-01T16:07:11Z"
-},
-{
-"id": "088e9f84d27f09ff",
-"title": "ZCAP Polling Results: NU7.1",
-"link": "https://zfnd.org/zcap-polling-results-nu7-1/",
-"published": "2026-12-01T15:07:22Z",
-"source": "Zcash Foundation",
-"desk": "ZEC",
-"kind": "official",
-"first_seen": "2026-12-01T15:37:10Z"
 },
 {
 "id": "b431ea497743c593",
