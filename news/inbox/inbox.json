@@ -1,5 +1,75 @@
 [
 {
+"id": "cb77ad48c170078a",
+"title": "Microsoft Calls for Legal Limits on AI That Can Break Encryption, Urges Congress to Act by Mid-2027",
+"link": "https://bitcoinmagazine.com/news/microsoft-calls-for-legal-limits-on-ai",
+"published": "2026-12-08T13:32:21Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-08T13:37:10Z"
+},
+{
+"id": "3858601dc21ebff9",
+"title": "Bluprynt opens Explorer registry to show what sits behind tokenized products",
+"link": "https://www.theblock.co/news/regulation/2026-12-08-bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products-451169",
+"published": "2026-12-08T13:31:02Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T13:37:10Z"
+},
+{
+"id": "121867ffd7304337",
+"title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+"link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-08T13:30:00Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T13:37:10Z"
+},
+{
+"id": "8282061033a3acb1",
+"title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+"link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
+"published": "2026-12-08T13:18:00Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T13:37:10Z"
+},
+{
+"id": "b865decd47a3598e",
+"title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
+"link": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions",
+"published": "2026-12-08T13:15:42Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T13:37:10Z"
+},
+{
+"id": "c57225977764e88a",
+"title": "Block’s Bitkey says attacker accessed 8,708 customer email addresses through AfterShip APIs",
+"link": "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252",
+"published": "2026-12-08T13:12:08Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T13:37:10Z"
+},
+{
+"id": "f3cc9dae172eee08",
+"title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
+"link": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+"published": "2026-12-08T13:10:21Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T13:37:10Z"
+},
+{
 "id": "4a1a1b5a03944f9b",
 "title": "Inside Bitcoin developers' new plan to protect BTC if its signatures are broken",
 "link": "https://www.coindesk.com/tech/2026/12/08/inside-bitcoin-developers-new-plan-to-protect-btc-if-its-signatures-are-broken",
@@ -5518,66 +5588,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-01T13:37:22Z"
-},
-{
-"id": "935db40fb0f350d9",
-"title": "Paradigm-backed Symbiotic launches Merkle Adapter for institutional DeFi strategies",
-"link": "https://www.theblock.co/news/defi/2026-12-01-symbiotic-launches-merkle-adapter-446830",
-"published": "2026-12-01T13:05:02Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T13:07:11Z"
-},
-{
-"id": "08f28b15f2d73256",
-"title": "Moscow Exchange Opens Russia’s First Legal Bitcoin Trading",
-"link": "https://bitcoinmagazine.com/news/moscow-exchange-bitcoin-trading-opens",
-"published": "2026-12-01T13:02:39Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-01T13:07:11Z"
-},
-{
-"id": "bc6b6da0d8141e69",
-"title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
-"link": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
-"published": "2026-12-01T13:00:00Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T13:07:11Z"
-},
-{
-"id": "6b8002d2021b3a97",
-"title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
-"link": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
-"published": "2026-12-01T12:55:42Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T13:07:11Z"
-},
-{
-"id": "69690fd7ea2abfe3",
-"title": "Live updates: Bitcoin bounces after disastrous November",
-"link": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
-"published": "2026-12-01T12:51:11Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T13:07:11Z"
-},
-{
-"id": "448d066f4564b916",
-"title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
-"link": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-01T12:47:02Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T13:07:11Z"
 },
 {
 "id": "7293d7f00be96f55",
