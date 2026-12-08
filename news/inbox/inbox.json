@@ -1,5 +1,25 @@
 [
 {
+"id": "2cec187a571a8653",
+"title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
+"link": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
+"published": "2026-12-08T17:21:09Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T17:37:09Z"
+},
+{
+"id": "50796d0d45e21c85",
+"title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
+"link": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
+"published": "2026-12-08T17:07:13Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T17:37:09Z"
+},
+{
 "id": "de99ccaf50e4125f",
 "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
 "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5520,26 +5540,6 @@
 "first_seen": "2026-12-01T17:37:11Z"
 },
 {
-"id": "c911d325043c1c08",
-"title": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
-"link": "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
-"published": "2026-12-01T17:00:54Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T17:07:13Z"
-},
-{
-"id": "420aa6aa1ec3e672",
-"title": "Zinder: one index for every wallet, explorer, and operator",
-"link": "https://zfnd.org/zinder-one-index-for-every-wallet-explorer-and-operator/",
-"published": "2026-12-01T16:54:57Z",
-"source": "Zcash Foundation",
-"desk": "ZEC",
-"kind": "official",
-"first_seen": "2026-12-01T17:07:13Z"
-},
-{
 "id": "1e7869d2a998bb9d",
 "title": "52 Week Lows; Last Bidder Standing",
 "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing-448193",
@@ -5548,26 +5548,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-01T18:07:13Z"
-},
-{
-"id": "048bee184f557757",
-"title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
-"link": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
-"published": "2026-12-01T16:50:53Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T17:07:13Z"
-},
-{
-"id": "71233c6b6736e7e1",
-"title": "World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%",
-"link": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
-"published": "2026-12-01T16:45:47Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T17:07:13Z"
 },
 {
 "id": "088e9f84d27f09ff",
