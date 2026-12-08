@@ -1,5 +1,25 @@
 [
 {
+"id": "3fe31fe876c79be5",
+"title": "Jordi Visser: Bitcoin Isn’t Going to Zero, but Quantum Fear Will Hit Banks",
+"link": "https://bitcoinmagazine.com/news/jordi-visser-bitcoin-isnt-going-to-zero",
+"published": "2026-12-08T20:46:31Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-08T21:07:09Z"
+},
+{
+"id": "f4ed1bd2a7fae230",
+"title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+"link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
+"published": "2026-12-08T20:36:02Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T21:07:09Z"
+},
+{
 "id": "1d0c20639899da78",
 "title": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
 "link": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
@@ -5418,76 +5438,6 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-12-02T00:07:10Z"
-},
-{
-"id": "cd61f237ca341dba",
-"title": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
-"link": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
-"published": "2026-12-01T20:36:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T20:37:19Z"
-},
-{
-"id": "5de6c585870effa8",
-"title": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote",
-"link": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
-"published": "2026-12-01T20:32:43Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T20:37:19Z"
-},
-{
-"id": "ae4fddeaebe5b162",
-"title": "To FPF: An Open Request for Transparency",
-"link": "https://forum.zcashcommunity.com/t/to-fpf-an-open-request-for-transparency/59848",
-"published": "2026-12-01T20:26:01Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-01T20:37:19Z"
-},
-{
-"id": "bd312cec1c97acf7",
-"title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
-"link": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-01T20:23:20Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T20:37:19Z"
-},
-{
-"id": "99ad641cce85c64c",
-"title": "Anthropic Found a Way to Break Cryptography. Here’s Why Nobody’s Panicking",
-"link": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
-"published": "2026-12-01T20:16:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T20:37:19Z"
-},
-{
-"id": "142adfb32ded2f5b",
-"title": "JAN3’s A1 Lab Takes Over Tether’s PearPass Password Manager",
-"link": "https://bitcoinmagazine.com/news/jan3-a1-lab-pearpass-tether",
-"published": "2026-12-01T20:15:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-01T20:37:19Z"
-},
-{
-"id": "b3f333bd01127af6",
-"title": "George Selgin: Bitcoin “Too Risky” for Banks but Has “Some Legs” as Investible Asset",
-"link": "https://bitcoinmagazine.com/videos/george-selgin-bitcoin-too-risky-for-banks-but-has-some-legs-as-investible-asset",
-"published": "2026-12-01T19:40:37Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-01T20:37:19Z"
 },
 {
 "id": "420aa6aa1ec3e672",
