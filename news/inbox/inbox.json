@@ -1,5 +1,15 @@
 [
 {
+"id": "beb6856c42cf4a00",
+"title": "While bitcoin races to address quantum risk , only 8% of European banks have a plan in motion",
+"link": "https://www.coindesk.com/markets/2026/12/08/while-bitcoin-races-to-address-quantum-risk-only-8-of-european-banks-have-a-plan-in-motion",
+"published": "2026-12-08T11:15:07Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T11:37:10Z"
+},
+{
 "id": "e7e034ca95dbb550",
 "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
 "link": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5560,46 +5570,6 @@
 "first_seen": "2026-12-01T12:07:11Z"
 },
 {
-"id": "9b80dc57527a96d0",
-"title": "What we’re learning from firms engaging with our innovation services",
-"link": "https://www.fca.org.uk/news/blogs/what-were-learning-firms-engaging-our-innovation-services",
-"published": null,
-"source": "FCA",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-12-01T11:07:11Z"
-},
-{
-"id": "8d93d57e14b138c4",
-"title": "Russia’s Largest Bank Sberbank Adds Bitcoin Wallet to Its App",
-"link": "https://bitcoinmagazine.com/news/russia-sberbank-bitcoin-wallet-app",
-"published": "2026-12-01T11:00:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-01T11:07:11Z"
-},
-{
-"id": "08a384c8dc41ab18",
-"title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
-"link": "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
-"published": "2026-12-01T10:46:47Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T11:07:11Z"
-},
-{
-"id": "d9c7d7579e31ae1f",
-"title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
-"link": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-01T10:40:06Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T11:07:11Z"
-},
-{
 "id": "7293d7f00be96f55",
 "title": "Bitcoin Optech Newsletter #433 Recap Podcast",
 "link": "https://bitcoinops.org/en/podcast/2026/12/01/",
@@ -5990,16 +5960,6 @@
 "first_seen": "2026-12-02T03:07:09Z"
 },
 {
-"id": "8cdfc14340a44d52",
-"title": "Waller, The Economic Outlook and Some Thoughts on Labor Market Dynamism",
-"link": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
-"published": "2026-11-10T09:00:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-01T11:07:11Z"
-},
-{
 "id": "de3144e9ce900fd2",
 "title": "Bitcoin Optech Newsletter #430 Recap Podcast",
 "link": "https://bitcoinops.org/en/podcast/2026/11/10/",
@@ -6008,16 +5968,6 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-02T03:07:09Z"
-},
-{
-"id": "6e4cb5ab08bc01e5",
-"title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
-"published": "2026-11-09T21:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-01T11:07:11Z"
 },
 {
 "id": "523fcaffe803342d",
