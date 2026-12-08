@@ -1,5 +1,25 @@
 [
 {
+"id": "741e6a85107e0a38",
+"title": "XRP Ledger's quantum-security push reaches third signature system in five days",
+"link": "https://www.coindesk.com/tech/2026/12/08/xrp-ledger-s-quantum-security-push-reaches-third-signature-system-in-five-days",
+"published": "2026-12-08T11:39:43Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T11:49:32Z"
+},
+{
+"id": "4825626c74b35121",
+"title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
+"link": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
+"published": "2026-12-08T11:37:00Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T11:49:32Z"
+},
+{
 "id": "beb6856c42cf4a00",
 "title": "While bitcoin races to address quantum risk , only 8% of European banks have a plan in motion",
 "link": "https://www.coindesk.com/markets/2026/12/08/while-bitcoin-races-to-address-quantum-risk-only-8-of-european-banks-have-a-plan-in-motion",
@@ -5960,6 +5980,16 @@
 "first_seen": "2026-12-02T03:07:09Z"
 },
 {
+"id": "8cdfc14340a44d52",
+"title": "Waller, The Economic Outlook and Some Thoughts on Labor Market Dynamism",
+"link": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
+"published": "2026-11-10T09:00:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-08T11:49:32Z"
+},
+{
 "id": "de3144e9ce900fd2",
 "title": "Bitcoin Optech Newsletter #430 Recap Podcast",
 "link": "https://bitcoinops.org/en/podcast/2026/11/10/",
@@ -5968,6 +5998,16 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-02T03:07:09Z"
+},
+{
+"id": "6e4cb5ab08bc01e5",
+"title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
+"published": "2026-11-09T21:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-08T11:49:32Z"
 },
 {
 "id": "523fcaffe803342d",
