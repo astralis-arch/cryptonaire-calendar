@@ -1,5 +1,15 @@
 [
 {
+"id": "71129d98b1810693",
+"title": "Danielle DiMartino Booth: Freezing Credit Could Force a 2019-Style Fed Pivot",
+"link": "https://bitcoinmagazine.com/videos/danielle-dimartino-booth-freezing-credit-could-force-a-2019-style-fed-pivot",
+"published": "2026-12-07T23:30:08Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-08T00:37:09Z"
+},
+{
 "id": "7aeb527268d8c756",
 "title": "U.S. Senate confirms new SEC, CFTC commissioners, including one Democrat each",
 "link": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
@@ -5550,16 +5560,6 @@
 "first_seen": "2026-12-01T01:07:09Z"
 },
 {
-"id": "c287257c4ea1d592",
-"title": "NU7.1 Polling Results",
-"link": "https://forum.zcashcommunity.com/t/nu7-1-polling-results/59819",
-"published": "2026-12-01T00:04:08Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-01T00:07:11Z"
-},
-{
 "id": "7293d7f00be96f55",
 "title": "Bitcoin Optech Newsletter #433 Recap Podcast",
 "link": "https://bitcoinops.org/en/podcast/2026/12/01/",
@@ -5568,26 +5568,6 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-07T12:37:10Z"
-},
-{
-"id": "c207b5aa4bfe34fe",
-"title": "Cosmos Hub validators halt blockchain to patch security flaw",
-"link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-11-30T23:54:05Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T00:07:11Z"
-},
-{
-"id": "a52772108cbbc0f4",
-"title": "CFTC nominees clear Senate Committee as prediction markets, staffing take center stage",
-"link": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148",
-"published": "2026-11-30T23:50:40Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T00:07:11Z"
 },
 {
 "id": "2120f68b597f2294",
