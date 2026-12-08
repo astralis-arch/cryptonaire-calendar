@@ -1,5 +1,55 @@
 [
 {
+"id": "75ee1370b5295c51",
+"title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
+"link": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
+"published": "2026-12-08T14:01:02Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T14:07:10Z"
+},
+{
+"id": "5f0906a3f4998ef2",
+"title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
+"link": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
+"published": "2026-12-08T13:56:53Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T14:07:10Z"
+},
+{
+"id": "de662d14b8646b5f",
+"title": "TD Cowen: Quantum Scare Makes ‘Cryptographic Agility’ the Next Bitcoin Infrastructure Layer",
+"link": "https://bitcoinmagazine.com/news/td-cowen-quantum-scare-makes-cryptographic",
+"published": "2026-12-08T13:55:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-08T14:07:10Z"
+},
+{
+"id": "a8094a8fd39f591a",
+"title": "Zcash poll sees near-unanimous support for quantum security measures",
+"link": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-08T13:43:40Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T14:07:10Z"
+},
+{
+"id": "5a6eed37144e6195",
+"title": "Zcash in Hong Kong?",
+"link": "https://forum.zcashcommunity.com/t/zcash-in-hong-kong/60013",
+"published": "2026-12-08T13:40:08Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-08T14:07:10Z"
+},
+{
 "id": "cb77ad48c170078a",
 "title": "Microsoft Calls for Legal Limits on AI That Can Break Encryption, Urges Congress to Act by Mid-2027",
 "link": "https://bitcoinmagazine.com/news/microsoft-calls-for-legal-limits-on-ai",
@@ -5528,66 +5578,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-01T16:07:11Z"
-},
-{
-"id": "9dacb8f0e3124cfc",
-"title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
-"link": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-01T13:30:00Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T13:37:22Z"
-},
-{
-"id": "39f3ad8d24e81763",
-"title": "Putin Calls on Russian Lawmakers to Pass Crypto Tax Rules by New Year",
-"link": "https://bitcoinmagazine.com/news/putin-crypto-tax-rules-new-year",
-"published": "2026-12-01T13:27:39Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-01T13:37:22Z"
-},
-{
-"id": "b9907b1800f560c6",
-"title": "Bitcoin Price Climbs Near $61,000 as Strategy (MSCI) Jumps After MSCI Exit",
-"link": "https://bitcoinmagazine.com/markets/bitcoin-price-61000-strategy-msci",
-"published": "2026-12-01T13:23:57Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-01T13:37:22Z"
-},
-{
-"id": "809a3c64341a867b",
-"title": "Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe",
-"link": "https://decrypt.co/384302/morning-minute-anthropic-publishes-its-incident-review-and-crypto-is-safe",
-"published": "2026-12-01T13:21:13Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T13:37:22Z"
-},
-{
-"id": "cd00289ec244ae56",
-"title": "Jensen Huang to Face Congress Amid Reports Megaspeed Booked $13B for Nvidia Hardware",
-"link": "https://decrypt.co/384300/jensen-huang-to-face-congress-amid-reports-megaspeed-booked-13b-for-nvidia-hardware",
-"published": "2026-12-01T13:14:14Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T13:37:22Z"
-},
-{
-"id": "d0579e524ad3b084",
-"title": "Judge backs six-week deadline to return crypto from Binance hack",
-"link": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-01T13:05:43Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T13:37:22Z"
 },
 {
 "id": "7293d7f00be96f55",
