@@ -1,5 +1,15 @@
 [
 {
+"id": "aa3bc497505ab867",
+"title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
+"link": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-08T03:22:43Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T03:37:09Z"
+},
+{
 "id": "e18407af58d449c9",
 "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
 "link": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
@@ -5540,16 +5550,6 @@
 "first_seen": "2026-12-01T04:07:09Z"
 },
 {
-"id": "adeefccf19853345",
-"title": "Binance Swaps SAFU Fund’s Last 7,500 Bitcoin for $500 Million USDC",
-"link": "https://bitcoinmagazine.com/news/binance-safu-fund-bitcoin-usdc-swap",
-"published": "2026-12-01T02:50:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-01T03:07:10Z"
-},
-{
 "id": "7293d7f00be96f55",
 "title": "Bitcoin Optech Newsletter #433 Recap Podcast",
 "link": "https://bitcoinops.org/en/podcast/2026/12/01/",
@@ -5818,86 +5818,6 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-01T23:37:09Z"
-},
-{
-"id": "790d27d634733615",
-"title": "Zebra 7.1.0: Security Fixes for Sync and Memory Exhaustion",
-"link": "https://zfnd.org/zebra-7-1-0-security-fixes-for-sync-and-memory-exhaustion/",
-"published": "2026-11-16T21:34:42Z",
-"source": "Zcash Foundation",
-"desk": "ZEC",
-"kind": "official",
-"first_seen": "2026-12-01T03:07:10Z"
-},
-{
-"id": "78c4858a7c597587",
-"title": "zebra-utils-v11.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-utils-v11.0.0",
-"published": "2026-11-16T20:47:05Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-01T03:07:10Z"
-},
-{
-"id": "c35a4ebd4c39b3f6",
-"title": "zebra-test-v6.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-test-v6.0.0",
-"published": "2026-11-16T20:47:04Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-01T03:07:10Z"
-},
-{
-"id": "e72e4c96bbd354fc",
-"title": "zebra-state-v17.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-state-v17.0.0",
-"published": "2026-11-16T20:47:02Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-01T03:07:10Z"
-},
-{
-"id": "115249185fcc6980",
-"title": "zebra-script-v15.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-script-v15.0.0",
-"published": "2026-11-16T20:47:01Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-01T03:07:10Z"
-},
-{
-"id": "bdff409768a4b3c4",
-"title": "zebra-rpc-v20.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-rpc-v20.0.0",
-"published": "2026-11-16T20:46:59Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-01T03:07:10Z"
-},
-{
-"id": "9f74c32154fd479b",
-"title": "zebra-node-services-v14.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-node-services-v14.0.0",
-"published": "2026-11-16T20:46:57Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-01T03:07:10Z"
-},
-{
-"id": "723341c0cff8ca32",
-"title": "ZCAP Poll Now Open: NU7.1",
-"link": "https://zfnd.org/zcap-poll-now-open-nu7-1/",
-"published": "2026-11-16T20:41:27Z",
-"source": "Zcash Foundation",
-"desk": "ZEC",
-"kind": "official",
-"first_seen": "2026-12-01T03:07:10Z"
 },
 {
 "id": "21d2dfd3cfaf6988",
