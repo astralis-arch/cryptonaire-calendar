@@ -1,5 +1,55 @@
 [
 {
+"id": "e7af1e3ff6ccf1f9",
+"title": "Zcash holders back post-quantum upgrades and shielded pool safeguards in near-unanimous vote",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502",
+"published": "2026-12-08T16:35:39Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T16:37:10Z"
+},
+{
+"id": "accd53e6e55baa8c",
+"title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
+"link": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
+"published": "2026-12-08T16:30:22Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T16:37:10Z"
+},
+{
+"id": "6512bfcd29ef4228",
+"title": "An open call for Zcash Foundation to Resign",
+"link": "https://forum.zcashcommunity.com/t/an-open-call-for-zcash-foundation-to-resign/60017",
+"published": "2026-12-08T16:26:14Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-08T16:37:10Z"
+},
+{
+"id": "7239db97d07de5a7",
+"title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+"link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-08T16:18:59Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T16:37:10Z"
+},
+{
+"id": "4e08ed6109cf492b",
+"title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut",
+"link": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+"published": "2026-12-08T16:18:00Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T16:37:10Z"
+},
+{
 "id": "28d56da4bb9cb4ae",
 "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
 "link": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
@@ -5560,56 +5610,6 @@
 "first_seen": "2026-12-08T16:07:11Z"
 },
 {
-"id": "f746d905c62441f4",
-"title": "Jordan’s Central Bank Publishes Rules that Let Banks Hold Bitcoin With 90% Cold Storage Rule",
-"link": "https://bitcoinmagazine.com/news/jordan-central-bank-bitcoin-custody-rules",
-"published": "2026-12-01T15:51:27Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-01T16:07:11Z"
-},
-{
-"id": "be88f2cee5a2ba6b",
-"title": "Uphold acquires Germany’s DLT Finance to expand tokenized securities in Europe",
-"link": "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261",
-"published": "2026-12-01T15:44:02Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T16:07:11Z"
-},
-{
-"id": "4b39a71f2b8ee300",
-"title": "Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9",
-"link": "https://bitcoinmagazine.com/news/abu-dhabi-exchange-bitcoin-etf-gbtc",
-"published": "2026-12-01T15:40:35Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-01T16:07:11Z"
-},
-{
-"id": "d034f336c2a58183",
-"title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
-"link": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
-"published": "2026-12-01T15:38:03Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T16:07:11Z"
-},
-{
-"id": "b431ea497743c593",
-"title": "Here’s what happened in crypto today",
-"link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-01T13:33:56Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T16:07:11Z"
-},
-{
 "id": "7293d7f00be96f55",
 "title": "Bitcoin Optech Newsletter #433 Recap Podcast",
 "link": "https://bitcoinops.org/en/podcast/2026/12/01/",
@@ -5858,16 +5858,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-02T20:07:09Z"
-},
-{
-"id": "64aad33a1b6b741d",
-"title": "Waller, Considerations at the Intersection of Payments and Tokenized Markets",
-"link": "https://www.federalreserve.gov/newsevents/speech/waller20261117a.htm",
-"published": "2026-11-17T14:10:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-01T16:07:11Z"
 },
 {
 "id": "9619fd0641e4c940",
