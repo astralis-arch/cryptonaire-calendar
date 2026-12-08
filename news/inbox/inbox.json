@@ -1,5 +1,35 @@
 [
 {
+"id": "e0a192b06b486f75",
+"title": "UBS taps Galaxy to help wealth clients shift crypto holdings into ETPs",
+"link": "https://www.coindesk.com/business/2026/12/08/ubs-taps-galaxy-to-help-wealth-clients-shift-crypto-holdings-into-etps",
+"published": "2026-12-08T12:30:00Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T12:37:10Z"
+},
+{
+"id": "2d24113b025c3fd6",
+"title": "Bitcoin and the dollar are scrapping their usual fourth-quarter playbooks",
+"link": "https://www.coindesk.com/daybook-us/2026/12/08/bitcoin-and-the-dollar-are-scrapping-their-usual-fourth-quarter-playbooks",
+"published": "2026-12-08T12:15:00Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T12:37:10Z"
+},
+{
+"id": "080f3be4a4b3694a",
+"title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
+"link": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-08T12:11:06Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T12:37:10Z"
+},
+{
 "id": "5cf75c7ec2d20a00",
 "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
 "link": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
@@ -5578,26 +5608,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-01T12:37:11Z"
-},
-{
-"id": "bb1011a91dace2ec",
-"title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
-"link": "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
-"published": "2026-12-01T11:50:50Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T12:07:11Z"
-},
-{
-"id": "347942ad9354ecd0",
-"title": "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day",
-"link": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
-"published": "2026-12-01T11:43:15Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T12:07:11Z"
 },
 {
 "id": "7293d7f00be96f55",
