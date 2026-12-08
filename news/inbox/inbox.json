@@ -1,5 +1,35 @@
 [
 {
+"id": "1d0c20639899da78",
+"title": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
+"link": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
+"published": "2026-12-08T19:46:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T20:07:11Z"
+},
+{
+"id": "b986d3491dba2173",
+"title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+"link": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
+"published": "2026-12-08T19:38:12Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T20:07:11Z"
+},
+{
+"id": "50a77e93f8eb84c8",
+"title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+"link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-08T19:36:24Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T20:07:11Z"
+},
+{
 "id": "1994415d139c3c93",
 "title": "Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin’s Post-Quantum Replacements",
 "link": "https://bitcoinmagazine.com/news/anthropic-bans-claude-from-cryptography",
@@ -8,6 +38,16 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-08T19:37:10Z"
+},
+{
+"id": "f70e40288036ae02",
+"title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
+"link": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
+"published": "2026-12-08T19:16:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T20:07:11Z"
 },
 {
 "id": "caf91500b3428a9d",
@@ -28,6 +68,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-08T19:07:09Z"
+},
+{
+"id": "8b1e2b83e1b1b67c",
+"title": "Microsoft Wants Governments to Put Legal Limits on AI Development",
+"link": "https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development",
+"published": "2026-12-08T18:36:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T20:07:11Z"
 },
 {
 "id": "d92f54f34249f1e7",
@@ -58,6 +108,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-08T18:37:08Z"
+},
+{
+"id": "111a0ecb302fadfb",
+"title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+"link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
+"published": "2026-12-08T17:54:43Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T20:07:11Z"
 },
 {
 "id": "2cec187a571a8653",
@@ -138,6 +198,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-08T16:37:10Z"
+},
+{
+"id": "ae4ea39c097d5c99",
+"title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+"link": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
+"published": "2026-12-08T16:17:19Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T20:07:11Z"
 },
 {
 "id": "28d56da4bb9cb4ae",
@@ -5400,16 +5470,6 @@
 "first_seen": "2026-12-01T20:37:19Z"
 },
 {
-"id": "a380479c3171d0f1",
-"title": "Russia Won’t Add Bitcoin to Its National Reserves, Finance Minister Says",
-"link": "https://bitcoinmagazine.com/news/russia-siluanov-no-bitcoin-reserves",
-"published": "2026-12-01T19:45:41Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-01T20:07:10Z"
-},
-{
 "id": "b3f333bd01127af6",
 "title": "George Selgin: Bitcoin “Too Risky” for Banks but Has “Some Legs” as Investible Asset",
 "link": "https://bitcoinmagazine.com/videos/george-selgin-bitcoin-too-risky-for-banks-but-has-some-legs-as-investible-asset",
@@ -5418,46 +5478,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-01T20:37:19Z"
-},
-{
-"id": "744c3d0ae08d47b1",
-"title": "Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses",
-"link": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
-"published": "2026-12-01T19:38:00Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T20:07:10Z"
-},
-{
-"id": "6299044e3caa31fe",
-"title": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft",
-"link": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
-"published": "2026-12-01T19:36:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T20:07:10Z"
-},
-{
-"id": "b021da0365c5e460",
-"title": "Cypherpunk brings Zcash mining home with $8M data center deal",
-"link": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-01T19:26:48Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T19:37:12Z"
-},
-{
-"id": "4258900b4a66e139",
-"title": "Grant Application - Shielded Zcash in Coin Wallet",
-"link": "https://forum.zcashcommunity.com/t/grant-application-shielded-zcash-in-coin-wallet/59847",
-"published": "2026-12-01T19:11:17Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-01T19:37:12Z"
 },
 {
 "id": "420aa6aa1ec3e672",
@@ -5548,16 +5568,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-02T13:07:11Z"
-},
-{
-"id": "04af64fc022b2902",
-"title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-"published": "2026-11-24T19:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-01T19:37:12Z"
 },
 {
 "id": "e76ddea322a59b2d",
