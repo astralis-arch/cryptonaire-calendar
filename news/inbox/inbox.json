@@ -1,5 +1,45 @@
 [
 {
+"id": "6bc840ea9b3f1221",
+"title": "UBS taps Galaxy to help US wealth clients move crypto into spot ETPs",
+"link": "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266",
+"published": "2026-12-08T14:31:14Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T14:37:09Z"
+},
+{
+"id": "c137f5ee3af944e4",
+"title": "The crypto-Congress honeymoon is over. Next up in 2027: scrutiny",
+"link": "https://www.coindesk.com/policy/2026/12/08/the-crypto-congress-honeymoon-is-over-next-up-in-2027-scrutiny",
+"published": "2026-12-08T14:21:33Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T14:37:09Z"
+},
+{
+"id": "4d554955fa9a61ea",
+"title": "ECB to start Pontes testing on May 3, 2027, as participants reach 34",
+"link": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-08T14:20:01Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T14:37:09Z"
+},
+{
+"id": "bc8cd81bc5b6c03d",
+"title": "Block’s Bitkey Wallet Says Attacker Reached 8,708 Customer Emails Through Shipping Partner",
+"link": "https://bitcoinmagazine.com/news/blocks-bitkey-wallet-says-attacker",
+"published": "2026-12-08T14:08:25Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-08T14:37:09Z"
+},
+{
 "id": "75ee1370b5295c51",
 "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
 "link": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
@@ -5508,66 +5548,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-01T14:37:17Z"
-},
-{
-"id": "c46d7a54a351a4e8",
-"title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
-"link": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
-"published": "2026-12-01T14:05:47Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T14:07:11Z"
-},
-{
-"id": "21bc7205e2be507b",
-"title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
-"link": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
-"published": "2026-12-01T14:01:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T14:07:11Z"
-},
-{
-"id": "84a8b5b84a50d985",
-"title": "Fireblocks makes quantum-safe bitcoin transactions cheap as coffee in new open-source research",
-"link": "https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110",
-"published": "2026-12-01T14:00:00Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T14:07:11Z"
-},
-{
-"id": "251792d2f7d787a5",
-"title": "ECB digital euro initiative draws interest from 130 institutions",
-"link": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-01T13:53:35Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T14:07:11Z"
-},
-{
-"id": "ff09571f625dbf6f",
-"title": "Japan Plans to Keep Bitcoin ETFs Out of Tax-Free NISA Accounts",
-"link": "https://bitcoinmagazine.com/news/japan-bitcoin-etfs-nisa-excluded",
-"published": "2026-12-01T13:45:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-01T14:07:11Z"
-},
-{
-"id": "0e85d3bc521c1c0f",
-"title": "We Bought Our Camera Equipment with $ZEC – Our Zcash Journey Across Türkiye Has Begun!",
-"link": "https://forum.zcashcommunity.com/t/we-bought-our-camera-equipment-with-zec-our-zcash-journey-across-turkiye-has-begun/59835",
-"published": "2026-12-01T13:39:38Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-01T14:07:11Z"
 },
 {
 "id": "b431ea497743c593",
