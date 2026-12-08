@@ -1,5 +1,25 @@
 [
 {
+"id": "1994415d139c3c93",
+"title": "Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin’s Post-Quantum Replacements",
+"link": "https://bitcoinmagazine.com/news/anthropic-bans-claude-from-cryptography",
+"published": "2026-12-08T19:25:16Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-08T19:37:10Z"
+},
+{
+"id": "caf91500b3428a9d",
+"title": "Anthropic bans use of Claude to develop new ways to break cryptography",
+"link": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+"published": "2026-12-08T19:14:01Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-08T19:37:10Z"
+},
+{
 "id": "a6c949ec4b232a8a",
 "title": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
 "link": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
@@ -5440,16 +5460,6 @@
 "first_seen": "2026-12-01T19:37:12Z"
 },
 {
-"id": "e9773758f43812ab",
-"title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
-"link": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
-"published": "2026-12-01T18:50:01Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-01T19:07:11Z"
-},
-{
 "id": "420aa6aa1ec3e672",
 "title": "Zinder: one index for every wallet, explorer, and operator",
 "link": "https://zfnd.org/zinder-one-index-for-every-wallet-explorer-and-operator/",
@@ -5608,6 +5618,26 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-12-04T14:42:33Z"
+},
+{
+"id": "c768e98272503ad2",
+"title": "Bitcoin Core 30.5",
+"link": "https://github.com/bitcoin/bitcoin/releases/tag/v30.5",
+"published": "2026-11-20T11:30:35Z",
+"source": "Bitcoin Core releases",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-08T19:37:10Z"
+},
+{
+"id": "bf577beb388c7700",
+"title": "Bitcoin Core 31.3",
+"link": "https://github.com/bitcoin/bitcoin/releases/tag/v31.3",
+"published": "2026-11-20T11:29:43Z",
+"source": "Bitcoin Core releases",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-08T19:37:10Z"
 },
 {
 "id": "e3ce744aff580e24",
