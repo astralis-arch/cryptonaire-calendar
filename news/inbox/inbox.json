@@ -1,5 +1,35 @@
 [
 {
+"id": "7abc6b85578b128c",
+"title": "Bitcoin 'implied volatility' retreats from a panic spike to 170%",
+"link": "https://www.coindesk.com/markets/2026/12/09/bitcoin-implied-volatility-retreats-from-a-panic-spike-to-170",
+"published": "2026-12-09T10:21:15Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T10:37:10Z"
+},
+{
+"id": "a43dd32a3426a1eb",
+"title": "Fed is about to make a big mistake, experts say. Bitcoin tops $48,000",
+"link": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
+"published": "2026-12-09T10:19:09Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T10:37:10Z"
+},
+{
+"id": "0e5b245b7e584f97",
+"title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
+"link": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-09T10:01:29Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T10:37:10Z"
+},
+{
 "id": "cf6d4ce7423fb59a",
 "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
 "link": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
@@ -5478,16 +5508,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-02T10:37:13Z"
-},
-{
-"id": "43ebf1aea7aa9fa6",
-"title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
-"link": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-02T09:51:47Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T10:07:14Z"
 },
 {
 "id": "cbcaa1ffd1177ac5",
