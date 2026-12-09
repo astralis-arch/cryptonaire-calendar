@@ -1,5 +1,45 @@
 [
 {
+"id": "db2667120d8be366",
+"title": "Crypto’s Quantum Selloff",
+"link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-09-cryptos-quantum-selloff-452615",
+"published": "2026-12-09T17:01:58Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T17:07:18Z"
+},
+{
+"id": "65219efb5addccf3",
+"title": "U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls",
+"link": "https://www.coindesk.com/policy/2026/12/09/u-s-occ-treasury-finishing-genius-act-stablecoin-rules-on-illicit-finance-controls",
+"published": "2026-12-09T17:01:14Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T17:07:18Z"
+},
+{
+"id": "5d258043054368cd",
+"title": "Coinbase now offers stock rewards on credit card purchases, expanding beyond bitcoin",
+"link": "https://www.theblock.co/news/business/2026-12-09-coinbase-stock-rewards-one-credit-card-bitcoin-452656",
+"published": "2026-12-09T17:00:00Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T17:07:18Z"
+},
+{
+"id": "c23c6ecd899301d8",
+"title": "Starknet open-sources post-quantum Layer 1 code with plans for early 2027 launch",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-09-starknet-open-sources-post-quantum-layer-1-code-plans-early-2027-launch-452637",
+"published": "2026-12-09T16:42:24Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T17:07:18Z"
+},
+{
 "id": "9ec682d413b133f1",
 "title": "Crypto Long & Short: Crypto had a head start on last week’s security scare",
 "link": "https://www.coindesk.com/coindesk-indices/2026/12/09/crypto-long-and-short-crypto-had-a-head-start-on-last-week-s-security-scare",
@@ -5330,16 +5370,6 @@
 "first_seen": "2026-12-02T17:37:17Z"
 },
 {
-"id": "b44a3ef53ad7200f",
-"title": "ZCG just became a finite fund, what does the 2026 data say we need to change?",
-"link": "https://forum.zcashcommunity.com/t/zcg-just-became-a-finite-fund-what-does-the-2026-data-say-we-need-to-change/59873",
-"published": "2026-12-02T17:06:04Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-02T17:07:11Z"
-},
-{
 "id": "1c36b66453a653e6",
 "title": "ZCG is heading toward becoming a finite fund, what does the 2026 data say we need to change?",
 "link": "https://forum.zcashcommunity.com/t/zcg-is-heading-toward-becoming-a-finite-fund-what-does-the-2026-data-say-we-need-to-change/59873",
@@ -5348,66 +5378,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-02T18:07:11Z"
-},
-{
-"id": "f24995bad13abdc5",
-"title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
-"link": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
-"published": "2026-12-02T17:06:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T17:07:11Z"
-},
-{
-"id": "4ade2db7a09fec56",
-"title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
-"link": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
-"published": "2026-12-02T16:54:36Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T17:07:11Z"
-},
-{
-"id": "f19ed46fc354dc05",
-"title": "Alpaca wins FINRA approval to custody and clear tokenized stocks",
-"link": "https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510",
-"published": "2026-12-02T16:50:18Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T17:07:11Z"
-},
-{
-"id": "5f5e3e76ec2a7bf0",
-"title": "Why GTA 6's Unofficial PC Ports Only Run Well on High-End Machines",
-"link": "https://decrypt.co/384417/why-gta-6s-unofficial-pc-ports-only-run-well-on-high-end-machines",
-"published": "2026-12-02T16:41:10Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T17:07:11Z"
-},
-{
-"id": "720969c59a3bd460",
-"title": "Shielded Labs: Transparency Statement",
-"link": "https://forum.zcashcommunity.com/t/shielded-labs-transparency-statement/59871",
-"published": "2026-12-02T16:26:40Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-02T16:37:17Z"
-},
-{
-"id": "4f6efa975e2b42fd",
-"title": "South Korea Starts Tracking Bitcoin Sent to Personal Wallets Thursday",
-"link": "https://bitcoinmagazine.com/news/south-korea-bitcoin-transfers-personal",
-"published": "2026-12-02T16:10:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-02T16:37:17Z"
 },
 {
 "id": "5327e312fd92ac78",
@@ -5508,16 +5478,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-02T21:07:11Z"
-},
-{
-"id": "d7ab0029cc21de16",
-"title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
-"link": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
-"published": "2026-11-25T14:10:24Z",
-"source": "SEC (press)",
-"desk": "Policy",
-"kind": "official",
-"first_seen": "2026-12-02T16:37:17Z"
 },
 {
 "id": "c7e293a85e523b2a",
