@@ -1,5 +1,25 @@
 [
 {
+"id": "a94db0f568f6ac4b",
+"title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
+"link": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
+"published": "2026-12-09T05:25:00Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T05:37:10Z"
+},
+{
+"id": "f1a7994fa9b8261d",
+"title": "Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation",
+"link": "https://www.coindesk.com/business/2026/12/09/crypto-trading-firm-amber-group-looking-for-a-buyer-at-well-below-previous-valuation",
+"published": "2026-12-09T05:16:10Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T05:37:10Z"
+},
+{
 "id": "8af75e89c2bd5194",
 "title": "Zcash's quantum-safe signatures go live on testnet after 99.95% vote in favor",
 "link": "https://www.coindesk.com/markets/2026/12/09/zcash-s-quantum-safe-signatures-go-live-on-testnet-after-99-95-vote-in-favor",
@@ -5428,26 +5448,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-02T07:07:12Z"
-},
-{
-"id": "8aaf4f45b27360fa",
-"title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
-"link": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
-"published": "2026-12-02T05:16:57Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T05:37:09Z"
-},
-{
-"id": "d08e81546cbda9f6",
-"title": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more",
-"link": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
-"published": "2026-12-02T05:11:00Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T05:37:09Z"
 },
 {
 "id": "cbcaa1ffd1177ac5",
