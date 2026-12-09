@@ -1,5 +1,55 @@
 [
 {
+"id": "7d236629684d16d9",
+"title": "Federal Reserve issues FOMC statement",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+"published": "2026-12-09T19:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-09T19:07:10Z"
+},
+{
+"id": "df5e436ca74d4a86",
+"title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+"published": "2026-12-09T19:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-09T19:07:10Z"
+},
+{
+"id": "68d68fadb9fb8b65",
+"title": "Fed raises benchmark interest rates by 25 basis points, as expected",
+"link": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected",
+"published": "2026-12-09T18:59:39Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T19:07:10Z"
+},
+{
+"id": "cd19f5bbe388dc0a",
+"title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
+"link": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-09T18:50:41Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T19:07:10Z"
+},
+{
+"id": "d748e3866f0733e3",
+"title": "SEC staff gives Fiat Chain Foundation no-action relief for ‘use it or lose it’ token",
+"link": "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681",
+"published": "2026-12-09T18:43:49Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T19:07:10Z"
+},
+{
 "id": "3566bf463b4af932",
 "title": "Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect",
 "link": "https://www.coindesk.com/tech/2026/12/09/bitcoin-and-ethereum-s-quantum-race-will-heat-up-in-2027-here-s-what-insiders-expect",
@@ -5398,16 +5448,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-02T19:07:13Z"
-},
-{
-"id": "8cd1d09a3c8de8a2",
-"title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
-"link": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
-"published": "2026-12-02T18:36:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T18:37:10Z"
 },
 {
 "id": "5327e312fd92ac78",
