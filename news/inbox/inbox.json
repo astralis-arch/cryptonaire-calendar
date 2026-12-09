@@ -5440,16 +5440,6 @@
 "first_seen": "2026-12-02T02:07:11Z"
 },
 {
-"id": "0deab9517cfd0614",
-"title": "Privacy Shouldn’t Be a Luxury",
-"link": "https://forum.zcashcommunity.com/t/privacy-shouldn-t-be-a-luxury/59854",
-"published": "2026-12-02T00:12:47Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-02T00:37:10Z"
-},
-{
 "id": "cbcaa1ffd1177ac5",
 "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
 "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
@@ -5458,6 +5448,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-08T22:07:11Z"
+},
+{
+"id": "258b2c8bb8bf3aef",
+"title": "Zebra 7.2.0: New Block Template Delivery and Three Security Fixes",
+"link": "https://zfnd.org/zebra-7-2-0-new-block-template-delivery-and-three-security-fixes/",
+"published": "2026-12-01T20:42:41Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-09T01:07:09Z"
 },
 {
 "id": "420aa6aa1ec3e672",
@@ -5930,6 +5930,16 @@
 "first_seen": "2026-12-03T15:37:10Z"
 },
 {
+"id": "c7fc98affff21c9e",
+"title": "Zebra Ándale: The Fastest Zebra Yet",
+"link": "https://zfnd.org/zebra-andale-the-fastest-zebra-yet/",
+"published": "2026-10-31T03:40:49Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-09T01:07:09Z"
+},
+{
 "id": "d5f01f9dd738c00b",
 "title": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
 "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
@@ -6008,6 +6018,16 @@
 "desk": "UK",
 "kind": "official",
 "first_seen": "2026-12-08T23:37:10Z"
+},
+{
+"id": "9bc5452fd88d8b78",
+"title": "Zebra 7.0.0 Release",
+"link": "https://zfnd.org/zebra-7-0-0-release/",
+"published": "2026-10-22T16:21:28Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-09T01:07:09Z"
 },
 {
 "id": "14dd3431a02bdb2d",
