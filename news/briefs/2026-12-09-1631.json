@@ -1,0 +1,103 @@
+{
+  "generated": "2026-12-09T16:31:00Z",
+  "mood": "risk-on",
+  "briefing": {
+    "developments": [
+      "Bitcoin climbed back above $50,000 for the first time since Friday's break lower, near $50,750 on Kraken at 16:30 UK, up about 7% on the day.",
+      "US spot bitcoin ETFs took in $418 million on Tuesday, their biggest day since 21 October, making $632 million in two days after a record $6.2 billion November outflow, The Block reported from SoSoValue data.",
+      "French lawmakers filed a bill proposing up to five years in jail for using privacy coins such as Zcash and Monero, Decrypt reported; it is at committee stage only."
+    ],
+    "changed": "The picture has turned from calm to risk-on: bitcoin is about $3,150 higher than at the morning edition and ZEC about 2% higher, helped by returning ETF buying. The Fed at 19:00 UK is still the main test.",
+    "question": "Can bitcoin hold above $50,000 through Kevin Warsh's first press conference, given Glassnode's warning that leverage has not been cleared?",
+    "watch": "Fed decision and dot plot at 19:00 UK today, Warsh press conference 19:30 UK; then US CPI at 13:30 UK on Thursday."
+  },
+  "lead": {
+    "headline": "Bitcoin reclaims $50,000 as ETF buyers return before the Fed",
+    "standfirst": "Bitcoin rose back above $50,000 on Wednesday afternoon, helped by the largest spot ETF inflow in seven weeks, hours before a widely expected US rate rise.",
+    "body": [
+      "Bitcoin traded near $50,750 on Kraken at 16:30 UK time, up about 7% from Tuesday's close and roughly 25% above Friday evening's panic low, according to CoinDesk. It crossed $50,000 as US stocks opened at 14:30 UK.",
+      "The rebound followed a return of buyers to US spot bitcoin funds. The ETFs took in $418 million on Tuesday, led by Fidelity's FBTC with $298 million and BlackRock's IBIT with $136 million, The Block reported, citing SoSoValue. That followed a record $6.2 billion of net withdrawals in November.",
+      "K33 Research said it was increasingly confident bitcoin had found its cycle low in last week's selloff, after spot volumes hit four standard deviations above normal, The Block reported. Glassnode cautioned that futures open interest rose 9% as prices fell, so leverage has not been flushed out as at past lows.",
+      "The US Labor Department also issued a final rule on Tuesday letting 401(k) plans offer alternative assets including crypto through managed funds, though not as a stand-alone holding, Decrypt reported. It takes effect in about 65 days.",
+      "Attention now turns to the Federal Reserve. A quarter-point hike is broadly priced for 19:00 UK, so analysts quoted by The Block said the dot plot and Chair Kevin Warsh's first press conference at 19:30 UK would decide the next move. US consumer prices for November follow at 13:30 UK on Thursday."
+    ]
+  },
+  "headline": "Bitcoin is back above $50,000, near $50,750, after the biggest spot ETF inflow since October, with the Fed decision due at 19:00 UK. A French bill proposing jail for privacy-coin use is an early-stage headline risk for Zcash.",
+  "spoken": "Cryptonaire Post, afternoon edition. Bitcoin is back above fifty thousand dollars, near fifty thousand seven hundred and fifty, up about seven per cent on the day. US spot bitcoin funds took in four hundred and eighteen million dollars on Tuesday, their best day since October. Zcash is near seven hundred and seventy four dollars. In France, lawmakers filed a bill that would jail people for using privacy coins, but it is only at committee stage. The Fed decides at seven this evening UK time, with a quarter point rise expected, and Kevin Warsh speaks at half past seven. US inflation data follows at half past one tomorrow. Information only, not advice.",
+  "stories": [
+    {
+      "section": "BTC", "impact": "🔴", "confidence": "High", "date": "2026-12-09", "status": "Outlook changed",
+      "title": "Bitcoin back above $50,000 for the first time since Friday",
+      "why": "Kraken shows about $50,750 at 16:30 UK, up from about $47,600 at the morning edition, with a day's range of $46,226 to $50,967. CoinDesk put the rise at about 25% from Friday's panic low, and implied volatility has cooled from a 170% spike. The quiet morning has become a clear rebound before the Fed.",
+      "caveat": "Outlets quote slightly different spot levels ($49,600 to $50,890) depending on time and venue.",
+      "note": {"horizon": "intraday", "read": "Returning ETF demand and short covering into a well-telegraphed Fed hike have lifted price back to the level it broke on Friday.", "alt": "Glassnode notes open interest rose during the fall, so this may be leveraged positioning that can unwind quickly after the Fed.", "change": "A hawkish dot plot pointing to several 2027 hikes, or a fall back below $47,500, would undercut the rebound reading."},
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"},
+        {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flirts-with-50000"}
+      ]
+    },
+    {
+      "section": "ETFs", "impact": "🔴", "confidence": "High", "date": "2026-12-09", "status": "New",
+      "title": "Spot bitcoin ETFs take in $418 million, best day since 21 October",
+      "why": "Tuesday's inflow was led by Fidelity FBTC ($298 million) and BlackRock IBIT ($136 million), with small Grayscale and Bitwise outflows, per SoSoValue via The Block. Two days total $632 million after six weeks of about $7.8 billion of outflows, Cointelegraph reported.",
+      "caveat": "The Block's summary box wrongly calls it an outflow; its headline and figures show an inflow.",
+      "note": {"horizon": "swing", "read": "The first sustained institutional buying since October supports the idea that forced selling has run its course.", "alt": "Two days of inflows after a record outflow month may be bargain-hunting rather than a trend.", "change": "A return to daily outflows over the rest of the week would weaken it."},
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566"},
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling"},
+        {"name": "Decrypt", "url": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k"}
+      ]
+    },
+    {
+      "section": "Macro", "impact": "🔴", "confidence": "High", "date": "2026-12-09", "status": "Developing",
+      "title": "Fed at 19:00 UK: hike priced, 2027 outlook is the test",
+      "why": "A quarter-point rise is broadly expected; markets also expect signals of more hikes in early 2027, CoinDesk reported. The Bank of Canada raised rates by a quarter point to 2.75% today, and US existing home sales fell to their slowest pace since 2010. Thursday's CPI is forecast at minus 0.1% for the month, 3.7% for the year.",
+      "note": {"horizon": "intraday", "read": "With the hike priced, the dot plot and Warsh's tone set the direction for risk assets tonight.", "alt": "A dovish surprise is possible given weak housing and political pressure; CoinDesk reported a White House aide emailed Fed governors urging lower rates.", "change": "Dots showing more than one further hike in 2027 would mark a hawkish shift."},
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook"},
+        {"name": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605"}
+      ]
+    },
+    {
+      "section": "ZEC", "impact": "🟠", "confidence": "Medium", "date": "2026-12-09", "status": "New",
+      "title": "French bill proposes five years' jail for using privacy coins",
+      "why": "Nicolas Sansu (GDR group) and 25 co-signatories filed a bill making transactions with coins that have built-in anonymity, such as Zcash and Monero, punishable by up to five years and €375,000, Decrypt reported. It also seeks self-custody wallet declarations above €50,000. It is only at committee stage and needs both chambers; the Senate rejected similar crypto measures last month. ZEC is near $774 on Kraken, about 2% higher since the morning.",
+      "sources": [
+        {"name": "Decrypt", "url": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers"}
+      ]
+    },
+    {
+      "section": "Policy", "impact": "🟠", "confidence": "Medium", "date": "2026-12-09", "status": "New",
+      "title": "US Labor Department final rule opens 401(k) plans to crypto funds",
+      "why": "The rule lets plan fiduciaries offer alternatives including crypto through actively managed funds, not stand-alone coin holdings, Decrypt reported. It is published on Thursday and takes effect about 65 days later. The participant-directed market is $8.8 trillion; alternatives hold 0.1% of it.",
+      "sources": [
+        {"name": "Decrypt", "url": "https://decrypt.co/384863/morning-minute-labor-department-opens-the-401k-door-to-crypto"}
+      ]
+    },
+    {
+      "section": "Protocol", "impact": "🟢", "confidence": "High", "date": "2026-12-09", "status": "New",
+      "title": "Google paper models a 21-second quantum attack on bitcoin keys",
+      "why": "Google Quantum AI and KTH researchers estimate 13 to 37 linked future quantum computers could recover a key from a pending transaction in 21 seconds, CoinDesk reported. The machines do not exist; Bitcoin Core developers aim for draft quantum-resistance proposals by the end of January 2027.",
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist"},
+        {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/news/google-researchers-estimate-13-quantum"}
+      ]
+    }
+  ],
+  "explained": {
+    "title": "What a dot plot is",
+    "body": ["Four times a year each Federal Reserve policymaker marks, as a dot on a chart, where they think interest rates should be at the end of the next few years. The middle of those dots shows the committee's expected path.", "When a rate move is already priced in, as today's is, markets react to the dots instead: more dots higher for 2027 means tighter money for longer, which has tended to weigh on risk assets like bitcoin."]
+  },
+  "investigating": [
+    "Is the ETF buying a trend? Daily SoSoValue flow data for Wednesday to Friday will show.",
+    "Has leverage built up in the rebound? Futures open interest and funding rates after the Fed will answer it."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Wed 9 Dec 19:00 UK", "impact": "🔴", "what": "Fed rate decision and dot plot (quarter-point hike priced); Warsh press conference 19:30 UK"},
+    {"when": "Thu 10 Dec 13:30 UK", "impact": "🔴", "what": "US CPI (November)"},
+    {"when": "About Thu 10 Dec", "impact": "🟠", "what": "Zebra 7.1.0 Zcash nodes shut down; operators must be on 7.2.0 or later"},
+    {"when": "Fri 11 Dec", "impact": "🟠", "what": "US government funding deadline (shutdown risk, unconfirmed)"},
+    {"when": "Wed 16 Dec 07:00 UK", "impact": "🟢", "what": "UK CPI (November)"}
+  ]
+}
