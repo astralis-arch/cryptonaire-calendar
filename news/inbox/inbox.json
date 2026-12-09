@@ -5440,16 +5440,6 @@
 "first_seen": "2026-12-02T04:58:07Z"
 },
 {
-"id": "8d07aa67b8b5cbdd",
-"title": "Paolo Ardoino on Tether’s $20 billion-plus investment portfolio and what’s next",
-"link": "https://www.theblock.co/newsletters/the-funding/2026-12-01-tether-ceo-paolo-ardoino-20-billion-investment-portfolio-whats-next-447630",
-"published": "2026-12-02T02:19:17Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T03:37:10Z"
-},
-{
 "id": "cbcaa1ffd1177ac5",
 "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
 "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
@@ -5870,6 +5860,16 @@
 "first_seen": "2026-12-03T22:37:11Z"
 },
 {
+"id": "2b7b524d13f1a180",
+"title": "Bowman, The U.S. Economy and Considerations for Monetary Policy",
+"link": "https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm",
+"published": "2026-11-10T20:30:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-09T04:07:09Z"
+},
+{
 "id": "8cdfc14340a44d52",
 "title": "Waller, The Economic Outlook and Some Thoughts on Labor Market Dynamism",
 "link": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
@@ -5878,6 +5878,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-08T11:49:32Z"
+},
+{
+"id": "de3144e9ce900fd2",
+"title": "Bitcoin Optech Newsletter #430 Recap Podcast",
+"link": "https://bitcoinops.org/en/podcast/2026/11/10/",
+"published": "2026-11-10T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-09T04:07:09Z"
 },
 {
 "id": "6e4cb5ab08bc01e5",
