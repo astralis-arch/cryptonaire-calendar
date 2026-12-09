@@ -1,5 +1,25 @@
 [
 {
+"id": "46f812cc1514f7e3",
+"title": "Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security",
+"link": "https://bitcoinmagazine.com/news/blockchain-association-leads-83-crypto",
+"published": "2026-12-09T21:27:17Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-09T21:37:10Z"
+},
+{
+"id": "031ffc0285797924",
+"title": "Cypherpunk moves to shore up share price with reverse stock split",
+"link": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-09T21:19:34Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T21:37:10Z"
+},
+{
 "id": "61f17658ed86ff69",
 "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
 "link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -18,6 +38,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-09T21:07:21Z"
+},
+{
+"id": "e5fd0d0bf1abeee6",
+"title": "Jack Mallers: “Prove You Broke Cryptography or Shut Up”",
+"link": "https://bitcoinmagazine.com/videos/jack-mallers-prove-you-broke-cryptography-or-shut-up",
+"published": "2026-12-09T20:36:03Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-09T21:37:10Z"
 },
 {
 "id": "18fada8993e19e90",
@@ -5520,6 +5550,26 @@
 "first_seen": "2026-12-03T11:37:09Z"
 },
 {
+"id": "7486b0f51365d676",
+"title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+"published": "2026-11-25T20:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-09T21:37:10Z"
+},
+{
+"id": "f0784a636c3b35c0",
+"title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+"published": "2026-11-25T20:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-09T21:37:10Z"
+},
+{
 "id": "d7ab0029cc21de16",
 "title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
 "link": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
@@ -5698,6 +5748,16 @@
 "desk": "UK",
 "kind": "official",
 "first_seen": "2026-12-03T09:07:11Z"
+},
+{
+"id": "dbea10a75a84833c",
+"title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+"published": "2026-11-18T19:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-09T21:37:10Z"
 },
 {
 "id": "8a3dc2d04dd62c08",
