@@ -1,5 +1,25 @@
 [
 {
+"id": "61f17658ed86ff69",
+"title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
+"link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-09T20:54:53Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T21:07:21Z"
+},
+{
+"id": "744bdb3581d694ac",
+"title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+"link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+"published": "2026-12-09T20:46:04Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T21:07:21Z"
+},
+{
 "id": "18fada8993e19e90",
 "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
 "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
@@ -198,6 +218,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-09T18:07:11Z"
+},
+{
+"id": "67abdad2fa84bb58",
+"title": "Crypto exchanges want to replace your bank. They’re building competing ‘super apps’ in 2027",
+"link": "https://www.coindesk.com/business/2026/12/09/crypto-exchanges-want-to-replace-your-bank-they-re-building-competing-super-apps-in-2027",
+"published": "2026-12-09T17:40:23Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T21:07:21Z"
 },
 {
 "id": "8c93f3d33fc3ce8e",
@@ -5410,46 +5440,6 @@
 "first_seen": "2026-12-02T21:37:10Z"
 },
 {
-"id": "c2c909c0b1cdb986",
-"title": "California AG sues Kalshi, accusing the prediction market of putting ‘a casino inside consumers’ pockets’",
-"link": "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540",
-"published": "2026-12-02T20:58:16Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T21:07:11Z"
-},
-{
-"id": "0e4638778c9a84c8",
-"title": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
-"link": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
-"published": "2026-12-02T20:36:04Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T20:37:15Z"
-},
-{
-"id": "3385de1901aec98b",
-"title": "Why Coinbase took its stablecoin rewards case to the Fed",
-"link": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-02T20:18:37Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T20:37:15Z"
-},
-{
-"id": "8c23988d1722aca4",
-"title": "BitGo’s Ben Choy: Gulf Money “Very Serious” About Leading Bitcoin & Digital Assets",
-"link": "https://bitcoinmagazine.com/videos/bitgos-ben-choy-gulf-money-very-serious-about-leading-bitcoin-digital-assets",
-"published": "2026-12-02T20:05:45Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-02T20:37:15Z"
-},
-{
 "id": "5327e312fd92ac78",
 "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
 "link": "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5528,26 +5518,6 @@
 "desk": "UK",
 "kind": "official",
 "first_seen": "2026-12-03T11:37:09Z"
-},
-{
-"id": "7486b0f51365d676",
-"title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-"published": "2026-11-25T20:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-02T21:07:11Z"
-},
-{
-"id": "f0784a636c3b35c0",
-"title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-"published": "2026-11-25T20:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-02T21:07:11Z"
 },
 {
 "id": "d7ab0029cc21de16",
@@ -5730,14 +5700,14 @@
 "first_seen": "2026-12-03T09:07:11Z"
 },
 {
-"id": "dbea10a75a84833c",
-"title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-"published": "2026-11-18T19:00:00Z",
-"source": "Federal Reserve (press)",
+"id": "8a3dc2d04dd62c08",
+"title": "Barr, Investing in America’s Underserved Communities",
+"link": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
+"published": "2026-11-18T18:35:00Z",
+"source": "Federal Reserve (speeches)",
 "desk": "Macro",
 "kind": "official",
-"first_seen": "2026-12-02T21:07:11Z"
+"first_seen": "2026-12-09T21:07:21Z"
 },
 {
 "id": "64aad33a1b6b741d",
