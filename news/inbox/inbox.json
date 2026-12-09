@@ -1,5 +1,35 @@
 [
 {
+"id": "57e29b2ebf2b4285",
+"title": "Gleyo Month 2 Update: Regional Chapter Adoption, Confluence 2.0 & Direct ZEC-to-Naira Off-Ramping",
+"link": "https://forum.zcashcommunity.com/t/gleyo-month-2-update-regional-chapter-adoption-confluence-2-0-direct-zec-to-naira-off-ramping/60022",
+"published": "2026-12-09T00:07:10Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-09T00:07:08Z"
+},
+{
+"id": "97961c596d88f993",
+"title": "Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business",
+"link": "https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business",
+"published": "2026-12-08T23:40:16Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T00:07:08Z"
+},
+{
+"id": "8dd29e7039ab3821",
+"title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+"link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-08T23:35:03Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T00:07:08Z"
+},
+{
 "id": "954a912690d16afe",
 "title": "GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost",
 "link": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin",
@@ -5708,6 +5738,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-08T17:07:11Z"
+},
+{
+"id": "9619fd0641e4c940",
+"title": "Bitcoin Optech Newsletter #431 Recap Podcast",
+"link": "https://bitcoinops.org/en/podcast/2026/11/17/",
+"published": "2026-11-17T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-09T00:07:08Z"
 },
 {
 "id": "790d27d634733615",
