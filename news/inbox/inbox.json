@@ -1,5 +1,35 @@
 [
 {
+"id": "5ee4e815ab6aaa0f",
+"title": "Google Researchers Say Cracking a Bitcoin Key in 21 Seconds Would Take 13 Quantum Computers That Don’t Exist Yet",
+"link": "https://bitcoinmagazine.com/news/google-researchers-estimate-13-quantum",
+"published": "2026-12-09T13:06:59Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-09T13:07:13Z"
+},
+{
+"id": "500656cb5b97148b",
+"title": "Live updates: Bitcoin challenges $50,000 ahead of Fed rate hike",
+"link": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+"published": "2026-12-09T13:02:02Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T13:07:13Z"
+},
+{
+"id": "2aa5f6ac93c1f580",
+"title": "AI anxiety and housing costs push young US adults toward speculation",
+"link": "https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-09T12:59:48Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T13:07:13Z"
+},
+{
 "id": "e2ba97e46dda921b",
 "title": "The Economist asks if bitcoin is dead. Its record says otherwise",
 "link": "https://www.coindesk.com/daybook-us/2026/12/09/the-economist-asks-if-bitcoin-is-dead-its-record-says-otherwise",
@@ -5460,66 +5490,6 @@
 "first_seen": "2026-12-02T13:37:12Z"
 },
 {
-"id": "1d6d7dad1bd19693",
-"title": "How our Quint spec caught a timing bug in zero-indexer",
-"link": "https://forum.zcashcommunity.com/t/how-our-quint-spec-caught-a-timing-bug-in-zero-indexer/59866",
-"published": "2026-12-02T12:58:24Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-02T13:07:11Z"
-},
-{
-"id": "9c0acd0ab80d6654",
-"title": "Building in Zcash | Labore's Journey",
-"link": "https://forum.zcashcommunity.com/t/building-in-zcash-labores-journey/59865",
-"published": "2026-12-02T12:57:50Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-02T13:07:11Z"
-},
-{
-"id": "e233915859991e50",
-"title": "At least a fifth of French adults have dabbled in crypto, AMF finds",
-"link": "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-02T12:38:26Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T13:07:11Z"
-},
-{
-"id": "9db96cefb66fc209",
-"title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
-"link": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
-"published": "2026-12-02T12:33:53Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T12:37:11Z"
-},
-{
-"id": "39574e0040005420",
-"title": "Dutch cop Dutch cop jailed for stealing crypto using police records",
-"link": "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-02T12:13:07Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T12:37:11Z"
-},
-{
-"id": "f0682bc9746bee1a",
-"title": "Russia's top stock exchange logs only 50 crypto trades on first day",
-"link": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
-"published": "2026-12-02T12:09:21Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T12:37:11Z"
-},
-{
 "id": "cbcaa1ffd1177ac5",
 "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
 "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
@@ -5618,16 +5588,6 @@
 "desk": "Policy",
 "kind": "official",
 "first_seen": "2026-12-02T16:37:17Z"
-},
-{
-"id": "c7e293a85e523b2a",
-"title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
-"link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
-"published": "2026-11-25T12:25:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-02T13:07:11Z"
 },
 {
 "id": "04af64fc022b2902",
