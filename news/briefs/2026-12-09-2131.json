@@ -1,0 +1,99 @@
+{
+  "generated": "2026-12-09T21:31:00Z",
+  "mood": "mixed",
+  "briefing": {
+    "developments": [
+      "The Fed raised rates by a quarter point to 4% to 4.25% in a 12-0 vote, and 17 of 18 officials pencilled in two or three more hikes in 2027, lifting the median end-2027 rate to 4.6% from 4.1%.",
+      "Bitcoin hit about $51,080 just before the decision, dropped about 3% to near $49,400 after it, and was back near $50,000 on Kraken at 21:30 UK, still about 6% up on the day.",
+      "83 crypto firms including Coinbase and Ripple signed a Blockchain Association letter committing to post-quantum security work, as CryptoQuant said bitcoin's price outlook now hinges on progress toward quantum resistance."
+    ],
+    "changed": "The Fed came in more hawkish on 2027 than many hoped, and bitcoin gave back its pre-Fed spike, but it is only about $750 below the afternoon edition and holding the $50,000 area. ZEC slipped about 2% to near $758. The mood moves from risk-on to mixed.",
+    "question": "Does Thursday's CPI confirm the Fed's worry that inflation is sticky, or give bitcoin room to push towards the $52,000 to $55,000 zone analysts named?",
+    "watch": "US CPI for November at 13:30 UK on Thursday."
+  },
+  "lead": {
+    "headline": "Fed hikes and signals more; bitcoin gives back its spike",
+    "standfirst": "The Federal Reserve raised interest rates for the second time this year and signalled two or three more increases in 2027. Bitcoin slipped below $50,000 after the decision before steadying.",
+    "body": [
+      "The Federal Reserve raised its benchmark rate by a quarter point to a range of 4% to 4.25% on Wednesday, in a unanimous 12-0 vote, according to its statement. The Fed said inflation \"remains elevated\" and that the move would support a timely return to its 2% goal.",
+      "Officials' projections were more hawkish than in September. The median forecast for the end of 2027 rose to 4.6% from 4.1%, implying two more quarter-point rises; eight of 18 officials pencilled in three, and only one projected a lower rate, Bitcoin Magazine and Fortune reported. Officials also raised their 2027 core inflation forecast to 2.7%.",
+      "Bitcoin reached about $51,080 minutes before the 19:00 UK statement, then fell about 3% to near $49,400 within the hour, The Block reported. Ether fell a similar amount. By 21:30 UK bitcoin was back near $50,000 on Kraken, about 6% above Tuesday's close. The S&P 500 ended roughly flat, CNBC reported.",
+      "The decision went against public demands from President Trump for a \"giant\" rate cut, after a White House aide emailed Fed governors over the weekend, The Block and Fortune reported, citing CNBC.",
+      "Bitfinex analysts said options now imply a bitcoin range of $44,000 to $50,500 through Friday's expiry, narrower than on Monday, The Block reported. 21Shares flagged $48,000 as key support. US consumer prices for November follow at 13:30 UK on Thursday."
+    ]
+  },
+  "headline": "The Fed hiked to 4% to 4.25% and signalled two or three more rises in 2027; bitcoin dipped below $50,000 on the news but steadied near $50,000, about 6% up on the day. US inflation data at 13:30 UK tomorrow is next.",
+  "spoken": "Cryptonaire Post, evening edition. The Federal Reserve raised interest rates by a quarter point, to between four and four and a quarter per cent, and most officials now expect two or three more rises next year. Bitcoin jumped to about fifty one thousand dollars just before the decision, fell to about forty nine thousand four hundred after it, and is back near fifty thousand dollars, still up about six per cent on the day. Zcash slipped to about seven hundred and fifty eight dollars. Eighty three crypto firms pledged to prepare for quantum computing threats. Next up is US inflation data at half past one tomorrow afternoon, UK time. Information only, not advice.",
+  "stories": [
+    {
+      "section": "Macro", "impact": "🔴", "confidence": "High", "date": "2026-12-09", "status": "Outlook changed",
+      "title": "Fed hikes to 4%-4.25% and signals two or three more rises in 2027",
+      "why": "The 12-0 vote was expected, but the dot plot moved: median end-2027 rate 4.6% (from 4.1% in September), with nine officials seeing two more hikes and eight seeing three. Core inflation for 2027 was revised up to 2.7%. Officials pencil in cuts only in 2028. The S&P 500 ended roughly flat, CNBC reported, with the 10-year Treasury yield just under 5%.",
+      "note": {"horizon": "swing", "read": "Tighter money through 2027 is now the Fed's base case, a headwind for risk assets, though markets had partly priced it.", "alt": "With jobs already falling and political pressure for cuts, markets may doubt the Fed follows through on its dots.", "change": "A soft CPI on Thursday would undercut the case for more hikes; a hot one would strengthen it."},
+      "sources": [
+        {"name": "Federal Reserve", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"},
+        {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points"},
+        {"name": "Fortune", "url": "https://fortune.com/2026/12/09/fed-unanimously-hikes-rates-signals-two-more-next-year-defying-trump/"}
+      ]
+    },
+    {
+      "section": "BTC", "impact": "🔴", "confidence": "High", "date": "2026-12-09", "status": "Developing",
+      "title": "Bitcoin dips on the Fed, then steadies near $50,000",
+      "why": "Bitcoin hit about $51,080 before the 19:00 UK statement and fell about 3% to near $49,400 within the hour, The Block reported; Kraken showed about $50,010 at 21:30 UK, about $750 below the afternoon edition and about 6% above the day's open. Bitfinex said options imply a $44,000 to $50,500 range to Friday's expiry. Open interest fell during the rebound, suggesting shorts closing rather than new longs.",
+      "caveat": "Analyst levels ($48,000 support, $52,000 to $55,000 on a soft CPI) are 21Shares' view, not forecasts we endorse.",
+      "note": {"horizon": "intraday", "read": "The market sold the news but did not unwind the rebound, so the $50,000 area is holding for now.", "alt": "The bounce was built on short covering, not fresh spot demand, so it may be fragile if CPI disappoints.", "change": "A daily close below $48,000 or a fresh run of ETF outflows would change the read."},
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"},
+        {"name": "Decrypt", "url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price"}
+      ]
+    },
+    {
+      "section": "Protocol", "impact": "🟠", "confidence": "High", "date": "2026-12-09", "status": "Developing",
+      "title": "83 crypto firms pledge post-quantum work; CryptoQuant ties price outlook to it",
+      "why": "Coinbase, Ripple, OKX, PayPal and others signed a Blockchain Association letter committing to post-quantum research and future roadmaps, with no deadlines, The Block and Decrypt reported. CryptoQuant said 6.86 million BTC (34% of supply) sits in addresses with visible public keys, and that the selloff followed the NSA's 2 December advisory; it called the threat not imminent but said upgrade progress will drive price expectations.",
+      "note": {"horizon": "longer", "read": "Quantum risk has become a market narrative, so Bitcoin's upgrade timetable (draft proposals by end of January) now matters for sentiment.", "alt": "Industry pledges without deadlines may be reputational rather than a change in real risk.", "change": "Concrete Bitcoin improvement proposals with broad developer support would ease the overhang."},
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800"},
+        {"name": "Decrypt", "url": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps"},
+        {"name": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685"}
+      ]
+    },
+    {
+      "section": "ZEC", "impact": "🟠", "confidence": "High", "date": "2026-12-09", "status": "Developing",
+      "title": "ZEC slips about 2% as French privacy-coin bill draws wider coverage",
+      "why": "ZEC was near $758 on Kraken at 21:30 UK, down from about $774 at the afternoon edition, after a day's range of $729 to $800. Bitcoin Magazine has now also reported the French bill proposing up to five years' jail for privacy-coin and mixer use; it remains at committee stage only.",
+      "sources": [
+        {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/news/french-lawmakers-propose-5-year-prison"},
+        {"name": "Decrypt", "url": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers"}
+      ]
+    },
+    {
+      "section": "Policy", "impact": "🟢", "confidence": "Medium", "date": "2026-12-09", "status": "New",
+      "title": "US stablecoin rules near completion; Lummis eyes CLARITY Act as a blueprint",
+      "why": "The OCC and Treasury are finishing GENIUS Act stablecoin rules on illicit-finance controls, CoinDesk reported. Senator Lummis said regulators could use the stalled CLARITY market-structure bill as a blueprint, Cointelegraph reported, a sign legislation is not moving soon.",
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/policy/2026/12/09/u-s-occ-treasury-finishing-genius-act-stablecoin-rules-on-illicit-finance-controls"},
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint"}
+      ]
+    }
+  ],
+  "explained": {
+    "title": "Selling the news",
+    "body": ["When an event is widely expected, traders often buy ahead of it and take profits once it happens. Tonight bitcoin rose into the Fed decision and dropped about 3% within the hour after it, even though the hike itself was no surprise.", "What matters after such a move is whether price holds the level it broke: a quick recovery, as bitcoin managed towards $50,000, suggests the selling was profit-taking rather than a change of view."]
+  },
+  "investigating": [
+    "Did ETF buying continue on Wednesday? SoSoValue's daily flow figures, out overnight, will show.",
+    "Is the rebound built on leverage? Open interest and funding rates after Thursday's CPI will answer it."
+  ],
+  "corrections": [
+    "The afternoon edition (9 Dec, 16:31) called today's briefing Kevin Warsh's first press conference as Fed Chair. He had already chaired meetings and held a press conference in June; this was not his first."
+  ],
+  "ahead": [
+    {"when": "Thu 10 Dec 13:30 UK", "impact": "🔴", "what": "US CPI (November); forecast minus 0.1% on the month, 3.7% on the year"},
+    {"when": "About Thu 10 Dec", "impact": "🟠", "what": "Zebra 7.1.0 Zcash nodes shut down; operators must be on 7.2.0 or later"},
+    {"when": "Fri 11 Dec 08:00 UK", "impact": "🟠", "what": "Weekly bitcoin options expiry (Bitfinex sees $44,000 to $50,500 implied range)"},
+    {"when": "Fri 11 Dec", "impact": "🟠", "what": "US government funding deadline (shutdown risk, unconfirmed)"},
+    {"when": "Wed 16 Dec 07:00 UK", "impact": "🟢", "what": "UK CPI (November)"},
+    {"when": "Thu 17 Dec 12:00 UK", "impact": "🟠", "what": "Bank of England rate decision"}
+  ]
+}
