@@ -1,5 +1,35 @@
 [
 {
+"id": "e2ba97e46dda921b",
+"title": "The Economist asks if bitcoin is dead. Its record says otherwise",
+"link": "https://www.coindesk.com/daybook-us/2026/12/09/the-economist-asks-if-bitcoin-is-dead-its-record-says-otherwise",
+"published": "2026-12-09T12:25:59Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T12:37:10Z"
+},
+{
+"id": "1c3a5bc59464b053",
+"title": "Polymarket's $1 billion raise stalls as Kalshi widens lead and regulatory risks mount",
+"link": "https://www.coindesk.com/business/2026/12/09/polymarket-s-usd1-billion-raise-stalls-as-kalshi-widens-lead-and-regulatory-risks-mount",
+"published": "2026-12-09T12:24:29Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T12:37:10Z"
+},
+{
+"id": "7500787b5f7b0b13",
+"title": "Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
+"link": "https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf",
+"published": "2026-12-09T12:06:00Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T12:37:10Z"
+},
+{
 "id": "bcf6879708efb9b0",
 "title": "With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook",
 "link": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook",
@@ -5488,26 +5518,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-02T12:37:11Z"
-},
-{
-"id": "67fb4d2368320760",
-"title": "FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams",
-"link": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
-"published": "2026-12-02T11:56:48Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T12:07:11Z"
-},
-{
-"id": "572dd60bd5fdea1c",
-"title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
-"link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
-"published": "2026-12-02T11:45:51Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T12:07:11Z"
 },
 {
 "id": "cbcaa1ffd1177ac5",
