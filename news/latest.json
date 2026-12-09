@@ -1,45 +1,43 @@
 {
- "generated": "2026-12-08T21:31:00Z",
- "mood": "mixed",
+ "generated": "2026-12-09T06:31:00Z",
+ "mood": "calm",
  "briefing": {
   "developments": [
-   "Bitcoin recovered its whole afternoon fall, rising about 2.5% from the afternoon edition to near $47,470 on Kraken, roughly flat on the day.",
-   "Anthropic changed its usage policy to bar Claude from being used to develop new ways to break widely used cryptography, including post-quantum schemes, The Block and Bitcoin Magazine reported.",
-   "The Fed is about 95% priced to raise rates by a quarter point to 4%-4.25% at 19:00 UK on Wednesday, Decrypt reported, citing CME FedWatch; all 93 economists in a Reuters poll expect a hike."
+   "Bitcoin held its evening recovery overnight, near $47,600 on Kraken at 06:30 UK after a brief dip to about $46,800 around 03:00 UK.",
+   "GameStop disclosed it sold all 3,858 of its bitcoin at about $85,200 each, roughly 20% below its 2025 purchase price, The Block reported from an SEC filing.",
+   "Zcash's quantum-resistant Bonsai signatures went live on a test network after 99.95% of polled coins backed them, CoinDesk reported."
   ],
-  "changed": "The afternoon's slide reversed: bitcoin and ZEC both closed the US session near or above their morning levels, and US stocks rose as tech rebounded. The quantum story is still unresolved, but no new bad news landed tonight.",
-  "question": "Will Kevin Warsh's first press conference and the dot plot signal more hikes after December, and does bitcoin hold above $46,000 through it?",
-  "watch": "The Fed decision at 19:00 UK on Wednesday 9 December, press conference 19:30 UK; Tuesday's ETF flow figures due Wednesday morning UK."
+  "changed": "Little has moved since the evening edition: bitcoin is about 0.3% higher and ZEC about 1% lower. The overnight news was corporate and regulatory rather than market-moving, and everything now waits on the Fed at 19:00 UK.",
+  "question": "Does Kevin Warsh's first press conference signal more hikes after today's expected quarter point, and does bitcoin hold above Tuesday's $46,180 low?",
+  "watch": "Fed decision and dot plot at 19:00 UK today, Warsh press conference 19:30 UK."
  },
  "lead": {
-  "headline": "Bitcoin claws back afternoon slide as Fed hike nears",
-  "standfirst": "Bitcoin recovered to about $47,470 by the US close, erasing a drop to $46,180, as Anthropic tightened its rules on cryptography research and markets braced for Wednesday's Fed decision.",
+  "headline": "Bitcoin steady overnight as markets wait for Warsh's first Fed call",
+  "standfirst": "Bitcoin traded near $47,600 in a quiet Asian session as GameStop revealed it had sold its whole bitcoin treasury and the Fed prepared to raise rates.",
   "body": [
-   "Bitcoin rose about 2.5% from the afternoon edition to near $47,470 on Kraken by 21:30 UK, leaving it roughly flat on the day. It had touched a low of about $46,180 just after 16:00 UK before climbing steadily from 17:00 UK.",
-   "The recovery coincided with a firmer Wall Street. US stocks gained as technology shares rebounded, Reuters reported, with the Nasdaq up 0.77% and the S&P 500 up 0.45% at 19:30 UK, led by Microsoft.",
-   "Anthropic updated its usage policy on Tuesday to prohibit using Claude to develop new or improved methods to break widely used cryptography, including post-quantum alternatives, The Block reported. The company said the change would affect less than 0.006% of sessions. It follows last week's joint Anthropic and OpenAI statement on weaknesses in internet cryptography; neither has said whether bitcoin's curve is affected.",
-   "Separately, ten bitcoin developers published a design for an optional new address type that could be spent with either a stronger classical signature or a quantum-resistant one, Decrypt reported. They aim for draft proposals by the end of January.",
-   "The damage from the crash remains large. Holders were sitting on a record $177 billion of paper losses on Saturday, Glassnode data showed, according to Decrypt.",
-   "Attention now turns to the Federal Reserve. CME FedWatch put a quarter-point rise to 4%-4.25% at about 95%, Decrypt reported, with the decision at 19:00 UK on Wednesday and US inflation data on Thursday at 13:30 UK."
+   "Bitcoin was near $47,600 on Kraken at 06:30 UK on Wednesday, about 0.3% above the evening edition, after a brief drop to about $46,800 around 03:00 UK was quickly bought back.",
+   "GameStop said in an SEC filing on Tuesday that it sold its remaining 3,858 bitcoin during the quarter to 31 October, at an implied average of about $85,200, The Block reported. The retailer bought 4,710 coins for $500 million in May 2025, an implied $106,157 each, and said no digital assets remained at the end of October.",
+   "In Zcash, developers launched the Bonsai test network, which runs every rule planned for the NU8 upgrade including hash-based, quantum-resistant signatures for transparent transactions, CoinDesk reported. About 1.6 million ZEC, roughly 9% of supply, took part in the poll, and 99.95% backed the change. No mainnet date has been set.",
+   "In Washington, CFTC Chair Michael Selig said the agency was preparing a proposal to shield software developers from registering as intermediaries, CoinDesk reported.",
+   "The main event is the Federal Reserve decision at 19:00 UK. CME FedWatch put a quarter-point rise to 4%-4.25% at about 95%, Decrypt reported on Tuesday, with US inflation data following on Thursday at 13:30 UK."
   ]
  },
- "headline": "Bitcoin recovered its afternoon drop to close the US session near $47,470, roughly flat on the day, as US tech stocks rebounded. Anthropic barred Claude from cryptography-breaking work, and a quarter-point Fed hike is about 95% priced for Wednesday.",
- "spoken": "Cryptonaire Post, evening edition. Bitcoin won back its afternoon losses and is near forty-seven thousand five hundred dollars, about flat on the day, as US tech shares rebounded. Zcash also recovered, to around seven hundred and sixty-five dollars. Anthropic changed its rules to stop its Claude models being used to find new ways to break cryptography, and bitcoin developers published a backup plan for quantum-safe addresses. Tomorrow at seven in the evening, the Fed is widely expected to raise rates by a quarter point, with the press conference at half past seven. Information only, not advice.",
+ "headline": "A quiet night: bitcoin held near $47,600 and ZEC near $757 ahead of today's Fed decision at 19:00 UK. GameStop revealed it sold all its bitcoin at about 20% below cost, and Zcash's quantum-safe signatures reached a test network.",
+ "spoken": "Cryptonaire Post, morning edition. A quiet night. Bitcoin is near forty-seven thousand six hundred dollars, a touch higher than last night, after a brief dip around three in the morning. Zcash is near seven hundred and fifty-seven dollars. GameStop revealed it sold all its bitcoin, about twenty percent below what it paid. Zcash's quantum-safe signatures are now running on a test network after a near-unanimous vote. Today's big moment is the Fed decision at seven this evening, UK time, with a quarter-point hike expected and the press conference at half past seven. Information only, not advice.",
  "stories": [
   {
    "section": "BTC",
    "impact": "🔴",
    "confidence": "High",
-   "date": "2026-12-08",
-   "status": "Outlook changed",
-   "title": "Bitcoin recovers its afternoon fall, back near $47,470",
-   "why": "Kraken shows about $47,470 at 21:30 UK, up about 2.5% from $46,330 at the afternoon edition and roughly flat against the day's $47,400 open. The low was about $46,180 just after 16:00 UK; the rebound ran from 17:00 UK to about $47,840 by 19:00 UK. FXStreet described markets as frozen ahead of Warsh's first decision.",
-   "caveat": "The Block linked the recovery to Anthropic's policy update, but Kraken hourly data show the rise began about two and a half hours before that news.",
+   "date": "2026-12-09",
+   "status": "No material change",
+   "title": "Bitcoin steady near $47,600 overnight",
+   "why": "Kraken shows about $47,600 at 06:30 UK, up from about $47,470 at the evening edition. A drop to about $46,800 between 02:00 and 03:00 UK reversed within the hour, staying above Tuesday's $46,180 low. The Block's market ticker showed a similar level.",
    "note": {
     "horizon": "intraday",
-    "read": "The afternoon drop looks like pre-Fed nerves rather than a new leg down; buyers stepped in quickly above $46,000.",
-    "alt": "A short squeeze in thin liquidity that could fade once the Fed speaks.",
-    "change": "A hawkish dot plot or a fall back below $46,180, the day's low."
+    "read": "Pre-Fed waiting: dips are being bought but there is no fresh buying either.",
+    "alt": "Thin overnight liquidity can hide positioning that only shows once the US opens.",
+    "change": "A break below $46,180 before the Fed, or a sharp move on the dot plot."
    },
    "sources": [
     {
@@ -47,8 +45,8 @@
      "url": "https://www.kraken.com/prices/bitcoin"
     },
     {
-     "name": "FXStreet",
-     "url": "https://www.fxstreet.com/analysis/why-markets-are-frozen-ahead-of-fed-chair-warsh-bitcoin-slips-23-to-46-283-while-gold-defends-3-793-202612082034"
+     "name": "The Block",
+     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620"
     }
    ]
   },
@@ -56,15 +54,15 @@
    "section": "Macro",
    "impact": "🔴",
    "confidence": "High",
-   "date": "2026-12-08",
-   "status": "Developing",
-   "title": "Fed about 95% priced to hike a quarter point on Wednesday",
-   "why": "CME FedWatch puts a rise to 4%-4.25% at about 95%, with the rest on a half point, and all 93 economists polled by Reuters expect a hike, 52 of them more tightening after December, Decrypt reported. October PCE inflation was 3.8%. Traders will watch the new dot plot and Chair Kevin Warsh's first press conference.",
+   "date": "2026-12-09",
+   "status": "No material change",
+   "title": "Fed decision today at 19:00 UK, quarter-point hike priced",
+   "why": "Nothing new overnight: CME FedWatch had a rise to 4%-4.25% at about 95%, Decrypt reported on Tuesday, and all 93 economists in a Reuters poll expect a hike. The dot plot and Warsh's first press conference at 19:30 UK are the swing factors.",
    "note": {
     "horizon": "swing",
-    "read": "The hike itself is priced; the dot plot and Warsh's tone on further hikes are what could move bitcoin.",
-    "alt": "A surprise half point or a clear pause signal would reprice everything at once.",
-    "change": "The median 2027 rate in the dot plot moving well above September's 4.1%."
+    "read": "The hike is priced; the guidance on further hikes is what bitcoin will react to.",
+    "alt": "A surprise half point or an explicit pause signal would reprice everything at once.",
+    "change": "The median 2027 dot well above September's 4.1%."
    },
    "sources": [
     {
@@ -78,130 +76,101 @@
    ]
   },
   {
-   "section": "Policy",
+   "section": "ETFs",
    "impact": "🟠",
    "confidence": "High",
    "date": "2026-12-08",
    "status": "New",
-   "title": "Anthropic bars Claude from work on breaking widely used cryptography",
-   "why": "The updated usage policy prohibits developing new or improved methods to break widely used cryptography, including post-quantum alternatives, and applies to all customers, The Block and Bitcoin Magazine reported. Anthropic said it would affect less than 0.006% of sessions. It adds a safeguard but no new detail on whether secp256k1, bitcoin's curve, is affected.",
+   "title": "GameStop sold all its bitcoin, about 20% below cost",
+   "why": "An SEC filing showed GameStop sold its remaining 3,858 BTC in the quarter to 31 October at an implied $85,200, for about $328.7 million, against a May 2025 purchase at about $106,157 each, The Block and CoinDesk reported. The sales are historic, so no fresh selling hit the market, but it adds to a run of treasury companies exiting, after Ionic Digital last week.",
    "note": {
-    "horizon": "swing",
-    "read": "A step to limit misuse that may ease some fears, but it does not answer the core question about bitcoin's cryptography.",
-    "alt": "It could be read as confirming the weakness is serious enough to need restrictions.",
-    "change": "An on-record statement naming the affected curves."
+    "horizon": "longer",
+    "read": "Another sign the corporate-treasury trade is unwinding, which removes a source of demand rather than adding new supply.",
+    "alt": "GameStop was a small, late entrant; larger holders such as Strategy have not sold.",
+    "change": "A filing showing a large treasury company selling into the current price."
    },
    "sources": [
     {
      "name": "The Block",
-     "url": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592"
+     "url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545"
     },
     {
-     "name": "Bitcoin Magazine",
-     "url": "https://bitcoinmagazine.com/news/anthropic-bans-claude-from-cryptography"
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price"
+    },
+    {
+     "name": "SEC filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000075/gme-20261031.htm"
     }
    ]
   },
   {
    "section": "ZEC",
    "impact": "🟠",
-   "confidence": "High",
-   "date": "2026-12-08",
-   "status": "Outlook changed",
-   "title": "ZEC rebounds about 4% to near $766",
-   "why": "ZEC is near $766 on Kraken, up from about $738 at the afternoon edition and about 3.5% on the day. The Block confirmed the coinholder poll's near-unanimous backing for post-quantum signatures and shielded-pool safeguards.",
+   "confidence": "Medium",
+   "date": "2026-12-09",
+   "status": "Developing",
+   "title": "Zcash's quantum-safe Bonsai signatures go live on testnet",
+   "why": "Developers launched the Bonsai test network, running every rule planned for NU8, less than a week after publishing its design, CoinDesk reported. About 1.6 million ZEC (about 9% of supply) voted, 99.95% in favour. Teams are setting testnet and mainnet dates this week. ZEC is near $757 on Kraken, about 1% below the evening edition after dipping to about $740 around 03:00 UK.",
    "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/09/zcash-s-quantum-safe-signatures-go-live-on-testnet-after-99-95-vote-in-favor"
+    },
     {
      "name": "Kraken",
      "url": "https://www.kraken.com/prices/zcash"
+    }
+   ]
+  },
+  {
+   "section": "Policy",
+   "impact": "🟢",
+   "confidence": "High",
+   "date": "2026-12-08",
+   "status": "New",
+   "title": "CFTC preparing a rule to shield crypto software developers",
+   "why": "Chair Michael Selig told the Blockchain Association dinner the CFTC would codify protections so developers who only write software need not register as intermediaries, CoinDesk and The Block reported. He hopes to finalise the Reg CTX and Reg CAM crypto rules next year. No date was given.",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal"
     },
     {
      "name": "The Block",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502"
+     "url": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540"
     }
    ]
   },
   {
-   "section": "Protocol",
+   "section": "Whales",
    "impact": "🟢",
    "confidence": "Medium",
-   "date": "2026-12-08",
-   "status": "New",
-   "title": "Bitcoin developers publish a quantum 'plan B' address design",
-   "why": "Ten developers, with Antoine Poinsot publishing, proposed an address type spendable by either P-521 signatures or quantum-resistant SHRINCS signatures, Decrypt reported. SHRINCS signatures are 548 to 5,777 bytes against 64 for Taproot, raising fees. Draft BIPs are targeted for end of January 2027; activation would need broad support, and it does not cover coins in existing addresses.",
+   "date": "2026-12-09",
+   "status": "Developing",
+   "title": "Early-miner moves total 18,450 BTC, now paused",
+   "why": "A 2009-10 miner moved about 18,450 BTC, worth about $879 million, to 369 new addresses between 3 and 7 December, with no transfers since Sunday, The Block reported. Moving coins is not proof of a sale.",
    "sources": [
     {
-     "name": "Decrypt",
-     "url": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security"
-    }
-   ]
-  },
-  {
-   "section": "BTC",
-   "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-08",
-   "status": "New",
-   "title": "Bitcoin holders hit a record $177 billion paper loss",
-   "why": "Glassnode data showed the largest dollar paper loss on record on Saturday, Decrypt reported. Bitcoin is more than 31% below its 200-week average near $68,900, and the realised price is near $53,000, about 12% above today's price.",
-   "sources": [
-    {
-     "name": "Decrypt (Glassnode data)",
-     "url": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend"
-    }
-   ]
-  },
-  {
-   "section": "Markets",
-   "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-08",
-   "status": "New",
-   "title": "US stocks rise as tech rebounds before the Fed",
-   "why": "At 19:30 UK the Nasdaq was up 0.77%, the S&P 500 0.45% and the Dow 0.44%, led by Microsoft's 3% gain, Reuters reported. Nvidia was flat after losing over 16% in four sessions.",
-   "caveat": "Figures are from 19:30 UK, before the close.",
-   "sources": [
-    {
-     "name": "GV Wire (Reuters)",
-     "url": "https://gvwire.com/2026/12/08/wall-street-indexes-gain-as-tech-rebounds-investors-await-fed-decision/"
-    }
-   ]
-  },
-  {
-   "section": "DeFi",
-   "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-08",
-   "status": "New",
-   "title": "Tether to take a stake in Ethena Labs",
-   "why": "Ethena will distribute USDT and Tether Gold and launch a USDT lending business in early 2027, Cointelegraph reported; terms were not disclosed. USDT's supply is about $171.8 billion.",
-   "sources": [
-    {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin"
+     "name": "The Block",
+     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620"
     }
    ]
   }
  ],
  "explained": {
-  "title": "What the Fed's dot plot is",
+  "title": "Why a company selling its bitcoin months ago still matters",
   "body": [
-   "Four times a year each Fed policymaker marks where they expect interest rates to be at the end of this year and the next few. Plotted together, the dots show the committee's spread of views, and the middle dot, the median, is read as the Fed's own forecast.",
-   "When a hike is already fully priced, as Wednesday's is, markets often react more to the dots than to the decision. Higher dots mean more expected tightening, which tends to weigh on risk assets such as bitcoin."
+   "US companies report their holdings in quarterly filings, often weeks after the quarter ends. GameStop's sales happened before 31 October, so the coins were already absorbed by the market. What the filing changes is the story: one fewer company holding bitcoin as a treasury asset, and evidence that some buyers from 2025 are leaving at a loss."
   ]
  },
  "investigating": [
-  "Did Tuesday's US spot ETF flows stay positive after Monday's $214 million inflow? Farside data due Wednesday morning UK.",
-  "Does the elliptic-curve weakness touch secp256k1? An on-record statement from Anthropic, OpenAI or NIST would answer it.",
-  "Was the evening rebound spot buying or short covering? Liquidation data and the Coinbase premium for 17:00 to 19:00 UK would show it."
+  "Did Tuesday's US spot ETF flows stay positive after Monday's $214 million inflow? Farside data due later this morning UK.",
+  "Will Zcash teams set an NU8 mainnet date this week? A scheduling note on the Zcash post-quantum repository would answer it.",
+  "Has the 2009-era miner resumed moving coins, or sent any to exchanges? On-chain trackers would show it."
  ],
  "corrections": [],
  "ahead": [
-  {
-   "when": "Wed 9 Dec",
-   "impact": "🟢",
-   "what": "Grayscale bitcoin ETF lists in Abu Dhabi"
-  },
   {
    "when": "Wed 9 Dec 19:00 UK",
    "impact": "🔴",
@@ -221,7 +190,12 @@
    "when": "Fri 11 Dec",
    "impact": "🟠",
    "what": "US government funding deadline (shutdown risk, unconfirmed)"
+  },
+  {
+   "when": "Wed 16 Dec 07:00 UK",
+   "impact": "🟢",
+   "what": "UK CPI (November)"
   }
  ],
- "id": "2026-12-08-2131"
+ "id": "2026-12-09-0631"
 }
