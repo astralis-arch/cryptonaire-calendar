@@ -1,5 +1,25 @@
 [
 {
+"id": "714c5c2949dfa14e",
+"title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
+"link": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
+"published": "2026-12-09T15:56:52Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T16:07:22Z"
+},
+{
+"id": "52749953a6ff715f",
+"title": "What I'm hearing from Zcash users (Nov 22 to Dec 5), and how we can help",
+"link": "https://forum.zcashcommunity.com/t/what-im-hearing-from-zcash-users-nov-22-to-dec-5-and-how-we-can-help/60038",
+"published": "2026-12-09T15:47:43Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-09T16:07:22Z"
+},
+{
 "id": "01e2f3cc2eb64e67",
 "title": "Bitcoin Will Be “Quantum Ready” in Months Says Finney Foundation’s Conner Brown",
 "link": "https://bitcoinmagazine.com/videos/bitcoin-will-be-quantum-ready-in-months-says-finney-foundations-conner-brown",
@@ -5348,36 +5368,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-02T16:37:17Z"
-},
-{
-"id": "9fff2ec8716d270a",
-"title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
-"link": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
-"published": "2026-12-02T16:00:00Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T16:07:11Z"
-},
-{
-"id": "504bfe0d1e70b637",
-"title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
-"link": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
-"published": "2026-12-02T15:52:58Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T16:07:11Z"
-},
-{
-"id": "94319aea42999e01",
-"title": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
-"link": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street",
-"published": "2026-12-02T15:36:49Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T16:07:11Z"
 },
 {
 "id": "5327e312fd92ac78",
