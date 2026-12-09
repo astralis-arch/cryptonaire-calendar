@@ -1,5 +1,25 @@
 [
 {
+"id": "c412e97f8a77963b",
+"title": "Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks",
+"link": "https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks",
+"published": "2026-12-09T07:22:00Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T07:37:10Z"
+},
+{
+"id": "462ce08710fd9342",
+"title": "A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange",
+"link": "https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange",
+"published": "2026-12-09T07:09:51Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T07:37:10Z"
+},
+{
 "id": "427fbdb59e4f567d",
 "title": "Senate military bill bans troops and spies from trading classified info on prediction markets, includes sports in definition",
 "link": "https://www.coindesk.com/policy/2026/12/09/u-s-military-bill-bars-soldiers-from-using-classified-information-to-trade-on-prediction-markets-includes-sports-in-definition",
@@ -5448,26 +5468,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-02T07:37:11Z"
-},
-{
-"id": "0e18c90fe9c61627",
-"title": "US OCC will examine World Liberty Financial’s USD1 stablecoin following depegging and Dolomite concerns, Comptroller Gould says",
-"link": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
-"published": "2026-12-02T07:05:40Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T07:07:12Z"
-},
-{
-"id": "71fba814aea64646",
-"title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-"link": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
-"published": "2026-12-02T07:03:17Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T07:07:12Z"
 },
 {
 "id": "cbcaa1ffd1177ac5",
