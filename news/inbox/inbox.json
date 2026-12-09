@@ -1,5 +1,35 @@
 [
 {
+"id": "28ee4b5dde396889",
+"title": "Anthropic’s Claude can no longer be used to break widely used encryption",
+"link": "https://www.coindesk.com/tech/2026/12/09/anthropic-s-claude-can-no-longer-be-used-to-break-widely-used-encryption",
+"published": "2026-12-09T04:25:33Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T04:37:11Z"
+},
+{
+"id": "a9c2a09041aa9457",
+"title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
+"link": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
+"published": "2026-12-09T04:14:28Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T04:37:11Z"
+},
+{
+"id": "d95ef8416941e222",
+"title": "How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet",
+"link": "https://www.coindesk.com/markets/2026/12/09/how-a-50-btc-transfer-sparked-a-dispute-over-polymarket-s-usd21-million-satoshi-moves-bitcoin-bet",
+"published": "2026-12-09T04:14:03Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T04:37:11Z"
+},
+{
 "id": "42da4acf6236b460",
 "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers",
 "link": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540",
