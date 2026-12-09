@@ -1,5 +1,15 @@
 [
 {
+"id": "8cb7cf3042757126",
+"title": "U.S. derivatives agency aims to shield blockchain developers with pending proposal",
+"link": "https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal",
+"published": "2026-12-09T02:17:02Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T02:37:08Z"
+},
+{
 "id": "1c84e78dd10fa96d",
 "title": "Anthropic restricts frontier AI models from code-breaking research",
 "link": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5428,26 +5438,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-02T02:37:11Z"
-},
-{
-"id": "d2180a0755a509fa",
-"title": "Amazon enters open-weight AI race with first frontier model, Ergo",
-"link": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-02T01:42:59Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T02:07:11Z"
-},
-{
-"id": "5c370b46cd6d59ce",
-"title": "Zecmap : The Global Map Of Businesses Accepting Zcash",
-"link": "https://forum.zcashcommunity.com/t/zecmap-the-global-map-of-businesses-accepting-zcash/59855",
-"published": "2026-12-02T01:37:21Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-02T02:07:11Z"
 },
 {
 "id": "cbcaa1ffd1177ac5",
