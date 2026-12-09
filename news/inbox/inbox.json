@@ -1,5 +1,65 @@
 [
 {
+"id": "5c81ceadf6d5f480",
+"title": "Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027",
+"link": "https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points",
+"published": "2026-12-09T19:36:01Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-09T19:37:12Z"
+},
+{
+"id": "dd342eed403280c5",
+"title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
+"link": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
+"published": "2026-12-09T19:28:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T19:37:12Z"
+},
+{
+"id": "ed6f95bf8486ef25",
+"title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
+"link": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
+"published": "2026-12-09T19:27:10Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T19:37:12Z"
+},
+{
+"id": "3d8adc9fad5ab34c",
+"title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+"link": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+"published": "2026-12-09T19:10:07Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T19:37:12Z"
+},
+{
+"id": "90e2f2f70b007a91",
+"title": "Fed raises interest rates by 25 basis points as crypto investors eye 2027 outlook",
+"link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-09T19:05:45Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T19:37:12Z"
+},
+{
+"id": "e1febefea896e758",
+"title": "Why Satoshi’s Coins Should NEVER Be Frozen | David Bailey",
+"link": "https://bitcoinmagazine.com/videos/why-satoshis-coins-should-never-be-frozen-david-bailey",
+"published": "2026-12-09T19:05:29Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-09T19:37:12Z"
+},
+{
 "id": "7d236629684d16d9",
 "title": "Federal Reserve issues FOMC statement",
 "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
@@ -5408,46 +5468,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-02T20:07:09Z"
-},
-{
-"id": "05ddc0030fcf179e",
-"title": "Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence",
-"link": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
-"published": "2026-12-02T19:18:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T19:37:11Z"
-},
-{
-"id": "9e9646aff8755bfc",
-"title": "South Korean parliament passes bill delaying crypto tax until 2029",
-"link": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-02T19:13:27Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T19:37:11Z"
-},
-{
-"id": "ea6d0ed04aa53dd3",
-"title": "Telegram adds Gram staking and AI agent, backs TON prediction market in ‘new era’ overhaul",
-"link": "https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524",
-"published": "2026-12-02T19:10:50Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T19:37:11Z"
-},
-{
-"id": "dc46f5ca8cd38415",
-"title": "What is a realistic timeline for Tachyon mainnet activation?",
-"link": "https://forum.zcashcommunity.com/t/what-is-a-realistic-timeline-for-tachyon-mainnet-activation/59877",
-"published": "2026-12-02T18:40:03Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-02T19:07:13Z"
 },
 {
 "id": "5327e312fd92ac78",
