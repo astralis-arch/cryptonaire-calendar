@@ -1,5 +1,25 @@
 [
 {
+"id": "83e4cfa0565afae3",
+"title": "Binance patches security flaw that let outsiders see users’ trades and positions in real time",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665",
+"published": "2026-12-09T17:53:01Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T18:07:11Z"
+},
+{
+"id": "b2b3c3ffec8d5319",
+"title": "OCC’s Gould says agency is ‘restoring’ credibility as Democratic oversight looms",
+"link": "https://www.theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669",
+"published": "2026-12-09T17:46:55Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T18:07:11Z"
+},
+{
 "id": "8c93f3d33fc3ce8e",
 "title": "Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board",
 "link": "https://www.coindesk.com/business/2026/12/09/solana-aims-to-get-ahead-of-quantum-threats-with-mastercard-stripe-coinbase-on-board",
@@ -5378,46 +5398,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-02T18:07:11Z"
-},
-{
-"id": "b298b730f083ef27",
-"title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
-"link": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
-"published": "2026-12-02T17:36:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T17:37:17Z"
-},
-{
-"id": "6c9a532ef7d5900d",
-"title": "White House and NSA Say AI Isn’t an Immediate Threat to Cryptography",
-"link": "https://bitcoinmagazine.com/news/white-house-nsa-ai-cryptography-not-threat",
-"published": "2026-12-02T17:33:54Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-02T17:37:17Z"
-},
-{
-"id": "74518ea01dc189c6",
-"title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
-"link": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-02T17:10:07Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T17:37:17Z"
-},
-{
-"id": "f82c94ac88a7ccc8",
-"title": "GoMining buys first wholly owned US Bitcoin mine in Texas for $7 million",
-"link": "https://www.theblock.co/news/business/2026-12-02-gomining-buys-texas-bitcoin-mining-facility-reeves-county-449514",
-"published": "2026-12-02T17:10:01Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T17:37:17Z"
 },
 {
 "id": "1c36b66453a653e6",
