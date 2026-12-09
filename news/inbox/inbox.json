@@ -1,5 +1,15 @@
 [
 {
+"id": "8af75e89c2bd5194",
+"title": "Zcash's quantum-safe signatures go live on testnet after 99.95% vote in favor",
+"link": "https://www.coindesk.com/markets/2026/12/09/zcash-s-quantum-safe-signatures-go-live-on-testnet-after-99-95-vote-in-favor",
+"published": "2026-12-09T04:42:33Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-09T05:07:19Z"
+},
+{
 "id": "28ee4b5dde396889",
 "title": "Anthropic’s Claude can no longer be used to break widely used encryption",
 "link": "https://www.coindesk.com/tech/2026/12/09/anthropic-s-claude-can-no-longer-be-used-to-break-widely-used-encryption",
@@ -5438,36 +5448,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-02T05:37:09Z"
-},
-{
-"id": "d96ef5f43ad19423",
-"title": "New York judge bars Kalshi from offering sports contracts to under-21s",
-"link": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-02T04:57:34Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T05:07:10Z"
-},
-{
-"id": "44f0623b0785288e",
-"title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-"link": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
-"published": "2026-12-02T04:49:30Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T04:58:07Z"
-},
-{
-"id": "ee73cac2da440024",
-"title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
-"link": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
-"published": "2026-12-02T04:39:13Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T04:58:07Z"
 },
 {
 "id": "cbcaa1ffd1177ac5",
