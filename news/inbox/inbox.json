@@ -5400,36 +5400,6 @@
 "first_seen": "2026-12-03T10:07:23Z"
 },
 {
-"id": "c61b161ad9b08486",
-"title": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
-"link": "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
-"published": "2026-12-03T09:20:35Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T09:37:12Z"
-},
-{
-"id": "6c60e151f19aa686",
-"title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
-"link": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-03T09:13:18Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T09:37:12Z"
-},
-{
-"id": "8e2bfda309657f4f",
-"title": "Four 'Satoshi-era' wallets move 50 BTC each after nearly 17 years",
-"link": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
-"published": "2026-12-03T08:56:27Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T09:07:11Z"
-},
-{
 "id": "df5a2ed7c01378c9",
 "title": "Privacy Goes Beyond Your Transactions — AMA with Nym",
 "link": "https://forum.zcashcommunity.com/t/privacy-goes-beyond-your-transactions-ama-with-nym/59884",
@@ -5438,16 +5408,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-10T07:37:11Z"
-},
-{
-"id": "5327e312fd92ac78",
-"title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
-"link": "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-02T15:00:00Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T09:37:12Z"
 },
 {
 "id": "cbcaa1ffd1177ac5",
@@ -5708,16 +5668,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-03T15:37:10Z"
-},
-{
-"id": "2d9adea4acffddf4",
-"title": "Minutes of the Market Participants Group meeting – 18 November 2026",
-"link": "https://www.bankofengland.co.uk/minutes/2026/november/market-participants-group-meeting-18-november-2026",
-"published": "2026-11-19T07:30:00Z",
-"source": "Bank of England",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-12-03T09:07:11Z"
 },
 {
 "id": "dbea10a75a84833c",
