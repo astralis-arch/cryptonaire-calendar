@@ -1,5 +1,45 @@
 [
 {
+"id": "d9b55c260268b029",
+"title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
+"link": "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
+"published": "2026-12-10T12:31:57Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T12:37:10Z"
+},
+{
+"id": "2e292ca481dbbb64",
+"title": "Bitcoin traders still have their seat belts on",
+"link": "https://www.coindesk.com/daybook-us/2026/12/10/bitcoin-traders-still-have-their-seat-belts-on",
+"published": "2026-12-10T12:22:25Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T12:37:10Z"
+},
+{
+"id": "0512ac2b6686dc25",
+"title": "US bill targets anonymous access to foreign AI hacking tools",
+"link": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-10T12:06:40Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T12:37:10Z"
+},
+{
+"id": "7675ae0a615a1385",
+"title": "Dormant bitcoin address moves $28 million after 15 years",
+"link": "https://www.coindesk.com/markets/2026/12/10/dormant-bitcoin-address-moves-usd28-million-after-15-years",
+"published": "2026-12-10T11:48:21Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T12:37:10Z"
+},
+{
 "id": "c25ae023f8ec31f6",
 "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
 "link": "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs",
@@ -5398,26 +5438,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-03T12:37:11Z"
-},
-{
-"id": "9aa8f58181c4e76b",
-"title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
-"link": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-03T12:02:13Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T12:07:11Z"
-},
-{
-"id": "7b430bd297c978ee",
-"title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
-"link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
-"published": "2026-12-03T11:48:26Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T12:07:11Z"
 },
 {
 "id": "06f31233bcba50f4",
