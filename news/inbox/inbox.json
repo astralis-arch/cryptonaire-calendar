@@ -1,5 +1,35 @@
 [
 {
+"id": "87f0a52d8cb3e308",
+"title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
+"link": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
+"published": "2026-12-10T13:34:20Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T13:37:17Z"
+},
+{
+"id": "08aa23cac09a8d7a",
+"title": "Crypto Regulation Explained",
+"link": "https://www.theblock.co/learn/campus/crypto-regulation-explained-450172",
+"published": "2026-12-10T13:26:20Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T13:37:17Z"
+},
+{
+"id": "02e8e168de07fb1c",
+"title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
+"link": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-10T13:20:33Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T13:37:17Z"
+},
+{
 "id": "af02c954c2132d01",
 "title": "BitGo launches AI-assisted security service for businesses in and beyond crypto",
 "link": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
@@ -98,6 +128,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-10T11:32:42Z"
+},
+{
+"id": "a988c49fb8c4adbf",
+"title": "U.S. CPI fell in November, but core inflation pressures remained well above Fed's 2% target",
+"link": "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target",
+"published": "2026-12-10T11:11:25Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T13:37:17Z"
 },
 {
 "id": "a6bc6aea28cdda7d",
@@ -5340,44 +5380,14 @@
 "first_seen": "2026-12-03T14:07:09Z"
 },
 {
-"id": "5896a937004f699e",
-"title": "Cybersecurity Stocks Jump as Bitcoin Sinks on Quantum Encryption Fears",
-"link": "https://bitcoinmagazine.com/markets/cybersecurity-stocks-jump-bitcoin-sinks-quantum",
-"published": "2026-12-03T13:30:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-03T13:37:10Z"
-},
-{
-"id": "98c756814caf409b",
-"title": "Bitcoin Miners Squeezed as Hashprice Sinks Nearly 30% as Bitcoin Crashes and Difficulty Cut Nears",
-"link": "https://bitcoinmagazine.com/news/bitcoin-miners-hashprice-difficulty-cut",
-"published": "2026-12-03T13:25:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-03T13:37:10Z"
-},
-{
-"id": "7d24cdd2147e016c",
-"title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
-"link": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
-"published": "2026-12-03T13:19:41Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T13:37:10Z"
-},
-{
-"id": "a6faab908d3e4670",
-"title": "Coinbase, Binance and Elon Musk Push Back on Bitcoin Quantum Panic",
-"link": "https://bitcoinmagazine.com/news/coinbase-binance-musk-push-back",
-"published": "2026-12-03T13:10:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-03T13:37:10Z"
+"id": "41a498601c502595",
+"title": "AI, Quantum Computing & The Future of Zcash",
+"link": "https://forum.zcashcommunity.com/t/ai-quantum-computing-the-future-of-zcash/59890",
+"published": "2026-12-03T12:54:47Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-10T13:37:17Z"
 },
 {
 "id": "06f31233bcba50f4",
