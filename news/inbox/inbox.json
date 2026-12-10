@@ -1,5 +1,35 @@
 [
 {
+"id": "83f5f0517a49cdda",
+"title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
+"link": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
+"published": "2026-12-10T14:02:20Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T14:07:10Z"
+},
+{
+"id": "2edfcc3bf170b9d0",
+"title": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
+"link": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
+"published": "2026-12-10T14:00:00Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T14:07:10Z"
+},
+{
+"id": "46e6458d79b3c3c8",
+"title": "Nasdaq's tokenized stock market gets 2027 launch target with BNY, Kraken parent on board",
+"link": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board",
+"published": "2026-12-10T13:55:11Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T14:07:10Z"
+},
+{
 "id": "87f0a52d8cb3e308",
 "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
 "link": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
@@ -5300,16 +5330,6 @@
 "first_seen": "2026-12-03T14:37:11Z"
 },
 {
-"id": "f7e086b7f02950c8",
-"title": "Wintermute joins Alpaca network to mint and redeem tokenized US equities 24/7",
-"link": "https://www.theblock.co/news/business/2026-12-03-wintermute-joins-alpaca-network-to-mint-and-redeem-tokenized-us-equities-24-7-449634",
-"published": "2026-12-03T14:05:02Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T14:07:09Z"
-},
-{
 "id": "df32601320d5d504",
 "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
 "link": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
@@ -5318,66 +5338,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-03T15:07:26Z"
-},
-{
-"id": "2173375fb9339074",
-"title": "Sequoia backs new crypto trading platform Twilight",
-"link": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
-"published": "2026-12-03T14:00:00Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T14:07:09Z"
-},
-{
-"id": "ff213e454f5fda3a",
-"title": "Lido expands into lending with checks for stolen crypto collateral",
-"link": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
-"published": "2026-12-03T14:00:00Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T14:07:09Z"
-},
-{
-"id": "a1453651896f8848",
-"title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
-"link": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
-"published": "2026-12-03T13:52:44Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T14:07:09Z"
-},
-{
-"id": "015f6ea4f498a25e",
-"title": "Crypto teams set timelines for quantum defenses after NSA warning",
-"link": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-03T13:46:01Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T14:07:09Z"
-},
-{
-"id": "6cd52277806417bf",
-"title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
-"link": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
-"published": "2026-12-03T13:45:02Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T14:07:09Z"
-},
-{
-"id": "ef3edc76bf6a5749",
-"title": "Bitcoin Price Sinks Below Average Holder’s Cost Basis, First Time Since 2023",
-"link": "https://bitcoinmagazine.com/markets/bitcoin-price-below-realized-price",
-"published": "2026-12-03T13:45:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-03T14:07:09Z"
 },
 {
 "id": "41a498601c502595",
