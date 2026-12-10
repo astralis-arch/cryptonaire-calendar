@@ -1,5 +1,25 @@
 [
 {
+"id": "d8adebec362f6c98",
+"title": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
+"link": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-10T10:26:36Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T10:37:09Z"
+},
+{
+"id": "22be55c0375e54b7",
+"title": "EU institutions reach digital euro deal, paving way for 2027 pilot",
+"link": "https://www.theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187",
+"published": "2026-12-10T10:09:13Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T10:37:09Z"
+},
+{
 "id": "64b65573515b64c3",
 "title": "EU Council and Parliament reach agreement on digital euro rules",
 "link": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5388,46 +5408,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-03T10:37:10Z"
-},
-{
-"id": "9741c381a7298e40",
-"title": "Litigation funding: access to justice does not justify breaking the law",
-"link": "https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law",
-"published": null,
-"source": "FCA",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-12-03T10:07:23Z"
-},
-{
-"id": "bc12c1108f13b87c",
-"title": "UK financial watchdogs clarify cyber expectations as attacks rise",
-"link": "https://www.fca.org.uk/news/press-releases/uk-financial-watchdogs-clarify-cyber-expectations-attacks-rise",
-"published": null,
-"source": "FCA",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-12-03T10:07:23Z"
-},
-{
-"id": "340d07be819c8674",
-"title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
-"link": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
-"published": "2026-12-03T10:00:49Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T10:07:23Z"
-},
-{
-"id": "f3ecafd40685c57c",
-"title": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns",
-"link": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
-"published": "2026-12-03T09:55:28Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T10:07:23Z"
 },
 {
 "id": "df5a2ed7c01378c9",
