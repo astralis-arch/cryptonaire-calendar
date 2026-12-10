@@ -1,0 +1,122 @@
+{
+  "generated": "2026-12-10T06:31:00Z",
+  "mood": "risk-off",
+  "briefing": {
+    "developments": [
+      "Bitcoin slid overnight from about $50,400 at midnight UK to near $48,600 on Kraken at 06:30 UK, roughly 3% below last night's edition, with a low near $48,500.",
+      "UK firm Nscale paused building its $45 billion Anthropic data centre in West Virginia until financing closes in early 2027, and Nasdaq futures fell about 1% to 1.5%, CoinDesk reported.",
+      "Senator Lummis introduced the HOLD Act, which would make single-coin crypto ETFs keep any forked coin for at least 180 days, as quantum-upgrade worries stay in focus."
+    ],
+    "changed": "Last night bitcoin had steadied near $50,000 after the Fed; overnight an AI-infrastructure scare knocked tech futures and bitcoin lost about $1,400. ZEC went the other way, up about 4% to near $790. The mood moves from mixed to risk-off ahead of US inflation data.",
+    "question": "Does November's CPI at 13:30 UK ease fears of more Fed hikes, or confirm them after a hawkish dot plot?",
+    "watch": "US CPI for November and weekly jobless claims at 13:30 UK today."
+  },
+  "lead": {
+    "headline": "AI data-centre pause drags bitcoin below $49,000 before CPI",
+    "standfirst": "Bitcoin gave back about 3% overnight after Nscale halted work on a $45 billion Anthropic data centre and Nasdaq futures fell, leaving markets on edge before US inflation data at 13:30 UK.",
+    "body": [
+      "Bitcoin fell to about $48,600 on Kraken by 06:30 UK on Thursday, down roughly 3% since midnight and about $1,400 below its level after Wednesday's Federal Reserve decision. CoinDesk reported that it had traded near $51,000 on Wednesday before the Fed's quarter-point hike.",
+      "The overnight slide followed a statement late on Wednesday from Nscale, the Nvidia-backed UK cloud company, that it was temporarily pausing work on its Monarch Compute data centre in West Virginia, part of a $45 billion contract with Anthropic. Nscale said it expected financing to close in the first quarter of 2027, when building would resume, CoinDesk reported. Nasdaq 100 futures fell between 1% and 1.5%.",
+      "The selling came a day after the Fed raised rates to 4% to 4.25% and signalled two or three more increases in 2027. Investors now turn to November's consumer price index, due at 13:30 UK. FactSet's median forecast is 3.7% annual headline inflation and 2.9% core, with prices expected to fall 0.1% on the month as petrol eased, according to CoinDesk.",
+      "Quantum security remained a theme. Senator Cynthia Lummis introduced the HOLD Act, which would require single-coin crypto ETFs to keep forked coins for at least 180 days, CoinDesk reported. CryptoQuant said a quantum-resistant bitcoin upgrade could take all of 2027 or longer, The Block reported.",
+      "Zcash bucked the trend, rising about 4% to near $790 on Kraken after touching about $818 overnight."
+    ]
+  },
+  "headline": "Bitcoin slipped about 3% overnight to near $48,600 as an AI data-centre pause hit tech futures; ZEC rose about 4% to near $790. US inflation data at 13:30 UK is the day's big test.",
+  "spoken": "Cryptonaire Post, morning edition. Bitcoin slipped about three percent overnight to near forty-eight thousand six hundred dollars, after UK firm Nscale paused building a forty-five billion dollar Anthropic data centre and Nasdaq futures fell. That follows yesterday's Fed hike and its signal of more rises next year. Zcash went the other way, up about four percent to near seven hundred and ninety dollars. Senator Lummis has proposed a bill making bitcoin funds keep any forked coins, as quantum worries linger. The big event today is US inflation for November at half past one UK time. Information only, not advice.",
+  "stories": [
+    {
+      "section": "BTC", "impact": "🔴", "confidence": "High", "date": "2026-12-10", "status": "Developing",
+      "title": "Bitcoin slides about 3% overnight to near $48,600",
+      "why": "Kraken showed bitcoin at about $48,580 at 06:30 UK, down from about $50,010 at last night's edition and from about $50,430 at midnight, with an overnight low near $48,500. CoinDesk reported it fell back below $49,000 in Asian trading as Nasdaq futures dropped and traders waited for CPI.",
+      "caveat": "Price snapshots differ slightly between sources; figures here are Kraken BTC/USD.",
+      "note": {"horizon": "intraday", "read": "The move looks like risk appetite turning with tech futures rather than crypto-specific news, putting bitcoin back in the lower half of Bitfinex's $44,000 to $50,500 options range.", "alt": "It may be ordinary giveback after Wednesday's pre-Fed spike to $51,000, with the data-centre news only a trigger.", "change": "A soft core CPI reading at 13:30 UK alongside a Nasdaq rebound would weaken the risk-off read."},
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report"},
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"}
+      ]
+    },
+    {
+      "section": "Markets", "impact": "🔴", "confidence": "Medium", "date": "2026-12-10", "status": "New",
+      "title": "Nscale pauses $45bn Anthropic data centre; Nasdaq futures fall",
+      "why": "The Nvidia-backed UK company said it was temporarily pausing its West Virginia site until financing closes in early 2027, days after delaying its IPO and the same day it dropped a $1.65 billion Anyscale deal, CoinDesk reported. Nasdaq 100 futures fell up to 1.5%, and bitcoin has tended to move with tech shares.",
+      "note": {"horizon": "swing", "read": "A wobble in AI-infrastructure funding is a fresh risk for tech shares, which bitcoin has been tracking.", "alt": "It may be one company's financing problem that fades once US trading opens.", "change": "Other AI infrastructure firms delaying projects, or futures recovering fully by the 14:30 UK open."},
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower"}
+      ]
+    },
+    {
+      "section": "Macro", "impact": "🔴", "confidence": "Medium", "date": "2026-12-10", "status": "Developing",
+      "title": "November CPI at 13:30 UK: 3.7% headline and 2.9% core expected",
+      "why": "FactSet's median sees headline prices down 0.1% on the month on cheaper petrol, CoinDesk reported. After the Fed's hawkish dot plot, the core figure matters most: MacroMicro said slower core services inflation would give the Fed reason to stop after two more hikes.",
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report"}
+      ]
+    },
+    {
+      "section": "ZEC", "impact": "🟠", "confidence": "Medium", "date": "2026-12-10", "status": "Outlook changed",
+      "title": "ZEC rises about 4% to near $790 against the market",
+      "why": "Kraken showed ZEC at about $790 at 06:30 UK, up from about $758 at last night's edition, with an overnight high near $818, while bitcoin fell. Shielded Labs also released zero-indexer v0.2.0, a community tool for more private, post-quantum-ready Sapling wallet migrations, on the Zcash forum.",
+      "caveat": "No single news item explains the move; the forum release is a community project, not an ECC or Zcash Foundation release.",
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"},
+        {"name": "Zcash Community Forum", "url": "https://forum.zcashcommunity.com/t/a-private-and-post-quantum-migration-path-for-sapling-zero-indexer-v0-2-0/60042"}
+      ]
+    },
+    {
+      "section": "Policy", "impact": "🟠", "confidence": "High", "date": "2026-12-09", "status": "New",
+      "title": "Lummis HOLD Act would make bitcoin ETFs keep forked coins",
+      "why": "Single-coin ETFs would have to hold any new coin from a chain split for at least 180 days, publish how they would pick the original chain, and get SEC approval to sell a fork worth 10% or more of the original. It targets BlackRock's IBIT discretion ahead of any quantum-driven fork. Lummis retires on 3 January, so it is unlikely to pass this term.",
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork"},
+        {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold"}
+      ]
+    },
+    {
+      "section": "Protocol", "impact": "🟢", "confidence": "Medium", "date": "2026-12-10", "status": "Developing",
+      "title": "CryptoQuant: bitcoin's quantum upgrade may take all of 2027",
+      "why": "Developers aim to draft quantum-resistant signature proposals by end-January 2027, but rollout could take the rest of the year or longer, The Block reported. CryptoQuant's Julio Moreno said there is no immediate threat, but it is making investors more cautious.",
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114"}
+      ]
+    },
+    {
+      "section": "ETFs", "impact": "🟢", "confidence": "Medium", "date": "2026-12-09", "status": "New",
+      "title": "Spot bitcoin ETFs log biggest daily inflow in over a month",
+      "why": "The Block reported the largest daily net inflow into US spot bitcoin ETFs in more than a month. The same report said GameStop sold all its roughly 3,858 BTC last quarter for $328.7 million, below its purchase price.",
+      "caveat": "The Block's headline link points to about $418 million, but the figure was not confirmed in the text.",
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114"}
+      ]
+    },
+    {
+      "section": "Policy", "impact": "🟢", "confidence": "Medium", "date": "2026-12-09", "status": "New",
+      "title": "SEC to prioritise a framework separating self-custody wallets from brokers",
+      "why": "Jamie Selway, head of the SEC's trading and markets division, said it will recommend rules distinguishing self-custodial wallet functions from brokerage activity, The Block reported. No deadline was given.",
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156"}
+      ]
+    }
+  ],
+  "explained": {
+    "title": "Why a chain split matters to ETF holders",
+    "body": [
+      "If bitcoin's developers ever disagree on a change, such as a quantum-safe upgrade, the chain can split into two coins. Holders of their own keys get both. An ETF's sponsor decides which chain it treats as bitcoin and may give up the other coin.",
+      "Lummis's HOLD Act would stop funds discarding a valuable fork quickly. For anyone weighing self-custody against an ETF, it is one practical difference to understand."
+    ]
+  },
+  "investigating": [
+    "What exactly lifted ZEC overnight while bitcoin fell? Exchange volume data and any listing or upgrade news would answer it.",
+    "How big was Wednesday's ETF inflow? Farside or issuer flow tables later today would confirm the figure."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Thu 10 Dec 13:30 UK", "impact": "🔴", "what": "US CPI (November) and weekly jobless claims; forecast minus 0.1% on the month, 3.7% on the year"},
+    {"when": "Thu 10 Dec 14:30 UK", "impact": "🟠", "what": "US stock market open after the Nscale-led futures drop"},
+    {"when": "About Thu 10 Dec", "impact": "🟠", "what": "Zebra 7.1.0 Zcash nodes shut down; operators must be on 7.2.0 or later"},
+    {"when": "Fri 11 Dec 08:00 UK", "impact": "🟠", "what": "Weekly bitcoin options expiry (Bitfinex sees $44,000 to $50,500 implied range)"},
+    {"when": "Fri 11 Dec", "impact": "🟠", "what": "US government funding deadline (shutdown risk, unconfirmed)"},
+    {"when": "Wed 16 Dec 07:00 UK", "impact": "🟢", "what": "UK CPI (November)"},
+    {"when": "Thu 17 Dec 12:00 UK", "impact": "🟠", "what": "Bank of England rate decision"}
+  ]
+}
