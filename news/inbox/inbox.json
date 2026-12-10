@@ -1,5 +1,35 @@
 [
 {
+"id": "1d0670a3d21e734b",
+"title": "Optimism developer OP Labs lays off roughly half its workforce, engineer says",
+"link": "https://www.coindesk.com/business/2026/12/10/optimism-developer-op-labs-lays-off-roughly-half-its-workforce-engineer-says",
+"published": "2026-12-10T11:30:16Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T11:32:42Z"
+},
+{
+"id": "d93a16b00550bdf8",
+"title": "Nvidia cuts Jensen Huang’s salary to $1 and warns of ‘material’ export-control fines",
+"link": "https://www.coindesk.com/markets/2026/12/10/nvidia-cuts-jensen-huang-s-salary-to-usd1-and-warns-of-material-export-control-fines",
+"published": "2026-12-10T11:17:50Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T11:32:42Z"
+},
+{
+"id": "a6bc6aea28cdda7d",
+"title": "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts",
+"link": "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-10T11:11:15Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T11:32:42Z"
+},
+{
 "id": "9741c381a7298e40",
 "title": "Litigation funding: access to justice does not justify breaking the law",
 "link": "https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law",
@@ -5408,36 +5438,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-03T11:37:09Z"
-},
-{
-"id": "0768f5a05f497f85",
-"title": "Upbit co-founder to resign over ‘excessive’ regulations blocking innovation in South Korea: report",
-"link": "https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619",
-"published": "2026-12-03T11:03:30Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T11:07:22Z"
-},
-{
-"id": "02469e22b047fccb",
-"title": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread",
-"link": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
-"published": "2026-12-03T10:45:13Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T11:07:22Z"
-},
-{
-"id": "06f31233bcba50f4",
-"title": "Donation matching as a promotion vehicle",
-"link": "https://forum.zcashcommunity.com/t/donation-matching-as-a-promotion-vehicle/59889",
-"published": "2026-12-03T10:44:45Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-03T11:07:22Z"
 },
 {
 "id": "df5a2ed7c01378c9",
