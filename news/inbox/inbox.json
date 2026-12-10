@@ -1,5 +1,15 @@
 [
 {
+"id": "5586ec5bc6415411",
+"title": "EU announces digital Euro deal, laying groundwork for future offline payments",
+"link": "https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments",
+"published": "2026-12-10T06:15:57Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T06:37:08Z"
+},
+{
 "id": "139f093b022da887",
 "title": "This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000",
 "link": "https://www.coindesk.com/tech/2026/12/10/this-usd137-desktop-bitcoin-miner-offers-a-one-in-25-400-annual-shot-at-usd150-000",
@@ -5468,36 +5478,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-03T06:37:13Z"
-},
-{
-"id": "5cf586093d56ac8b",
-"title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
-"link": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-03T05:46:06Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T06:07:17Z"
-},
-{
-"id": "dff2a03d95844336",
-"title": "Bitcoin falls under $58,000 on renewed 50bps Fed hike talk, Trump Media loan fallout",
-"link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
-"published": "2026-12-03T05:45:09Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T06:07:17Z"
-},
-{
-"id": "e967e1b789e96cf4",
-"title": "CryptoQuant warns of $50,000 bitcoin, OCC plans to examine World Liberty’s USD1, and more",
-"link": "https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566",
-"published": "2026-12-03T05:40:00Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T06:07:17Z"
 },
 {
 "id": "5327e312fd92ac78",
