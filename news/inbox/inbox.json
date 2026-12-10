@@ -1,5 +1,45 @@
 [
 {
+"id": "7c89eaa5bd4f24d7",
+"title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
+"link": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-10T17:30:39Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T17:37:11Z"
+},
+{
+"id": "33b3b923f034c1eb",
+"title": "Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports",
+"link": "https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256",
+"published": "2026-12-10T17:28:01Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T17:37:11Z"
+},
+{
+"id": "5f9ae281a3af2f58",
+"title": "Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244",
+"published": "2026-12-10T17:15:02Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T17:37:11Z"
+},
+{
+"id": "1ccd04e11c67a9dc",
+"title": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
+"link": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
+"published": "2026-12-10T17:06:15Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T17:37:11Z"
+},
+{
 "id": "665095f038d60816",
 "title": "Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit",
 "link": "https://www.coindesk.com/markets/2026/11/25/bitcoin-s-2026-treasury-bust-leaves-strategy-below-nav-and-rivals-heading-for-the-exit",
@@ -18,6 +58,16 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-10T17:07:11Z"
+},
+{
+"id": "d514ad510004f8ef",
+"title": "AJ Scaramucci: Bitcoin & the Singularity Supercycle",
+"link": "https://bitcoinmagazine.com/videos/aj-scaramucci-bitcoin-the-singularity-supercycle",
+"published": "2026-12-10T17:00:07Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-10T17:37:11Z"
 },
 {
 "id": "910a3f52114c4812",
@@ -5250,66 +5300,6 @@
 "first_seen": "2026-12-03T18:07:12Z"
 },
 {
-"id": "5ac21375c16e1223",
-"title": "Who gets paid when stablecoins reach Jamaica?",
-"link": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-03T17:21:49Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T17:37:10Z"
-},
-{
-"id": "860c9bc1c43e887e",
-"title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-"link": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
-"published": "2026-12-03T17:03:38Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T17:07:11Z"
-},
-{
-"id": "54e7846cf76098b6",
-"title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
-"link": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
-"published": "2026-12-03T16:58:47Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T17:07:11Z"
-},
-{
-"id": "c8a6634c1832f65b",
-"title": "Zcash at confluence",
-"link": "https://forum.zcashcommunity.com/t/zcash-at-confluence/59896",
-"published": "2026-12-03T16:57:35Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-03T17:07:11Z"
-},
-{
-"id": "dfffdcd307ad5268",
-"title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
-"link": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-03T16:54:43Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T17:07:11Z"
-},
-{
-"id": "6e0fb707b260cb38",
-"title": "Cloudflare Speeds Up Quantum Deadline as Saylor Says Bitcoin Can Upgrade",
-"link": "https://bitcoinmagazine.com/news/cloudflare-quantum-deadline-bitcoin",
-"published": "2026-12-03T16:50:49Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-03T17:07:11Z"
-},
-{
 "id": "3b802bfa09d202d5",
 "title": "ZCAP Poll Now Open: ZCG Election – December 2026",
 "link": "https://zfnd.org/zcap-poll-now-open-zcg-election-december-2026/",
@@ -5610,14 +5600,24 @@
 "first_seen": "2026-12-04T14:37:10Z"
 },
 {
-"id": "241d9c35f2a8e1cf",
-"title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
-"published": "2026-11-19T16:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
+"id": "9dab85eacea85e24",
+"title": "Miners: Have Your Say on NU7.1",
+"link": "https://zfnd.org/miners-have-your-say-on-nu7-1/",
+"published": "2026-11-19T15:03:24Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
 "kind": "official",
-"first_seen": "2026-12-03T17:37:10Z"
+"first_seen": "2026-12-10T17:37:11Z"
+},
+{
+"id": "ccaef4d0b7581413",
+"title": "Zebra 7.2.0-beta.1 Release",
+"link": "https://zfnd.org/zebra-7-2-0-beta-1-release/",
+"published": "2026-11-19T14:58:46Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-10T17:37:11Z"
 },
 {
 "id": "3a68823c8daed0c3",
