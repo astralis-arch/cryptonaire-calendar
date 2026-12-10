@@ -1,5 +1,15 @@
 [
 {
+"id": "73af4e996936162e",
+"title": "Preparing Zodl for NU8",
+"link": "https://forum.zcashcommunity.com/t/preparing-zodl-for-nu8/60055",
+"published": "2026-12-10T21:43:15Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-10T22:07:10Z"
+},
+{
 "id": "dec0c8b4e4fb2f3d",
 "title": "Zec Post quantum",
 "link": "https://forum.zcashcommunity.com/t/zec-post-quantum/60054",
@@ -5358,36 +5368,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-03T22:07:11Z"
-},
-{
-"id": "e7bc1a6d404e2e91",
-"title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
-"link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
-"published": "2026-12-03T21:16:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T21:37:10Z"
-},
-{
-"id": "8fab1978f3d8a79d",
-"title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
-"link": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-03T21:09:19Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T21:37:10Z"
-},
-{
-"id": "a586ba5ea6e6f755",
-"title": "Eric Yakes: Understanding Bitcoin’s Quantum Risk in the Age of AI",
-"link": "https://bitcoinmagazine.com/videos/eric-yakes-understanding-bitcoins-quantum-risk-in-the-age-of-ai",
-"published": "2026-12-03T21:00:14Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-03T21:37:10Z"
 },
 {
 "id": "c8a6634c1832f65b",
