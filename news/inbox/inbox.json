@@ -1,5 +1,25 @@
 [
 {
+"id": "c25ae023f8ec31f6",
+"title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
+"link": "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs",
+"published": "2026-12-10T11:41:57Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T12:07:09Z"
+},
+{
+"id": "dfc157a96f290a29",
+"title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+"link": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-10T11:34:16Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T12:07:09Z"
+},
+{
 "id": "1d0670a3d21e734b",
 "title": "Optimism developer OP Labs lays off roughly half its workforce, engineer says",
 "link": "https://www.coindesk.com/business/2026/12/10/optimism-developer-op-labs-lays-off-roughly-half-its-workforce-engineer-says",
@@ -5478,6 +5498,16 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-04T14:37:10Z"
+},
+{
+"id": "e6520a247e2b33f9",
+"title": "Financial Policy Committee Record – November 2026",
+"link": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
+"published": "2026-11-26T10:30:00Z",
+"source": "Bank of England",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-10T12:07:09Z"
 },
 {
 "id": "7486b0f51365d676",
