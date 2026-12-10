@@ -1,5 +1,25 @@
 [
 {
+"id": "7c48a5e6cbe0f5bd",
+"title": "Jack Mallers Tells AI Labs to ‘Prove You Broke Cryptography or Shut Up’",
+"link": "https://bitcoinmagazine.com/news/jack-mallers-tells-ai-labs-to-prove",
+"published": "2026-12-09T23:45:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-10T00:07:10Z"
+},
+{
+"id": "58d52175155a8a8b",
+"title": "Some U.S. House Democrats think there’s still a place for next version of Clarity Act",
+"link": "https://www.coindesk.com/policy/2026/12/09/some-u-s-house-democrats-think-there-s-still-a-place-for-next-version-of-clarity-act",
+"published": "2026-12-09T23:37:07Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T00:07:10Z"
+},
+{
 "id": "1250957c2ecd7e23",
 "title": "Broadridge pilots stock tokenization for employee shareholders",
 "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5420,16 +5440,6 @@
 "first_seen": "2026-12-03T01:07:09Z"
 },
 {
-"id": "78ed98f785864a48",
-"title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
-"link": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-02T23:19:29Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-02T23:37:10Z"
-},
-{
 "id": "83c55e7f41bdeb3b",
 "title": "Fundstrat’s Sean Farrell BTC Market Outlook: “I Don’t Want to be a Late Bear”",
 "link": "https://bitcoinmagazine.com/videos/fundstrats-sean-farrell-btc-market-outlook-i-dont-want-to-be-a-late-bear",
@@ -5438,16 +5448,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-03T00:37:10Z"
-},
-{
-"id": "87b20831bafa97e6",
-"title": "Redstone’s Marcin Kaźmierczak: Wall St. Moving On-Chain Starts With Bitcoin",
-"link": "https://bitcoinmagazine.com/videos/redstones-marcin-kazmierczak-wall-st-moving-on-chain-starts-with-bitcoin",
-"published": "2026-12-02T22:09:30Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-02T23:37:10Z"
 },
 {
 "id": "5327e312fd92ac78",
