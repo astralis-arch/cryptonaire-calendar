@@ -1,5 +1,25 @@
 [
 {
+"id": "1ead906e13a3fed4",
+"title": "ChloHen-PQ: quantum-safe key backup and K-of-N approval, alongside Bonsai",
+"link": "https://forum.zcashcommunity.com/t/chlohen-pq-quantum-safe-key-backup-and-k-of-n-approval-alongside-bonsai/60057",
+"published": "2026-12-10T22:27:48Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-10T22:37:09Z"
+},
+{
+"id": "0d2edccd214b8237",
+"title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
+"link": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
+"published": "2026-12-10T22:16:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T22:37:09Z"
+},
+{
 "id": "73af4e996936162e",
 "title": "Preparing Zodl for NU8",
 "link": "https://forum.zcashcommunity.com/t/preparing-zodl-for-nu8/60055",
@@ -5338,36 +5358,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-03T22:37:11Z"
-},
-{
-"id": "df65d9e305244a0c",
-"title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
-"link": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
-"published": "2026-12-03T22:06:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T22:07:11Z"
-},
-{
-"id": "7bdb6eede510347d",
-"title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
-"link": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-03T21:58:24Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T22:07:11Z"
-},
-{
-"id": "89a541c1c515f71b",
-"title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-"link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
-"published": "2026-12-03T21:42:27Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T22:07:11Z"
 },
 {
 "id": "c8a6634c1832f65b",
