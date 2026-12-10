@@ -1,5 +1,45 @@
 [
 {
+"id": "abc9c786d63a15ae",
+"title": "Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap",
+"link": "https://www.coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap",
+"published": "2026-12-10T20:05:47Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T20:07:16Z"
+},
+{
+"id": "3a3ac79f359bfe35",
+"title": "Overpay.com: early access for Zcashers",
+"link": "https://forum.zcashcommunity.com/t/overpay-com-early-access-for-zcashers/60051",
+"published": "2026-12-10T19:57:35Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-10T20:07:16Z"
+},
+{
+"id": "c3d96c6b7c9e9b8f",
+"title": "Crypto has more blockchains than it can pay for. 2027 might close more of them",
+"link": "https://www.coindesk.com/tech/2026/12/10/crypto-has-more-blockchains-than-it-can-pay-for-2027-might-close-more-of-them",
+"published": "2026-12-10T19:55:57Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T20:07:16Z"
+},
+{
+"id": "3a04aafe1e137d7b",
+"title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+"link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+"published": "2026-12-10T19:46:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T20:07:16Z"
+},
+{
 "id": "d5a17edc44609176",
 "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
 "link": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
@@ -5310,16 +5350,6 @@
 "first_seen": "2026-12-03T20:37:11Z"
 },
 {
-"id": "07d2a5aa7412f80b",
-"title": "UTXO Management Locks Bitcoin in First Post-Quantum Vault by an Asset Manager",
-"link": "https://bitcoinmagazine.com/news/utxo-management-locks-bitcoin-in-first-post-quantum-vault-by-an-asset-manager",
-"published": "2026-12-03T20:05:42Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-03T20:07:09Z"
-},
-{
 "id": "58868e8444c98f84",
 "title": "Brandon Green: Bitcoin Faces A “Final Boss” Moment in AI Breaking Cryptography",
 "link": "https://bitcoinmagazine.com/videos/brandon-green-bitcoin-faces-a-final-boss-moment-in-ai-breaking-cryptography",
@@ -5328,56 +5358,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-03T20:37:11Z"
-},
-{
-"id": "36be3420d042ee67",
-"title": "Twenty One Capital (XXI) Buys $5 Million of Bitcoin Into Selloff",
-"link": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-buys-bitcoin-selloff",
-"published": "2026-12-03T20:00:01Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-03T20:07:09Z"
-},
-{
-"id": "0f0703a693d8a037",
-"title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
-"link": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
-"published": "2026-12-03T19:38:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T20:07:09Z"
-},
-{
-"id": "f4a418d3be63f77a",
-"title": "Zcash ($ZEC) Amid Market Volatility: Looking Beyond the Fear",
-"link": "https://forum.zcashcommunity.com/t/zcash-zec-amid-market-volatility-looking-beyond-the-fear/59899",
-"published": "2026-12-03T19:10:45Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-03T19:37:11Z"
-},
-{
-"id": "49dc8100652cda77",
-"title": "Coinbase CEO Brian Armstrong Declares ‘Code Red’ on Post-Quantum Protections",
-"link": "https://bitcoinmagazine.com/news/coinbase-armstrong-code-red-quantum",
-"published": "2026-12-03T19:09:51Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-03T19:37:11Z"
-},
-{
-"id": "0d1c11a07494a293",
-"title": "Hedgeye CIO John McNamara: Bitcoin Market Bracing for Quantum Impact",
-"link": "https://bitcoinmagazine.com/videos/hedgeye-cio-john-mcnamara-bitcoin-market-bracing-for-quantum-impact",
-"published": "2026-12-03T19:00:13Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-03T19:37:11Z"
 },
 {
 "id": "c8a6634c1832f65b",
