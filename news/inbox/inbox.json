@@ -1,5 +1,65 @@
 [
 {
+"id": "665095f038d60816",
+"title": "Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit",
+"link": "https://www.coindesk.com/markets/2026/11/25/bitcoin-s-2026-treasury-bust-leaves-strategy-below-nav-and-rivals-heading-for-the-exit",
+"published": "2026-12-10T17:02:39Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T17:07:11Z"
+},
+{
+"id": "af39472f9c95d426",
+"title": "P00rtal: a bridge to shielded ZEC, post-quantum first. 20 invite codes for the private testnet",
+"link": "https://forum.zcashcommunity.com/t/p00rtal-a-bridge-to-shielded-zec-post-quantum-first-20-invite-codes-for-the-private-testnet/60047",
+"published": "2026-12-10T17:00:57Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-10T17:07:11Z"
+},
+{
+"id": "910a3f52114c4812",
+"title": "Tokenized Treasuries Now Pay More Yield Than Aave",
+"link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-10-tokenized-treasuries-pay-more-yield-than-aave-451595",
+"published": "2026-12-10T17:00:00Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T17:07:11Z"
+},
+{
+"id": "21bfab1d634e524d",
+"title": "Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX",
+"link": "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239",
+"published": "2026-12-10T16:58:31Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T17:07:11Z"
+},
+{
+"id": "c58487dd822c7e86",
+"title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
+"link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-10T16:45:07Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T17:07:11Z"
+},
+{
+"id": "9e93363e538c4985",
+"title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+"published": "2026-12-10T16:45:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-10T17:07:11Z"
+},
+{
 "id": "a17c382ca04fdbab",
 "title": "Authorities complete 2026 review of payments Memorandum of Understanding",
 "link": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026",
@@ -5250,44 +5310,14 @@
 "first_seen": "2026-12-03T17:07:11Z"
 },
 {
-"id": "621f31b024451723",
-"title": "This Week, Crypto Remembered What Its Name Means",
-"link": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
-"published": "2026-12-03T16:31:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T16:37:09Z"
-},
-{
-"id": "e10a9e83141160e6",
-"title": "StarkWare pitches quantum-resistant ‘vault’ to replace Ethereum as Starknet’s settlement layer",
-"link": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
-"published": "2026-12-03T16:30:00Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T16:37:09Z"
-},
-{
-"id": "7c125631c9bb1f86",
-"title": "Sky co-founder Rune Christensen resigns from foundation board, stays on as advisor",
-"link": "https://www.theblock.co/news/defi/2026-12-03-sky-co-founder-rune-christensen-resigns-from-foundation-board-stays-on-advisor-449690",
-"published": "2026-12-03T16:14:36Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T16:37:09Z"
-},
-{
-"id": "7741cf1aa748121a",
-"title": "Tokenized Gold Keeps Adding Ounces as the Price Falls",
-"link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-03-tokenized-gold-keeps-adding-ounces-price-falls-448304",
-"published": "2026-12-03T16:00:00Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T16:37:09Z"
+"id": "3b802bfa09d202d5",
+"title": "ZCAP Poll Now Open: ZCG Election – December 2026",
+"link": "https://zfnd.org/zcap-poll-now-open-zcg-election-december-2026/",
+"published": "2026-12-03T15:54:51Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-10T17:07:11Z"
 },
 {
 "id": "b7a5c8cf54ef4dd3",
@@ -5588,26 +5618,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-03T17:37:10Z"
-},
-{
-"id": "9dab85eacea85e24",
-"title": "Miners: Have Your Say on NU7.1",
-"link": "https://zfnd.org/miners-have-your-say-on-nu7-1/",
-"published": "2026-11-19T15:03:24Z",
-"source": "Zcash Foundation",
-"desk": "ZEC",
-"kind": "official",
-"first_seen": "2026-12-03T16:37:09Z"
-},
-{
-"id": "ccaef4d0b7581413",
-"title": "Zebra 7.2.0-beta.1 Release",
-"link": "https://zfnd.org/zebra-7-2-0-beta-1-release/",
-"published": "2026-11-19T14:58:46Z",
-"source": "Zcash Foundation",
-"desk": "ZEC",
-"kind": "official",
-"first_seen": "2026-12-03T16:37:09Z"
 },
 {
 "id": "3a68823c8daed0c3",
