@@ -1,5 +1,35 @@
 [
 {
+"id": "a4e346c4b9bfba5d",
+"title": "Bitcoin Price Falls Below $48,000 Overnight, Losing Its Rebound Above $50,000",
+"link": "https://bitcoinmagazine.com/news/bitcoin-price-falls-below-48000",
+"published": "2026-12-10T14:31:16Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-10T14:37:11Z"
+},
+{
+"id": "526ee29ae3ef9dd4",
+"title": "Coinbase Targets Jan. 19 to Make All Its Stored Bitcoin Quantum-Resistant as Exchanges Move Wallets",
+"link": "https://bitcoinmagazine.com/news/coinbase-targets-jan-19-to-make-all",
+"published": "2026-12-10T14:24:51Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-10T14:37:11Z"
+},
+{
+"id": "70380bf86c6a9964",
+"title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
+"link": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
+"published": "2026-12-10T14:11:40Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T14:37:11Z"
+},
+{
 "id": "83f5f0517a49cdda",
 "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
 "link": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
