@@ -1,5 +1,45 @@
 [
 {
+"id": "dec0c8b4e4fb2f3d",
+"title": "Zec Post quantum",
+"link": "https://forum.zcashcommunity.com/t/zec-post-quantum/60054",
+"published": "2026-12-10T21:33:27Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-10T21:37:09Z"
+},
+{
+"id": "f5bb7533ca2c8675",
+"title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+"link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-10T21:29:16Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T21:37:09Z"
+},
+{
+"id": "2d7fdebe923b83b3",
+"title": "US regulators push ahead with crypto rules before Democrats take control",
+"link": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-10T21:14:54Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T21:37:09Z"
+},
+{
+"id": "eb855dac8f08dc9c",
+"title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+"link": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china",
+"published": "2026-12-10T21:07:22Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T21:37:09Z"
+},
+{
 "id": "b5abb84e64ebcac1",
 "title": "Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do",
 "link": "https://bitcoinmagazine.com/news/doomberg-says-bitcoin-could-harden",
@@ -8,6 +48,16 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-10T21:07:10Z"
+},
+{
+"id": "6b56633000f80356",
+"title": "Mike Flaum: Bitcoin Sees “Asymmetric” Upside After Quantum Panic",
+"link": "https://bitcoinmagazine.com/videos/mike-flaum-bitcoin-sees-asymmetric-upside-after-quantum-panic",
+"published": "2026-12-10T21:00:38Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-10T21:37:09Z"
 },
 {
 "id": "07914134a2aae50c",
@@ -5338,26 +5388,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-03T21:37:10Z"
-},
-{
-"id": "454093d3826e9ce3",
-"title": "Bitcoin Price Slips Near $52,000 as Quantum Fears Sink Crypto Stocks",
-"link": "https://bitcoinmagazine.com/markets/bitcoin-price-quantum-crypto-stocks",
-"published": "2026-12-03T20:58:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-03T21:07:10Z"
-},
-{
-"id": "1730097ebdfe8120",
-"title": "JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning",
-"link": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739",
-"published": "2026-12-03T20:46:17Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T21:07:10Z"
 },
 {
 "id": "c8a6634c1832f65b",
