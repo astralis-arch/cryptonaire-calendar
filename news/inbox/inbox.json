@@ -5400,44 +5400,14 @@
 "first_seen": "2026-12-03T12:07:11Z"
 },
 {
-"id": "8ef577ee64c1be9e",
-"title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
-"link": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
-"published": "2026-12-03T11:28:20Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T11:37:09Z"
-},
-{
-"id": "5dc4d55793daa371",
-"title": "Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy",
-"link": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-03T11:23:21Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T11:37:09Z"
-},
-{
-"id": "1412349d18b5bd5b",
-"title": "South Korea delays crypto income tax for fourth time",
-"link": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
-"published": "2026-12-03T11:18:48Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T11:37:09Z"
-},
-{
-"id": "f42229e7688c89f3",
-"title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
-"link": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
-"published": "2026-12-03T11:11:40Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T11:37:09Z"
+"id": "06f31233bcba50f4",
+"title": "Donation matching as a promotion vehicle",
+"link": "https://forum.zcashcommunity.com/t/donation-matching-as-a-promotion-vehicle/59889",
+"published": "2026-12-03T10:44:45Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-10T11:37:10Z"
 },
 {
 "id": "df5a2ed7c01378c9",
@@ -5508,16 +5478,6 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-04T14:37:10Z"
-},
-{
-"id": "e6520a247e2b33f9",
-"title": "Financial Policy Committee Record – November 2026",
-"link": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-"published": "2026-11-26T10:30:00Z",
-"source": "Bank of England",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-12-03T11:37:09Z"
 },
 {
 "id": "7486b0f51365d676",
