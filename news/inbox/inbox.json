@@ -1,5 +1,35 @@
 [
 {
+"id": "d5a17edc44609176",
+"title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
+"link": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
+"published": "2026-12-10T19:16:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T19:37:11Z"
+},
+{
+"id": "20c417314d0e93bf",
+"title": "v32.2rc1: Bitcoin Core 32.2 release candidate 1",
+"link": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2rc1",
+"published": "2026-12-10T19:10:42Z",
+"source": "Bitcoin Core releases",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-10T19:37:11Z"
+},
+{
+"id": "e74e3abdc3f8df19",
+"title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
+"link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-10T19:01:26Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T19:37:11Z"
+},
+{
 "id": "1df643e0b18cf618",
 "title": "v31.4rc1: Bitcoin Core 31.4 release candidate 1",
 "link": "https://github.com/bitcoin/bitcoin/releases/tag/v31.4rc1",
@@ -28,6 +58,16 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-10T19:07:13Z"
+},
+{
+"id": "e2597e7d69a5f9e8",
+"title": "Doomberg: The Fed Hike Is “Theater” to Unleash the Money Printer",
+"link": "https://bitcoinmagazine.com/videos/doomberg-the-fed-hike-is-theater-to-unleash-the-money-printer",
+"published": "2026-12-10T18:51:25Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-10T19:37:11Z"
 },
 {
 "id": "6de04b54eec26c52",
@@ -5678,6 +5718,16 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-12-10T17:37:11Z"
+},
+{
+"id": "3a68823c8daed0c3",
+"title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
+"link": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
+"published": "2026-11-19T14:39:02Z",
+"source": "SEC (press)",
+"desk": "Policy",
+"kind": "official",
+"first_seen": "2026-12-10T19:37:11Z"
 },
 {
 "id": "c8279dbe23763a7a",
