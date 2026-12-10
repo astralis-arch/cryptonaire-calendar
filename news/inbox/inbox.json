@@ -1,5 +1,55 @@
 [
 {
+"id": "9741c381a7298e40",
+"title": "Litigation funding: access to justice does not justify breaking the law",
+"link": "https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law",
+"published": null,
+"source": "FCA",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-10T11:07:09Z"
+},
+{
+"id": "f8961d25640c147f",
+"title": "Securitize partners with Finstreet, Hanwha to expand tokenization across Middle East and Asia",
+"link": "https://www.theblock.co/news/business/2026-12-10-securitize-finstreet-hanwha-tokenization-453201",
+"published": "2026-12-10T11:02:06Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T11:07:09Z"
+},
+{
+"id": "47dd032cdc8f7793",
+"title": "Coinbase, PayPal among crypto firms pledging to publish quantum security roadmaps",
+"link": "https://www.coindesk.com/business/2026/12/10/coinbase-paypal-among-crypto-firms-pledging-to-publish-quantum-security-roadmaps",
+"published": "2026-12-10T10:56:46Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T11:07:09Z"
+},
+{
+"id": "2d256cf9fc062148",
+"title": "Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats",
+"link": "https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197",
+"published": "2026-12-10T10:51:39Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T11:07:09Z"
+},
+{
+"id": "714c0560e3235ef3",
+"title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
+"link": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries",
+"published": "2026-12-10T10:39:26Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T11:07:09Z"
+},
+{
 "id": "d8adebec362f6c98",
 "title": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
 "link": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5388,26 +5438,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-03T11:07:22Z"
-},
-{
-"id": "3af5304973afb288",
-"title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
-"link": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
-"published": "2026-12-03T10:27:34Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T10:37:10Z"
-},
-{
-"id": "7924c557324f7913",
-"title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
-"link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
-"published": "2026-12-03T10:12:22Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T10:37:10Z"
 },
 {
 "id": "df5a2ed7c01378c9",
