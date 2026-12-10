@@ -1,5 +1,25 @@
 [
 {
+"id": "08db147cac776be0",
+"title": "Bessent's U.S. financial-stability council boosts AI, sees government itself as top threat",
+"link": "https://www.coindesk.com/policy/2026/12/10/bessent-s-u-s-financial-stability-council-boosts-ai-sees-government-itself-as-top-threat",
+"published": "2026-12-10T23:29:41Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T23:37:09Z"
+},
+{
+"id": "444280603f296568",
+"title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
+"link": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-10T23:16:48Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T23:37:09Z"
+},
+{
 "id": "1ead906e13a3fed4",
 "title": "ChloHen-PQ: quantum-safe key backup and K-of-N approval, alongside Bonsai",
 "link": "https://forum.zcashcommunity.com/t/chlohen-pq-quantum-safe-key-backup-and-k-of-n-approval-alongside-bonsai/60057",
@@ -5808,6 +5828,46 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-04T19:37:16Z"
+},
+{
+"id": "82ba770a292c7512",
+"title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+"published": "2026-11-12T18:30:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-10T23:37:09Z"
+},
+{
+"id": "b8182560b02548a6",
+"title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+"published": "2026-11-12T17:45:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-10T23:37:09Z"
+},
+{
+"id": "6baae670e70b3489",
+"title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
+"published": "2026-11-12T16:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-10T23:37:09Z"
+},
+{
+"id": "c726a8b2b0e3c236",
+"title": "Barr, American Inequality and the Future of AI",
+"link": "https://www.federalreserve.gov/newsevents/speech/barr20261112a.htm",
+"published": "2026-11-12T15:00:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-10T23:37:09Z"
 },
 {
 "id": "2b7b524d13f1a180",
