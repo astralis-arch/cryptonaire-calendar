@@ -1,0 +1,126 @@
+{
+  "generated": "2026-12-10T21:31:00Z",
+  "mood": "risk-off",
+  "briefing": {
+    "developments": [
+      "Wall Street closed about 3% lower across the board, with the Dow down about 1,590 points, as AI-financing fears and the in-line inflation report kept rate-hike worries alive.",
+      "Bitcoin ended the US session near $47,360 on Kraken, about 6% down on the day, and bitcoin long liquidations this quarter reached nearly $10 billion, the second-highest on record, The Block reported.",
+      "The quantum debate sharpened: Bitcoin Core developer Matt Corallo said he will likely sell coins held since 2011 unless migration advances by March, while Ethereum shelved other upgrades to race to quantum-safe consensus."
+    ],
+    "changed": "The afternoon edition had stocks falling; the close confirmed it as one of the worst US days in weeks, with all three indexes down about 3%. Bitcoin drifted a little lower, from about $47,550 to $47,360, but held above the day's low near $47,140. ZEC slipped from about $765 to $758. The Senate has not yet voted on the House funding bill.",
+    "question": "Does Asia steady after a 3% Wall Street fall, or does bitcoin test the $46,400 level that would mean a record tenth weekly loss?",
+    "watch": "Friday 08:00 UK weekly options expiry, then the Senate's procedural vote on the House stopgap before the midnight Friday US deadline (05:00 UK Saturday)."
+  },
+  "lead": {
+    "headline": "Wall Street's worst day in weeks leaves bitcoin near $47,000",
+    "standfirst": "US shares closed about 3% lower on AI-financing and inflation worries, and bitcoin ended the US session about 6% down on the day near $47,360.",
+    "body": [
+      "Bitcoin traded at about $47,360 on Kraken at 21:30 UK on Thursday, down about 6% from the day's open near $50,430 and just above a low of about $47,140, as a broad sell-off on Wall Street deepened into the close.",
+      "The Dow fell about 1,590 points, or 3.1%, to about 49,150, while the S&P 500 and Nasdaq each dropped about 3%, according to Yahoo Finance market data. Nvidia fell about 5% and neared a new low for the year, Yahoo Finance reported, after Nscale's paused data-centre project raised doubts over AI funding. Earlier, Decrypt reported the 10-year Treasury yield touched 4.97% after the November inflation figures.",
+      "Leverage has been a large part of the slide. Bitcoin long liquidations reached $9.97 billion so far this quarter, second only to the final quarter of 2025, The Block reported, citing Coinalyze data. Glassnode said futures open interest rose 9% after the late-November crash, suggesting leverage may not be fully cleared.",
+      "The quantum-security debate also moved on. Bitcoin Core developer Matt Corallo said he would almost certainly sell coins he has held since 2011 if bitcoin does not migrate a large share of coins to new signatures by March, The Block reported. Ethereum developers agreed to shelve non-critical upgrades to speed up quantum-safe consensus, the outlet said.",
+      "In Washington, the Senate has set a procedural vote for Friday on a House bill to fund the government to 19 March, The Boston Report said, with final passage possibly slipping into the weekend."
+    ]
+  },
+  "headline": "US shares closed about 3% lower and bitcoin ended the session near $47,360, with ZEC near $758. Bitcoin's quantum debate sharpened as a long-time developer said he may sell by March without progress.",
+  "spoken": "Cryptonaire Post, evening edition. Wall Street closed about three percent lower, with the Dow down nearly sixteen hundred points, on worries about AI funding and interest rates. Bitcoin ended the US session near forty-seven thousand four hundred dollars, about six percent down on the day. Zcash is near seven hundred and fifty-eight dollars. Bets on higher bitcoin prices have been wiped out heavily this quarter, nearly ten billion dollars so far. A long-serving Bitcoin developer says he may sell old coins if quantum upgrades stall by March. Overnight, watch Asia, then the weekly options expiry at eight tomorrow morning and the US funding deadline. Information only, not advice.",
+  "stories": [
+    {
+      "section": "Markets", "impact": "🔴", "confidence": "Medium", "date": "2026-12-10", "status": "Developing",
+      "title": "Wall Street closes about 3% lower; Dow down about 1,590 points",
+      "why": "Yahoo Finance market data showed the Dow down 3.1% at about 49,150, the S&P 500 down 2.9% and the Nasdaq down 3.0% at the close. Nvidia fell about 5% towards a new 2026 low as Nscale's paused data centre fed doubts about AI funding. The afternoon edition had the Dow down nearly 1,000 points; losses deepened into the close.",
+      "caveat": "Closing figures are from a market-data banner just after the close; official figures may differ slightly. Quartz put the midday fall at 1,324 points.",
+      "note": {"horizon": "swing", "read": "A 3% fall in all three indexes on the day after a Fed hike is a broad de-risking that has dragged bitcoin with it.", "alt": "A sharp one-day flush on AI-funding fears that fades if no other projects stall.", "change": "A steady Asia open and a Nasdaq rebound on Friday, or more AI projects paused."},
+      "sources": [
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-ai-sell-off-211538706.html"},
+        {"name": "Quartz", "url": "https://qz.com/dow-drops-1324-points-ai-buildout-inflation-121026"}
+      ]
+    },
+    {
+      "section": "BTC", "impact": "🔴", "confidence": "High", "date": "2026-12-10", "status": "Developing",
+      "title": "Bitcoin ends the US session near $47,360, about 6% down on the day",
+      "why": "Kraken showed about $47,360 at 21:30 UK, down from about $47,550 at the afternoon edition and from a day's open near $50,430, with a low near $47,140. Decrypt reported total crypto market value fell about 3.8% to $1.72 trillion. A Sunday close below $46,400 would be a record tenth weekly loss, Bitcoin Magazine said earlier.",
+      "caveat": "Figures are Kraken BTC/USD; other venues differ slightly.",
+      "note": {"horizon": "intraday", "read": "Bitcoin is holding just above the day's low while equities slumped, so the move since the afternoon has been small.", "alt": "Asia may extend the US sell-off overnight, when liquidity is thin.", "change": "A break below $47,000 overnight, or a recovery above $48,000 by the UK morning."},
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"},
+        {"name": "Decrypt", "url": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation"},
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets"}
+      ]
+    },
+    {
+      "section": "BTC", "impact": "🟠", "confidence": "Medium", "date": "2026-12-10", "status": "New",
+      "title": "Bitcoin long liquidations near $10bn this quarter, second-highest on record",
+      "why": "Coinalyze data cited by The Block showed $9.97 billion of bitcoin long liquidations in Q4 so far, behind only Q4 2025's $12.66 billion; December has already seen $3.46 billion. Glassnode said futures open interest rose 9% after the November crash, unlike past bottoms.",
+      "note": {"horizon": "swing", "read": "Leverage being rebuilt after a crash leaves room for further forced selling if prices fall.", "alt": "Rising open interest may include hedges and short positions, not only fresh long bets.", "change": "Open interest falling while price holds would suggest leverage is clearing."},
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274"}
+      ]
+    },
+    {
+      "section": "Protocol", "impact": "🟠", "confidence": "Medium", "date": "2026-12-10", "status": "Developing",
+      "title": "Core developer may sell 2011 coins if quantum migration stalls; Ethereum shelves upgrades",
+      "why": "Matt Corallo said he would almost certainly sell bitcoin held since 2011 unless a large share of coins moves off the current signature model by March 2027, The Block reported; Bitcoin developers aim for draft proposals by end of January, with no activation date agreed. Ethereum developers dropped non-critical upgrades to race to quantum-safe consensus, Vitalik Buterin said.",
+      "caveat": "The New York Times report cited by The Block did not establish that bitcoin's curve can be broken today.",
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244"},
+        {"name": "The Block", "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252"}
+      ]
+    },
+    {
+      "section": "Policy", "impact": "🟠", "confidence": "Medium", "date": "2026-12-10", "status": "Developing",
+      "title": "Shutdown risk: Senate vote on House stopgap set for Friday",
+      "why": "The House passed a bill 344 to 74 to fund most agencies to 19 March; the Senate rejected a broader package 45 to 50 and set a procedural vote on the House bill for Friday, with final passage possibly slipping into the weekend, The Boston Report and Yahoo News reported. Funding lapses at midnight Friday US time (05:00 UK Saturday).",
+      "caveat": "No later update was found after Thursday morning US time.",
+      "sources": [
+        {"name": "The Boston Report", "url": "https://thebostonreport.com/2026/12/10/government-shutdown-update-senate-house-stopgap"},
+        {"name": "Yahoo News", "url": "https://www.yahoo.com/news/politics/articles/government-shut-down-friday-latest-145114489.html"}
+      ]
+    },
+    {
+      "section": "ZEC", "impact": "🟠", "confidence": "High", "date": "2026-12-10", "status": "Developing",
+      "title": "ZEC slips to about $758 with the wider market",
+      "why": "Kraken showed ZEC at about $758 at 21:30 UK, down from about $765 at the afternoon edition and about 5% below the day's open near $795, with a low near $747. No new Zcash-specific news moved the price; Coinbase's move of ZEC to single-use keys still starts Monday.",
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"}
+      ]
+    },
+    {
+      "section": "Policy", "impact": "🟢", "confidence": "Medium", "date": "2026-12-10", "status": "New",
+      "title": "US regulators to drive crypto rules in 2027 without a market-structure law",
+      "why": "With the Senate's crypto bill unfinished, the SEC, CFTC and bank regulators are writing rules themselves, CoinDesk reported; much of the GENIUS stablecoin law is expected to take effect in January, and spot crypto oversight remains a gap.",
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap"}
+      ]
+    },
+    {
+      "section": "Beyond", "impact": "🟢", "confidence": "Medium", "date": "2026-12-10", "status": "New",
+      "title": "Nestlé confirms breach; hackers demand $80m in bitcoin or monero",
+      "why": "Nestlé confirmed data was taken; the group behind it demands $80 million in BTC or XMR, which would be a record crypto ransom if paid, The Block reported. Privacy-coin ransoms tend to feed regulators' case against privacy coins, relevant to ZEC listings.",
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288"}
+      ]
+    }
+  ],
+  "explained": {
+    "title": "What a long liquidation is",
+    "body": [
+      "Traders who borrow to bet on a rise are 'long' with leverage. If the price falls far enough, the exchange closes the position automatically to stop losses exceeding the trader's deposit. That forced sale is a liquidation.",
+      "Because liquidations are market sales, a cluster of them can push prices lower and trigger the next batch. That is why analysts watch open interest: if leverage rebuilds after a crash, the chain reaction can repeat."
+    ]
+  },
+  "investigating": [
+    "Did Thursday's sell-off bring US spot bitcoin ETF outflows after three days of inflows? Farside's Thursday flow data, out on Friday, will show it.",
+    "Will the Senate pass the House stopgap before the deadline? A Friday cloture vote and a signed bill would answer it; a weekend slip means a short funding gap."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Fri 11 Dec 08:00 UK", "impact": "🟠", "what": "Weekly bitcoin options expiry"},
+    {"when": "Fri 11 Dec (US daytime)", "impact": "🟠", "what": "Senate procedural vote on the House stopgap funding bill"},
+    {"when": "Sat 12 Dec 05:00 UK", "impact": "🟠", "what": "US government funding lapses without a deal"},
+    {"when": "Sun 13 Dec, midnight UK", "impact": "🟠", "what": "Weekly close: below $46,400 would be a record tenth straight weekly loss"},
+    {"when": "Mon 14 Dec", "impact": "🟢", "what": "Coinbase starts moving ZEC and other older coins to single-use keys"},
+    {"when": "Wed 16 Dec 07:00 UK", "impact": "🟢", "what": "UK CPI (November)"},
+    {"when": "Thu 17 Dec 12:00 UK", "impact": "🟠", "what": "Bank of England rate decision"}
+  ]
+}
