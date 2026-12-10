@@ -1,5 +1,25 @@
 [
 {
+"id": "813a2ce9748ea946",
+"title": "NYSE picks Clear Street to handle tokenized stock trades in race with Nasdaq",
+"link": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq",
+"published": "2026-12-10T15:20:32Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T15:37:10Z"
+},
+{
+"id": "92dad88c0cd8a557",
+"title": "Selling everything is not a security plan",
+"link": "https://www.coindesk.com/opinion/2026/12/10/selling-everything-is-not-a-security-plan",
+"published": "2026-12-10T15:13:14Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-10T15:37:10Z"
+},
+{
 "id": "0d89b395fd29f6e7",
 "title": "Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall",
 "link": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
@@ -5310,34 +5330,34 @@
 "first_seen": "2026-12-03T15:37:10Z"
 },
 {
-"id": "2329947413746730",
-"title": "Strategy, Coinbase shares plunge as bitcoin hits realized price for first time since 2023",
-"link": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
-"published": "2026-12-03T14:49:09Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T15:07:26Z"
+"id": "9dc8d68a8274694b",
+"title": "Delta Execution Arguments: Adding programmability to Zcash, now formally verified!",
+"link": "https://forum.zcashcommunity.com/t/delta-execution-arguments-adding-programmability-to-zcash-now-formally-verified/59893",
+"published": "2026-12-03T14:33:13Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-10T15:37:10Z"
 },
 {
-"id": "fdea5cd3d8346890",
-"title": "GoMining Buys First Company-Owned Bitcoin Mine in Texas for $7 Million",
-"link": "https://bitcoinmagazine.com/news/gomining-buys-texas-bitcoin-mine",
-"published": "2026-12-03T14:45:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-03T15:07:26Z"
+"id": "3909e17a92b8eee7",
+"title": "Conflicts of Interest",
+"link": "https://forum.zcashcommunity.com/t/conflicts-of-interest/59892",
+"published": "2026-12-03T14:26:59Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-10T15:37:10Z"
 },
 {
-"id": "df32601320d5d504",
-"title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
-"link": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
-"published": "2026-12-03T14:01:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-03T15:07:26Z"
+"id": "73c0ab7a1c8e5704",
+"title": "Serving Zcash wallets globally, and across continents",
+"link": "https://forum.zcashcommunity.com/t/serving-zcash-wallets-globally-and-across-continents/59891",
+"published": "2026-12-03T14:22:20Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-10T15:37:10Z"
 },
 {
 "id": "41a498601c502595",
