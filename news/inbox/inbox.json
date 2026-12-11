@@ -1,5 +1,105 @@
 [
 {
+"id": "0a6442fd40e64e38",
+"title": "Zebra 8.0.0-rc.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0-rc.0",
+"published": "2026-12-10T23:56:57Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-11T00:07:10Z"
+},
+{
+"id": "2dcb24b448d7f97f",
+"title": "zebra-utils-v11.1.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-utils-v11.1.0",
+"published": "2026-12-10T23:43:24Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-11T00:07:10Z"
+},
+{
+"id": "38603c6878233fe8",
+"title": "zebra-test-v6.2.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-test-v6.2.0",
+"published": "2026-12-10T23:43:22Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-11T00:07:10Z"
+},
+{
+"id": "07d7a0a0f71c95d0",
+"title": "zebra-state-v20.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-state-v20.0.0",
+"published": "2026-12-10T23:43:20Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-11T00:07:10Z"
+},
+{
+"id": "ed24cb68137d1603",
+"title": "zebra-script-v18.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-script-v18.0.0",
+"published": "2026-12-10T23:43:18Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-11T00:07:10Z"
+},
+{
+"id": "41664805defcf32d",
+"title": "zebra-rpc-v23.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-rpc-v23.0.0",
+"published": "2026-12-10T23:43:16Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-11T00:07:10Z"
+},
+{
+"id": "61338cc614b060f0",
+"title": "zebra-node-services-v17.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-node-services-v17.0.0",
+"published": "2026-12-10T23:43:15Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-11T00:07:10Z"
+},
+{
+"id": "5010bcd238714d9b",
+"title": "zebra-network-v19.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-network-v19.0.0",
+"published": "2026-12-10T23:43:13Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-11T00:07:10Z"
+},
+{
+"id": "c036c0ba525ce5fa",
+"title": "zebra-consensus-v22.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-consensus-v22.0.0",
+"published": "2026-12-10T23:43:11Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-11T00:07:10Z"
+},
+{
+"id": "d16805fbe437de3a",
+"title": "zebra-chain-v18.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-chain-v18.0.0",
+"published": "2026-12-10T23:43:09Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-11T00:07:10Z"
+},
+{
 "id": "08db147cac776be0",
 "title": "Bessent's U.S. financial-stability council boosts AI, sees government itself as top threat",
 "link": "https://www.coindesk.com/policy/2026/12/10/bessent-s-u-s-financial-stability-council-boosts-ai-sees-government-itself-as-top-threat",
@@ -5338,16 +5438,6 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-04T13:07:10Z"
-},
-{
-"id": "102f8d285c1e8cf3",
-"title": "Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash",
-"link": "https://bitcoinmagazine.com/news/elon-musk-bitcoin-long-term-future",
-"published": "2026-12-03T23:10:11Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-03T23:37:11Z"
 },
 {
 "id": "c8a6634c1832f65b",
