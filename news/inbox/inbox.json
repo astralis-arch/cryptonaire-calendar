@@ -1,5 +1,15 @@
 [
 {
+"id": "b430ca2312bddf79",
+"title": "Live news: oil slides 4% as bitcoin trades around $48,000",
+"link": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
+"published": "2026-12-11T10:27:34Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T10:37:10Z"
+},
+{
 "id": "7fe71f519983d947",
 "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
 "link": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5478,26 +5488,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-04T10:37:10Z"
-},
-{
-"id": "0aa53900ca3197da",
-"title": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
-"link": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
-"published": "2026-12-04T09:41:21Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T10:07:18Z"
-},
-{
-"id": "125ba3a64261d78f",
-"title": "Hardware wallet implants may share a source, Mark Karpelès says",
-"link": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-04T09:40:24Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T10:07:18Z"
 },
 {
 "id": "7d4f77f99c89df88",
