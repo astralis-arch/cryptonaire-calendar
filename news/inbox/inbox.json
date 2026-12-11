@@ -1,5 +1,15 @@
 [
 {
+"id": "1780cf8c15a18b50",
+"title": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
+"link": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
+"published": "2026-12-11T20:16:59Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T20:37:11Z"
+},
+{
 "id": "65684cc501b5cea9",
 "title": "Ledger finds seven more apps affected by private key vulnerability",
 "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5510,36 +5520,6 @@
 "first_seen": "2026-12-04T20:37:11Z"
 },
 {
-"id": "1b2ba1475d2b75c0",
-"title": "Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears",
-"link": "https://bitcoinmagazine.com/news/standard-chartered-bitcoin-forecast-60000",
-"published": "2026-12-04T19:56:15Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-04T20:07:11Z"
-},
-{
-"id": "c8ffcf1e82cea0a3",
-"title": "Token Terminal to acquire Artemis’ crypto data business",
-"link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-04T19:52:10Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T20:07:11Z"
-},
-{
-"id": "27d5cb337d6152c2",
-"title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
-"link": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
-"published": "2026-12-04T19:40:40Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T20:07:11Z"
-},
-{
 "id": "5cc0a6390efb12d1",
 "title": "ZIP proposal: Amber, quantum recoverability for transparent funds (zips#1508)",
 "link": "https://forum.zcashcommunity.com/t/zip-proposal-amber-quantum-recoverability-for-transparent-funds-zips-1508/59912",
@@ -6028,6 +6008,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-05T01:07:10Z"
+},
+{
+"id": "9c459691928d5f6a",
+"title": "Bitcoin Optech Newsletter #431",
+"link": "https://bitcoinops.org/en/newsletters/2026/11/13/",
+"published": "2026-11-13T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-11T20:37:11Z"
 },
 {
 "id": "82ba770a292c7512",
