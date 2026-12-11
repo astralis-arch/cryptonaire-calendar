@@ -1,5 +1,25 @@
 [
 {
+"id": "95c9062be4afed26",
+"title": "NU8 Scope and Mainnet Activation Timeline",
+"link": "https://forum.zcashcommunity.com/t/nu8-scope-and-mainnet-activation-timeline/60069",
+"published": "2026-12-11T18:15:13Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-11T18:37:09Z"
+},
+{
+"id": "19c88fe135069965",
+"title": "ZEC Route & ZecPocket: see the price first, swap 200+ assets into ZEC, non-custodial",
+"link": "https://forum.zcashcommunity.com/t/zec-route-zecpocket-see-the-price-first-swap-200-assets-into-zec-non-custodial/60068",
+"published": "2026-12-11T18:12:49Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-11T18:37:09Z"
+},
+{
 "id": "d70c14369f0a07c6",
 "title": "Grant Application - Zallet Reliability Engineering and Zebra Release Verification ($10,000)",
 "link": "https://forum.zcashcommunity.com/t/grant-application-zallet-reliability-engineering-and-zebra-release-verification-10-000/60067",
@@ -38,6 +58,16 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-11T18:07:11Z"
+},
+{
+"id": "31fe06af1fc178d8",
+"title": "Bitcoin’s Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer",
+"link": "https://bitcoinmagazine.com/videos/bitcoins-quantum-fix-could-be-coded-in-weeks-consensus-will-take-longer",
+"published": "2026-12-11T17:30:21Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-11T18:37:09Z"
 },
 {
 "id": "41942fafa6a000d6",
@@ -5460,16 +5490,6 @@
 "first_seen": "2026-12-04T19:07:17Z"
 },
 {
-"id": "fa3272bc3326d404",
-"title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
-"link": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
-"published": "2026-12-04T18:22:11Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T18:37:08Z"
-},
-{
 "id": "6f5f34edb4cd89a3",
 "title": "Cryptographer Adam Back Speaks on Bitcoin’s Post-Quantum Plan",
 "link": "https://bitcoinmagazine.com/videos/cryptographer-adam-back-speaks-on-bitcoins-post-quantum-plan",
@@ -5478,36 +5498,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-04T19:37:16Z"
-},
-{
-"id": "ba07020cf25aec52",
-"title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-"link": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
-"published": "2026-12-04T18:15:47Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T18:37:08Z"
-},
-{
-"id": "fe56e679bbbd59ad",
-"title": "Bitcoin Price Crashes Below $50,000 for First Time Since 2024",
-"link": "https://bitcoinmagazine.com/markets/bitcoin-price-below-50000",
-"published": "2026-12-04T18:13:21Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-04T18:37:08Z"
-},
-{
-"id": "a337a577e64b8d88",
-"title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
-"link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
-"published": "2026-12-04T16:40:07Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T18:37:08Z"
 },
 {
 "id": "5cc0a6390efb12d1",
@@ -5768,16 +5758,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-04T23:07:09Z"
-},
-{
-"id": "da9cc5ebd5f30535",
-"title": "Cook, The U.S. Economy in Global Context",
-"link": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
-"published": "2026-11-20T17:15:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-04T18:37:08Z"
 },
 {
 "id": "62496b2db1339ced",
