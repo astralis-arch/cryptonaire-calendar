@@ -1,5 +1,15 @@
 [
 {
+"id": "1955df98edfa502d",
+"title": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
+"link": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse",
+"published": "2026-12-11T12:15:38Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T12:37:10Z"
+},
+{
 "id": "addc3d8b02c41ee6",
 "title": "Ledger says Bitcoin Taproot flaw was patched in November",
 "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -268,6 +278,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-11T00:37:09Z"
+},
+{
+"id": "37f096acc0080907",
+"title": "Bitcoin Optech Newsletter #435",
+"link": "https://bitcoinops.org/en/newsletters/2026/12/11/",
+"published": "2026-12-11T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-11T12:37:10Z"
 },
 {
 "id": "0a6442fd40e64e38",
@@ -5448,16 +5468,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-04T12:37:19Z"
-},
-{
-"id": "bf5e020607fca818",
-"title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-"link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
-"published": "2026-12-04T11:55:07Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T12:07:11Z"
 },
 {
 "id": "7d4f77f99c89df88",
