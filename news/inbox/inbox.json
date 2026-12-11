@@ -1,5 +1,15 @@
 [
 {
+"id": "5613232662868b79",
+"title": "US lawmaker moves to block CFTC’s prediction market framework",
+"link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-11T21:52:25Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T22:07:17Z"
+},
+{
 "id": "b6021a82de3b24ee",
 "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
 "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5380,16 +5390,6 @@
 "first_seen": "2026-12-04T22:27:33Z"
 },
 {
-"id": "c4d1c3235ce14e38",
-"title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-"link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
-"published": "2026-12-04T22:06:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T22:07:09Z"
-},
-{
 "id": "b7bbfec9a19959ef",
 "title": "UTXO Management Just Locked Bitcoin in a Post-Quantum Vault",
 "link": "https://bitcoinmagazine.com/videos/utxo-management-just-locked-bitcoin-in-a-post-quantum-vault",
@@ -5398,26 +5398,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-04T23:37:10Z"
-},
-{
-"id": "a25c18dba22af605",
-"title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-"link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-04T21:48:33Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T22:07:09Z"
-},
-{
-"id": "797aaa9ac056108d",
-"title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
-"link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
-"published": "2026-12-04T21:46:45Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T22:07:09Z"
 },
 {
 "id": "5c685d9e5389a86e",
