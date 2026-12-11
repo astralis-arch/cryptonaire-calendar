@@ -1,44 +1,44 @@
 {
- "generated": "2026-12-11T16:31:00Z",
- "mood": "risk-off",
+ "generated": "2026-12-11T21:31:00Z",
+ "mood": "mixed",
  "briefing": {
   "developments": [
-   "Bitcoin fell to about $45,620 on Kraken during the day, below the $46,000 level FxPro had flagged, then recovered to about $46,740 by 16:30 UK as US stocks steadied and oil slid on hopes of an end to the Iran war.",
-   "Ledger confirmed that its Bitcoin app before version 2.6.0 can expose Taproot (bc1p) keys for accounts that have sent coins, and told affected users to move funds today; Galaxy put potential exposure at about 1,211 BTC.",
-   "Zcash's NU8 upgrade activated on the public testnet at 06:13 UTC; ZEC still fell to about $688 before steadying near $707."
+   "Wall Street closed mixed: the Nasdaq rose about 1.1% and the S&P 500 0.3% while the Dow slipped 0.3%, after paring bigger midday gains, and all three posted weekly losses of roughly 2.5% to 3%.",
+   "Ledger found seven more device apps (including Kaspa, Qtum, Babylon Vault and Core) with the same signature flaw behind its Bitcoin Taproot issue, and released fixes on Friday.",
+   "The Senate advanced the House stopgap 85-14, which Axios said all but ensures a US government shutdown is avoided."
   ],
-  "changed": "The morning feared a break below $46,000; it came, to about $45,620, but did not hold. Bitcoin is back near $46,740, roughly where the morning edition left it. ZEC is weaker, from about $732 to $707. The Ledger story moved from an unconfirmed warning to a confirmed flaw, and US spot bitcoin ETFs showed a small outflow on Thursday.",
-  "question": "Can bitcoin hold above $46,400 into Sunday's weekly close, or does a record tenth straight weekly loss follow?",
-  "watch": "US close at 21:00 UK, then the Senate's stopgap vote on Friday evening US time before funding lapses at 05:01 UK Saturday."
+  "changed": "Little moved in the evening. Bitcoin is near $46,680 on Kraken, against $46,740 at the afternoon edition, and ZEC near $708, against $707. Stocks gave back part of their midday rally into the close. The Ledger story widened beyond bitcoin, and shutdown risk eased.",
+  "question": "Can bitcoin hold above about $46,400 into Sunday's weekly close and avoid a record tenth straight weekly loss?",
+  "watch": "Bitcoin's weekly close at midnight UK on Sunday into Monday, after Saturday's expected mining difficulty drop."
  },
  "lead": {
-  "headline": "Bitcoin dips below $46,000, then claws back as oil slides",
-  "standfirst": "Bitcoin briefly broke the $46,000 line analysts had flagged on Friday, but recovered as Wall Street steadied after Thursday's AI rout and oil fell on hopes for an end to the Iran war.",
+  "headline": "Bitcoin flat into the weekend as Wall Street ends a bruising week",
+  "standfirst": "Bitcoin held near $46,700 as US stocks closed mixed on Friday, leaving the coin just above the line for a record run of weekly losses.",
   "body": [
-   "Bitcoin traded at about $46,740 on Kraken at 16:30 UK on Friday, after falling as low as about $45,620 earlier in the day. Decrypt reported a drop of about 4.4% to $45,685 in the morning, and FxPro had told CoinDesk that a break below $46,000 would end bitcoin's short-term recovery.",
-   "The selling eased as US stocks opened flat to slightly higher after Thursday's 3% falls. Yahoo Finance reported the S&P 500 and Nasdaq up about 0.3% shortly after the open. Oil fell more than 5%, with Brent near $85 at its lowest since August, after the US House voted to limit military involvement against Iran and Israel ousted Benjamin Netanyahu, CoinDesk reported.",
-   "Rates remain a weight. Decrypt said the Federal Reserve raised rates to 4% to 4.25% on Wednesday and officials project two more increases next year. Chicago Fed President Austin Goolsbee said on Friday that progress on inflation had stalled, CoinDesk reported.",
-   "Quantum-computing fears also hung over the market. TD Cowen cut its end-2027 bitcoin forecast by about 35% to $104,038, The Block reported, citing the recent selloff. Separately, Ledger confirmed a flaw in older versions of its Bitcoin app that can expose Taproot keys, and urged affected users to move funds.",
-   "ZEC fell to about $688 before steadying near $707 on Kraken, even as its NU8 upgrade went live on testnet. Bitcoin needs a Sunday close above about $46,400 to avoid a record tenth straight weekly loss, according to Bitcoin Magazine and CoinDesk."
+   "Bitcoin traded at about $46,680 on Kraken at 21:30 UK on Friday, almost unchanged from the afternoon and down about 0.4% over 24 hours, after an intraday low of about $45,620.",
+   "US stocks closed mixed. The Nasdaq rose about 1.1% and the S&P 500 about 0.3%, while the Dow fell about 0.3%, Yahoo Finance data showed. Reuters had reported bigger gains in the early afternoon as oil slumped and AI selling paused. All three indices fell between about 2.5% and 3.2% on the week. WTI crude fell nearly 6% to about $77.",
+   "Rate fears linger. Cointelegraph reported CME FedWatch odds of a further quarter-point Fed hike in January at 73.5%, up from 65.3% a week earlier.",
+   "Miners are under strain. The Block reported Glassnode data putting hashprice at a record low of about $21 per petahash per day, with CoinWarz projecting a 7.25% drop in mining difficulty on Saturday.",
+   "Ledger said seven more of its device apps shared the flaw behind its Taproot key issue and released fixes. In Washington, the Senate advanced a stopgap funding bill 85-14, easing shutdown risk. Bitcoin needs a Sunday close above about $46,400 to avoid a record tenth straight weekly loss, CoinDesk and Bitcoin Magazine have said."
   ]
  },
- "headline": "Bitcoin briefly fell below $46,000 to about $45,620, then recovered to about $46,740 as US stocks steadied and oil slid. Ledger confirmed its Taproot key flaw, and ZEC slipped to about $707.",
- "spoken": "Cryptonaire Post, afternoon edition. Bitcoin briefly fell below forty-six thousand dollars, to about forty-five thousand six hundred, then recovered to around forty-six thousand seven hundred as US stocks opened steady and oil fell more than five percent on hopes for an end to the Iran war. Ledger confirmed that older versions of its Bitcoin app can expose Taproot addresses that have sent coins, and told affected users to move funds today. Zcash's quantum-resistant upgrade went live on testnet, but the coin slipped to about seven hundred and seven dollars. Watch the US close at nine tonight and the Senate funding vote before five tomorrow morning. Information only, not advice.",
+ "headline": "A quiet evening: bitcoin held near $46,680 and ZEC near $708 as US stocks closed mixed after a losing week. Ledger widened its key-flaw warning to seven more apps, and the Senate moved to avert a shutdown.",
+ "spoken": "Cryptonaire Post, evening edition. A quiet evening. Bitcoin is about forty-six thousand seven hundred dollars, barely changed since the afternoon, and Zcash about seven hundred and eight. US stocks closed mixed, with the Nasdaq up about one percent but all three main indices down roughly three percent on the week. Ledger said seven more of its device apps had the same signing flaw as its Bitcoin Taproot issue, and released fixes. The Senate advanced the stopgap funding bill, easing shutdown fears. Watch bitcoin's weekly close at midnight on Sunday: below about forty-six thousand four hundred would be a record tenth losing week. Information only, not advice.",
  "stories": [
   {
    "section": "BTC",
    "impact": "🔴",
    "confidence": "High",
    "date": "2026-12-11",
-   "status": "Developing",
-   "title": "Bitcoin breaks below $46,000, then recovers to about $46,740",
-   "why": "Kraken showed a day low of about $45,620 and about $46,740 at 16:30 UK, little changed from the morning edition's $46,650. Decrypt put the morning low at $45,685 and cited Glassnode warning that a dollar index break above 106 to 107 would add pressure. A Sunday close below about $46,400 to $46,500 would be a record tenth straight weekly loss, CoinDesk said.",
+   "status": "No material change",
+   "title": "Bitcoin flat near $46,680 into the weekend",
+   "why": "Kraken showed about $46,680 at 21:30 UK, against $46,740 at the afternoon edition, with a 24-hour range of about $45,620 to $47,520. Cointelegraph cited QCP saying a loss of $45,000 could bring the $41,000 area into focus, and CryptoQuant's realised price at about $51,400, well above the market.",
    "caveat": "Outlets give slightly different weekly-close lines ($46,400 Bitcoin Magazine, $46,492 CoinDesk).",
    "note": {
     "horizon": "swing",
-    "read": "The $46,000 break did not stick, which suggests selling is thinning out as equities steady, but the trend of lower weekly closes is intact.",
-    "alt": "The bounce may simply track a one-day equity and oil relief move and fade if the Nasdaq slips again.",
-    "change": "A daily close back under $46,000, or a Sunday close above $48,000."
+    "read": "Bitcoin ignored the Nasdaq's 1% bounce, which suggests weak demand rather than fresh selling; the weekly close is the next real test.",
+    "alt": "Thin weekend trading could move price either way without much news.",
+    "change": "A Sunday close above $48,000, or a break below the $45,000 level analysts flagged."
    },
    "sources": [
     {
@@ -46,8 +46,8 @@
      "url": "https://www.kraken.com/prices/bitcoin"
     },
     {
-     "name": "Decrypt",
-     "url": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto"
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound"
     },
     {
      "name": "CoinDesk",
@@ -57,18 +57,18 @@
   },
   {
    "section": "Macro",
-   "impact": "🔴",
+   "impact": "🟠",
    "confidence": "High",
    "date": "2026-12-11",
-   "status": "Outlook changed",
-   "title": "Wall Street steadies and oil slides more than 5% on Iran hopes",
-   "why": "US stocks opened flat to about 0.3% higher after Thursday's 3% falls, Yahoo Finance reported. Brent fell about 5.6% to near $85, its lowest since August, after the House voted to limit military involvement against Iran and Israel ousted Netanyahu, CoinDesk reported. The 10-year Treasury yield fell below 4.8% and the dollar index eased to just above 105.",
-   "caveat": "Yahoo Finance's index snapshots conflicted early in the session; the US close at 21:00 UK will settle the day.",
+   "status": "Developing",
+   "title": "US stocks close mixed, pare gains, and log weekly losses",
+   "why": "The Nasdaq closed up about 1.09% at 23,588, the S&P 500 up 0.28% at 7,066 and the Dow down 0.31% at 48,994, per Yahoo Finance data, after Reuters reported gains of up to 1.5% in the early afternoon. Yahoo said the indices fell about 2.5% to 3.2% on the week. WTI fell about 5.8% to $77 and the 10-year yield eased to about 4.88%.",
+   "caveat": "Yahoo's quoted 10-year yield (4.88%) is higher than the 'below 4.8%' reported earlier in the day.",
    "note": {
     "horizon": "intraday",
-    "read": "Falling oil eases the inflation worry behind this week's Fed hike, which helps risk assets including bitcoin.",
-    "alt": "Chicago Fed's Goolsbee said inflation progress had stalled, so the Fed may keep hiking regardless of oil.",
-    "change": "A fresh Nasdaq slide into the close, or oil rebounding on any setback in Iran talks."
+    "read": "Fading into the close shows investors are not yet confident the AI and rate selloff is over.",
+    "alt": "Weekend risk around Iran talks and the shutdown vote may simply have prompted profit-taking.",
+    "change": "A strong Monday open, or oil rebounding on any setback in Iran talks."
    },
    "sources": [
     {
@@ -76,103 +76,64 @@
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
     },
     {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000"
+     "name": "Reuters via MarketScreener",
+     "url": "https://www.marketscreener.com/news/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery-ce7850d9d98cf726"
     }
    ]
   },
   {
    "section": "BTC",
    "impact": "🟠",
-   "confidence": "High",
+   "confidence": "Medium",
    "date": "2026-12-11",
-   "status": "Outlook changed",
-   "title": "Ledger confirms Taproot key flaw and urges affected users to move funds today",
-   "why": "Ledger said Taproot (bc1p) accounts that sent bitcoin using its Bitcoin app before version 2.6.0 should be treated as at risk; bc1q, 3 and 1 addresses, receive-only Taproot accounts and recovery phrases are not affected. It advised updating to 2.6.0 and moving Taproot funds to a different account or a new seed. Galaxy Research estimated about 1,211 BTC potentially exposed and found 22 emptied addresses totalling about 1.1 BTC.",
-   "caveat": "Ledger warned users to update only through Ledger Wallet and to watch for phishing.",
+   "status": "Developing",
+   "title": "Ledger finds the same key flaw in seven more apps",
+   "why": "Ledger said its software kit generated some signature random values incorrectly, affecting Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi and Solar apps, and released fixes plus device OS updates on Friday, Cointelegraph reported. Users who signed repeatedly from one address with an affected app should move funds; recovery phrases are unaffected. Ledger has not said whether these apps saw thefts.",
+   "caveat": "Ledger told Cointelegraph the Bitcoin app flaw was fixed in a November update; its full technical report is still to come.",
    "note": {
     "horizon": "intraday",
-    "read": "A confirmed but narrow flaw: real for older Taproot users, too small at about 0.006% of supply to move the price.",
-    "alt": "Phishing campaigns exploiting the news may cause more losses than the flaw itself.",
-    "change": "Evidence of much larger losses, or a similar flaw in other wallet makers."
+    "read": "A wider but still narrow problem: it is a Ledger software issue, not a Bitcoin protocol flaw.",
+    "alt": "Phishing around the update may cause more losses than the flaw itself.",
+    "change": "Confirmed large thefts, or a similar flaw found at other wallet makers."
    },
    "sources": [
     {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711"
-    },
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin"
+    }
+   ]
+  },
+  {
+   "section": "BTC",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2026-12-11",
+   "status": "New",
+   "title": "Miner hashprice hits record low; difficulty set to drop 7% on Saturday",
+   "why": "Hashprice fell to about $21 per petahash per day, a record low and about 63% below the 2022 bear-market low, The Block reported, citing Glassnode. JPMorgan has warned miners may sell reserves; CoinWarz projects a 7.25% difficulty cut on Saturday that would give some relief.",
+   "sources": [
     {
-     "name": "Bitcoin Magazine",
-     "url": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin"
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729"
     }
    ]
   },
   {
    "section": "ZEC",
-   "impact": "🟠",
+   "impact": "🟢",
    "confidence": "High",
    "date": "2026-12-11",
-   "status": "Developing",
-   "title": "ZEC slides to about $707 after a low near $688",
-   "why": "Kraken showed ZEC at about $707 at 16:30 UK, down from $732 at the morning edition and about 5% on the day, after a low of about $688. The drop came despite NU8 going live on testnet; no Zcash-specific negative news explained it.",
+   "status": "No material change",
+   "title": "ZEC steady near $708; NU8 mainnet date still not public",
+   "why": "Kraken showed ZEC at about $708 at 21:30 UK, unchanged from the afternoon and down about 5% over 24 hours. A Zcash forum thread on NU8 scope and mainnet activation timeline appeared this evening, but no mainnet block height has been confirmed by the Zcash Foundation.",
    "sources": [
     {
      "name": "Kraken",
      "url": "https://www.kraken.com/prices/zcash"
-    }
-   ]
-  },
-  {
-   "section": "Protocol",
-   "impact": "🟠",
-   "confidence": "High",
-   "date": "2026-12-11",
-   "status": "Developing",
-   "title": "Zcash NU8 activates on public testnet; mainnet date not yet set",
-   "why": "NU8 activated at testnet block 4,726,000 at 06:13 UTC, adding hash-based 'Bonsai' signatures for transparent addresses, CoinDesk reported. The Zcash Foundation said mainnet height and node versions will be announced once final and there is nothing to install on mainnet yet. CoinDesk Research estimated about 70.6% of ZEC sits in transparent addresses; holders must move coins to new addresses to gain the protection.",
-   "caveat": "Valar Group's Dev Ojha said mainnet would follow next week; no block height has been published.",
-   "sources": [
+    },
     {
      "name": "Zcash Foundation",
      "url": "https://zfnd.org/nu8-update/"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/11/zcash-s-quantum-resistant-payment-upgrade-goes-live-on-official-testnet"
-    }
-   ]
-  },
-  {
-   "section": "ETFs",
-   "impact": "🟠",
-   "confidence": "Medium",
-   "date": "2026-12-10",
-   "status": "New",
-   "title": "US spot bitcoin ETFs post small $41 million outflow on Thursday",
-   "why": "Spot bitcoin ETFs saw about $41 million of net outflows on Thursday, ending a three-day inflow run, according to Farside data reported by Coinpaper; Fidelity's FBTC lost $41.2 million while BlackRock's IBIT took in $40.8 million. December flows are about -$607 million so far. Separately, Goldman Sachs withdrew its planned bitcoin income ETF before launch, CoinDesk reported.",
-   "sources": [
-    {
-     "name": "Coinpaper (Farside data)",
-     "url": "https://coinpaper.com/40233/bitcoin-et-fs-snap-inflow-streak-as-btc-price-crashes-below-47-000"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches"
-    }
-   ]
-  },
-  {
-   "section": "Markets",
-   "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-11",
-   "status": "New",
-   "title": "TD Cowen cuts end-2027 bitcoin forecast by 35% after quantum selloff",
-   "why": "TD Cowen cut its end-2027 bitcoin forecast to $104,038 from $159,159 and lowered Strategy's 12-month target to $180 from $260, The Block reported, saying the selloff had altered its starting point. The UK-listed Smarter Web Company target fell to £0.65 from £1.15.",
-   "sources": [
-    {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733"
     }
    ]
   },
@@ -181,45 +142,40 @@
    "impact": "🟢",
    "confidence": "Medium",
    "date": "2026-12-11",
-   "status": "No material change",
-   "title": "Senate stopgap vote still set for Friday evening",
-   "why": "No change since the morning: Majority Leader Thune scheduled a Friday evening vote on the House bill funding the government to 19 March, Yahoo News reported. Funding lapses at 05:01 UK Saturday.",
+   "status": "Outlook changed",
+   "title": "Senate advances stopgap 85-14, easing shutdown risk",
+   "why": "The Senate voted 85-14 to advance the House bill funding the government into March, which Axios said all but ensures a shutdown is avoided before the midnight US deadline (05:01 UK Saturday). Final passage and signature were still pending at publication.",
    "sources": [
     {
-     "name": "Yahoo News",
-     "url": "https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html"
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline"
     }
    ]
   }
  ],
  "explained": {
-  "title": "Why falling oil can help bitcoin",
+  "title": "What hashprice tells you",
   "body": [
-   "Oil feeds into inflation through fuel and transport costs. When oil falls sharply, markets expect inflation to cool, which lowers the odds that the central bank keeps raising rates. Lower rate expectations tend to weaken the dollar and lift assets such as tech stocks and bitcoin.",
-   "Friday showed the chain at work: Brent fell about 5.6%, the 10-year yield dipped below 4.8% and the dollar eased, while bitcoin recovered from its low. The link is loose, and Fed officials can still push back."
+   "Hashprice is what a miner earns per unit of computing power per day, here about $21 for each petahash per second. It rises with the bitcoin price and fees and falls as difficulty rises or the block reward halves.",
+   "When hashprice is very low, weaker miners may sell coins to pay power bills, adding supply. A difficulty cut, like the one expected on Saturday, raises each remaining miner's share and eases the squeeze."
   ]
  },
  "investigating": [
-  "Did Friday's rebound bring ETF inflows back? Farside's Friday flow table, due Monday morning UK, will show it.",
-  "When does Zcash NU8 activate on mainnet? A block height from the Zcash Foundation or in a Zebra or zcashd release would settle it.",
-  "Is the Ledger flaw wider than Galaxy's 1,211 BTC estimate? Clarke's full report or new loss reports would answer it."
+  "When does Zcash NU8 activate on mainnet? A block height from the Zcash Foundation or in a Zebra or zcashd release would settle it. The Zcash forum could not be opened from here this evening, so this edition relies on the Foundation's page.",
+  "Did Friday's moves bring ETF inflows back? Farside's Friday flow table, due Monday morning UK, will show it.",
+  "Have any of the seven newly named Ledger apps seen thefts? Ledger's promised technical report would answer it."
  ],
  "corrections": [],
  "ahead": [
   {
-   "when": "Fri 11 Dec 21:00 UK",
-   "impact": "🟠",
-   "what": "US stock market close"
-  },
-  {
-   "when": "Fri 11 Dec (US evening)",
-   "impact": "🟠",
-   "what": "Senate final vote on the House stopgap funding bill"
-  },
-  {
    "when": "Sat 12 Dec 05:01 UK",
-   "impact": "🟠",
-   "what": "US government funding lapses without a signed bill"
+   "impact": "🟢",
+   "what": "US funding deadline; stopgap expected to pass"
+  },
+  {
+   "when": "Sat 12 Dec",
+   "impact": "🟢",
+   "what": "Bitcoin mining difficulty adjustment (about -7% projected)"
   },
   {
    "when": "Mon 14 Dec 00:00 UK",
@@ -247,5 +203,5 @@
    "what": "Bank of England rate decision"
   }
  ],
- "id": "2026-12-11-1631"
+ "id": "2026-12-11-2131"
 }
