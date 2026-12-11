@@ -1,5 +1,35 @@
 [
 {
+"id": "41942fafa6a000d6",
+"title": "Grant Application - Build Halo Lab: Hands-on Halo 2 and Orchard Exercises",
+"link": "https://forum.zcashcommunity.com/t/grant-application-build-halo-lab-hands-on-halo-2-and-orchard-exercises/60064",
+"published": "2026-12-11T17:26:30Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-11T17:37:11Z"
+},
+{
+"id": "0deec542025757fb",
+"title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch",
+"link": "https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin",
+"published": "2026-12-11T17:15:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-11T17:37:11Z"
+},
+{
+"id": "75762fc8136d4edb",
+"title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+"link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-11T17:05:44Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T17:37:11Z"
+},
+{
 "id": "be57417436823e1b",
 "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
 "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
@@ -5778,6 +5808,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-04T18:37:08Z"
+},
+{
+"id": "62496b2db1339ced",
+"title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+"published": "2026-11-20T15:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-11T17:37:11Z"
 },
 {
 "id": "b31d9867d890f456",
