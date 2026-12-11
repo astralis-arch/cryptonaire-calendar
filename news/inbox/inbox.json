@@ -1,5 +1,15 @@
 [
 {
+"id": "cf3bca68e4f576ca",
+"title": "Anthropic warns it may be unable to stop AI from deploying itself",
+"link": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-11T03:51:23Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T04:07:10Z"
+},
+{
 "id": "1afbad7373decfd8",
 "title": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
 "link": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
@@ -5438,16 +5448,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-04T04:37:14Z"
-},
-{
-"id": "e270e511a8f3c98c",
-"title": "NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report",
-"link": "https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research",
-"published": "2026-12-04T03:25:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-04T03:37:18Z"
 },
 {
 "id": "7d4f77f99c89df88",
