@@ -1,5 +1,25 @@
 [
 {
+"id": "4dffbcc873802e18",
+"title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
+"link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
+"published": "2026-12-11T11:35:15Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T11:37:09Z"
+},
+{
+"id": "80e598c9a0b48933",
+"title": "THORChain proposal offers nodes a way to turn away illicit funds",
+"link": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-11T11:08:00Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T11:37:09Z"
+},
+{
 "id": "bb6c14c2ff044f0f",
 "title": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
 "link": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
@@ -6008,6 +6028,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-08T11:49:32Z"
+},
+{
+"id": "523fcaffe803342d",
+"title": "Bitcoin Optech Newsletter #430",
+"link": "https://bitcoinops.org/en/newsletters/2026/11/06/",
+"published": "2026-11-06T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-11T11:37:09Z"
 },
 {
 "id": "0224349908e0b1c1",
