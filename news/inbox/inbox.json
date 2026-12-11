@@ -1,5 +1,115 @@
 [
 {
+"id": "1173b5625eb624cb",
+"title": "Bitcoin Price Slides Below $47,000 Overnight After Wall Street’s Worst Day Since November",
+"link": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-below-47000",
+"published": "2026-12-11T14:01:22Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-11T14:07:10Z"
+},
+{
+"id": "a0d92b05860068f7",
+"title": "Zebra 8.0.0-rc.1",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0-rc.1",
+"published": "2026-12-11T14:00:31Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-11T14:07:10Z"
+},
+{
+"id": "a28531260dc275de",
+"title": "zebra-utils-v11.1.1",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-utils-v11.1.1",
+"published": "2026-12-11T13:57:43Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-11T14:07:10Z"
+},
+{
+"id": "27df1efe71e39bf4",
+"title": "zebra-state-v21.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-state-v21.0.0",
+"published": "2026-12-11T13:57:41Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-11T14:07:10Z"
+},
+{
+"id": "667a3c0bab43b48f",
+"title": "zebra-script-v19.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-script-v19.0.0",
+"published": "2026-12-11T13:57:39Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-11T14:07:10Z"
+},
+{
+"id": "8519d299cade9db4",
+"title": "zebra-rpc-v24.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-rpc-v24.0.0",
+"published": "2026-12-11T13:57:38Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-11T14:07:10Z"
+},
+{
+"id": "8127f8a8066acf80",
+"title": "zebra-node-services-v18.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-node-services-v18.0.0",
+"published": "2026-12-11T13:57:36Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-11T14:07:10Z"
+},
+{
+"id": "46d0d78d8fbd296d",
+"title": "zebra-network-v20.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-network-v20.0.0",
+"published": "2026-12-11T13:57:34Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-11T14:07:10Z"
+},
+{
+"id": "6150a7c68451c349",
+"title": "zebra-consensus-v23.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-consensus-v23.0.0",
+"published": "2026-12-11T13:57:33Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-11T14:07:10Z"
+},
+{
+"id": "15ecf5a59c4c6281",
+"title": "zebra-chain-v19.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-chain-v19.0.0",
+"published": "2026-12-11T13:57:31Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-11T14:07:10Z"
+},
+{
+"id": "1df069ff6170538d",
+"title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
+"link": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
+"published": "2026-12-11T13:33:44Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T14:07:10Z"
+},
+{
 "id": "18330edb028a8c19",
 "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
 "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5378,36 +5488,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-04T14:37:10Z"
-},
-{
-"id": "11ada4761656106d",
-"title": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
-"link": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
-"published": "2026-12-04T13:59:19Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T14:07:09Z"
-},
-{
-"id": "0c8be8b8588bf3e7",
-"title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
-"link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-04T13:49:00Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T14:07:09Z"
-},
-{
-"id": "fcb49762fd4c219b",
-"title": "TD Cowen Says Quantum Risk Is Real, but Bitcoin Has Not Been Broken",
-"link": "https://bitcoinmagazine.com/news/td-cowen-quantum-risk-bitcoin-not-broken",
-"published": "2026-12-04T13:45:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-04T14:07:09Z"
 },
 {
 "id": "7d4f77f99c89df88",
