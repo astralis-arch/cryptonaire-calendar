@@ -1,5 +1,35 @@
 [
 {
+"id": "c074024f0d33515b",
+"title": "Lawmakers Push $2 Billion for NSA After Classified Briefings on AI and Encryption",
+"link": "https://bitcoinmagazine.com/news/lawmakers-push-2-billion-for-nsa",
+"published": "2026-12-11T15:30:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-11T15:37:10Z"
+},
+{
+"id": "324270f81b9c26cd",
+"title": "Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
+"link": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included",
+"published": "2026-12-11T15:24:33Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T15:37:10Z"
+},
+{
+"id": "35ddfb0aa0461c94",
+"title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+"link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+"published": "2026-12-11T15:03:37Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T15:37:10Z"
+},
+{
 "id": "08fd639f25e5be31",
 "title": "Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design",
 "link": "https://bitcoinmagazine.com/news/block-xyz-speeds-up-post-quantum",
@@ -5710,6 +5740,16 @@
 "first_seen": "2026-12-07T12:37:10Z"
 },
 {
+"id": "2120f68b597f2294",
+"title": "Bitcoin Optech Newsletter #433",
+"link": "https://bitcoinops.org/en/newsletters/2026/11/27/",
+"published": "2026-11-27T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-11T15:37:10Z"
+},
+{
 "id": "e6520a247e2b33f9",
 "title": "Financial Policy Committee Record – November 2026",
 "link": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
@@ -5810,6 +5850,26 @@
 "first_seen": "2026-12-04T17:07:10Z"
 },
 {
+"id": "b31d9867d890f456",
+"title": "Waller, Opening Remarks",
+"link": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
+"published": "2026-11-20T13:25:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-11T15:37:10Z"
+},
+{
+"id": "cf7a4b242930c0a0",
+"title": "Zcon7 Recap",
+"link": "https://zfnd.org/zcon7-recap/",
+"published": "2026-11-20T12:46:49Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-11T15:37:10Z"
+},
+{
 "id": "c768e98272503ad2",
 "title": "Bitcoin Core 30.5",
 "link": "https://github.com/bitcoin/bitcoin/releases/tag/v30.5",
@@ -5828,6 +5888,16 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-08T19:37:10Z"
+},
+{
+"id": "e3ce744aff580e24",
+"title": "Bitcoin Optech Newsletter #432",
+"link": "https://bitcoinops.org/en/newsletters/2026/11/20/",
+"published": "2026-11-20T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-11T15:37:10Z"
 },
 {
 "id": "241d9c35f2a8e1cf",
