@@ -1,5 +1,45 @@
 [
 {
+"id": "d70c14369f0a07c6",
+"title": "Grant Application - Zallet Reliability Engineering and Zebra Release Verification ($10,000)",
+"link": "https://forum.zcashcommunity.com/t/grant-application-zallet-reliability-engineering-and-zebra-release-verification-10-000/60067",
+"published": "2026-12-11T18:01:44Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-11T18:07:11Z"
+},
+{
+"id": "730acd21e09fc6da",
+"title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+"link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+"published": "2026-12-11T17:51:22Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T18:07:11Z"
+},
+{
+"id": "dfc3a13ae56b341f",
+"title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+"link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-11T17:43:44Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T18:07:11Z"
+},
+{
+"id": "c77315c360991d76",
+"title": "The Forge Report #006: Finding Our Rhythm",
+"link": "https://forum.zcashcommunity.com/t/the-forge-report-006-finding-our-rhythm/60065",
+"published": "2026-12-11T17:40:56Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-11T18:07:11Z"
+},
+{
 "id": "41942fafa6a000d6",
 "title": "Grant Application - Build Halo Lab: Hands-on Halo 2 and Orchard Exercises",
 "link": "https://forum.zcashcommunity.com/t/grant-application-build-halo-lab-hands-on-halo-2-and-orchard-exercises/60064",
@@ -5458,76 +5498,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-04T18:37:08Z"
-},
-{
-"id": "2faf7900ed965d1a",
-"title": "CFTC sets out public-interest test for prediction markets",
-"link": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-04T17:48:49Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T18:07:10Z"
-},
-{
-"id": "24b14885fb6993ca",
-"title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
-"link": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
-"published": "2026-12-04T17:36:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T18:07:10Z"
-},
-{
-"id": "0ab0b8b59d8114da",
-"title": "Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi",
-"link": "https://bitcoinmagazine.com/news/open-source-bitcoin-mining-lab-nairobi",
-"published": "2026-12-04T17:30:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-04T17:37:11Z"
-},
-{
-"id": "9636ff37fa747f2b",
-"title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
-"link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-04T17:18:57Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T17:37:11Z"
-},
-{
-"id": "de217c20ba902392",
-"title": "Strategy (MSTR), Strive (ASST) Slide Again As Bitcoin Flirts with Below $50,000",
-"link": "https://bitcoinmagazine.com/markets/crypto-stocks-strategy-strive-slide",
-"published": "2026-12-04T17:18:36Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-04T17:37:11Z"
-},
-{
-"id": "a557843c428e27ce",
-"title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-"link": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
-"published": "2026-12-04T17:11:04Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T17:37:11Z"
-},
-{
-"id": "de73e3d12a67f359",
-"title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
-"link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-04T17:02:57Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T17:37:11Z"
 },
 {
 "id": "a337a577e64b8d88",
