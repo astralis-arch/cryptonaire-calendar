@@ -1,5 +1,15 @@
 [
 {
+"id": "65684cc501b5cea9",
+"title": "Ledger finds seven more apps affected by private key vulnerability",
+"link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-11T19:59:39Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T20:07:10Z"
+},
+{
 "id": "c6aeeed83e5cf017",
 "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
 "link": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
@@ -258,6 +268,16 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-11T15:07:20Z"
+},
+{
+"id": "d9d52034c9a9a4bd",
+"title": "NU8 updates",
+"link": "https://forum.zcashcommunity.com/t/nu8-updates/60063",
+"published": "2026-12-11T14:51:55Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-11T20:07:10Z"
 },
 {
 "id": "1db1c7fa75d5821d",
@@ -5520,26 +5540,6 @@
 "first_seen": "2026-12-04T20:07:11Z"
 },
 {
-"id": "ac7713f21ddd0ce6",
-"title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
-"link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
-"published": "2026-12-04T19:15:59Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T19:37:16Z"
-},
-{
-"id": "6f5f34edb4cd89a3",
-"title": "Cryptographer Adam Back Speaks on Bitcoin’s Post-Quantum Plan",
-"link": "https://bitcoinmagazine.com/videos/cryptographer-adam-back-speaks-on-bitcoins-post-quantum-plan",
-"published": "2026-12-04T18:22:08Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-04T19:37:16Z"
-},
-{
 "id": "5cc0a6390efb12d1",
 "title": "ZIP proposal: Amber, quantum recoverability for transparent funds (zips#1508)",
 "link": "https://forum.zcashcommunity.com/t/zip-proposal-amber-quantum-recoverability-for-transparent-funds-zips-1508/59912",
@@ -6028,16 +6028,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-05T01:07:10Z"
-},
-{
-"id": "9c459691928d5f6a",
-"title": "Bitcoin Optech Newsletter #431",
-"link": "https://bitcoinops.org/en/newsletters/2026/11/13/",
-"published": "2026-11-13T00:00:00Z",
-"source": "Bitcoin Optech",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-12-04T19:37:16Z"
 },
 {
 "id": "82ba770a292c7512",
