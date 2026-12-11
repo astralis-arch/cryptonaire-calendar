@@ -1,5 +1,25 @@
 [
 {
+"id": "c6aeeed83e5cf017",
+"title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
+"link": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
+"published": "2026-12-11T19:29:53Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T19:37:09Z"
+},
+{
+"id": "6256d5536e711417",
+"title": "Cook, Continuous Improvement in Financial Stability Analysis",
+"link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+"published": "2026-12-11T19:15:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-11T19:37:09Z"
+},
+{
 "id": "17539a931d1ddde4",
 "title": "ZCG application: Shielded Zcash on Trezor Safe 7, with post-quantum Bonsai addresses",
 "link": "https://forum.zcashcommunity.com/t/zcg-application-shielded-zcash-on-trezor-safe-7-with-post-quantum-bonsai-addresses/60070",
@@ -5508,16 +5528,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-04T19:37:16Z"
-},
-{
-"id": "928d192134844c98",
-"title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
-"link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
-"published": "2026-12-04T18:44:59Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T19:07:17Z"
 },
 {
 "id": "6f5f34edb4cd89a3",
