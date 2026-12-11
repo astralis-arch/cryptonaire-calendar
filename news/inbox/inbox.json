@@ -1,5 +1,25 @@
 [
 {
+"id": "1afbad7373decfd8",
+"title": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
+"link": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
+"published": "2026-12-11T03:06:42Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T03:07:10Z"
+},
+{
+"id": "ad515daafdcbd7c7",
+"title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
+"link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-11T02:43:27Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T03:07:10Z"
+},
+{
 "id": "246bec356ca540a0",
 "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
 "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5430,16 +5450,6 @@
 "first_seen": "2026-12-04T03:37:18Z"
 },
 {
-"id": "ce86788a492624a9",
-"title": "Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals",
-"link": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
-"published": "2026-12-04T02:39:51Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-04T03:07:09Z"
-},
-{
 "id": "7d4f77f99c89df88",
 "title": "Bitcoin Optech Newsletter #434",
 "link": "https://bitcoinops.org/en/newsletters/2026/12/04/",
@@ -6018,16 +6028,6 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-04T10:37:10Z"
-},
-{
-"id": "0224349908e0b1c1",
-"title": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
-"published": "2026-11-05T16:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-04T03:07:09Z"
 },
 {
 "id": "26d3012260db32ae",
