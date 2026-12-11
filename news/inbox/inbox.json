@@ -1,5 +1,25 @@
 [
 {
+"id": "addc3d8b02c41ee6",
+"title": "Ledger says Bitcoin Taproot flaw was patched in November",
+"link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-11T11:52:08Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T12:07:11Z"
+},
+{
+"id": "cd93bd8aa8fa6290",
+"title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
+"link": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+"published": "2026-12-11T11:45:59Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T12:07:11Z"
+},
+{
 "id": "4dffbcc873802e18",
 "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
 "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
@@ -5438,26 +5458,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-04T12:07:11Z"
-},
-{
-"id": "d787c9296bef8603",
-"title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
-"link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
-"published": "2026-12-04T11:31:59Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T11:37:11Z"
-},
-{
-"id": "e2d017d9b2bc118d",
-"title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-"link": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
-"published": "2026-12-04T11:20:46Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T11:37:11Z"
 },
 {
 "id": "7d4f77f99c89df88",
