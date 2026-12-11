@@ -1,5 +1,25 @@
 [
 {
+"id": "37d67a254195a0f2",
+"title": "Ledger Confirms Flaw in Older Bitcoin App Can Expose Taproot Keys, Galaxy Says 1,211 BTC At Risk",
+"link": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+"published": "2026-12-11T14:26:59Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-11T14:37:10Z"
+},
+{
+"id": "f530306f6d63492d",
+"title": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
+"link": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
+"published": "2026-12-11T14:02:30Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T14:37:10Z"
+},
+{
 "id": "1173b5625eb624cb",
 "title": "Bitcoin Price Slides Below $47,000 Overnight After Wall Street’s Worst Day Since November",
 "link": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-below-47000",
