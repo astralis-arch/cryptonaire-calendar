@@ -1,5 +1,15 @@
 [
 {
+"id": "bb6c14c2ff044f0f",
+"title": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
+"link": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
+"published": "2026-12-11T11:02:33Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T11:07:13Z"
+},
+{
 "id": "b430ca2312bddf79",
 "title": "Live news: oil slides 4% as bitcoin trades around $48,000",
 "link": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
@@ -18,6 +28,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-11T10:07:10Z"
+},
+{
+"id": "5bd9fe3f9af5e3b0",
+"title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+"link": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
+"published": "2026-12-11T10:01:56Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T11:07:13Z"
 },
 {
 "id": "6715e7bab148a08d",
@@ -5420,76 +5440,6 @@
 "first_seen": "2026-12-04T11:37:11Z"
 },
 {
-"id": "0f25b973d5180718",
-"title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
-"link": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
-"published": "2026-12-04T11:01:10Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T11:07:09Z"
-},
-{
-"id": "401ef496a940a570",
-"title": "Live news: Bitcoin tests $50,000 as OpenAI revenue report sparks global tech selloff",
-"link": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
-"published": "2026-12-04T11:00:12Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T11:07:09Z"
-},
-{
-"id": "da1f101d8789c499",
-"title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
-"link": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-04T10:54:21Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T11:07:09Z"
-},
-{
-"id": "4f638bd45c841042",
-"title": "Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle",
-"link": "https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140",
-"published": "2026-12-04T10:52:21Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T11:07:09Z"
-},
-{
-"id": "d96bc9e38b0e626b",
-"title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
-"link": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
-"published": "2026-12-04T10:45:01Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T11:07:09Z"
-},
-{
-"id": "16a3fd395f1e02ab",
-"title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
-"link": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
-"published": "2026-12-04T10:36:15Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T10:37:10Z"
-},
-{
-"id": "6d873e0e9df8ff3a",
-"title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
-"link": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
-"published": "2026-12-04T10:27:10Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T10:37:10Z"
-},
-{
 "id": "7d4f77f99c89df88",
 "title": "Bitcoin Optech Newsletter #434",
 "link": "https://bitcoinops.org/en/newsletters/2026/12/04/",
@@ -6058,16 +6008,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-08T11:49:32Z"
-},
-{
-"id": "523fcaffe803342d",
-"title": "Bitcoin Optech Newsletter #430",
-"link": "https://bitcoinops.org/en/newsletters/2026/11/06/",
-"published": "2026-11-06T00:00:00Z",
-"source": "Bitcoin Optech",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-12-04T10:37:10Z"
 },
 {
 "id": "0224349908e0b1c1",
