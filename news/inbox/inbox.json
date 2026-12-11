@@ -1,5 +1,25 @@
 [
 {
+"id": "10cba39197f2b877",
+"title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
+"link": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-11T12:41:31Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T13:07:14Z"
+},
+{
+"id": "d664d4d2bc5100f2",
+"title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
+"link": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
+"published": "2026-12-11T12:37:49Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T13:07:14Z"
+},
+{
 "id": "1955df98edfa502d",
 "title": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
 "link": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse",
@@ -5410,16 +5430,6 @@
 "first_seen": "2026-12-04T13:37:09Z"
 },
 {
-"id": "faa3bfe3725b46ea",
-"title": "Metaplanet Opens Door to Selling 15% of Its Bitcoin, Drops 100,000 BTC Goal",
-"link": "https://bitcoinmagazine.com/news/metaplanet-sell-15-percent-bitcoin",
-"published": "2026-12-04T13:02:01Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-04T13:07:10Z"
-},
-{
 "id": "c52eaf8e5fec4bbb",
 "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
 "link": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5428,56 +5438,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-04T13:37:09Z"
-},
-{
-"id": "4a98c164c61c5f15",
-"title": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI",
-"link": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
-"published": "2026-12-04T12:39:57Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T13:07:10Z"
-},
-{
-"id": "2b83ef5e6a3bf45e",
-"title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
-"link": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-04T12:38:40Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T13:07:10Z"
-},
-{
-"id": "6b4e1bc2f2219d03",
-"title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-"link": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
-"published": "2026-12-04T12:27:35Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T12:37:19Z"
-},
-{
-"id": "2080d81b4589b8d9",
-"title": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
-"link": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
-"published": "2026-12-04T12:17:26Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T12:37:19Z"
-},
-{
-"id": "7d4f77f99c89df88",
-"title": "Bitcoin Optech Newsletter #434",
-"link": "https://bitcoinops.org/en/newsletters/2026/12/04/",
-"published": "2026-12-04T00:00:00Z",
-"source": "Bitcoin Optech",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-12-04T13:07:10Z"
 },
 {
 "id": "c8a6634c1832f65b",
