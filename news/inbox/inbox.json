@@ -1,5 +1,35 @@
 [
 {
+"id": "17539a931d1ddde4",
+"title": "ZCG application: Shielded Zcash on Trezor Safe 7, with post-quantum Bonsai addresses",
+"link": "https://forum.zcashcommunity.com/t/zcg-application-shielded-zcash-on-trezor-safe-7-with-post-quantum-bonsai-addresses/60070",
+"published": "2026-12-11T18:52:01Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-11T19:07:09Z"
+},
+{
+"id": "aa6af4b7a60157c1",
+"title": "US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act",
+"link": "https://bitcoinmagazine.com/news/us-regulators-push-2027-crypto",
+"published": "2026-12-11T18:40:20Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-11T19:07:09Z"
+},
+{
+"id": "85fbf6f65ad1a4de",
+"title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
+"published": "2026-12-11T18:39:21Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T19:07:09Z"
+},
+{
 "id": "95c9062be4afed26",
 "title": "NU8 Scope and Mainnet Activation Timeline",
 "link": "https://forum.zcashcommunity.com/t/nu8-scope-and-mainnet-activation-timeline/60069",
@@ -5758,6 +5788,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-04T23:07:09Z"
+},
+{
+"id": "da9cc5ebd5f30535",
+"title": "Cook, The U.S. Economy in Global Context",
+"link": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
+"published": "2026-11-20T17:15:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-11T19:07:09Z"
 },
 {
 "id": "62496b2db1339ced",
