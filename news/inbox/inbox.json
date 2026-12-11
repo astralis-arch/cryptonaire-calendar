@@ -1,5 +1,15 @@
 [
 {
+"id": "320a9a21732ccb3e",
+"title": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches",
+"link": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches",
+"published": "2026-12-11T06:06:46Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-11T06:37:10Z"
+},
+{
 "id": "672ba649299492a5",
 "title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
 "link": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
@@ -5458,16 +5468,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-04T07:07:10Z"
-},
-{
-"id": "52ece0dc2cf77ada",
-"title": "Could someone steal your bitcoin without your keys? The math behind the NSA warning",
-"link": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
-"published": "2026-12-04T06:05:43Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T06:07:11Z"
 },
 {
 "id": "ea76324fee0a4323",
