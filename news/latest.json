@@ -1,44 +1,66 @@
 {
- "generated": "2026-12-12T16:31:00Z",
+ "generated": "2026-12-12T21:31:00Z",
  "mood": "calm",
  "briefing": {
   "developments": [
-   "Bitcoin climbed to about $48,160 on Kraken, up about 1.3% since the morning edition and about $1,700 above the line for a record tenth straight weekly loss.",
-   "US spot bitcoin ETFs lost a net $197.2 million on Friday, a second day of outflows, CoinDesk reported.",
-   "ZEC gave back part of its overnight gain, slipping to about $731 from about $744 this morning."
+   "US spot bitcoin ETFs took in a net $570.9 million this week, ending a six-week outflow streak despite Friday's losses, The Block reported from SoSoValue data.",
+   "Bitcoin held near $47,900 on Kraken, a touch below the afternoon's $48,160 but about $1,400 above the line for a record tenth straight weekly loss.",
+   "Deposits in bitcoin staking protocol Babylon fell 92% in 17 days after Kraken withdrew about 33,000 BTC and ended its staking service, CoinDesk reported."
   ],
-  "changed": "A quiet Saturday with a modest lift for bitcoin and a small dip for ZEC. No markets-moving data or policy news landed; the picture is the same as this morning, with bitcoin a little further from the losing-streak line.",
-  "question": "Is the rebound real demand, or futures buying that thin weekend trading can unwind before Sunday's close?",
+  "changed": "The fund-flow picture looks better than this afternoon suggested: Friday's outflows came after three strong inflow days, leaving the week clearly positive. Prices barely moved in a quiet Saturday evening.",
+  "question": "Can bitcoin hold above about $46,490 through Sunday to end the nine-week losing streak?",
   "watch": "Bitcoin's weekly close at midnight UK, Sunday into Monday."
  },
  "lead": {
-  "headline": "Bitcoin pushes towards $48,000 as losing streak looks set to snap",
-  "standfirst": "Bitcoin rose to about $48,160 in quiet Saturday trading, putting it on course to end a run of nine straight weekly losses if it holds into Sunday night.",
+  "headline": "Bitcoin funds end six-week exodus with $571 million weekly inflow",
+  "standfirst": "US spot bitcoin ETFs drew a net $570.9 million this week, their first weekly inflow since October, even after two days of outflows at the end of the week.",
   "body": [
-   "Bitcoin traded at about $48,160 on Kraken at 16:30 UK on Saturday, up about 1.3% from the morning edition and near its 24-hour high of about $48,260, Kraken data showed.",
-   "A weekly close above about $46,490 on Sunday would end a nine-week losing streak and mark the first weekly gain since early October, CoinDesk reported. A close below would be the longest run of weekly losses on record.",
-   "CoinDesk said the rebound was led by derivatives: on Binance, buyer-initiated perpetual futures trades exceeded seller-initiated ones by $176.5 million, while spot trading showed $40 million more selling than buying.",
-   "Fund flows remained weak. US spot bitcoin ETFs had $197.2 million of net outflows on Friday, a second straight day, CoinDesk reported, taking December's outflows to about $800 million after a record $6.2 billion in November.",
-   "ZEC slipped to about $731 on Kraken, below this morning's $744, after Friday night's rise. Zcash's NU8 upgrade, which brings post-quantum addresses, still has no confirmed mainnet date."
+   "US spot bitcoin exchange-traded funds recorded net inflows of $570.9 million in the week to Friday, ending a six-week run of outflows that had drained about $7.78 billion, The Block reported, citing SoSoValue data.",
+   "The gains came early in the week, with inflows of $213.9 million on Monday, $418.1 million on Tuesday and $177.1 million on Wednesday. Thursday saw $41.1 million leave and Friday $197.2 million, led by Fidelity's FBTC and BlackRock's IBIT, according to The Block.",
+   "US spot ether ETFs had a net outflow of $21.8 million, their eleventh straight negative week, The Block said.",
+   "Bitcoin traded at about $47,900 on Kraken at 21:30 UK on Saturday, slightly below the afternoon's $48,160 and within a 24-hour range of about $46,540 to $48,260. A weekly close above about $46,490 on Sunday night would end nine straight weekly losses, CoinDesk has reported.",
+   "Elsewhere, deposits in Babylon, an early bitcoin staking protocol, fell to a record low of $194 million from $2.48 billion on 25 November after Kraken withdrew an estimated 33,000 BTC, CoinDesk reported. ZEC eased to about $726."
   ]
  },
- "headline": "A quiet Saturday: bitcoin rose to about $48,160 and is on course to end its nine-week losing streak, though the gain is futures-led and ETFs saw another $197 million leave on Friday. ZEC eased to about $731.",
- "spoken": "Cryptonaire Post, afternoon edition. A quiet Saturday. Bitcoin is about forty-eight thousand one hundred dollars, up just over one percent since this morning, and about seventeen hundred dollars above the line that would mean a record tenth losing week. CoinDesk says the bounce came mainly from futures buying, while spot traders sold. US bitcoin funds saw about two hundred million dollars leave on Friday, a second day of outflows. Zcash eased to about seven hundred and thirty. Watch bitcoin's weekly close at midnight on Sunday. Information only, not advice.",
+ "headline": "Bitcoin funds took in $571 million this week, ending a six-week outflow streak, while bitcoin held near $47,900 heading into Sunday's weekly close. A quiet evening otherwise; ZEC eased to about $726.",
+ "spoken": "Cryptonaire Post, evening edition. A quiet Saturday night with one better-than-expected number. US bitcoin funds took in about five hundred and seventy million dollars this week, ending six weeks of outflows, despite losses on Thursday and Friday. Bitcoin is about forty-seven thousand nine hundred dollars, little changed since this afternoon and about fourteen hundred dollars above the line that would mean a record tenth losing week. Zcash eased to about seven hundred and twenty-six. Watch bitcoin's weekly close at midnight on Sunday. Information only, not advice.",
  "stories": [
+  {
+   "section": "ETFs",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2026-12-12",
+   "status": "Outlook changed",
+   "title": "Spot bitcoin ETFs post $571 million weekly inflow, ending six-week outflow run",
+   "why": "The Block, using SoSoValue data, put the week's net inflow at $570.9 million: Monday +$213.9 million, Tuesday +$418.1 million, Wednesday +$177.1 million, Thursday -$41.1 million, Friday -$197.2 million. The six-week streak it ends had drained about $7.78 billion. This changes the afternoon's read: Friday's outflow came at the end of a net positive week, not a fresh run of selling.",
+   "caveat": "The afternoon edition cited CoinDesk putting December's outflows at about $800 million; that may include the first days of December from the previous losing week, so the two figures are not necessarily in conflict.",
+   "note": {
+    "horizon": "swing",
+    "read": "Fund buyers came back early in the week on the dip, then stepped aside as prices bounced, which looks like cautious dip-buying rather than a return of steady demand.",
+    "alt": "One week of inflows after a $7.8 billion drain can be rebalancing or short-covering by funds rather than new conviction.",
+    "change": "A second positive week, or a return to daily outflows on Monday and Tuesday."
+   },
+   "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+    }
+   ]
+  },
   {
    "section": "BTC",
    "impact": "🔴",
    "confidence": "High",
    "date": "2026-12-12",
    "status": "Developing",
-   "title": "Bitcoin climbs to about $48,160, clear of the losing-streak line",
-   "why": "Kraken showed about $48,160 at 16:30 UK, up about 1.3% from $47,540 at the morning edition, with a 24-hour range of about $46,360 to $48,260. CoinDesk puts the weekly-close line at about $46,490: above it ends a nine-week losing streak; below it sets a record. The new evidence is that the bounce has held through the European day.",
-   "caveat": "CoinDesk now gives the line as $46,492; earlier editions used about $46,400 from earlier reports. Weekend volumes are thin.",
+   "title": "Bitcoin holds near $47,900 going into Sunday's weekly close",
+   "why": "Kraken showed about $47,910 at 21:30 UK, down about 0.5% from $48,160 at the afternoon edition, within a 24-hour range of about $46,540 to $48,260. That is about $1,400 above the roughly $46,490 line CoinDesk gives for ending a nine-week losing streak. The new evidence is that the bounce held into the evening with little giveback.",
+   "caveat": "Weekend volumes are thin, and the afternoon's CoinDesk report said the rebound was led by futures rather than spot buying.",
    "note": {
     "horizon": "intraday",
-    "read": "Relief going into the weekly close, helped by shorts covering, with sellers waiting at higher levels; QCP names $50,000 as the next key level, per CoinDesk.",
-    "alt": "A thin weekend market can be moved by a few large orders and can reverse just as fast.",
-    "change": "A drop back under about $47,000 before Sunday night, or a push through $50,000."
+    "read": "Price is parked below $48,000 waiting for the weekly close; a quiet hold so far.",
+    "alt": "Thin Sunday trading can bring sharp moves either way, especially if futures positions unwind.",
+    "change": "A fall under about $47,000 before Sunday night, or a break above $48,300, the 24-hour high."
    },
    "sources": [
     {
@@ -52,44 +74,23 @@
    ]
   },
   {
-   "section": "ETFs",
-   "impact": "🟠",
-   "confidence": "Medium",
-   "date": "2026-12-11",
-   "status": "New",
-   "title": "Spot bitcoin ETFs lose $197 million on Friday, second day of outflows",
-   "why": "US spot bitcoin ETFs had $197.2 million of net outflows on Friday, CoinDesk reported, taking December to about $800 million out after November's record $6.2 billion. It answers this morning's open question: Friday's price bounce did not bring fund money back.",
-   "note": {
-    "horizon": "swing",
-    "read": "The rebound lacks the steady fund buying that drove earlier rallies, so it rests on traders rather than investors.",
-    "alt": "Year-end rebalancing and tax-related selling can weigh on flows regardless of outlook.",
-    "change": "A run of inflow days next week."
-   },
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
-    }
-   ]
-  },
-  {
-   "section": "BTC",
-   "impact": "🟠",
+   "section": "DeFi",
+   "impact": "🟢",
    "confidence": "Medium",
    "date": "2026-12-12",
    "status": "New",
-   "title": "Bounce led by futures buyers while spot traders sold",
-   "why": "On Binance, buyer-initiated bitcoin perpetual futures trades exceeded seller-initiated ones by $176.5 million, while spot showed $40 million more selling than buying, CoinDesk reported. A futures-led move tends to be less durable than one backed by spot demand.",
+   "title": "Babylon bitcoin staking deposits plunge 92% as Kraken exits",
+   "why": "Babylon's deposits fell from $2.48 billion on 25 November to a record low of $194 million on Saturday, per DefiLlama data cited by CoinDesk. Kraken withdrew an estimated 33,000 BTC and closed its bitcoin staking service after Babylon proposed ending bitcoin staking by year-end. It marks a retreat from one of the main ways to earn yield on BTC.",
    "note": {
-    "horizon": "intraday",
-    "read": "Leverage, not fresh cash, is doing the lifting.",
-    "alt": "Spot selling on one exchange may not reflect the wider market.",
-    "change": "Spot buying overtaking selling across major venues."
+    "horizon": "longer",
+    "read": "Bitcoin yield products are shrinking as the protocol changes course, not because of a hack or loss of funds.",
+    "alt": "Much of the dollar drop also reflects the lower BTC price.",
+    "change": "Babylon's governance rejecting the proposal, or a new home for the withdrawn BTC."
    },
    "sources": [
     {
      "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
+     "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits"
     }
    ]
   },
@@ -98,9 +99,9 @@
    "impact": "🟢",
    "confidence": "High",
    "date": "2026-12-12",
-   "status": "Developing",
-   "title": "ZEC eases to about $731 after overnight rise",
-   "why": "Kraken showed ZEC at about $731 at 16:30 UK, down about 2% from $744 at the morning edition, within a 24-hour range of about $693 to $749. No new NU8 mainnet date has been published; the wallet test of post-quantum addresses reported this morning remains testnet-only.",
+   "status": "No material change",
+   "title": "ZEC eases to about $726",
+   "why": "Kraken showed ZEC at about $726 at 21:30 UK, down about 1% from $731 at the afternoon edition, within a 24-hour range of about $708 to $749. Still no confirmed NU8 mainnet date.",
    "sources": [
     {
      "name": "Kraken",
@@ -109,32 +110,47 @@
    ]
   },
   {
-   "section": "Markets",
+   "section": "ZEC",
    "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-11",
+   "confidence": "Low",
+   "date": "2026-12-12",
    "status": "New",
-   "title": "Scaramucci says bitcoin could fall into the low $30,000s",
-   "why": "SkyBridge Capital founder Anthony Scaramucci told Bloomberg on Friday that capitulation could take bitcoin into the low $30,000s, Cointelegraph reported. It is one investor's view, not a forecast we endorse, but shows how bearish some large holders have become.",
+   "title": "New beginner Zcash wallet 'Wizard' announced on community forum",
+   "why": "A developer posted Wizard, a private payments app for Zcash aimed at non-technical users, on the Zcash Community Forum, saying it is out for Android, macOS and Windows with iPhone coming. It is a single forum post and has not been reviewed by an outlet; treat it as background only.",
    "sources": [
     {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report"
+     "name": "Zcash Community Forum",
+     "url": "https://forum.zcashcommunity.com/t/wizard-a-zcash-wallet-for-regular-people/60094"
+    }
+   ]
+  },
+  {
+   "section": "Beyond",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-12",
+   "status": "New",
+   "title": "Australian app Bamboo freezes withdrawals with $18.5 million stuck",
+   "why": "Bamboo suspended withdrawals and trading after a service provider went insolvent, leaving about 10,600 customers as unsecured creditors, CoinDesk reported; administrators FTI Consulting hold a first creditors' meeting on 22 December. A reminder of custody risk when an app, not the customer, holds legal title to coins.",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo"
     }
    ]
   }
  ],
  "explained": {
-  "title": "Why futures-led rallies are watched carefully",
+  "title": "Daily flows versus weekly flows",
   "body": [
-   "Perpetual futures let traders bet on bitcoin with borrowed money. When buyers there are more aggressive than in the spot market, prices can rise without anyone actually buying and holding more coins.",
-   "Those positions can be closed just as quickly, so a rally built on futures can fade if leverage unwinds. A rise backed by spot buying or fund inflows is usually seen as sturdier."
+   "ETF flows are reported day by day, and a bad Friday can dominate the headlines. Adding up the week gives a fairer picture: this week two losing days followed three strong ones, so the week was still clearly positive.",
+   "Watching the weekly total, and whether it stays positive for several weeks in a row, is a steadier way to judge whether fund demand is returning."
   ]
  },
  "investigating": [
-  "Did Saturday's expected mining difficulty cut (about 7% projected) happen? A block explorer's adjustment record would confirm it; no reputable outlet had reported it at publication.",
-  "When does Zcash NU8 activate on mainnet? A block height from the Zcash Foundation or in a Zebra or zcashd release would settle it.",
-  "Does the losing streak end? The Sunday close on Kraken or CoinDesk's report on Monday morning will answer it."
+  "Does the losing streak end? The Sunday close on Kraken, or CoinDesk's report on Monday morning, will answer it.",
+  "Did Saturday's expected mining difficulty cut happen? A block explorer's adjustment record would confirm it; no reputable outlet had reported it at publication.",
+  "When does Zcash NU8 activate on mainnet? A block height from the Zcash Foundation or a Zebra or zcashd release would settle it."
  ],
  "corrections": [],
  "ahead": [
@@ -174,5 +190,5 @@
    "what": "Quarterly BTC options and futures expiry"
   }
  ],
- "id": "2026-12-12-1631"
+ "id": "2026-12-12-2131"
 }
