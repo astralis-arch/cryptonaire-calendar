@@ -1,5 +1,15 @@
 [
 {
+"id": "ced58d2e782d132e",
+"title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+"link": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+"published": "2026-12-12T16:55:48Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-12T17:07:08Z"
+},
+{
 "id": "96e3d7f792770e12",
 "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
 "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
@@ -5318,16 +5328,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-05T17:07:11Z"
-},
-{
-"id": "d7b7c78dacda5fea",
-"title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-"link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
-"published": "2026-12-05T16:10:48Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-05T16:37:09Z"
 },
 {
 "id": "5c685d9e5389a86e",
