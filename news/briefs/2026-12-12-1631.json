@@ -1,0 +1,96 @@
+{
+  "generated": "2026-12-12T16:31:00Z",
+  "mood": "calm",
+  "briefing": {
+    "developments": [
+      "Bitcoin climbed to about $48,160 on Kraken, up about 1.3% since the morning edition and about $1,700 above the line for a record tenth straight weekly loss.",
+      "US spot bitcoin ETFs lost a net $197.2 million on Friday, a second day of outflows, CoinDesk reported.",
+      "ZEC gave back part of its overnight gain, slipping to about $731 from about $744 this morning."
+    ],
+    "changed": "A quiet Saturday with a modest lift for bitcoin and a small dip for ZEC. No markets-moving data or policy news landed; the picture is the same as this morning, with bitcoin a little further from the losing-streak line.",
+    "question": "Is the rebound real demand, or futures buying that thin weekend trading can unwind before Sunday's close?",
+    "watch": "Bitcoin's weekly close at midnight UK, Sunday into Monday."
+  },
+  "lead": {
+    "headline": "Bitcoin pushes towards $48,000 as losing streak looks set to snap",
+    "standfirst": "Bitcoin rose to about $48,160 in quiet Saturday trading, putting it on course to end a run of nine straight weekly losses if it holds into Sunday night.",
+    "body": [
+      "Bitcoin traded at about $48,160 on Kraken at 16:30 UK on Saturday, up about 1.3% from the morning edition and near its 24-hour high of about $48,260, Kraken data showed.",
+      "A weekly close above about $46,490 on Sunday would end a nine-week losing streak and mark the first weekly gain since early October, CoinDesk reported. A close below would be the longest run of weekly losses on record.",
+      "CoinDesk said the rebound was led by derivatives: on Binance, buyer-initiated perpetual futures trades exceeded seller-initiated ones by $176.5 million, while spot trading showed $40 million more selling than buying.",
+      "Fund flows remained weak. US spot bitcoin ETFs had $197.2 million of net outflows on Friday, a second straight day, CoinDesk reported, taking December's outflows to about $800 million after a record $6.2 billion in November.",
+      "ZEC slipped to about $731 on Kraken, below this morning's $744, after Friday night's rise. Zcash's NU8 upgrade, which brings post-quantum addresses, still has no confirmed mainnet date."
+    ]
+  },
+  "headline": "A quiet Saturday: bitcoin rose to about $48,160 and is on course to end its nine-week losing streak, though the gain is futures-led and ETFs saw another $197 million leave on Friday. ZEC eased to about $731.",
+  "spoken": "Cryptonaire Post, afternoon edition. A quiet Saturday. Bitcoin is about forty-eight thousand one hundred dollars, up just over one percent since this morning, and about seventeen hundred dollars above the line that would mean a record tenth losing week. CoinDesk says the bounce came mainly from futures buying, while spot traders sold. US bitcoin funds saw about two hundred million dollars leave on Friday, a second day of outflows. Zcash eased to about seven hundred and thirty. Watch bitcoin's weekly close at midnight on Sunday. Information only, not advice.",
+  "stories": [
+    {
+      "section": "BTC", "impact": "🔴", "confidence": "High", "date": "2026-12-12", "status": "Developing",
+      "title": "Bitcoin climbs to about $48,160, clear of the losing-streak line",
+      "why": "Kraken showed about $48,160 at 16:30 UK, up about 1.3% from $47,540 at the morning edition, with a 24-hour range of about $46,360 to $48,260. CoinDesk puts the weekly-close line at about $46,490: above it ends a nine-week losing streak; below it sets a record. The new evidence is that the bounce has held through the European day.",
+      "caveat": "CoinDesk now gives the line as $46,492; earlier editions used about $46,400 from earlier reports. Weekend volumes are thin.",
+      "note": {"horizon": "intraday", "read": "Relief going into the weekly close, helped by shorts covering, with sellers waiting at higher levels; QCP names $50,000 as the next key level, per CoinDesk.", "alt": "A thin weekend market can be moved by a few large orders and can reverse just as fast.", "change": "A drop back under about $47,000 before Sunday night, or a push through $50,000."},
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"},
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"}
+      ]
+    },
+    {
+      "section": "ETFs", "impact": "🟠", "confidence": "Medium", "date": "2026-12-11", "status": "New",
+      "title": "Spot bitcoin ETFs lose $197 million on Friday, second day of outflows",
+      "why": "US spot bitcoin ETFs had $197.2 million of net outflows on Friday, CoinDesk reported, taking December to about $800 million out after November's record $6.2 billion. It answers this morning's open question: Friday's price bounce did not bring fund money back.",
+      "note": {"horizon": "swing", "read": "The rebound lacks the steady fund buying that drove earlier rallies, so it rests on traders rather than investors.", "alt": "Year-end rebalancing and tax-related selling can weigh on flows regardless of outlook.", "change": "A run of inflow days next week."},
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"}
+      ]
+    },
+    {
+      "section": "BTC", "impact": "🟠", "confidence": "Medium", "date": "2026-12-12", "status": "New",
+      "title": "Bounce led by futures buyers while spot traders sold",
+      "why": "On Binance, buyer-initiated bitcoin perpetual futures trades exceeded seller-initiated ones by $176.5 million, while spot showed $40 million more selling than buying, CoinDesk reported. A futures-led move tends to be less durable than one backed by spot demand.",
+      "note": {"horizon": "intraday", "read": "Leverage, not fresh cash, is doing the lifting.", "alt": "Spot selling on one exchange may not reflect the wider market.", "change": "Spot buying overtaking selling across major venues."},
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"}
+      ]
+    },
+    {
+      "section": "ZEC", "impact": "🟢", "confidence": "High", "date": "2026-12-12", "status": "Developing",
+      "title": "ZEC eases to about $731 after overnight rise",
+      "why": "Kraken showed ZEC at about $731 at 16:30 UK, down about 2% from $744 at the morning edition, within a 24-hour range of about $693 to $749. No new NU8 mainnet date has been published; the wallet test of post-quantum addresses reported this morning remains testnet-only.",
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"}
+      ]
+    },
+    {
+      "section": "Markets", "impact": "🟢", "confidence": "Medium", "date": "2026-12-11", "status": "New",
+      "title": "Scaramucci says bitcoin could fall into the low $30,000s",
+      "why": "SkyBridge Capital founder Anthony Scaramucci told Bloomberg on Friday that capitulation could take bitcoin into the low $30,000s, Cointelegraph reported. It is one investor's view, not a forecast we endorse, but shows how bearish some large holders have become.",
+      "sources": [
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report"}
+      ]
+    }
+  ],
+  "explained": {
+    "title": "Why futures-led rallies are watched carefully",
+    "body": [
+      "Perpetual futures let traders bet on bitcoin with borrowed money. When buyers there are more aggressive than in the spot market, prices can rise without anyone actually buying and holding more coins.",
+      "Those positions can be closed just as quickly, so a rally built on futures can fade if leverage unwinds. A rise backed by spot buying or fund inflows is usually seen as sturdier."
+    ]
+  },
+  "investigating": [
+    "Did Saturday's expected mining difficulty cut (about 7% projected) happen? A block explorer's adjustment record would confirm it; no reputable outlet had reported it at publication.",
+    "When does Zcash NU8 activate on mainnet? A block height from the Zcash Foundation or in a Zebra or zcashd release would settle it.",
+    "Does the losing streak end? The Sunday close on Kraken or CoinDesk's report on Monday morning will answer it."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Mon 14 Dec 00:00 UK", "impact": "🟠", "what": "Weekly close: below about $46,490 would be a record tenth straight weekly loss"},
+    {"when": "Mon 14 Dec", "impact": "🟢", "what": "Coinbase starts moving ZEC and other older coins to single-use keys"},
+    {"when": "Week of 14 Dec (date TBC)", "impact": "🟠", "what": "Zcash NU8 mainnet activation (planned)"},
+    {"when": "Wed 16 Dec 07:00 UK", "impact": "🟢", "what": "UK CPI (November)"},
+    {"when": "Thu 17 Dec 12:00 UK", "impact": "🟠", "what": "Bank of England rate decision"},
+    {"when": "Thu 17 Dec 13:15 UK", "impact": "🟢", "what": "ECB rate decision"},
+    {"when": "Fri 25 Dec 08:00 UK", "impact": "🔴", "what": "Quarterly BTC options and futures expiry"}
+  ]
+}
