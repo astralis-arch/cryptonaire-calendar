@@ -1,5 +1,15 @@
 [
 {
+"id": "5aabf08c215ed321",
+"title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+"link": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+"published": "2026-12-12T17:43:48Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-12T18:07:09Z"
+},
+{
 "id": "9f73aec9b3cd2462",
 "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
 "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
@@ -5288,26 +5298,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-05T19:37:09Z"
-},
-{
-"id": "3fea09f015696301",
-"title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
-"link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-"published": "2026-12-05T17:56:00Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-05T18:07:08Z"
-},
-{
-"id": "0ae2de932d22bbe7",
-"title": "Zecwear: a watch-only Zcash companion for Wear OS (viewing key, no spending key)",
-"link": "https://forum.zcashcommunity.com/t/zecwear-a-watch-only-zcash-companion-for-wear-os-viewing-key-no-spending-key/59933",
-"published": "2026-12-05T17:41:38Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-05T18:07:08Z"
 },
 {
 "id": "5c685d9e5389a86e",
