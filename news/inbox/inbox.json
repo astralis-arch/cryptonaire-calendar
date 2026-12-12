@@ -1,5 +1,15 @@
 [
 {
+"id": "811b2e174c1380a1",
+"title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
+"link": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+"published": "2026-12-11T23:38:01Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-12T00:07:09Z"
+},
+{
 "id": "5613232662868b79",
 "title": "US lawmaker moves to block CFTC’s prediction market framework",
 "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5360,26 +5370,6 @@
 "first_seen": "2026-12-05T00:07:17Z"
 },
 {
-"id": "3f593d2d92cef39d",
-"title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
-"link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
-"published": "2026-12-04T23:08:22Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-04T23:37:10Z"
-},
-{
-"id": "b7bbfec9a19959ef",
-"title": "UTXO Management Just Locked Bitcoin in a Post-Quantum Vault",
-"link": "https://bitcoinmagazine.com/videos/utxo-management-just-locked-bitcoin-in-a-post-quantum-vault",
-"published": "2026-12-04T22:00:06Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-04T23:37:10Z"
-},
-{
 "id": "5c685d9e5389a86e",
 "title": "Federal Reserve Board announces approval of application by First Bancorp",
 "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
@@ -5638,6 +5628,16 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-08T22:07:11Z"
+},
+{
+"id": "137217fbade893d4",
+"title": "Federal Reserve announces College Fed Challenge winners",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+"published": "2026-11-20T21:15:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-12T00:07:09Z"
 },
 {
 "id": "da9cc5ebd5f30535",
