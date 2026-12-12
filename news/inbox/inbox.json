@@ -1,5 +1,15 @@
 [
 {
+"id": "9f73aec9b3cd2462",
+"title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+"link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+"published": "2026-12-12T17:16:39Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-12T17:37:09Z"
+},
+{
 "id": "ced58d2e782d132e",
 "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
 "link": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
@@ -5298,36 +5308,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-05T18:07:08Z"
-},
-{
-"id": "8c6c897f6bbf1e61",
-"title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-"link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
-"published": "2026-12-05T17:01:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-05T17:07:11Z"
-},
-{
-"id": "5f0b07371bdf7782",
-"title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
-"link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
-"published": "2026-12-05T16:46:36Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-05T17:07:11Z"
-},
-{
-"id": "19e10b89b0850c53",
-"title": "[Grant idea] Shielded Evidence Attestations — verifiable evidence bundles anchored in Zcash shielded memos",
-"link": "https://forum.zcashcommunity.com/t/grant-idea-shielded-evidence-attestations-verifiable-evidence-bundles-anchored-in-zcash-shielded-memos/59928",
-"published": "2026-12-05T16:40:13Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-05T17:07:11Z"
 },
 {
 "id": "5c685d9e5389a86e",
