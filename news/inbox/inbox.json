@@ -1,5 +1,15 @@
 [
 {
+"id": "60ee3adc4e962c63",
+"title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+"link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+"published": "2026-12-12T15:01:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-12T15:07:10Z"
+},
+{
 "id": "0b43e715358dfc29",
 "title": "Exploring Verifiable Quantum Entropy for Zcash: Wallet Security, Key Generation and Cryptographic Infrastructure",
 "link": "https://forum.zcashcommunity.com/t/exploring-verifiable-quantum-entropy-for-zcash-wallet-security-key-generation-and-cryptographic-infrastructure/60088",
