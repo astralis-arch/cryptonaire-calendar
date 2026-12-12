@@ -1,5 +1,15 @@
 [
 {
+"id": "c4be1165f9b942d5",
+"title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
+"link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
+"published": "2026-12-12T05:40:00Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-12T06:07:10Z"
+},
+{
 "id": "215250a5c30c9acc",
 "title": "Try post-quantum transparent addresses on Testnet with ZKool 6.40.0-rc.1",
 "link": "https://forum.zcashcommunity.com/t/try-post-quantum-transparent-addresses-on-testnet-with-zkool-6-40-0-rc-1/60078",
@@ -5758,16 +5768,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-07T20:07:12Z"
-},
-{
-"id": "9ea03567012702e4",
-"title": "Jefferson, New Technology, Old Questions: Productivity Puzzles and the Macroeconomy",
-"link": "https://www.federalreserve.gov/newsevents/speech/jefferson20261113a.htm",
-"published": "2026-11-14T00:00:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-05T06:07:09Z"
 },
 {
 "id": "4532bcae0da2463f",
