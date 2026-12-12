@@ -1,53 +1,49 @@
 {
- "generated": "2026-12-11T21:31:00Z",
- "mood": "mixed",
+ "generated": "2026-12-12T06:31:00Z",
+ "mood": "calm",
  "briefing": {
   "developments": [
-   "Wall Street closed mixed: the Nasdaq rose about 1.1% and the S&P 500 0.3% while the Dow slipped 0.3%, after paring bigger midday gains, and all three posted weekly losses of roughly 2.5% to 3%.",
-   "Ledger found seven more device apps (including Kaspa, Qtum, Babylon Vault and Core) with the same signature flaw behind its Bitcoin Taproot issue, and released fixes on Friday.",
-   "The Senate advanced the House stopgap 85-14, which Axios said all but ensures a US government shutdown is avoided."
+   "Bitcoin edged up overnight to about $47,540 on Kraken, from $46,680 at the evening edition, moving away from the line for a record tenth straight weekly loss.",
+   "ZEC rose about 5% to roughly $744, as a Zcash wallet released a testnet version with post-quantum transparent addresses, a feature that arrives with the NU8 upgrade.",
+   "The Senate passed the stopgap funding bill 82-14, funding the US government to 19 March and averting a shutdown."
   ],
-  "changed": "Little moved in the evening. Bitcoin is near $46,680 on Kraken, against $46,740 at the afternoon edition, and ZEC near $708, against $707. Stocks gave back part of their midday rally into the close. The Ledger story widened beyond bitcoin, and shutdown risk eased.",
-  "question": "Can bitcoin hold above about $46,400 into Sunday's weekly close and avoid a record tenth straight weekly loss?",
-  "watch": "Bitcoin's weekly close at midnight UK on Sunday into Monday, after Saturday's expected mining difficulty drop."
+  "changed": "A calm night with a mild lift. Bitcoin is up about 1.8% and ZEC about 5% since the evening edition, and the shutdown risk has gone. No new macro data landed; it is a weekend.",
+  "question": "Can bitcoin keep above about $46,400 until Sunday's weekly close, or does thin weekend trading give the gain back?",
+  "watch": "Bitcoin's weekly close at midnight UK Sunday into Monday."
  },
  "lead": {
-  "headline": "Bitcoin flat into the weekend as Wall Street ends a bruising week",
-  "standfirst": "Bitcoin held near $46,700 as US stocks closed mixed on Friday, leaving the coin just above the line for a record run of weekly losses.",
+  "headline": "Bitcoin edges up overnight as Washington averts a shutdown",
+  "standfirst": "Bitcoin rose to about $47,500 in quiet Asia trading after the US Senate passed a stopgap funding bill, lifting it clear of the level that would mark a record losing streak.",
   "body": [
-   "Bitcoin traded at about $46,680 on Kraken at 21:30 UK on Friday, almost unchanged from the afternoon and down about 0.4% over 24 hours, after an intraday low of about $45,620.",
-   "US stocks closed mixed. The Nasdaq rose about 1.1% and the S&P 500 about 0.3%, while the Dow fell about 0.3%, Yahoo Finance data showed. Reuters had reported bigger gains in the early afternoon as oil slumped and AI selling paused. All three indices fell between about 2.5% and 3.2% on the week. WTI crude fell nearly 6% to about $77.",
-   "Rate fears linger. Cointelegraph reported CME FedWatch odds of a further quarter-point Fed hike in January at 73.5%, up from 65.3% a week earlier.",
-   "Miners are under strain. The Block reported Glassnode data putting hashprice at a record low of about $21 per petahash per day, with CoinWarz projecting a 7.25% drop in mining difficulty on Saturday.",
-   "Ledger said seven more of its device apps shared the flaw behind its Taproot key issue and released fixes. In Washington, the Senate advanced a stopgap funding bill 85-14, easing shutdown risk. Bitcoin needs a Sunday close above about $46,400 to avoid a record tenth straight weekly loss, CoinDesk and Bitcoin Magazine have said."
+   "Bitcoin traded at about $47,540 on Kraken at 06:30 UK on Saturday, up about 1.8% from Friday evening and close to its 24-hour high of about $47,720, Kraken data showed.",
+   "The Senate passed the House stopgap bill by 82 votes to 14 late on Friday, extending most federal funding at current levels until 19 March, Business Today and CNBC reported. The bill went to President Trump for signature, removing the risk of a shutdown that could have delayed US data releases.",
+   "Bitcoin needs a Sunday close above about $46,400 to avoid a record tenth straight weekly loss, CoinDesk and Bitcoin Magazine have said. The coin is now roughly $1,100 above that line.",
+   "ZEC rose about 5% overnight to about $744 on Kraken. A Zcash wallet, ZKool, published a testnet-only release candidate on Friday night letting users receive and spend coins at post-quantum transparent addresses, a feature that comes with the NU8 upgrade. NU8 is active on testnet; no mainnet date has been confirmed.",
+   "Elsewhere, The Block reported that a Washington state judge ruled Coinbase's staking service was not a securities offering, dismissing the state's case."
   ]
  },
- "headline": "A quiet evening: bitcoin held near $46,680 and ZEC near $708 as US stocks closed mixed after a losing week. Ledger widened its key-flaw warning to seven more apps, and the Senate moved to avert a shutdown.",
- "spoken": "Cryptonaire Post, evening edition. A quiet evening. Bitcoin is about forty-six thousand seven hundred dollars, barely changed since the afternoon, and Zcash about seven hundred and eight. US stocks closed mixed, with the Nasdaq up about one percent but all three main indices down roughly three percent on the week. Ledger said seven more of its device apps had the same signing flaw as its Bitcoin Taproot issue, and released fixes. The Senate advanced the stopgap funding bill, easing shutdown fears. Watch bitcoin's weekly close at midnight on Sunday: below about forty-six thousand four hundred would be a record tenth losing week. Information only, not advice.",
+ "headline": "A calm night: bitcoin rose to about $47,540 and ZEC to about $744, while the Senate passed a stopgap that funds the US government to 19 March. Bitcoin now sits about $1,100 above the line for a record tenth losing week.",
+ "spoken": "Cryptonaire Post, morning edition. A calm night with a small lift. Bitcoin is about forty-seven thousand five hundred dollars, up nearly two percent since last night, and Zcash about seven hundred and forty-four, up about five percent. The US Senate passed the stopgap funding bill, so the government is funded until the nineteenth of March and there is no shutdown. A Zcash wallet released a test version with post-quantum addresses ahead of the NU8 upgrade, which still has no mainnet date. Watch bitcoin's weekly close at midnight on Sunday: below about forty-six thousand four hundred would be a record tenth losing week. Information only, not advice.",
  "stories": [
   {
    "section": "BTC",
    "impact": "🔴",
    "confidence": "High",
-   "date": "2026-12-11",
-   "status": "No material change",
-   "title": "Bitcoin flat near $46,680 into the weekend",
-   "why": "Kraken showed about $46,680 at 21:30 UK, against $46,740 at the afternoon edition, with a 24-hour range of about $45,620 to $47,520. Cointelegraph cited QCP saying a loss of $45,000 could bring the $41,000 area into focus, and CryptoQuant's realised price at about $51,400, well above the market.",
-   "caveat": "Outlets give slightly different weekly-close lines ($46,400 Bitcoin Magazine, $46,492 CoinDesk).",
+   "date": "2026-12-12",
+   "status": "Developing",
+   "title": "Bitcoin edges up to about $47,540 overnight",
+   "why": "Kraken showed about $47,540 at 06:30 UK, up about 1.8% from $46,680 at the evening edition, with a 24-hour range of about $45,620 to $47,720. That puts it roughly $1,100 above the roughly $46,400 weekly-close line that CoinDesk and Bitcoin Magazine say would mark a record tenth straight losing week. Ether rose in step to about $1,460.",
+   "caveat": "Weekend and Asia-session volumes are thin, so overnight moves often reverse.",
    "note": {
-    "horizon": "swing",
-    "read": "Bitcoin ignored the Nasdaq's 1% bounce, which suggests weak demand rather than fresh selling; the weekly close is the next real test.",
-    "alt": "Thin weekend trading could move price either way without much news.",
-    "change": "A Sunday close above $48,000, or a break below the $45,000 level analysts flagged."
+    "horizon": "intraday",
+    "read": "A relief lift as one weekend risk (the shutdown) was removed, not evidence that demand has returned.",
+    "alt": "Short sellers covering ahead of the weekly close could explain the move on its own.",
+    "change": "Holding above $47,000 into Sunday night, or a slide back under $46,400."
    },
    "sources": [
     {
      "name": "Kraken",
      "url": "https://www.kraken.com/prices/bitcoin"
-    },
-    {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound"
     },
     {
      "name": "CoinDesk",
@@ -56,84 +52,54 @@
    ]
   },
   {
-   "section": "Macro",
+   "section": "Policy",
    "impact": "🟠",
    "confidence": "High",
    "date": "2026-12-11",
-   "status": "Developing",
-   "title": "US stocks close mixed, pare gains, and log weekly losses",
-   "why": "The Nasdaq closed up about 1.09% at 23,588, the S&P 500 up 0.28% at 7,066 and the Dow down 0.31% at 48,994, per Yahoo Finance data, after Reuters reported gains of up to 1.5% in the early afternoon. Yahoo said the indices fell about 2.5% to 3.2% on the week. WTI fell about 5.8% to $77 and the 10-year yield eased to about 4.88%.",
-   "caveat": "Yahoo's quoted 10-year yield (4.88%) is higher than the 'below 4.8%' reported earlier in the day.",
+   "status": "Outlook changed",
+   "title": "Senate passes stopgap 82-14; government funded to 19 March",
+   "why": "The Senate passed the House bill 82-14 late on Friday, extending most funding at current levels to 19 March and sending it to the President, Business Today and CNBC reported. That removes the risk of delayed US data and SEC work over the holidays, but sets up another deadline in March.",
+   "caveat": "Reports seen at publication said the bill was sent for signature; the signing itself was not confirmed in them.",
    "note": {
-    "horizon": "intraday",
-    "read": "Fading into the close shows investors are not yet confident the AI and rate selloff is over.",
-    "alt": "Weekend risk around Iran talks and the shutdown vote may simply have prompted profit-taking.",
-    "change": "A strong Monday open, or oil rebounding on any setback in Iran talks."
+    "horizon": "swing",
+    "read": "One less source of risk-off noise into year-end.",
+    "alt": "Markets had largely priced this in after Friday's 85-14 procedural vote.",
+    "change": "Any surprise veto or delay in signing."
    },
    "sources": [
     {
-     "name": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/world/us/story/us-shutdown-crisis-averted-but-for-how-long-trumps-funding-deal-sets-up-another-march-deadline-572749-2026-12-12"
     },
     {
-     "name": "Reuters via MarketScreener",
-     "url": "https://www.marketscreener.com/news/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery-ce7850d9d98cf726"
-    }
-   ]
-  },
-  {
-   "section": "BTC",
-   "impact": "🟠",
-   "confidence": "Medium",
-   "date": "2026-12-11",
-   "status": "Developing",
-   "title": "Ledger finds the same key flaw in seven more apps",
-   "why": "Ledger said its software kit generated some signature random values incorrectly, affecting Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi and Solar apps, and released fixes plus device OS updates on Friday, Cointelegraph reported. Users who signed repeatedly from one address with an affected app should move funds; recovery phrases are unaffected. Ledger has not said whether these apps saw thefts.",
-   "caveat": "Ledger told Cointelegraph the Bitcoin app flaw was fixed in a November update; its full technical report is still to come.",
-   "note": {
-    "horizon": "intraday",
-    "read": "A wider but still narrow problem: it is a Ledger software issue, not a Bitcoin protocol flaw.",
-    "alt": "Phishing around the update may cause more losses than the flaw itself.",
-    "change": "Confirmed large thefts, or a similar flaw found at other wallet makers."
-   },
-   "sources": [
-    {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin"
-    }
-   ]
-  },
-  {
-   "section": "BTC",
-   "impact": "🟠",
-   "confidence": "Medium",
-   "date": "2026-12-11",
-   "status": "New",
-   "title": "Miner hashprice hits record low; difficulty set to drop 7% on Saturday",
-   "why": "Hashprice fell to about $21 per petahash per day, a record low and about 63% below the 2022 bear-market low, The Block reported, citing Glassnode. JPMorgan has warned miners may sell reserves; CoinWarz projects a 7.25% difficulty cut on Saturday that would give some relief.",
-   "sources": [
-    {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729"
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
     }
    ]
   },
   {
    "section": "ZEC",
-   "impact": "🟢",
-   "confidence": "High",
-   "date": "2026-12-11",
-   "status": "No material change",
-   "title": "ZEC steady near $708; NU8 mainnet date still not public",
-   "why": "Kraken showed ZEC at about $708 at 21:30 UK, unchanged from the afternoon and down about 5% over 24 hours. A Zcash forum thread on NU8 scope and mainnet activation timeline appeared this evening, but no mainnet block height has been confirmed by the Zcash Foundation.",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2026-12-12",
+   "status": "Developing",
+   "title": "ZEC up about 5% as a wallet tests post-quantum addresses",
+   "why": "Kraken showed ZEC at about $744 at 06:30 UK, up about 5% from $708 at the evening edition, with a 24-hour range of about $688 to $746. The ZKool wallet published a testnet-only release candidate letting seed-phrase users receive and spend coins at post-quantum transparent addresses, which come with NU8; NU8 is live on testnet only, and no mainnet block height has been confirmed.",
+   "caveat": "No outlet has tied the overnight price move to the wallet release; the two are reported side by side, not as cause and effect.",
+   "note": {
+    "horizon": "swing",
+    "read": "Visible progress on quantum readiness keeps NU8 in focus for ZEC.",
+    "alt": "ZEC is volatile and the bounce may simply retrace Friday's 5% fall.",
+    "change": "A confirmed NU8 mainnet date, or a reversal back under $700."
+   },
    "sources": [
     {
      "name": "Kraken",
      "url": "https://www.kraken.com/prices/zcash"
     },
     {
-     "name": "Zcash Foundation",
-     "url": "https://zfnd.org/nu8-update/"
+     "name": "Zcash Community Forum",
+     "url": "https://forum.zcashcommunity.com/t/try-post-quantum-transparent-addresses-on-testnet-with-zkool-6-40-0-rc-1/60078"
     }
    ]
   },
@@ -142,36 +108,46 @@
    "impact": "🟢",
    "confidence": "Medium",
    "date": "2026-12-11",
-   "status": "Outlook changed",
-   "title": "Senate advances stopgap 85-14, easing shutdown risk",
-   "why": "The Senate voted 85-14 to advance the House bill funding the government into March, which Axios said all but ensures a shutdown is avoided before the midnight US deadline (05:01 UK Saturday). Final passage and signature were still pending at publication.",
+   "status": "New",
+   "title": "Washington judge rules Coinbase staking is not a securities offering",
+   "why": "An administrative law judge in Washington state dismissed the state's charges against Coinbase's staking service, including a $4 million fine, ending a dispute of about three and a half years, The Block reported. It is another state-level win for staking after earlier dropped cases in Vermont and New Jersey.",
    "sources": [
     {
-     "name": "Axios",
-     "url": "https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline"
+     "name": "The Block",
+     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016"
+    }
+   ]
+  },
+  {
+   "section": "BTC",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-11",
+   "status": "Developing",
+   "title": "Ledger Taproot flaw exposure put at about 1,211 BTC",
+   "why": "Galaxy Research estimated that about 1,211 BTC, around 0.006% of supply, sat at Taproot addresses exposed by the flaw in Ledger Bitcoin app versions older than 2.6.0, The Block reported. Legacy and SegWit addresses and recovery phrases are unaffected.",
+   "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016"
     }
    ]
   }
  ],
  "explained": {
-  "title": "What hashprice tells you",
+  "title": "What a post-quantum address is",
   "body": [
-   "Hashprice is what a miner earns per unit of computing power per day, here about $21 for each petahash per second. It rises with the bitcoin price and fees and falls as difficulty rises or the block reward halves.",
-   "When hashprice is very low, weaker miners may sell coins to pay power bills, adding supply. A difficulty cut, like the one expected on Saturday, raises each remaining miner's share and eases the squeeze."
+   "Today's bitcoin and Zcash transparent addresses rely on signatures that a large enough quantum computer could, in theory, break, letting someone spend coins once a public key is visible.",
+   "A post-quantum address uses a different kind of signature thought to resist such machines. Zcash plans to add them with NU8; coins have to be moved to the new addresses to benefit, which is why wallets are testing them first."
   ]
  },
  "investigating": [
-  "When does Zcash NU8 activate on mainnet? A block height from the Zcash Foundation or in a Zebra or zcashd release would settle it. The Zcash forum could not be opened from here this evening, so this edition relies on the Foundation's page.",
-  "Did Friday's moves bring ETF inflows back? Farside's Friday flow table, due Monday morning UK, will show it.",
-  "Have any of the seven newly named Ledger apps seen thefts? Ledger's promised technical report would answer it."
+  "When does Zcash NU8 activate on mainnet? A block height from the Zcash Foundation or in a Zebra or zcashd release would settle it.",
+  "Did Saturday's expected mining difficulty cut (about 7% projected by CoinWarz) happen? A block explorer's adjustment record would confirm it; the one we use could not be reached from here this morning.",
+  "Did Friday's moves bring ETF inflows back? Farside's Friday flow table, due Monday morning UK, will show it."
  ],
  "corrections": [],
  "ahead": [
-  {
-   "when": "Sat 12 Dec 05:01 UK",
-   "impact": "🟢",
-   "what": "US funding deadline; stopgap expected to pass"
-  },
   {
    "when": "Sat 12 Dec",
    "impact": "🟢",
@@ -201,7 +177,17 @@
    "when": "Thu 17 Dec 12:00 UK",
    "impact": "🟠",
    "what": "Bank of England rate decision"
+  },
+  {
+   "when": "Thu 17 Dec 13:15 UK",
+   "impact": "🟢",
+   "what": "ECB rate decision"
+  },
+  {
+   "when": "Fri 25 Dec 08:00 UK",
+   "impact": "🔴",
+   "what": "Quarterly BTC options and futures expiry"
   }
  ],
- "id": "2026-12-11-2131"
+ "id": "2026-12-12-0631"
 }
