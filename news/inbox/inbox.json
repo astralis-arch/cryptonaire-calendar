@@ -10,6 +10,26 @@
 "first_seen": "2026-12-12T15:07:10Z"
 },
 {
+"id": "2649e484661a2498",
+"title": "Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose",
+"link": "https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose",
+"published": "2026-12-12T15:00:16Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-12T15:37:11Z"
+},
+{
+"id": "939e16617b7573ed",
+"title": "A 'Darwinian market' is coming, and Fed is the reason",
+"link": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+"published": "2026-12-12T15:00:00Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-12T15:37:11Z"
+},
+{
 "id": "0b43e715358dfc29",
 "title": "Exploring Verifiable Quantum Entropy for Zcash: Wallet Security, Key Generation and Cryptographic Infrastructure",
 "link": "https://forum.zcashcommunity.com/t/exploring-verifiable-quantum-entropy-for-zcash-wallet-security-key-generation-and-cryptographic-infrastructure/60088",
