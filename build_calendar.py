@@ -9,13 +9,13 @@ NY, LDN, UTC = ZoneInfo("America/New_York"), ZoneInfo("Europe/London"), ZoneInfo
 E = []  # (tier, title, date 'YYYY-MM-DD', 'HH:MM' or None for all-day, tz, minutes, note)
 def add(tier, title, d, t=None, tz=LDN, mins=30, note=""): E.append((tier, title, d, t, tz, mins, note))
 
-# --- US Fed (federalreserve.gov, checked 15 Nov 2026). Decision 14:00 ET, presser 14:30 ET.
+# --- US Fed (federalreserve.gov, checked 13 Dec 2026). Decision 14:00 ET, presser 14:30 ET.
 # 2027 calendar revised Oct 2026: seven rate meetings (Nov replaces Dec) + an Oct strategy meeting with no rate vote.
-for d, sep in [("2026-12-09",1),("2027-01-27",0),("2027-03-17",0),("2027-04-28",0),("2027-06-09",0),
-               ("2027-07-28",0),("2027-09-15",0),("2027-11-17",0)]:
+for d, sep in [("2026-12-09",1),("2027-01-27",0),("2027-03-17",1),("2027-04-28",0),("2027-06-09",1),
+               ("2027-07-28",0),("2027-09-15",1),("2027-11-17",1)]:
     add("🔴", "FOMC rate decision" + (" + projections" if sep else ""), d, "14:00", NY, 60,
         "Statement 14:00 ET, Chair press conference usually 14:30 ET." + (" Includes dot plot (SEP)." if sep else
-        (" Which 2027 meetings carry projections (SEP) is not yet published." if d >= "2027" else "")))
+        ""))
 add("🟢", "FOMC strategy meeting (no rate vote)", "2027-10-27", None, NY, 0,
     "Fed's 26-27 Oct 2027 meeting is a monetary policy strategy meeting; no rate decision expected. Watch for framework changes.")
 # FOMC minutes: published 3 weeks after each meeting, 14:00 ET (expected, not on Fed page yet)
@@ -65,7 +65,7 @@ add("🟢", "FCA crypto authorisation window closes", "2027-02-28", None, note="
 add("🟠", "FCA crypto regime goes live", "2027-10-25", None, note="New UK rules for exchanges/custodians. Platforms without authorisation may restrict UK users.")
 # --- Crypto structural
 add("🟢", "BTC halving (estimate ~Apr 2028)", "2028-04-15", None, note="Block 1,050,000. Date is an estimate and will drift; v1 will track it from block height.")
-add("🟢", "ZEC: no confirmed upgrade dates", "2026-11-10", None, note="NU7 went live 5 Nov 2026 (25s blocks, fee-burn reserve, Sprout closed). Next upgrade not yet scheduled.")
+add("🟢", "ZEC NU8 live on testnet (mainnet date TBD)", "2026-12-11", None, note="NU8 activated on Zcash testnet at height 4,726,000 on 11 Dec 2026 (post-quantum addresses, Sapling deposit freeze). Mainnet height not yet announced. NU7 went live 5 Nov 2026.")
 
 # --- Discovered events (added by the weekly scan; see ROUTINE.md). Unconfirmed ones show as ⚪.
 import json, pathlib as _pl
