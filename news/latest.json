@@ -1,29 +1,29 @@
 {
- "generated": "2026-12-13T16:31:00Z",
+ "generated": "2026-12-13T21:31:00Z",
  "mood": "calm",
  "briefing": {
   "developments": [
-   "Bitcoin gave back its overnight gains, slipping from about $48,540 at 06:30 UK to about $47,740 on Kraken, after a drop at around 10:00 UK.",
-   "That still leaves bitcoin roughly $1,250 above the line for a record tenth straight weekly loss, with the week closing at midnight UK.",
-   "About $31 million in bitcoin moved out of 29 old Casascius physical coins on Saturday, CoinDesk reported, the second such burst this month amid the quantum debate."
+   "Bitcoin dipped to a new Sunday low of about $47,380 on Kraken in the late afternoon, then recovered to about $47,910 by 21:30 UK.",
+   "That leaves it roughly $1,400 above the line for a record tenth straight weekly loss, with the weekly close at midnight UK.",
+   "Michael Saylor posted his purchase-tracker chart, which usually comes a day before Strategy discloses another bitcoin buy, The Block reported."
   ],
-  "changed": "A quiet Sunday afternoon with no US session. Bitcoin's cushion before tonight's weekly close has roughly halved since the morning edition, from about $2,050 to about $1,250, but the streak-ending scenario is still in place.",
-  "question": "Does bitcoin hold above about $46,490 into midnight and end the nine-week losing streak?",
-  "watch": "Bitcoin's weekly close at midnight UK tonight, Sunday into Monday."
+  "changed": "Little has moved since the afternoon edition. Bitcoin tested lower, briefly breaking Sunday's earlier low, but bounced and is about $170 higher than at 16:30 UK. The streak-ending scenario still holds going into midnight.",
+  "question": "Does bitcoin hold above about $46,490 for the next two and a half hours and end the nine-week losing streak?",
+  "watch": "Bitcoin's weekly close at midnight UK tonight, then CME bitcoin futures already trading from 23:00 UK."
  },
  "lead": {
-  "headline": "Bitcoin slips back but stays above streak-breaking line",
-  "standfirst": "The largest cryptocurrency gave up its overnight rise in thin Sunday trading, but still sat about $1,250 above the level that would mark a record tenth straight weekly fall.",
+  "headline": "Bitcoin heads into weekly close on course to end losing run",
+  "standfirst": "The largest cryptocurrency shook off a late-afternoon dip and sat about $1,400 above the level that would mark a record tenth straight weekly fall.",
   "body": [
-   "Bitcoin traded at about $47,740 on Kraken at 16:30 UK on Sunday, down about 1.6% from $48,540 at the morning edition. Most of the fall came in one hour from about 10:00 UK, when the price dropped from roughly $48,190 to $47,550; it has held between about $47,490 and $48,060 since.",
-   "The price remains roughly $1,250 above the approximately $46,490 level that CoinDesk said would decide whether the losing run reaches a record ten weeks. The weekly candle closes at midnight UK tonight.",
-   "The weekend rebound has been led by leveraged traders rather than spot buyers. About $149 million of crypto positions were liquidated in the 24 hours to early Sunday, three quarters of them bets on falling prices, CoinReporter reported, citing Coinperps data. The Crypto Fear and Greed Index stood at 7, deep in 'extreme fear'.",
-   "On-chain, about $31 million in bitcoin left addresses tied to 29 Casascius physical coins made between 2011 and 2013, CoinDesk reported. The records do not show who moved the coins or why. A similar burst followed early-December warnings about AI-found cryptography weaknesses.",
-   "ZEC was little changed at about $722. US spot bitcoin ETF flow data for Monday arrives after the US session."
+   "Bitcoin traded at about $47,910 on Kraken at 21:30 UK on Sunday, up about $170 since the afternoon edition. It briefly fell to about $47,380 in the hour after 16:00 UK, below the day's earlier low near $47,490, before buyers returned and it climbed back towards $48,000 by early evening.",
+   "That leaves the price roughly $1,400 above the approximately $46,490 level that CoinDesk said would decide whether the losing run stretches to a record ten weeks. The weekly candle closes at midnight UK.",
+   "Michael Saylor, executive chairman of Strategy, posted his chart of the company's bitcoin purchases on Sunday with the caption 'Dots don't panic', The Block reported. The chart usually appears a day before a purchase filing, though not always. Strategy holds about 853,000 BTC at an average cost of about $75,409, roughly $23.5 billion below cost at current prices, and has spent about $2.02 billion buying back its STRC preferred shares this quarter against $378 million on bitcoin.",
+   "Separately, The Block, citing a Financial Times analysis of leaked files, reported that sanctioned Moscow payments firm A7 moved about $10.4 billion in Tether's USDT over six months of 2025. Tether told the FT it acts on sanctions requests and has frozen more than $7 billion tied to illicit activity.",
+   "ZEC was little changed at about $728. US PPI on Tuesday and retail sales on Wednesday are this week's main US data."
   ]
  },
- "headline": "Bitcoin slipped back to about $47,740 on a quiet Sunday, but still sits about $1,250 above the line for a record tenth losing week, with the close at midnight UK. About $31 million moved out of old Casascius physical bitcoins.",
- "spoken": "Cryptonaire Post, afternoon edition, Sunday the thirteenth of December. A quiet afternoon. Bitcoin gave back its overnight rise and sits near forty-seven thousand seven hundred dollars, down about one and a half percent since this morning. It is still about twelve hundred dollars above the level that would mean a record tenth losing week. The week closes at midnight tonight UK time. About thirty-one million dollars of bitcoin moved out of old Casascius physical coins on Saturday, CoinDesk reported. Zcash was steady near seven hundred and twenty-two dollars. Information only, not advice.",
+ "headline": "Bitcoin recovered from a late-afternoon dip to about $47,910 and sits about $1,400 above the line for a record tenth losing week, with the close at midnight UK. Saylor hinted at another Strategy bitcoin buy.",
+ "spoken": "Cryptonaire Post, evening edition, Sunday the thirteenth of December. A quiet evening. Bitcoin dipped to about forty-seven thousand four hundred dollars late this afternoon, then recovered to about forty-seven thousand nine hundred. That is roughly fourteen hundred dollars above the level that would mean a record tenth losing week, and the week closes at midnight UK time. Michael Saylor hinted that Strategy will report another bitcoin purchase, The Block said. Zcash was steady near seven hundred and twenty-eight dollars. This week brings US producer prices on Tuesday and retail sales on Wednesday. Information only, not advice.",
  "stories": [
   {
    "section": "BTC",
@@ -31,14 +31,14 @@
    "confidence": "High",
    "date": "2026-12-13",
    "status": "Developing",
-   "title": "Bitcoin slips to about $47,740, cushion before weekly close narrows",
-   "why": "Kraken showed about $47,740 at 16:30 UK, down about 1.6% from $48,540 at the morning edition after a drop around 10:00 UK. The new evidence: the overnight high near $48,700 did not hold, and the gap to the roughly $46,490 line CoinDesk gives for a record tenth weekly loss has shrunk from about $2,050 to about $1,250.",
+   "title": "Bitcoin recovers to about $47,910 after late dip, weekly close at midnight",
+   "why": "Kraken showed about $47,910 at 21:30 UK, up about $170 from the afternoon edition, after a dip to about $47,380 in the hour after 16:00 UK. The new evidence: buyers defended the high-$47,000s again, and the cushion to the roughly $46,490 line CoinDesk gives for a record tenth weekly loss is back to about $1,400.",
    "caveat": "Kraken's own Monday open was about $46,390, slightly below CoinDesk's figure; the line differs a little by venue. Sunday volumes are thin.",
    "note": {
     "horizon": "intraday",
-    "read": "The streak is still more likely to end than not, but the futures-led weekend bounce is fading rather than extending.",
-    "alt": "The 10:00 drop may simply be thin-market noise after a 10% week, with buyers stepping in near $47,500 as they did overnight.",
-    "change": "A break below Sunday's low near $47,490, which would put the $46,490 line within one ordinary weekend swing."
+    "read": "Barring a sharp late move, the nine-week losing run looks likely to end tonight, a symbolic rather than structural change after a 10% week.",
+    "alt": "The bounce off $47,380 may just reflect thin weekend books; CME futures reopening at 23:00 UK can bring a fresh push either way.",
+    "change": "A fall through $47,000 before midnight, which would put the streak line within reach."
    },
    "sources": [
     {
@@ -52,55 +52,56 @@
    ]
   },
   {
-   "section": "BTC",
+   "section": "ETFs",
    "impact": "🟠",
    "confidence": "Medium",
    "date": "2026-12-13",
    "status": "New",
-   "title": "Weekend bounce was a short squeeze, liquidation data show",
-   "why": "About $149 million in leveraged crypto positions were liquidated in the 24 hours to early Sunday, 74% of them short bets, including about $81 million in bitcoin, CoinReporter reported from Coinperps data. Perpetual futures buyers led the rally, with less spot buying, and the Fear and Greed Index read 7.",
-   "caveat": "Single outlet citing aggregator data; liquidation totals vary between data providers.",
+   "title": "Saylor hints at another Strategy bitcoin buy as share buybacks top $2 billion",
+   "why": "Saylor's 'Dots don't panic' chart usually precedes a Monday purchase filing, which would be Strategy's seventh straight weekly buy, The Block reported. But the company has spent about $2.02 billion buying back STRC preferred shares since 1 October against $378 million on bitcoin, so its recent buying has been small; last week it added 500 BTC.",
+   "caveat": "The chart does not always precede a purchase; the size of any buy is unknown until the filing.",
    "note": {
-    "horizon": "intraday",
-    "read": "Rallies driven by shorts being forced out tend to lose steam once that fuel is used up, which fits today's drift lower.",
-    "alt": "Extreme fear readings near single digits have often come near short-term lows, so the bounce could still find spot support.",
-    "change": "Monday's ETF flows and Coinbase premium turning clearly positive would point to real spot demand."
+    "horizon": "swing",
+    "read": "Strategy is now a modest, steady buyer rather than the large marginal bid it was, with cash going to defend its preferred shares.",
+    "alt": "A larger-than-usual buy announced Monday could signal it sees the drawdown as an opportunity and lift sentiment.",
+    "change": "A filing showing thousands rather than hundreds of BTC bought, or any sign of selling."
    },
    "sources": [
     {
-     "name": "CoinReporter",
-     "url": "https://www.coinreporter.io/2026/12/bitcoin-48000-first-weekly-gain-10-weeks/"
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068"
     }
    ]
   },
   {
-   "section": "Whales",
-   "impact": "🟠",
-   "confidence": "Medium",
-   "date": "2026-12-12",
-   "status": "New",
-   "title": "About $31 million moves out of old Casascius physical bitcoins",
-   "why": "Addresses tied to 29 Casascius coins, holding 634 BTC, were spent from on Saturday, 26 of them within two hours, CoinDesk reported. It follows 41 similar first spends on 3 to 5 December after US agencies warned about AI-found cryptography weaknesses; developers are debating changes that could eventually freeze old, unmigrated coins. About 33,839 BTC still sits in never-spent old addresses.",
-   "caveat": "Moving coins is not proof of a sale; owners and motives are unknown, and similar bursts happened in June and October.",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate"
-    }
-   ]
-  },
-  {
-   "section": "ETFs",
+   "section": "Policy",
    "impact": "🟢",
    "confidence": "Medium",
-   "date": "2026-12-12",
-   "status": "No material change",
-   "title": "No new ETF flow data until Monday evening",
-   "why": "Last week's net inflow of about $571 million, which ended a six-week outflow run, is still the latest weekly figure, according to The Block. Friday alone saw about $197 million leave, CoinReporter reported.",
+   "date": "2026-12-13",
+   "status": "New",
+   "title": "FT: sanctioned Russian firm A7 moved about $10 billion through Tether's USDT",
+   "why": "Leaked files show A7 moved about $10.4 billion in USDT over six months of 2025 through 169 wallets, The Block reported, citing the FT. Tether froze six of them and says it has frozen more than $7 billion linked to illicit activity. It adds to pressure on stablecoin sanctions controls as US GENIUS Act rules near.",
+   "caveat": "The activity dates from 2025; the FT says A7 largely stopped using these wallets later that year.",
    "sources": [
     {
      "name": "The Block",
-     "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+     "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059"
+    }
+   ]
+  },
+  {
+   "section": "Macro",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-13",
+   "status": "New",
+   "title": "US PPI and retail sales headline a busy data week",
+   "why": "Producer prices are due Tuesday, retail sales and flash PMIs Wednesday, and Friday brings the final triple-witching options expiry of 2026, according to a Finviz week-ahead preview. A White House inquiry meeting on Fed Governor Lisa Cook is set for Monday.",
+   "caveat": "The preview calls all dates tentative and gives no times; US releases are usually at 13:30 UK.",
+   "sources": [
+    {
+     "name": "Finviz",
+     "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
     }
    ]
   },
@@ -110,41 +111,19 @@
    "confidence": "High",
    "date": "2026-12-13",
    "status": "No material change",
-   "title": "ZEC steady near $722",
-   "why": "Kraken showed ZEC at about $722, little changed from $728 this morning, inside a 24-hour range of about $712 to $737. No mainnet activation height for NU8 yet.",
+   "title": "ZEC steady near $728",
+   "why": "Kraken showed ZEC at about $728, little changed from $722 at the afternoon edition, inside a 24-hour range of about $712 to $737. Still no mainnet activation height for NU8.",
    "sources": [
     {
      "name": "Kraken",
      "url": "https://www.kraken.com/prices/zcash"
     }
    ]
-  },
-  {
-   "section": "Beyond",
-   "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-13",
-   "status": "New",
-   "title": "Ethereum staking queue flips to exits",
-   "why": "About 1.47 million ETH (about $2.2 billion) was waiting to leave staking on Sunday, a wait of about 25 days, against about 405,000 waiting to enter, CoinDesk reported; in October the queue ran the other way. ETH was near $1,474 on Kraken.",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out"
-    }
-   ]
   }
  ],
- "explained": {
-  "title": "What a short squeeze is",
-  "body": [
-   "Traders who bet on a falling price with borrowed money ('shorts') are forced to buy back when the price rises far enough against them. Those forced purchases push the price up further, forcing out more shorts.",
-   "Squeezes can produce sharp rallies without much new buying from long-term holders, which is why analysts watch whether spot buying, such as ETF inflows, follows."
-  ]
- },
  "investigating": [
   "Does the nine-week losing streak end tonight? The weekly close at midnight UK will settle it.",
-  "How big was Saturday's bitcoin difficulty cut? A projection of about 6.9% circulated beforehand; a block explorer record or a reputable report would confirm the final figure. Our usual explorer was not reachable this run.",
+  "How much bitcoin did Strategy buy last week? Its Monday SEC filing would answer it.",
   "When does Zcash NU8 activate on mainnet? A block height in a Zebra or zcashd release, or from the Zcash Foundation, would answer it."
  ],
  "corrections": [],
@@ -160,9 +139,9 @@
    "what": "Coinbase starts moving ZEC and other older coins to single-use keys"
   },
   {
-   "when": "Week of 14 Dec (date TBC)",
-   "impact": "🟠",
-   "what": "Zcash NU8 mainnet activation (planned)"
+   "when": "Tue 15 Dec 13:30 UK (tentative)",
+   "impact": "🟢",
+   "what": "US PPI (November)"
   },
   {
    "when": "Wed 16 Dec 07:00 UK",
@@ -170,14 +149,24 @@
    "what": "UK CPI (November)"
   },
   {
+   "when": "Wed 16 Dec 13:30 UK (tentative)",
+   "impact": "🟢",
+   "what": "US retail sales (November)"
+  },
+  {
    "when": "Thu 17 Dec 12:00 UK",
    "impact": "🟠",
    "what": "Bank of England rate decision"
   },
   {
-   "when": "Thu 17 Dec 13:15 UK",
+   "when": "Week of 14 Dec (date TBC)",
+   "impact": "🟠",
+   "what": "Zcash NU8 mainnet activation (planned)"
+  },
+  {
+   "when": "Fri 18 Dec",
    "impact": "🟢",
-   "what": "ECB rate decision"
+   "what": "US triple-witching options expiry"
   },
   {
    "when": "Fri 25 Dec 08:00 UK",
@@ -185,5 +174,5 @@
    "what": "Quarterly BTC options and futures expiry"
   }
  ],
- "id": "2026-12-13-1631"
+ "id": "2026-12-13-2131"
 }

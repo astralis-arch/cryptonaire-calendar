@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Cryptonaire Post</title>
+<meta name="description" content="Bitcoin heads into weekly close on course to end losing run">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Cryptonaire Post">
+<link rel="alternate" type="application/rss+xml" title="The Cryptonaire Post" href="https://astralis-arch.github.io/cryptonaire-calendar/news/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:wght@700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Archivo:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{--paper:#f4efe4;--ink:#1b1a17;--muted:#5e5a50;--rule:#1b1a17;--hair:#cfc6b4;--red:#a61e1e;--amber:#9a5b00;--green:#2b6b3c;--accent:#7a1414;
+--mast:"UnifrakturMaguntia","Old English Text MT",serif;--head:"Playfair Display",Georgia,serif;--body:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:"Archivo",system-ui,-apple-system,sans-serif;--num:"JetBrains Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#16150f;--ink:#ece6d8;--muted:#a59e8e;--rule:#ece6d8;--hair:#3b382f;--red:#ff7a6b;--amber:#f2b552;--green:#7fd197;--accent:#ff9b8b;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#16150f;--ink:#ece6d8;--muted:#a59e8e;--rule:#ece6d8;--hair:#3b382f;--red:#ff7a6b;--amber:#f2b552;--green:#7fd197;--accent:#ff9b8b;color-scheme:dark}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--body);padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{max-width:980px;margin:0 auto;padding:14px 16px 40px}
+h2,h4,.copy p:first-child::first-letter{font-variant-numeric:lining-nums}
+a{color:inherit;text-decoration-color:var(--hair);text-underline-offset:2px}
+.ears{display:flex;justify-content:space-between;gap:12px;font:11px/1.3 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.mast{text-align:center;margin:6px 0 4px}
+.mast h1{font:400 clamp(40px,11vw,84px)/1 var(--mast);margin:0;letter-spacing:.01em}
+.motto{font:italic 13px var(--body);color:var(--muted);margin-top:4px}
+.dateline{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;border-top:3px double var(--rule);border-bottom:1px solid var(--rule);padding:5px 0;margin-top:8px;font:12px var(--sans);text-transform:uppercase;letter-spacing:.06em}
+.mood{font-weight:700}.mood.risk-off{color:var(--red)}.mood.risk-on{color:var(--green)}.mood.mixed,.mood.calm{color:var(--amber)}
+.markets{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;border-bottom:1px solid var(--rule);padding:6px 0;font:13px var(--num)}
+.markets b{font-family:var(--sans);font-size:11px;letter-spacing:.08em;margin-right:6px}
+.up{color:var(--green)}.down{color:var(--red)}
+.front{display:grid;grid-template-columns:1fr;gap:0 28px;margin-top:16px}
+@media (min-width:820px){.front{grid-template-columns:2.1fr 1fr}.side{border-left:1px solid var(--hair);padding-left:24px}}
+.kicker{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.12em;color:var(--accent)}
+.lead h2{font:800 clamp(30px,7vw,46px)/1.08 var(--head);margin:6px 0 10px;letter-spacing:-.01em}
+.stand{font:italic 19px/1.45 var(--body);color:var(--muted);margin:0 0 10px}
+.byline{font:12px var(--sans);color:var(--muted);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:5px 0;margin-bottom:12px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center}
+.listen{font:600 12px var(--sans);text-transform:uppercase;letter-spacing:.06em;background:none;color:var(--ink);border:1px solid var(--ink);border-radius:2px;padding:4px 10px;cursor:pointer}
+.copy{hyphens:auto;-webkit-hyphens:auto}
+@media (min-width:620px){.copy{text-align:justify;column-count:2;column-gap:26px;column-rule:1px solid var(--hair)}}
+.copy p{margin:0 0 .8em}
+.copy p:first-child::first-letter{float:left;font:800 3.6em/.82 var(--head);padding:.06em .08em 0 0}
+.side h3,.also h3.sec{font:700 12px var(--sans);text-transform:uppercase;letter-spacing:.1em;border-top:3px solid var(--rule);padding-top:6px;margin:18px 0 8px}
+@media (min-width:820px){.side h3:first-child{margin-top:0}}
+.diary{list-style:none;margin:0;padding:0}
+.diary li{padding:7px 0;border-bottom:1px solid var(--hair);font-size:15px;line-height:1.35}
+.diary .when{display:block;font:500 12px var(--num);color:var(--muted)}
+.inbrief{font-size:15px;line-height:1.45;margin:0}
+.also{margin-top:22px}
+.cols{display:grid;grid-template-columns:1fr;gap:0 24px}
+@media (min-width:620px){.cols{grid-template-columns:1fr 1fr}}
+@media (min-width:900px){.cols{grid-template-columns:1fr 1fr 1fr}}
+.story{border-top:1px solid var(--rule);padding:10px 0 14px}
+.story h4{font:700 20px/1.2 var(--head);margin:4px 0 6px}
+.story p{margin:0 0 6px;font-size:15.5px}
+.meta{font:11px var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap}
+.imp{font-weight:700}.imp.r{color:var(--red)}.imp.a{color:var(--amber)}.imp.g{color:var(--green)}
+.conf.Low{color:var(--red);font-weight:700}
+.src{font:12px/1.4 var(--sans);color:var(--muted)}.caveat{font:italic 13px var(--body);color:var(--amber)}
+footer{margin-top:26px;border-top:3px double var(--rule);padding-top:8px;font:12.5px/1.5 var(--sans);color:var(--muted)}footer p{margin:6px 0}
+.routes{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--hair);padding:5px 0;font:12px var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.routes a{color:var(--ink);font-weight:700;text-decoration:none;margin-left:10px}.routes button{font:700 12px var(--sans);background:none;color:var(--ink);border:1px solid var(--hair);border-radius:2px;padding:2px 8px;margin-left:4px;cursor:pointer}
+.briefing{border:2px solid var(--rule);padding:12px 14px;margin-top:14px;display:grid;grid-template-columns:1fr;gap:6px 26px}
+@media (min-width:700px){.briefing{grid-template-columns:1.3fr 1fr}}
+.briefing h3{grid-column:1/-1;font:700 12px var(--sans);text-transform:uppercase;letter-spacing:.1em;margin:0;color:var(--accent)}
+.briefing ol{margin:0;padding-left:1.3em;font-size:16px;line-height:1.45}.briefing li{margin-bottom:5px}
+.briefing dl{margin:0;font-size:15px;line-height:1.4}.briefing dt{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-top:6px}.briefing dt:first-child{margin-top:0}.briefing dd{margin:1px 0 0}
+.status{font:700 10px var(--sans);text-transform:uppercase;letter-spacing:.08em;border:1px solid currentColor;padding:0 4px;border-radius:2px}
+.status.n{color:var(--accent)}.status.o{color:var(--red)}.status.d{color:var(--amber)}.status.q{color:var(--muted)}
+.note{border-left:3px solid var(--hair);padding:2px 0 2px 10px;margin:6px 0 8px;font-size:14px;line-height:1.4}
+.note b{font:700 10.5px var(--sans);text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-right:4px}.note p{margin:0 0 4px;font-size:14px}
+.explain p,.inv li{font-size:14.5px;line-height:1.45}.explain h4{font:700 17px/1.25 var(--head);margin:0 0 4px}.inv{margin:0;padding-left:1.1em}.inv li{margin-bottom:6px}
+.corr{font:13px var(--sans);border-top:1px solid var(--hair);padding-top:6px;color:var(--muted)}
+.arch{display:flex;flex-wrap:wrap;gap:4px 14px;font:12px var(--num)}
+</style></head><body><main>
+<div class="ears"><span>No. 35</span><span>BTC · ZEC · Markets</span></div>
+<header class="mast"><h1>The Cryptonaire Post</h1><div class="motto">All the market news that matters, three editions a day</div></header>
+<div class="dateline"><span>Sunday 13 December 2026</span><span>Evening edition · 21:31 UK</span><span>Mood: <span class="mood calm">calm</span></span></div>
+<div class="markets"><span id="BTCUSDT"><b>BTC</b><span>…</span> <i></i></span><span id="ZECUSDT"><b>ZEC</b><span>…</span> <i></i></span><span style="color:var(--muted)">live US$</span></div>
+<nav class="routes"><span>Read:<a href="#briefing">1 min</a><a href="#lead">5 min</a><a href="#stories">Full edition</a></span><span>Text <button id="zout" type="button" aria-label="Smaller text">A−</button><button id="zin" type="button" aria-label="Larger text">A+</button></span></nav>
+<section class="briefing" id="briefing"><h3>The 60-second briefing</h3><ol><li>Bitcoin dipped to a new Sunday low of about $47,380 on Kraken in the late afternoon, then recovered to about $47,910 by 21:30 UK.</li><li>That leaves it roughly $1,400 above the line for a record tenth straight weekly loss, with the weekly close at midnight UK.</li><li>Michael Saylor posted his purchase-tracker chart, which usually comes a day before Strategy discloses another bitcoin buy, The Block reported.</li></ol><dl><dt>What changed</dt><dd>Little has moved since the afternoon edition. Bitcoin tested lower, briefly breaking Sunday&#x27;s earlier low, but bounced and is about $170 higher than at 16:30 UK. The streak-ending scenario still holds going into midnight.</dd><dt>Biggest open question</dt><dd>Does bitcoin hold above about $46,490 for the next two and a half hours and end the nine-week losing streak?</dd><dt>Next to watch</dt><dd>Bitcoin&#x27;s weekly close at midnight UK tonight, then CME bitcoin futures already trading from 23:00 UK.</dd></dl></section>
+<div class="front">
+<article class="lead" id="lead"><div class="kicker">The lead</div><h2>Bitcoin heads into weekly close on course to end losing run</h2><p class="stand">The largest cryptocurrency shook off a late-afternoon dip and sat about $1,400 above the level that would mark a record tenth straight weekly fall.</p>
+<div class="byline"><span>By the Cryptonaire desk (Claude) · 13 Dec 2026</span><button class="listen" id="listen" type="button">▶ Listen</button></div>
+<div class="copy"><p>Bitcoin traded at about $47,910 on Kraken at 21:30 UK on Sunday, up about $170 since the afternoon edition. It briefly fell to about $47,380 in the hour after 16:00 UK, below the day&#x27;s earlier low near $47,490, before buyers returned and it climbed back towards $48,000 by early evening.</p><p>That leaves the price roughly $1,400 above the approximately $46,490 level that CoinDesk said would decide whether the losing run stretches to a record ten weeks. The weekly candle closes at midnight UK.</p><p>Michael Saylor, executive chairman of Strategy, posted his chart of the company&#x27;s bitcoin purchases on Sunday with the caption &#x27;Dots don&#x27;t panic&#x27;, The Block reported. The chart usually appears a day before a purchase filing, though not always. Strategy holds about 853,000 BTC at an average cost of about $75,409, roughly $23.5 billion below cost at current prices, and has spent about $2.02 billion buying back its STRC preferred shares this quarter against $378 million on bitcoin.</p><p>Separately, The Block, citing a Financial Times analysis of leaked files, reported that sanctioned Moscow payments firm A7 moved about $10.4 billion in Tether&#x27;s USDT over six months of 2025. Tether told the FT it acts on sanctions requests and has frozen more than $7 billion tied to illicit activity.</p><p>ZEC was little changed at about $728. US PPI on Tuesday and retail sales on Wednesday are this week&#x27;s main US data.</p></div></article>
+<aside class="side"><h3>In brief</h3><p class="inbrief">Bitcoin recovered from a late-afternoon dip to about $47,910 and sits about $1,400 above the line for a record tenth losing week, with the close at midnight UK. Saylor hinted at another Strategy bitcoin buy.</p>
+<h3>The week ahead</h3><ul class="diary"><li><span class="when">Mon 14 Dec 00:00 UK</span>🟠 Weekly close: below about $46,490 would be a record tenth straight weekly loss</li><li><span class="when">Mon 14 Dec</span>🟢 Coinbase starts moving ZEC and other older coins to single-use keys</li><li><span class="when">Tue 15 Dec 13:30 UK (tentative)</span>🟢 US PPI (November)</li><li><span class="when">Wed 16 Dec 07:00 UK</span>🟢 UK CPI (November)</li><li><span class="when">Wed 16 Dec 13:30 UK (tentative)</span>🟢 US retail sales (November)</li><li><span class="when">Thu 17 Dec 12:00 UK</span>🟠 Bank of England rate decision</li><li><span class="when">Week of 14 Dec (date TBC)</span>🟠 Zcash NU8 mainnet activation (planned)</li><li><span class="when">Fri 18 Dec</span>🟢 US triple-witching options expiry</li><li><span class="when">Fri 25 Dec 08:00 UK</span>🔴 Quarterly BTC options and futures expiry</li></ul><h3>What we are investigating</h3><ul class="inv"><li>Does the nine-week losing streak end tonight? The weekly close at midnight UK will settle it.</li><li>How much bitcoin did Strategy buy last week? Its Monday SEC filing would answer it.</li><li>When does Zcash NU8 activate on mainnet? A block height in a Zebra or zcashd release, or from the Zcash Foundation, would answer it.</li></ul></aside>
+</div>
+<p id="spoken" hidden>Cryptonaire Post, evening edition, Sunday the thirteenth of December. A quiet evening. Bitcoin dipped to about forty-seven thousand four hundred dollars late this afternoon, then recovered to about forty-seven thousand nine hundred. That is roughly fourteen hundred dollars above the level that would mean a record tenth losing week, and the week closes at midnight UK time. Michael Saylor hinted that Strategy will report another bitcoin purchase, The Block said. Zcash was steady near seven hundred and twenty-eight dollars. This week brings US producer prices on Tuesday and retail sales on Wednesday. Information only, not advice.</p>
+<section class="also" id="stories"><h3 class="sec">Also in today's edition, ranked</h3><div class="cols"><article class="story"><div class="meta"><span class="kicker">Bitcoin Desk</span><span class="status d">Developing</span><span class="imp r">🔴 Market mover</span>
+<span class="conf High">High confidence</span><span>13 Dec</span></div>
+<h4>Bitcoin recovers to about $47,910 after late dip, weekly close at midnight</h4><p>Kraken showed about $47,910 at 21:30 UK, up about $170 from the afternoon edition, after a dip to about $47,380 in the hour after 16:00 UK. The new evidence: buyers defended the high-$47,000s again, and the cushion to the roughly $46,490 line CoinDesk gives for a record tenth weekly loss is back to about $1,400.</p><p class="caveat">Kraken&#x27;s own Monday open was about $46,390, slightly below CoinDesk&#x27;s figure; the line differs a little by venue. Sunday volumes are thin.</p><div class="note"><p><b>Our read · intraday</b>Barring a sharp late move, the nine-week losing run looks likely to end tonight, a symbolic rather than structural change after a 10% week.</p><p><b>Another explanation</b>The bounce off $47,380 may just reflect thin weekend books; CME futures reopening at 23:00 UK can bring a fresh push either way.</p><p><b>What would change this</b>A fall through $47,000 before midnight, which would put the streak line within reach.</p></div><div class="src">Sources: <a href="https://www.kraken.com/prices/bitcoin" rel="noopener">Kraken</a> · <a href="https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide" rel="noopener">CoinDesk</a></div></article><article class="story"><div class="meta"><span class="kicker">ETFs and Institutions</span><span class="status n">New</span><span class="imp a">🟠 Worth knowing</span>
+<span class="conf Medium">Medium confidence</span><span>13 Dec</span></div>
+<h4>Saylor hints at another Strategy bitcoin buy as share buybacks top $2 billion</h4><p>Saylor&#x27;s &#x27;Dots don&#x27;t panic&#x27; chart usually precedes a Monday purchase filing, which would be Strategy&#x27;s seventh straight weekly buy, The Block reported. But the company has spent about $2.02 billion buying back STRC preferred shares since 1 October against $378 million on bitcoin, so its recent buying has been small; last week it added 500 BTC.</p><p class="caveat">The chart does not always precede a purchase; the size of any buy is unknown until the filing.</p><div class="note"><p><b>Our read · swing</b>Strategy is now a modest, steady buyer rather than the large marginal bid it was, with cash going to defend its preferred shares.</p><p><b>Another explanation</b>A larger-than-usual buy announced Monday could signal it sees the drawdown as an opportunity and lift sentiment.</p><p><b>What would change this</b>A filing showing thousands rather than hundreds of BTC bought, or any sign of selling.</p></div><div class="src">Sources: <a href="https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068" rel="noopener">The Block</a></div></article><article class="story"><div class="meta"><span class="kicker">Policy</span><span class="status n">New</span><span class="imp g">🟢 Background</span>
+<span class="conf Medium">Medium confidence</span><span>13 Dec</span></div>
+<h4>FT: sanctioned Russian firm A7 moved about $10 billion through Tether&#x27;s USDT</h4><p>Leaked files show A7 moved about $10.4 billion in USDT over six months of 2025 through 169 wallets, The Block reported, citing the FT. Tether froze six of them and says it has frozen more than $7 billion linked to illicit activity. It adds to pressure on stablecoin sanctions controls as US GENIUS Act rules near.</p><p class="caveat">The activity dates from 2025; the FT says A7 largely stopped using these wallets later that year.</p><div class="src">Sources: <a href="https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059" rel="noopener">The Block</a></div></article><article class="story"><div class="meta"><span class="kicker">The Big Picture</span><span class="status n">New</span><span class="imp g">🟢 Background</span>
+<span class="conf Medium">Medium confidence</span><span>13 Dec</span></div>
+<h4>US PPI and retail sales headline a busy data week</h4><p>Producer prices are due Tuesday, retail sales and flash PMIs Wednesday, and Friday brings the final triple-witching options expiry of 2026, according to a Finviz week-ahead preview. A White House inquiry meeting on Fed Governor Lisa Cook is set for Monday.</p><p class="caveat">The preview calls all dates tentative and gives no times; US releases are usually at 13:30 UK.</p><div class="src">Sources: <a href="https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026" rel="noopener">Finviz</a></div></article><article class="story"><div class="meta"><span class="kicker">Zcash Desk</span><span class="status q">No material change</span><span class="imp g">🟢 Background</span>
+<span class="conf High">High confidence</span><span>13 Dec</span></div>
+<h4>ZEC steady near $728</h4><p>Kraken showed ZEC at about $728, little changed from $722 at the afternoon edition, inside a 24-hour range of about $712 to $737. Still no mainnet activation height for NU8.</p><div class="src">Sources: <a href="https://www.kraken.com/prices/zcash" rel="noopener">Kraken</a></div></article></div></section>
+<footer><p>Written and ranked by Claude from public sources. Confidence: <b>High</b> means a primary source or 2+ independent outlets agree, <b>Medium</b> means one reputable outlet, <b>Low</b> means unconfirmed. Prices in stories are as reported; the market strip is live from Binance.</p>
+<p><b>Information only, not financial advice or a buy/sell signal.</b></p>
+<p>Back issues:</p><div class="arch"><a href="../b/2026-12-13-2131.html">13 Dec 21:31</a><a href="../b/2026-12-13-1631.html">13 Dec 16:31</a><a href="../b/2026-12-13-0631.html">13 Dec 06:31</a><a href="../b/2026-12-12-2131.html">12 Dec 21:31</a><a href="../b/2026-12-12-1631.html">12 Dec 16:31</a><a href="../b/2026-12-12-0631.html">12 Dec 06:31</a><a href="../b/2026-12-11-2131.html">11 Dec 21:31</a><a href="../b/2026-12-11-1631.html">11 Dec 16:31</a><a href="../b/2026-12-11-0631.html">11 Dec 06:31</a><a href="../b/2026-12-10-2131.html">10 Dec 21:31</a><a href="../b/2026-12-10-1631.html">10 Dec 16:31</a><a href="../b/2026-12-10-0631.html">10 Dec 06:31</a><a href="../b/2026-12-09-2131.html">9 Dec 21:31</a><a href="../b/2026-12-09-1631.html">9 Dec 16:31</a><a href="../b/2026-12-09-0631.html">9 Dec 06:31</a><a href="../b/2026-12-08-2131.html">8 Dec 21:31</a><a href="../b/2026-12-08-1631.html">8 Dec 16:31</a><a href="../b/2026-12-08-0631.html">8 Dec 06:31</a><a href="../b/2026-12-07-2131.html">7 Dec 21:31</a><a href="../b/2026-12-07-1631.html">7 Dec 16:31</a><a href="../b/2026-12-07-0631.html">7 Dec 06:31</a><a href="../b/2026-12-06-2131.html">6 Dec 21:31</a><a href="../b/2026-12-06-1631.html">6 Dec 16:31</a><a href="../b/2026-12-06-0631.html">6 Dec 06:31</a><a href="../b/2026-12-05-2131.html">5 Dec 21:31</a><a href="../b/2026-12-05-1631.html">5 Dec 16:31</a><a href="../b/2026-12-05-0631.html">5 Dec 06:31</a><a href="../b/2026-12-04-2132.html">4 Dec 21:32</a><a href="../b/2026-12-04-1632.html">4 Dec 16:32</a><a href="../b/2026-12-04-0633.html">4 Dec 06:33</a><a href="../b/2026-12-03-2132.html">3 Dec 21:32</a><a href="../b/2026-12-03-1632.html">3 Dec 16:32</a><a href="../b/2026-12-03-0634.html">3 Dec 06:34</a><a href="../b/2026-12-02-2132.html">2 Dec 21:32</a><a href="../b/2026-12-02-1632.html">2 Dec 16:32</a><a href="../b/2026-12-02-0632.html">2 Dec 06:32</a><a href="../b/2026-12-01-2132.html">1 Dec 21:32</a><a href="../b/2026-12-01-1633.html">1 Dec 16:33</a><a href="../b/2026-12-01-0632.html">1 Dec 06:32</a><a href="../b/2026-11-30-2140.html">30 Nov 21:40</a><a href="../b/2026-11-30-1632.html">30 Nov 16:32</a><a href="../b/2026-11-30-0632.html">30 Nov 06:32</a><a href="../b/2026-11-29-2132.html">29 Nov 21:32</a><a href="../b/2026-11-29-1632.html">29 Nov 16:32</a><a href="../b/2026-11-29-0632.html">29 Nov 06:32</a></div>
+<p><a href="https://astralis-arch.github.io/cryptonaire-calendar/news/feed.xml">RSS feed</a> · <a href="https://astralis-arch.github.io/cryptonaire-calendar/news/brief.txt">Spoken text</a></p></footer>
+</main><script>
+const fmt=(n,d)=>n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+async function prices(){
+  try{
+    const r=await fetch('https://data-api.binance.vision/api/v3/ticker/24hr?symbols=%5B%22BTCUSDT%22,%22ZECUSDT%22%5D',{cache:'no-store'});
+    for(const t of await r.json()){
+      const el=document.getElementById(t.symbol);if(!el)continue;
+      const p=+t.lastPrice,c=+t.priceChangePercent;
+      el.querySelector('span').textContent='$'+fmt(p,p>=10000?0:2);
+      const i=el.querySelector('i');i.textContent=(c>=0?'▲ +':'▼ ')+c.toFixed(1)+'%';i.className=c>=0?'up':'down';
+    }
+  }catch(e){document.querySelectorAll('.markets i').forEach(i=>{i.textContent='offline';i.previousElementSibling.textContent='—'})}
+}
+prices();setInterval(prices,60000);
+const m=document.querySelector('main');let z=1;try{z=+localStorage.getItem('postZoom')||1}catch(e){}
+const zoom=d=>{z=Math.min(1.5,Math.max(.85,+(z+d).toFixed(2)));m.style.zoom=z;try{localStorage.setItem('postZoom',z)}catch(e){}};zoom(0);
+document.getElementById('zin')?.addEventListener('click',()=>zoom(.1));document.getElementById('zout')?.addEventListener('click',()=>zoom(-.1));
+const btn=document.getElementById('listen');
+btn&&btn.addEventListener('click',()=>{
+  const s=window.speechSynthesis;if(!s)return;
+  if(s.speaking){s.cancel();btn.textContent='▶ Listen';return}
+  const u=new SpeechSynthesisUtterance(document.getElementById('spoken').textContent);
+  const v=s.getVoices().find(v=>v.lang==='en-GB');if(v)u.voice=v;u.lang='en-GB';
+  u.onend=()=>btn.textContent='▶ Listen';btn.textContent='■ Stop';s.speak(u);
+});
+</script></body></html>
