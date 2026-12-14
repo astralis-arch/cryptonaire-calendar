@@ -1,5 +1,15 @@
 [
 {
+"id": "43b1fef0f271b6d0",
+"title": "Styx Playground: Programs on Zcash, now with a completed language!",
+"link": "https://forum.zcashcommunity.com/t/styx-playground-programs-on-zcash-now-with-a-completed-language/60126",
+"published": "2026-12-14T04:58:59Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-14T05:07:10Z"
+},
+{
 "id": "d8619e8d3f69c185",
 "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
 "link": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
@@ -5228,36 +5238,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-07T05:37:09Z"
-},
-{
-"id": "fd958c2996a51811",
-"title": "XRP Ledger tests quantum-safe security without restarting its network",
-"link": "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network",
-"published": "2026-12-07T05:02:08Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T05:07:09Z"
-},
-{
-"id": "bbb1905d22fd8c3a",
-"title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
-"link": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
-"published": "2026-12-07T04:54:08Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T05:07:09Z"
-},
-{
-"id": "0f85946fb4f1f1a0",
-"title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
-"link": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
-"published": "2026-12-07T04:39:32Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T05:07:09Z"
 },
 {
 "id": "645811cd6e7d28b3",
