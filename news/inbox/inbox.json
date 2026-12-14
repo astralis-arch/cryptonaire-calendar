@@ -1,5 +1,15 @@
 [
 {
+"id": "c523962f7a3e2eb7",
+"title": "Crypto’s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says",
+"link": "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says",
+"published": "2026-12-14T14:00:00Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T14:07:11Z"
+},
+{
 "id": "1844bc8e9cfd3271",
 "title": "Strategy (MSTR) Buys 500 Bitcoin at $47,590, Spends $307M on STRC Buybacks",
 "link": "https://bitcoinmagazine.com/news/strategy-mstr-buys-500-bitcoin-at-47590",
@@ -5238,86 +5248,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-07T14:37:10Z"
-},
-{
-"id": "f460c761cb56aade",
-"title": "Grant Application - Mosaec: borrow against ZEC without liquidation",
-"link": "https://forum.zcashcommunity.com/t/grant-application-mosaec-borrow-against-zec-without-liquidation/59981",
-"published": "2026-12-07T14:01:51Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-07T14:07:09Z"
-},
-{
-"id": "8b99346b71cab716",
-"title": "Strive (ASST) Buys 758 Bitcoin for $34.6 Million, Claims No. 2 Public Holder Spot",
-"link": "https://bitcoinmagazine.com/news/strive-asst-buys-758-bitcoin",
-"published": "2026-12-07T13:55:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-07T14:07:09Z"
-},
-{
-"id": "62911a3410f9748d",
-"title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
-"link": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
-"published": "2026-12-07T13:51:41Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T14:07:09Z"
-},
-{
-"id": "c64aae91bbc7baaa",
-"title": "UK to extend digital securities sandbox to 2032 under Project Athena",
-"link": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-07T13:51:07Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T14:07:09Z"
-},
-{
-"id": "8d329654274c5c57",
-"title": "Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC",
-"link": "https://bitcoinmagazine.com/news/strategy-buys-500-bitcoin-at-48270",
-"published": "2026-12-07T13:36:39Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-07T13:37:11Z"
-},
-{
-"id": "04cf8b9758264965",
-"title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
-"link": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-07T13:29:45Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T13:37:11Z"
-},
-{
-"id": "486ff6b4adfdbaf5",
-"title": "Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
-"link": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
-"published": "2026-12-07T13:09:43Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T13:37:11Z"
-},
-{
-"id": "9d1ff58f4811a5cf",
-"title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
-"link": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-07T13:08:46Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T13:37:11Z"
 },
 {
 "id": "28e507c0eb59bdbd",
