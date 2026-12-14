@@ -1,5 +1,15 @@
 [
 {
+"id": "340d22dcd21563ae",
+"title": "Grant Application - zec-endpoint-pulse: public health checker and status history for Zcash light-client endpoints",
+"link": "https://forum.zcashcommunity.com/t/grant-application-zec-endpoint-pulse-public-health-checker-and-status-history-for-zcash-light-client-endpoints/60125",
+"published": "2026-12-14T03:04:30Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-14T03:07:09Z"
+},
+{
 "id": "7c9e635c4d01465f",
 "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
 "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5258,16 +5268,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-11T21:53:27Z"
-},
-{
-"id": "5cc0a6390efb12d1",
-"title": "ZIP proposal: Amber, quantum recoverability for transparent funds (zips#1508)",
-"link": "https://forum.zcashcommunity.com/t/zip-proposal-amber-quantum-recoverability-for-transparent-funds-zips-1508/59912",
-"published": "2026-12-04T16:06:13Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-07T02:37:10Z"
 },
 {
 "id": "7d4f77f99c89df88",
