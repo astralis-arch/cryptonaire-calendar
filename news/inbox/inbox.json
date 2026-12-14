@@ -1,5 +1,15 @@
 [
 {
+"id": "218265fdce66ecfc",
+"title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+"link": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
+"published": null,
+"source": "FCA",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-14T09:07:09Z"
+},
+{
 "id": "c32048b213a86418",
 "title": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake",
 "link": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
@@ -228,6 +238,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-13T15:07:15Z"
+},
+{
+"id": "f54f184417e610dc",
+"title": "Cynthia Lummis’ Parting Warning to Bitcoiners: “The Government’s Going to Be Up to No Good”",
+"link": "https://bitcoinmagazine.com/videos/cynthia-lummis-parting-warning-to-bitcoiners-the-governments-going-to-be-up-to-no-good",
+"published": "2026-12-13T15:00:04Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-14T09:07:09Z"
 },
 {
 "id": "0226fed5e96a674c",
@@ -5258,6 +5278,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-07T09:07:11Z"
+},
+{
+"id": "28e507c0eb59bdbd",
+"title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+"link": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+"published": "2026-12-07T08:30:00Z",
+"source": "Bank of England",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-14T09:07:09Z"
 },
 {
 "id": "645811cd6e7d28b3",
