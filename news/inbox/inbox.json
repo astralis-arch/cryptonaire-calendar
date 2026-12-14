@@ -5230,36 +5230,6 @@
 "first_seen": "2026-12-07T01:07:09Z"
 },
 {
-"id": "8512bad763bae952",
-"title": "Grant Application - zecwear: watch-only Zcash companion for Wear OS",
-"link": "https://forum.zcashcommunity.com/t/grant-application-zecwear-watch-only-zcash-companion-for-wear-os/59963",
-"published": "2026-12-06T23:55:12Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-07T00:07:09Z"
-},
-{
-"id": "1e0ca1ac6c252a83",
-"title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-"link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-06T23:49:31Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T00:07:09Z"
-},
-{
-"id": "1a7c34d9a925cb85",
-"title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-"link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-06T23:18:18Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-06T23:37:08Z"
-},
-{
 "id": "645811cd6e7d28b3",
 "title": "“We Might See Smoke, but We Don’t See Fire”: Erik Cason on AI and Bitcoin’s Cryptography",
 "link": "https://bitcoinmagazine.com/videos/we-might-see-smoke-but-we-dont-see-fire-erik-cason-on-ai-and-bitcoins-cryptography",
