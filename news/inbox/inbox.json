@@ -1,5 +1,25 @@
 [
 {
+"id": "879ed062da583274",
+"title": "Sen. Lummis Warns Bitcoiners the Government Is ‘Going to Be Up to No Good’",
+"link": "https://bitcoinmagazine.com/news/sen-lummis-warns-bitcoiners-the-government",
+"published": "2026-12-14T22:15:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-14T22:37:10Z"
+},
+{
+"id": "1f668e9aff702a44",
+"title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
+"link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
+"published": "2026-12-14T22:09:44Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T22:37:10Z"
+},
+{
 "id": "968cfed62ea729a5",
 "title": "Grant Application - Zecky & Zectastic: calm self-custody, your own node and Zcash for everyone (retroactive + Q1 2027 pilot)",
 "link": "https://forum.zcashcommunity.com/t/grant-application-zecky-zectastic-calm-self-custody-your-own-node-and-zcash-for-everyone-retroactive-q1-2027-pilot/60163",
@@ -18,6 +38,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-14T22:07:11Z"
+},
+{
+"id": "f93104d6b554b267",
+"title": "Bitcoin: Crashing Upward",
+"link": "https://bitcoinmagazine.com/videos/bitcoin-crashing-upward",
+"published": "2026-12-14T21:30:02Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-14T22:37:10Z"
 },
 {
 "id": "f74d169ee5e9ea4a",
@@ -5178,16 +5208,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-07T22:37:10Z"
-},
-{
-"id": "c81f1c688c979c0a",
-"title": "Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy",
-"link": "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
-"published": "2026-12-07T21:36:04Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T22:07:11Z"
 },
 {
 "id": "2e5afde8995255d7",
