@@ -1,5 +1,35 @@
 [
 {
+"id": "594c14ed8b03387f",
+"title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
+"link": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
+"published": "2026-12-14T18:00:00Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T18:07:09Z"
+},
+{
+"id": "dfccc099799210b0",
+"title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
+"link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
+"published": "2026-12-14T17:46:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T18:07:09Z"
+},
+{
+"id": "b34a5ec440ee3b32",
+"title": "Jack Mallers pushes back against freezing Satoshi’s bitcoin: ‘We do not confiscate people’s property’",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-14-jack-mallers-pushes-back-against-freezing-satoshi-bitcoin-we-do-not-confiscate-peoples-property-455324",
+"published": "2026-12-14T17:40:15Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T18:07:09Z"
+},
+{
 "id": "1bfbcedd88fa78d5",
 "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
 "link": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1048,6 +1078,16 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-11T19:07:09Z"
+},
+{
+"id": "96fd2e1992b16fb3",
+"title": "Grant application: Shielded Zcash on Trezor Safe 7, with post-quantum Bonsai addresses",
+"link": "https://forum.zcashcommunity.com/t/grant-application-shielded-zcash-on-trezor-safe-7-with-post-quantum-bonsai-addresses/60070",
+"published": "2026-12-11T18:52:01Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-14T18:07:09Z"
 },
 {
 "id": "aa6af4b7a60157c1",
@@ -5238,16 +5278,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-07T18:07:09Z"
-},
-{
-"id": "2499c6541e9c45bb",
-"title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-"link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-07T17:17:35Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T17:37:11Z"
 },
 {
 "id": "28e507c0eb59bdbd",
