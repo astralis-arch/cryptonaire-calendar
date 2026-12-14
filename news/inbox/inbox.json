@@ -1,5 +1,35 @@
 [
 {
+"id": "85569ef642f5b8ef",
+"title": "In the age of AI, cryptography cannot stand still",
+"link": "https://www.coindesk.com/opinion/2026/12/14/in-the-age-of-ai-cryptography-cannot-stand-still",
+"published": "2026-12-14T16:33:08Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T16:37:15Z"
+},
+{
+"id": "373d3d426fcde656",
+"title": "Fed Officials Call for More Rate Hikes as Kashkari Says Crypto Has ‘No Actual Use Case’",
+"link": "https://bitcoinmagazine.com/news/fed-officials-call-for-more-rate-hikes",
+"published": "2026-12-14T16:30:52Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-14T16:37:15Z"
+},
+{
+"id": "50842283374feb5d",
+"title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
+"link": "https://decrypt.co/385053/bitcoin-whale-moves-186-million-six-years-dormant-wallets",
+"published": "2026-12-14T16:23:12Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T16:37:15Z"
+},
+{
 "id": "b393a5098402cb10",
 "title": "Tether froze more than 3,800 wallets in 2026, bringing its total to $7.2 billion in USDT",
 "link": "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309",
@@ -5248,56 +5278,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-07T16:37:19Z"
-},
-{
-"id": "53a528a524904cb8",
-"title": "Bitcoin’s volatility is down, but extreme moves aren't going away. Here's why it matters",
-"link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-s-volatility-is-down-but-tail-risk-isn-t-going-away-here-s-why-it-matters",
-"published": "2026-12-07T16:04:35Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T16:07:21Z"
-},
-{
-"id": "52c7e8b3021f70da",
-"title": "DTCC's tokenized stocks are getting shareholder voting, with Broadridge's help",
-"link": "https://www.coindesk.com/business/2026/12/07/dtcc-s-tokenized-stocks-are-getting-shareholder-voting-with-broadridge-s-help",
-"published": "2026-12-07T16:00:01Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T16:07:21Z"
-},
-{
-"id": "4a0f800a00784c0e",
-"title": "Tesla (TSLA) Calls Off SpaceX (SPCX) Merger as Musk Spends Weekend Defending Bitcoin",
-"link": "https://bitcoinmagazine.com/news/tesla-tsla-calls-off-spacex-spcx-merger",
-"published": "2026-12-07T15:50:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-07T16:07:21Z"
-},
-{
-"id": "275208ceb6ac79ab",
-"title": "Zcash Wallet Adapter — Milestones 2–6 Completion Report and Funding Request",
-"link": "https://forum.zcashcommunity.com/t/zcash-wallet-adapter-milestones-2-6-completion-report-and-funding-request/59982",
-"published": "2026-12-07T15:41:51Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-07T16:07:21Z"
-},
-{
-"id": "6fc4e4cb3b9d42ea",
-"title": "Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end",
-"link": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
-"published": "2026-12-07T15:38:54Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T16:07:21Z"
 },
 {
 "id": "28e507c0eb59bdbd",
