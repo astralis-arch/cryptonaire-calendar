@@ -1,5 +1,35 @@
 [
 {
+"id": "a0932e6f92d55cb1",
+"title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
+"link": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees",
+"published": "2026-12-14T07:54:15Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T08:07:09Z"
+},
+{
+"id": "4ff5914a93694894",
+"title": "Grant Application - zip321-kit: ZIP-321 payment URI library and web tool (EN + Bahasa Indonesia) (Resubmission)",
+"link": "https://forum.zcashcommunity.com/t/grant-application-zip321-kit-zip-321-payment-uri-library-and-web-tool-en-bahasa-indonesia-resubmission/60127",
+"published": "2026-12-14T07:46:11Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-14T08:07:09Z"
+},
+{
+"id": "d1bb6ac6e14346e4",
+"title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+"link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-14T07:36:02Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T08:07:09Z"
+},
+{
 "id": "6ead15d0b7cfb50a",
 "title": "South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports",
 "link": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
