@@ -1,5 +1,15 @@
 [
 {
+"id": "4c82349e87ee6311",
+"title": "AI chip-backed debt climbs to $232 billion as tech stocks tumble",
+"link": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble",
+"published": "2026-12-14T09:14:58Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T09:37:10Z"
+},
+{
 "id": "218265fdce66ecfc",
 "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
 "link": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
@@ -5270,16 +5280,6 @@
 "first_seen": "2026-12-07T10:07:11Z"
 },
 {
-"id": "2288cbd02e94623c",
-"title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
-"link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-07T08:40:22Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T09:07:11Z"
-},
-{
 "id": "28e507c0eb59bdbd",
 "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
 "link": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
@@ -5288,16 +5288,6 @@
 "desk": "UK",
 "kind": "official",
 "first_seen": "2026-12-14T09:07:09Z"
-},
-{
-"id": "645811cd6e7d28b3",
-"title": "“We Might See Smoke, but We Don’t See Fire”: Erik Cason on AI and Bitcoin’s Cryptography",
-"link": "https://bitcoinmagazine.com/videos/we-might-see-smoke-but-we-dont-see-fire-erik-cason-on-ai-and-bitcoins-cryptography",
-"published": "2026-12-06T15:00:11Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-07T09:07:11Z"
 },
 {
 "id": "5c685d9e5389a86e",
