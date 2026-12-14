@@ -1,5 +1,35 @@
 [
 {
+"id": "0bb26c1699f77c19",
+"title": "Grant Application - PlayLearn: Bahasa Indonesia Zcash Privacy & Wallet-Safety Education",
+"link": "https://forum.zcashcommunity.com/t/grant-application-playlearn-bahasa-indonesia-zcash-privacy-wallet-safety-education/60137",
+"published": "2026-12-14T14:49:47Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-14T15:07:12Z"
+},
+{
+"id": "4c03fa89881edb09",
+"title": "Trezor Says Skladon Leaked Two More Datasets Covering 114,133 Customers",
+"link": "https://bitcoinmagazine.com/news/trezor-says-skladon-leaked-two-datsets",
+"published": "2026-12-14T14:48:04Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-14T15:07:12Z"
+},
+{
+"id": "d7c16d0730844290",
+"title": "Tom Lee says risk-asset selloff is ‘largely behind us’ as Bitmine buys another 7,578 ETH, repurchases $121M in shares",
+"link": "https://www.theblock.co/news/business/2026-12-14-tom-lee-says-risk-asset-selloff-largely-behind-us-bitmine-buys-7578-eth-repurchases-121-million-in-shares-455142",
+"published": "2026-12-14T14:39:11Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T15:07:12Z"
+},
+{
 "id": "b7a7d19c88a4b93d",
 "title": "Strive (ASST) Buys 99 Bitcoin at $50,327, Lifting Holdings to 44,310 BTC",
 "link": "https://bitcoinmagazine.com/news/strive-asst-buys-99-bitcoin-at-50327",
@@ -5238,36 +5268,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-07T15:37:10Z"
-},
-{
-"id": "ab0fafc53504f8b3",
-"title": "Tom Lee calls crypto selloff over AI and quantum fears a ‘fire, ready, aim’ reaction as Bitmine adds 8,623 ETH",
-"link": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
-"published": "2026-12-07T14:56:59Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T15:07:10Z"
-},
-{
-"id": "a13a890175e05bc2",
-"title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
-"link": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research",
-"published": "2026-12-07T14:37:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T15:07:10Z"
-},
-{
-"id": "3ee008bc4bfcbbf0",
-"title": "Smarter Web Sells 805 Bitcoin at $44,400 to Clear Coinbase Loan",
-"link": "https://bitcoinmagazine.com/news/smarter-web-sells-805-bitcoin-at-44400",
-"published": "2026-12-07T14:30:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-07T14:37:10Z"
 },
 {
 "id": "28e507c0eb59bdbd",
