@@ -1,5 +1,25 @@
 [
 {
+"id": "0789c6c9beee0202",
+"title": "Morning Minute: Washington Turns AI on the Hackers",
+"link": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers",
+"published": "2026-12-14T13:03:28Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T13:07:16Z"
+},
+{
+"id": "03eb03fc355ecba7",
+"title": "UK launches inquiry into stablecoins, digital pound and tokenization",
+"link": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-14T13:00:03Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T13:07:16Z"
+},
+{
 "id": "35fd25211b1af827",
 "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
 "link": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
@@ -5250,16 +5270,6 @@
 "first_seen": "2026-12-07T13:37:11Z"
 },
 {
-"id": "e5f6142d06b81e7f",
-"title": "Coinbase to move European cash accounts to Luxembourg, uniting fiat and crypto arms",
-"link": "https://www.coindesk.com/business/2026/12/07/coinbase-to-move-european-cash-accounts-to-luxembourg-uniting-fiat-and-crypto-arms",
-"published": "2026-12-07T12:43:01Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T13:07:09Z"
-},
-{
 "id": "28e507c0eb59bdbd",
 "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
 "link": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
@@ -5428,6 +5438,16 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-12-08T16:07:11Z"
+},
+{
+"id": "7293d7f00be96f55",
+"title": "Bitcoin Optech Newsletter #433 Recap Podcast",
+"link": "https://bitcoinops.org/en/podcast/2026/12/01/",
+"published": "2026-12-01T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-14T13:07:16Z"
 },
 {
 "id": "2120f68b597f2294",
