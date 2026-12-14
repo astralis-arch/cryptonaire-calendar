@@ -1,5 +1,25 @@
 [
 {
+"id": "968cfed62ea729a5",
+"title": "Grant Application - Zecky & Zectastic: calm self-custody, your own node and Zcash for everyone (retroactive + Q1 2027 pilot)",
+"link": "https://forum.zcashcommunity.com/t/grant-application-zecky-zectastic-calm-self-custody-your-own-node-and-zcash-for-everyone-retroactive-q1-2027-pilot/60163",
+"published": "2026-12-14T21:55:45Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-14T22:07:11Z"
+},
+{
+"id": "3ef840b7903638ff",
+"title": "US regulator kicks off stablecoin licensing under new federal rules",
+"link": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-14T21:51:41Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T22:07:11Z"
+},
+{
 "id": "f74d169ee5e9ea4a",
 "title": "US disrupts Akira ransomware network following $3M USDT seizure",
 "link": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5178,36 +5198,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-07T22:37:10Z"
-},
-{
-"id": "3d7b3f3260957ff3",
-"title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-"link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-07T21:21:48Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T21:37:10Z"
-},
-{
-"id": "f9836409a1161761",
-"title": "Coinbase Gives $1 Million to Localhost Research for Quantum-Resistant Bitcoin Signatures",
-"link": "https://bitcoinmagazine.com/news/coinbase-gives-million-quantum-resistant",
-"published": "2026-12-07T21:10:16Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-07T21:37:10Z"
-},
-{
-"id": "a1da2276191b9027",
-"title": "Rob Hamilton: Why Freezing Satoshi’s Coins Would be a Mistake",
-"link": "https://bitcoinmagazine.com/videos/rob-hamilton-why-freezing-satoshis-coins-would-be-a-mistake",
-"published": "2026-12-07T20:15:01Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-07T21:37:10Z"
 },
 {
 "id": "28e507c0eb59bdbd",
