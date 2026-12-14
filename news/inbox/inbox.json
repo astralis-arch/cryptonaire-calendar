@@ -1,5 +1,25 @@
 [
 {
+"id": "b393a5098402cb10",
+"title": "Tether froze more than 3,800 wallets in 2026, bringing its total to $7.2 billion in USDT",
+"link": "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309",
+"published": "2026-12-14T16:06:08Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T16:07:10Z"
+},
+{
+"id": "d4b50cfd404a36ef",
+"title": "Grant Application - XZprv: a Python-first self-custody wallet for native Monero and shielded Zcash",
+"link": "https://forum.zcashcommunity.com/t/grant-application-xzprv-a-python-first-self-custody-wallet-for-native-monero-and-shielded-zcash/60148",
+"published": "2026-12-14T15:42:47Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-14T16:07:10Z"
+},
+{
 "id": "b0976e2efd38b94b",
 "title": "Trezor shipping partner leak widens to include 114,000 customers",
 "link": "https://www.theblock.co/news/ecosystems/2026-12-14-trezor-shipping-partner-leak-widens-include-114000-customers-455151",
@@ -5278,26 +5298,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-07T16:07:21Z"
-},
-{
-"id": "32af1558a508c8d7",
-"title": "BlackRock, Coinbase, Strategy Back Developer Push for Post-Quantum Bitcoin Signatures",
-"link": "https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum",
-"published": "2026-12-07T15:23:36Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-07T15:37:10Z"
-},
-{
-"id": "65a5b331ffecd972",
-"title": "H100 Loses 92.8 Bitcoin in Deribit Liquidations Days After Launching Active Trading Pool",
-"link": "https://bitcoinmagazine.com/news/h100-loses-92-8-bitcoin-in-deribit",
-"published": "2026-12-07T15:15:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-07T15:37:10Z"
 },
 {
 "id": "28e507c0eb59bdbd",
