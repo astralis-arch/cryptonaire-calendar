@@ -1,5 +1,35 @@
 [
 {
+"id": "6eb40141282f0b7f",
+"title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
+"link": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
+"published": "2026-12-14T19:36:04Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T19:37:13Z"
+},
+{
+"id": "2d59b5dc3b950f13",
+"title": "Campus Conversations #1: Talking Zcash Privacy in Elazığ",
+"link": "https://forum.zcashcommunity.com/t/campus-conversations-1-talking-zcash-privacy-in-elazig/60160",
+"published": "2026-12-14T19:31:29Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-14T19:37:13Z"
+},
+{
+"id": "3d9374941807bc33",
+"title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
+"link": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
+"published": "2026-12-14T19:09:41Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T19:37:13Z"
+},
+{
 "id": "85dd28e7c775e4b3",
 "title": "Grant Application - ZecPass: Private Sealed-Bid Auctions on Zcash",
 "link": "https://forum.zcashcommunity.com/t/grant-application-zecpass-private-sealed-bid-auctions-on-zcash/60159",
@@ -5188,76 +5218,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-07T20:07:12Z"
-},
-{
-"id": "8d2f759798896a10",
-"title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-"link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
-"published": "2026-12-07T19:33:43Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T19:37:11Z"
-},
-{
-"id": "f7b2ca8b56b30967",
-"title": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments",
-"link": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139",
-"published": "2026-12-07T19:33:03Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T19:37:11Z"
-},
-{
-"id": "24fc4ed4710411c0",
-"title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
-"link": "https://www.coindesk.com/policy/2026/12/07/too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings",
-"published": "2026-12-07T19:09:10Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T19:37:11Z"
-},
-{
-"id": "713238fcf2772cdb",
-"title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
-"link": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang",
-"published": "2026-12-07T19:02:09Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T19:07:12Z"
-},
-{
-"id": "4f64f2be11bd7edc",
-"title": "Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt",
-"link": "https://www.coindesk.com/business/2026/11/24/crypto-m-and-a-in-2027-will-be-a-race-for-scale-as-wall-street-joins-the-hunt",
-"published": "2026-12-07T18:54:56Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T19:07:12Z"
-},
-{
-"id": "180be8237369b7ac",
-"title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
-"link": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134",
-"published": "2026-12-07T18:40:03Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T19:07:12Z"
-},
-{
-"id": "1085a57f95d9b5a1",
-"title": "Binance Moves $15 Billion in Bitcoin to Quantum-Safe Addresses as CZ Says He Kept Buying",
-"link": "https://bitcoinmagazine.com/news/binance-moves-15b-in-bitcoin-to-quantum",
-"published": "2026-12-07T18:37:32Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-07T19:07:12Z"
 },
 {
 "id": "28e507c0eb59bdbd",
