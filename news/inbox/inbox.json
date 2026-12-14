@@ -1,5 +1,35 @@
 [
 {
+"id": "7783ede9428f18e2",
+"title": "Strategy (MSTR) and Strive (ASST) Sink as Bitcoin-Linked Stocks Close at New Lows",
+"link": "https://bitcoinmagazine.com/news/strategy-mstr-and-strive-asst-sink",
+"published": "2026-12-14T23:22:07Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-14T23:37:10Z"
+},
+{
+"id": "193645333566cff3",
+"title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
+"link": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
+"published": "2026-12-14T23:13:16Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T23:37:10Z"
+},
+{
+"id": "826745cee8231fbc",
+"title": "Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain",
+"link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000",
+"published": "2026-12-14T23:10:24Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-14T23:37:10Z"
+},
+{
 "id": "7724dc0831755491",
 "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
 "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
@@ -8,6 +38,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-14T23:07:10Z"
+},
+{
+"id": "4194bfd6d2255133",
+"title": "Bloomberg Analyst Who Called Bitcoin’s 50% Crash: The Stock Market is Next",
+"link": "https://bitcoinmagazine.com/videos/bloomberg-analyst-who-called-bitcoins-50-crash-the-stock-market-is-next",
+"published": "2026-12-14T22:30:01Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-14T23:37:10Z"
 },
 {
 "id": "d8f3bffbe322442e",
@@ -5088,26 +5128,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-08T00:37:09Z"
-},
-{
-"id": "7aeb527268d8c756",
-"title": "U.S. Senate confirms new SEC, CFTC commissioners, including one Democrat each",
-"link": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
-"published": "2026-12-07T23:21:40Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T23:37:08Z"
-},
-{
-"id": "c7389528d4bee1cd",
-"title": "Satoshi’s Fortune & Bitcoin’s Post-Quantum Debate",
-"link": "https://bitcoinmagazine.com/videos/satoshis-fortune-bitcoins-post-quantum-debate",
-"published": "2026-12-07T22:30:35Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-07T23:37:08Z"
 },
 {
 "id": "28e507c0eb59bdbd",
