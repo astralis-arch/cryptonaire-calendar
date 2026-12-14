@@ -1,5 +1,25 @@
 [
 {
+"id": "f74d169ee5e9ea4a",
+"title": "US disrupts Akira ransomware network following $3M USDT seizure",
+"link": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-14T21:27:06Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T21:37:10Z"
+},
+{
+"id": "9c53a8fe2972b945",
+"title": "Peter Schiff Debates Bitcoin’s Post-Quantum Future",
+"link": "https://bitcoinmagazine.com/videos/peter-schiff-debates-bitcoins-post-quantum-future",
+"published": "2026-12-14T20:50:38Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-14T21:37:10Z"
+},
+{
 "id": "cf3ffaadf3751816",
 "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
 "link": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
