@@ -1,5 +1,45 @@
 [
 {
+"id": "5c5b2ddd24a086a8",
+"title": "Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments",
+"link": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-14T10:25:49Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T10:37:10Z"
+},
+{
+"id": "26d0fcf7afb825c0",
+"title": "Etherscan says attackers exploited two Microsoft flaws on some of its servers",
+"link": "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127",
+"published": "2026-12-14T10:24:52Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T10:37:10Z"
+},
+{
+"id": "2faffb80cf215c7d",
+"title": "Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead",
+"link": "https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead",
+"published": "2026-12-14T10:16:02Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T10:37:10Z"
+},
+{
+"id": "450ac77d2fe5e787",
+"title": "Bitcoin slips below $47,000 after snapping a 9-week losing streak",
+"link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
+"published": "2026-12-14T10:09:04Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T10:37:10Z"
+},
+{
 "id": "4c82349e87ee6311",
 "title": "AI chip-backed debt climbs to $232 billion as tech stocks tumble",
 "link": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble",
@@ -5268,16 +5308,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-07T10:37:15Z"
-},
-{
-"id": "408264305f26706c",
-"title": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead",
-"link": "https://www.coindesk.com/markets/2026/12/07/fed-and-bank-of-canada-rate-decisions-u-s-inflation-data-crypto-week-ahead",
-"published": "2026-12-07T09:53:15Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T10:07:11Z"
 },
 {
 "id": "28e507c0eb59bdbd",
