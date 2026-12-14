@@ -1,5 +1,25 @@
 [
 {
+"id": "7724dc0831755491",
+"title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
+"link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
+"published": "2026-12-14T22:36:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T23:07:10Z"
+},
+{
+"id": "d8f3bffbe322442e",
+"title": "Massachusetts top court upholds ban on Kalshi sports contracts",
+"link": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-14T22:29:25Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T23:07:10Z"
+},
+{
 "id": "879ed062da583274",
 "title": "Sen. Lummis Warns Bitcoiners the Government Is ‘Going to Be Up to No Good’",
 "link": "https://bitcoinmagazine.com/news/sen-lummis-warns-bitcoiners-the-government",
@@ -198,6 +218,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-14T17:37:10Z"
+},
+{
+"id": "913c67365b48ec44",
+"title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+"link": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-14T17:27:42Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T23:07:10Z"
 },
 {
 "id": "8301d8a2effa3ff1",
@@ -5070,16 +5100,6 @@
 "first_seen": "2026-12-07T23:37:08Z"
 },
 {
-"id": "05c6dadd2a682a4c",
-"title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-"link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
-"published": "2026-12-07T22:31:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T22:37:10Z"
-},
-{
 "id": "c7389528d4bee1cd",
 "title": "Satoshi’s Fortune & Bitcoin’s Post-Quantum Debate",
 "link": "https://bitcoinmagazine.com/videos/satoshis-fortune-bitcoins-post-quantum-debate",
@@ -5088,136 +5108,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-07T23:37:08Z"
-},
-{
-"id": "11c09b7032eccccc",
-"title": "Zebra 7.3.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/v7.3.0",
-"published": "2026-12-07T22:25:48Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-07T22:37:10Z"
-},
-{
-"id": "a26dc66cd58bbe0d",
-"title": "zebra-utils-v11.0.2",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-utils-v11.0.2",
-"published": "2026-12-07T22:25:44Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-07T22:37:10Z"
-},
-{
-"id": "1f221180fe759432",
-"title": "zebra-test-v6.1.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-test-v6.1.0",
-"published": "2026-12-07T22:25:42Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-07T22:37:10Z"
-},
-{
-"id": "fd7e6e98796e3208",
-"title": "zebra-state-v19.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-state-v19.0.0",
-"published": "2026-12-07T22:25:40Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-07T22:37:10Z"
-},
-{
-"id": "129c2258bbe273b7",
-"title": "zebra-script-v17.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-script-v17.0.0",
-"published": "2026-12-07T22:25:38Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-07T22:37:10Z"
-},
-{
-"id": "745f8623cdc4e0e4",
-"title": "zebra-rpc-v22.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-rpc-v22.0.0",
-"published": "2026-12-07T22:25:36Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-07T22:37:10Z"
-},
-{
-"id": "20cb83c8328e2ef5",
-"title": "zebra-node-services-v16.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-node-services-v16.0.0",
-"published": "2026-12-07T22:25:34Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-07T22:37:10Z"
-},
-{
-"id": "e393c34c13126ffa",
-"title": "zebra-network-v18.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-network-v18.0.0",
-"published": "2026-12-07T22:25:32Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-07T22:37:10Z"
-},
-{
-"id": "f0d8203d9fa1d0df",
-"title": "zebra-consensus-v21.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-consensus-v21.0.0",
-"published": "2026-12-07T22:25:31Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-07T22:37:10Z"
-},
-{
-"id": "cb967e967d0338ff",
-"title": "zebra-chain-v17.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-chain-v17.0.0",
-"published": "2026-12-07T22:25:29Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-07T22:37:10Z"
-},
-{
-"id": "ad4faa152b14c79d",
-"title": "Bitcoin treasury firms split on strategy amid market downturn",
-"link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-07T22:18:21Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T22:37:10Z"
-},
-{
-"id": "6b3c0dd2396d30a8",
-"title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
-"link": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-07T22:05:31Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T22:37:10Z"
-},
-{
-"id": "2e5afde8995255d7",
-"title": "Peter Tchir: Strategy’s STRC Showing Stress After Quantum Selloff",
-"link": "https://bitcoinmagazine.com/videos/peter-tchir-strategys-strc-showing-stress-after-quantum-selloff",
-"published": "2026-12-07T21:30:23Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-07T22:37:10Z"
 },
 {
 "id": "28e507c0eb59bdbd",
