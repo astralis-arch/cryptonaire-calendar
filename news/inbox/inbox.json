@@ -1,5 +1,15 @@
 [
 {
+"id": "85dd28e7c775e4b3",
+"title": "Grant Application - ZecPass: Private Sealed-Bid Auctions on Zcash",
+"link": "https://forum.zcashcommunity.com/t/grant-application-zecpass-private-sealed-bid-auctions-on-zcash/60159",
+"published": "2026-12-14T18:45:06Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-14T19:07:09Z"
+},
+{
 "id": "867adb1a26ca2032",
 "title": "Trump Media (DJT) Shareholders Approve Fusion Merger With TAE: Report",
 "link": "https://bitcoinmagazine.com/news/trump-media-djt-shareholders-approve",
@@ -5248,36 +5258,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-07T19:07:12Z"
-},
-{
-"id": "f2f56df2c5a45dd7",
-"title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
-"link": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-07T18:29:37Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T18:37:10Z"
-},
-{
-"id": "5cf88cc317944b1d",
-"title": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
-"link": "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200",
-"published": "2026-12-07T18:23:11Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T18:37:10Z"
-},
-{
-"id": "b683c6e631bbff33",
-"title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
-"link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
-"published": "2026-12-07T18:16:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T18:37:10Z"
 },
 {
 "id": "28e507c0eb59bdbd",
