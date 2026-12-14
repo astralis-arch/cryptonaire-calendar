@@ -1,5 +1,25 @@
 [
 {
+"id": "9cc551377b3dce94",
+"title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers",
+"link": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
+"published": "2026-12-14T20:32:08Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T20:37:12Z"
+},
+{
+"id": "6c702d41cc09cdd4",
+"title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
+"link": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-14T20:08:57Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T20:37:12Z"
+},
+{
 "id": "6eb40141282f0b7f",
 "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
 "link": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
@@ -5180,26 +5200,6 @@
 "first_seen": "2026-12-07T21:07:10Z"
 },
 {
-"id": "12f8846de669c780",
-"title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-"link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
-"published": "2026-12-07T20:33:41Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T20:37:10Z"
-},
-{
-"id": "3d4b9b3bb3c68715",
-"title": "Kalshi asks Supreme Court to hold off on sports betting case",
-"link": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-07T20:21:25Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T20:37:10Z"
-},
-{
 "id": "a1da2276191b9027",
 "title": "Rob Hamilton: Why Freezing Satoshi’s Coins Would be a Mistake",
 "link": "https://bitcoinmagazine.com/videos/rob-hamilton-why-freezing-satoshis-coins-would-be-a-mistake",
@@ -5208,16 +5208,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-07T21:37:10Z"
-},
-{
-"id": "81788969626e8ecc",
-"title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-"link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-07T19:56:18Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T20:07:12Z"
 },
 {
 "id": "28e507c0eb59bdbd",
@@ -5678,26 +5668,6 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-12-08T04:07:11Z"
-},
-{
-"id": "21d2dfd3cfaf6988",
-"title": "Warsh, Opening Remarks",
-"link": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",
-"published": "2026-11-16T17:00:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-07T20:07:12Z"
-},
-{
-"id": "52ffae40888153ea",
-"title": "Barr, Some Potential Financial Stability Implications of Artificial Intelligence",
-"link": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
-"published": "2026-11-16T10:00:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-07T20:07:12Z"
 },
 {
 "id": "9ea03567012702e4",
