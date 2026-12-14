@@ -1,5 +1,35 @@
 [
 {
+"id": "35fd25211b1af827",
+"title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
+"link": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
+"published": "2026-12-14T12:20:45Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T12:37:16Z"
+},
+{
+"id": "5d4c332fd731a743",
+"title": "The bond market is trying to tell us something. Risk assets may not like it",
+"link": "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
+"published": "2026-12-14T12:15:00Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T12:37:16Z"
+},
+{
+"id": "d8e5d98f157007e9",
+"title": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
+"link": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
+"published": "2026-12-14T12:14:44Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-14T12:37:16Z"
+},
+{
 "id": "41b37ae101e847e8",
 "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
 "link": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5230,16 +5260,6 @@
 "first_seen": "2026-12-07T13:07:09Z"
 },
 {
-"id": "15afab1aaf28438f",
-"title": "Bitcoin’s price crash may be nearing bottom as it drops through key Fibonacci level",
-"link": "https://www.coindesk.com/daybook-us/2026/12/07/bitcoin-s-price-crash-may-be-nearing-bottom-as-it-drops-through-key-fibonacci-level",
-"published": "2026-12-07T12:27:04Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-07T12:37:10Z"
-},
-{
 "id": "28e507c0eb59bdbd",
 "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
 "link": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
@@ -5408,16 +5428,6 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-12-08T16:07:11Z"
-},
-{
-"id": "7293d7f00be96f55",
-"title": "Bitcoin Optech Newsletter #433 Recap Podcast",
-"link": "https://bitcoinops.org/en/podcast/2026/12/01/",
-"published": "2026-12-01T00:00:00Z",
-"source": "Bitcoin Optech",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-12-07T12:37:10Z"
 },
 {
 "id": "2120f68b597f2294",
