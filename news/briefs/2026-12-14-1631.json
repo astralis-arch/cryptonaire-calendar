@@ -1,0 +1,129 @@
+{
+  "generated": "2026-12-14T16:31:00Z",
+  "mood": "mixed",
+  "briefing": {
+    "developments": [
+      "Bitcoin slipped back below $47,000, touching about $46,570 on Kraken around 14:00 UK, and was near $46,990 at 16:30 UK, even as Wall Street rebounded with the Nasdaq up about 1%.",
+      "Strategy bought only 500 BTC last week, about $23.8 million at an average of $47,590, while spending $307 million buying back its own preferred shares, it said in an SEC filing.",
+      "Trezor said a shipping partner's leak now covers 114,133 customers' names, addresses and order details, raising phishing risk for hardware-wallet owners."
+    ],
+    "changed": "The morning's calm has turned softer for crypto: bitcoin is about $500 lower and ZEC about $16 lower than at 06:30 UK, giving back most of the green week's gain. Stocks went the other way, so this is crypto-specific weakness rather than a broad risk-off day.",
+    "question": "Why is bitcoin falling while US tech stocks rally? Monday's ETF flow figures, out Tuesday morning UK, would show whether fund selling is behind it.",
+    "watch": "US PPI for November, Tuesday at 13:30 UK; a hot reading would add to expectations of more Fed hikes."
+  },
+  "lead": {
+    "headline": "Bitcoin slides below $47,000 as Wall Street shrugs off slump",
+    "standfirst": "The largest cryptocurrency gave back most of last week's gain on Monday, parting company with a rebound in US technology shares ahead of a week of central-bank rate rises.",
+    "body": [
+      "Bitcoin fell to about $46,570 on Kraken around 14:00 UK on Monday and was trading near $46,990 at 16:30 UK, down about 1.2% from the weekly open of about $47,570. Bitcoin Magazine put the earlier low at $46,660 and noted that December is now down about 21%.",
+      "The move ran against the grain in other markets. The Nasdaq Composite rose about 1.1% and the S&P 500 about 0.7% in early New York trade as chip and megacap shares recovered from last week's sell-off over AI funding worries, Reuters reported.",
+      "Corporate buying stayed thin. Strategy said in an SEC filing that it bought 500 BTC last week for about $23.8 million, taking its holdings to 853,500 BTC, while using $307 million from share sales to buy back preferred stock and raising that buyback limit to $5 billion, Cointelegraph reported.",
+      "Fund flows remain the open question. US spot bitcoin ETFs took in a net $571 million last week, ending six weeks of outflows, but lost $197 million on Friday, according to SoSoValue data cited by Decrypt. Bitcoin Magazine said a hot US producer price reading on Tuesday could add to expectations of further Fed hikes, with the Bank of England and ECB due to decide on Thursday.",
+      "ZEC fell to about $701 at 16:30 UK on Kraken, after a low near $693."
+    ]
+  },
+  "headline": "Bitcoin slipped below $47,000 again, near $46,990 at 16:30 UK, while US tech stocks rallied. Strategy bought just 500 BTC, and a Trezor shipping leak widened to 114,000 customers.",
+  "spoken": "Cryptonaire Post, afternoon edition, Monday the fourteenth of December. Bitcoin has slipped back below forty-seven thousand dollars, touching about forty-six thousand six hundred around two o'clock, and is now near forty-seven thousand. That is despite a rebound on Wall Street, where the Nasdaq is up about one percent. Strategy bought only five hundred bitcoin last week. Trezor says a shipping partner leaked details of over one hundred and fourteen thousand customers, so watch for phishing. Zcash is down to about seven hundred and one dollars. Next up, US producer prices tomorrow at half past one. Information only, not advice.",
+  "stories": [
+    {
+      "section": "BTC", "impact": "🔴", "confidence": "High", "date": "2026-12-14", "status": "Developing",
+      "title": "Bitcoin falls back below $47,000, giving back most of the green week",
+      "why": "Kraken showed a low of about $46,570 around 14:00 UK and about $46,990 at 16:30 UK, down from about $47,510 at 06:30 UK and the weekly open near $47,570. Bitcoin Magazine and CoinDesk both reported the break below $47,000; December is down about 21%. The new evidence: the weekly close has not brought follow-through buying.",
+      "caveat": "Intraday lows differ slightly by venue (Bitcoin Magazine: $46,660 at 11:42 UK).",
+      "note": {"horizon": "swing", "read": "Crypto is trading weaker than stocks today, which points to selling within crypto, such as fund outflows or holders reducing risk before the central-bank week, rather than broad market fear.", "alt": "Thin Monday volumes after a green weekly close can produce a routine pullback with no deeper meaning.", "change": "A rise in Monday's ETF flows (out Tuesday morning UK) would weaken the selling story; a break below last Thursday's low near $45,600 would strengthen it."},
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"},
+        {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-back-below-47000"},
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak"}
+      ]
+    },
+    {
+      "section": "Markets", "impact": "🟠", "confidence": "High", "date": "2026-12-14", "status": "Developing",
+      "title": "Wall Street rebounds as chip stocks recover; bitcoin does not follow",
+      "why": "At 15:17 UK the Nasdaq Composite was up about 1.1%, the S&P 500 about 0.7% and the Dow about 0.25%, led by Micron (+6%) and Broadcom (+3%) after last week's AI-funding sell-off, Reuters reported. Bitcoin usually tracks the Nasdaq; today it fell. CoinDesk also flagged that the US 2-year/5-year yield gap turned negative last week, a bond-market warning sign for risk assets.",
+      "note": {"horizon": "intraday", "read": "The split suggests the equity bounce is about AI and chip news that does not carry over to crypto.", "alt": "Bitcoin sometimes lags stocks by a session or two, so the gap could close if the rally holds into the US close at 21:00 UK.", "change": "Bitcoin catching up with stocks by the close, or stocks fading back."},
+      "sources": [
+        {"name": "Reuters via GV Wire", "url": "https://gvwire.com/2026/12/14/wall-street-up-as-megacaps-chip-stocks-recoup-losses/"},
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it"}
+      ]
+    },
+    {
+      "section": "ETFs", "impact": "🟠", "confidence": "High", "date": "2026-12-14", "status": "New",
+      "title": "Strategy buys just 500 BTC and spends $307 million on share buybacks",
+      "why": "Strategy bought 500 BTC for about $23.8 million between 7 and 13 December at an average of $47,590, taking it to 853,500 BTC at an average cost of $75,392, Cointelegraph and Decrypt reported from its SEC filing. Most of the $365 million raised went on buying back STRC preferred shares, and the buyback limit rose to $5 billion. The biggest corporate buyer is now putting more into its own shares than into bitcoin.",
+      "sources": [
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion"},
+        {"name": "Decrypt", "url": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings"}
+      ]
+    },
+    {
+      "section": "UK", "impact": "🟠", "confidence": "High", "date": "2026-12-14", "status": "New",
+      "title": "Trezor shipping leak widens to 114,133 customers",
+      "why": "Two more datasets from shipping partner Skladon exposed names, phone numbers, delivery addresses, emails and order details, mostly for 2021 orders plus about 10,000 from 8 November to 4 December 2026, The Block and Bitcoin Magazine reported. No funds were reported at risk, but leaked hardware-wallet buyer lists are a common source of phishing and physical-security threats. Trezor cut the partner's data retention to 24 hours.",
+      "caveat": "The reports do not break down customers by country.",
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/ecosystems/2026-12-14-trezor-shipping-partner-leak-widens-include-114000-customers-455151"},
+        {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/news/trezor-says-skladon-leaked-two-datsets"}
+      ]
+    },
+    {
+      "section": "UK", "impact": "🟢", "confidence": "Medium", "date": "2026-12-14", "status": "New",
+      "title": "Commons Treasury Committee opens inquiry into stablecoins and a digital pound",
+      "why": "The inquiry will look at whether stablecoins change the case for a digital pound, their effect on sterling, and tokenisation, with written evidence open until 25 January 2027, Cointelegraph reported. The Treasury has said it will announce a digital pound decision by the end of 2026. Background for UK rules ahead of the FCA crypto regime in October 2027.",
+      "sources": [
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization"}
+      ]
+    },
+    {
+      "section": "UK", "impact": "🟢", "confidence": "High", "date": "2026-12-14", "status": "New",
+      "title": "Kraken launches bitcoin-backed USDC loans, including in the UK",
+      "why": "Kraken Pro users can borrow USDC against bitcoin at about 6.5%, up to 84% of its value, through an Aave-based market on Kraken's Ink network, The Block reported; a spokesperson listed the UK among supported regions. Loans can be liquidated if bitcoin falls, and the fee can change on existing loans. More borrowing against BTC can add forced selling in sharp drops.",
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241"}
+      ]
+    },
+    {
+      "section": "ZEC", "impact": "🟢", "confidence": "High", "date": "2026-12-14", "status": "Developing",
+      "title": "ZEC slides to about $701; NU8 mainnet height still not set",
+      "why": "Kraken showed ZEC at about $701 at 16:30 UK, down from about $717 at 06:30 UK and about $722 at the start of the day, with a low near $693. The Zcash Foundation's latest NU8 update, dated 11 December, still says the mainnet activation height will be shared once final.",
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"},
+        {"name": "Zcash Foundation", "url": "https://zfnd.org/nu8-update/"}
+      ]
+    },
+    {
+      "section": "Beyond", "impact": "🟢", "confidence": "High", "date": "2026-12-14", "status": "New",
+      "title": "BitMart's board stripped of power by Cayman court; withdrawals stay frozen",
+      "why": "A Cayman Islands court appointed provisional liquidators to BitMart's parent and halted management's restructuring plan, CoinDesk reported; preliminary findings are due 6 January ahead of a 20 January hearing. Separately, Australian app Bamboo halted withdrawals in administration with about $18.4 million of user funds at stake, The Block reported. A reminder of platform risk on smaller venues.",
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators"},
+        {"name": "The Block", "url": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095"}
+      ]
+    }
+  ],
+  "explained": {
+    "title": "What a yield-curve inversion means",
+    "body": [
+      "Normally, lending to the US government for longer pays a higher interest rate than lending for a shorter time. When a shorter bond, such as the 2-year, pays more than a longer one, such as the 5-year or 10-year, the curve is said to be inverted.",
+      "Inversions often mean markets expect rates to be cut later because growth will slow, and most past 2-year/10-year inversions came before a US recession, though not all. CoinDesk noted the 2-year/5-year gap went negative last week while the 2-year/10-year was about 0.12 points from inverting."
+    ]
+  },
+  "investigating": [
+    "Did US spot bitcoin ETFs see outflows on Monday? SoSoValue or Farside data, out Tuesday morning UK, would answer it.",
+    "Will bitcoin follow stocks higher by the US close at 21:00 UK? The evening edition will check.",
+    "When does Zcash NU8 activate on mainnet? A block height from the Zcash Foundation or in a Zebra release would answer it."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Tue 15 Dec 07:00 UK", "impact": "🟢", "what": "UK unemployment"},
+    {"when": "Tue 15 Dec 13:30 UK", "impact": "🟠", "what": "US PPI (November)"},
+    {"when": "Wed 16 Dec 07:00 UK", "impact": "🟢", "what": "UK CPI (November)"},
+    {"when": "Wed 16 Dec 13:30 UK", "impact": "🟢", "what": "US retail sales (November)"},
+    {"when": "Thu 17 Dec 12:00 UK", "impact": "🟠", "what": "Bank of England rate decision (hike to 4.25% expected)"},
+    {"when": "Thu 17 Dec 13:15 UK", "impact": "🟠", "what": "ECB rate decision (hike expected)"},
+    {"when": "Fri 18 Dec (early UK)", "impact": "🟠", "what": "Bank of Japan rate decision (hike expected)"},
+    {"when": "Week of 14 Dec (date TBC)", "impact": "🟠", "what": "Zcash NU8 mainnet activation (planned)"},
+    {"when": "Fri 18 Dec", "impact": "🟢", "what": "US triple-witching options expiry"},
+    {"when": "Fri 25 Dec 08:00 UK", "impact": "🔴", "what": "Quarterly BTC options and futures expiry"}
+  ]
+}
