@@ -1,5 +1,15 @@
 [
 {
+"id": "07a93b9b4f1ca231",
+"title": "US states sue to block CFTC’s new prediction market rule",
+"link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-15T01:43:07Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-15T02:07:11Z"
+},
+{
 "id": "2819bb09e83ad50d",
 "title": "[Grant Application] ZecGuard-402 ($35K, $0 Startup): Strict ZIP-321/ZIP-316 Parser, Transparent-Downgrade Firewall, 10K Differential Fuzzer & Shielded x402 Agent SDK",
 "link": "https://forum.zcashcommunity.com/t/grant-application-zecguard-402-35k-0-startup-strict-zip-321-zip-316-parser-transparent-downgrade-firewall-10k-differential-fuzzer-shielded-x402-agent-sdk/60168",
