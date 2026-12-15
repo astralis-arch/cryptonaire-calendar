@@ -1,29 +1,29 @@
 {
- "generated": "2026-12-15T06:31:00Z",
+ "generated": "2026-12-15T16:31:00Z",
  "mood": "risk-off",
  "briefing": {
   "developments": [
-   "Bitcoin slid below $45,000 overnight, touching about $44,000 on Kraken and sitting near $44,130 at 06:30 UK, down about 5% from Monday's $47,570 open.",
-   "ZEC fell to a low near $601 on Kraken before steadying near $630, about 12% down on the day by TokenPost's count and the worst of the larger tokens.",
-   "CoinDesk tied the slide to a strong dollar, with the Dollar Index near 106 and the US 10-year yield near 5%, plus weak Chinese November data."
+   "Bitcoin hit a new low near $43,640 on Kraken, bounced to about $45,800 after US producer prices, then faded back to about $44,780 by 16:30 UK.",
+   "US spot bitcoin ETFs lost $289 million on Monday, a third straight day of outflows and about $527 million in three sessions, according to Farside and SoSoValue data.",
+   "November US producer prices were mixed: the headline fell 0.1% on the month, but core prices rose 0.4%, about double forecasts, and the 10-year yield edged up."
   ],
-  "changed": "The evening edition left bitcoin near $46,430; it has since lost roughly another $2,300 while the UK slept. The selling has spread into bitcoin-linked shares, which closed at new lows, and the dollar is now named as a driver alongside the Fed's hawkish tone.",
-  "question": "Did US spot bitcoin ETFs see outflows on Monday, or is this mainly leveraged traders being forced out? Flow data later today should tell.",
-  "watch": "US PPI for November at 13:30 UK today, then the Trump-Xi dinner at the G20 in Miami (time to be confirmed)."
+  "changed": "The morning edition asked whether this was ETF selling or a leverage flush; the flow data now shows real ETF outflows as well. PPI gave only a brief lift, ZEC slipped further to about $609, and the Zebra 8.0.0 release for Thursday's NU8 upgrade has now shipped.",
+  "question": "Does sticky core inflation keep the dollar and yields rising into the Bank of England and ECB decisions on Thursday, or was today's bounce from $43,640 a sign that forced selling is easing?",
+  "watch": "UK CPI for November at 07:00 UK tomorrow (Wednesday), then US retail sales at 13:30 UK."
  },
  "lead": {
-  "headline": "Bitcoin breaks below $45,000 as dollar rally bites",
-  "standfirst": "The world's largest cryptocurrency lost another $2,000 overnight, erasing last week's gain, as a surging dollar and soft Chinese data weighed on risk assets.",
+  "headline": "Bitcoin's PPI bounce fades as ETF outflows run to a third day",
+  "standfirst": "A mixed US inflation report briefly lifted the largest cryptocurrency off a nine-day low, but steady selling from US funds pulled it back below $45,000.",
   "body": [
-   "Bitcoin fell below $45,000 in Asian trading on Tuesday, touching about $44,000 on Kraken and trading near $44,130 at 06:30 UK time, down about 5% from Monday's open of $47,570.",
-   "CoinDesk reported that the Dollar Index was nearing 106, up 4.4% so far this quarter, its strongest run since late 2024, with the US 10-year Treasury yield near 5%. A stronger dollar tightens global financial conditions. Chinese data for November also missed forecasts, with industrial output up 4.6% against an expected 5.0% and retail sales up only 0.5%, the outlet said.",
-   "The fall triggered more than $660 million of liquidations across crypto over 24 hours, TokenPost reported. Ether dropped about 7.6% to around $1,370, while ZEC fell about 12% to below $630, the steepest loss among larger tokens.",
-   "Shares in bitcoin-holding companies closed at fresh lows on Monday. Strategy ended at $59.05, its lowest close since February 2024, valuing the company at just 1.01 times its 853,500 bitcoin, Bitcoin Magazine reported. Miners MARA and CleanSpark also hit 52-week lows.",
-   "Traders now turn to US producer prices for November at 13:30 UK, and to Tuesday's meeting between Donald Trump and Xi Jinping at the G20 in Miami, where the US president has said he will extend the trade truce."
+   "Bitcoin traded near $44,780 on Kraken at 16:30 UK time on Tuesday, after touching a low of about $43,640 earlier in the day, its weakest level since the drop to about $41,000 on 5 December.",
+   "The price briefly recovered to about $45,800 after US producer prices for November were published at 13:30 UK, FinanceFeeds reported. The headline index fell 0.1% on the month, a smaller drop than forecast, and the annual rate eased to 5.7% from a revised 6.3%. Core producer prices, however, rose 0.4% on the month, about twice the consensus, according to XTB, and the US 10-year Treasury yield rose to about 4.87%.",
+   "US spot bitcoin exchange-traded funds recorded $289 million of net outflows on Monday, Farside Investors data showed, The Block reported, extending the run of outflows to three days and roughly $527 million in total. BTSE's chief operating officer told The Block that year-end tax-loss harvesting and pre-holiday repositioning were adding to the pressure.",
+   "US shares gave up early gains, with the S&P 500 roughly flat and the Dow down about 0.4% by mid-afternoon in New York, XTB said. ZEC fell to a low near $594 on Kraken and traded near $609, two days before its NU8 network upgrade, for which the Zcash Foundation released the required Zebra 8.0.0 node software on Tuesday.",
+   "Attention now turns to UK inflation figures on Wednesday morning and to Thursday's rate decisions from the Bank of England and the European Central Bank."
   ]
  },
- "headline": "Bitcoin broke below $45,000 overnight and ZEC fell about 12% as a strong dollar and weak Chinese data hit risk assets. US producer prices at 13:30 UK are next.",
- "spoken": "Cryptonaire Post, morning edition. Bitcoin fell below forty five thousand dollars overnight, touching about forty four thousand, and is near forty four thousand one hundred at half past six, down about five percent since Monday morning. Zcash fell harder, about twelve percent, to around six hundred and thirty dollars. CoinDesk blamed a surging dollar and weak Chinese data. More than six hundred and sixty million dollars of leveraged bets were wiped out, and bitcoin-holding shares such as Strategy closed at new lows. Today, watch UK jobs data at seven, and US producer prices at half past one, UK time. Information only, not advice.",
+ "headline": "Bitcoin bounced to about $45,800 on mixed US producer prices but slipped back to about $44,780 as ETF outflows hit a third day. ZEC is near $609, with the NU8 node release now out.",
+ "spoken": "Cryptonaire Post, afternoon edition. Bitcoin touched a new low near forty three thousand six hundred dollars today, bounced to about forty five thousand eight hundred after US producer prices, then slipped back to around forty four thousand eight hundred by half past four. US bitcoin funds saw a third straight day of outflows, about two hundred and ninety million dollars on Monday. Producer prices fell slightly overall, but core prices rose twice as fast as expected. Zcash is near six hundred and ten dollars, and the node software for Thursday's upgrade is now out. Tomorrow, watch UK inflation at seven, UK time. Information only, not advice.",
  "stories": [
   {
    "section": "BTC",
@@ -31,73 +31,112 @@
    "confidence": "High",
    "date": "2026-12-15",
    "status": "Developing",
-   "title": "Bitcoin breaks below $45,000 overnight",
-   "why": "Kraken showed a 24-hour low of about $44,000 and a price near $44,130 at 06:30 UK, down from about $46,430 at the evening edition and the $47,570 Monday open. CoinDesk put it about 2% down since midnight UTC, and Bitcoin Magazine said the slide erased last week's gain. Bitcoin is now about 54% below January's high near $97,860.",
+   "title": "Bitcoin hits $43,640, bounces on PPI, then fades",
+   "why": "Kraken showed a day low near $43,640, below the morning's $44,000, and a price near $44,780 at 16:30 UK, about 2% down since midnight UTC. FinanceFeeds reported a rebound to about $45,800 shortly after the 13:30 UK PPI release, which has since been given back. The Block noted this is the lowest since the 5 December drop to about $41,000.",
    "note": {
     "horizon": "swing",
-    "read": "A broad risk-off move driven from outside crypto: the dollar and yields are rising, ether and other tokens fell further than bitcoin, and there is no crypto-specific shock.",
-    "alt": "Mostly a leverage flush after last week's bounce to $51,000, which could reverse quickly once forced selling is done.",
-    "change": "Strong ETF inflows or a weaker dollar after US PPI would undercut the macro reading; a break of the early-December low under $41,000 would point to a deeper trend."
+    "read": "The failed bounce suggests selling is still coming from funds and year-end repositioning, not just leveraged traders, so a quick snap-back is less likely while outflows continue.",
+    "alt": "Holding above the early-December low after another leg down may mean forced selling is largely done, with thin holiday trading exaggerating moves.",
+    "change": "A day of ETF inflows or a falling dollar would weaken this read; a break below about $41,000 would mark a fresh leg lower."
    },
    "sources": [
     {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news"
-    },
-    {
-     "name": "Bitcoin Magazine",
-     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000"
-    },
-    {
      "name": "Kraken",
      "url": "https://www.kraken.com/prices/bitcoin"
+    },
+    {
+     "name": "FinanceFeeds",
+     "url": "https://financefeeds.com/bitcoin-price-45800-tuesday-rebounds-from-43655-low-after-ppi-bull-51000-bear-41000/"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411"
     }
    ]
   },
   {
-   "section": "ZEC",
+   "section": "ETFs",
    "impact": "🔴",
    "confidence": "High",
-   "date": "2026-12-15",
-   "status": "Developing",
-   "title": "ZEC falls about 12%, touching $601, two days before NU8",
-   "why": "Kraken showed a 24-hour low near $601 and a price near $630 at 06:30 UK, down from about $661 at the evening edition. TokenPost called it the steepest loss among larger-cap tokens. No ZEC-specific trigger has been reported; NU8 is still set for block 3,685,000, about 03:22 UK on Thursday.",
-   "caveat": "Whether the Zebra node release needed for NU8 on mainnet has shipped is not yet confirmed.",
+   "date": "2026-12-14",
+   "status": "New",
+   "title": "Bitcoin ETFs lose $289 million, third straight day of outflows",
+   "why": "US spot bitcoin ETFs had $289 million of net outflows on Monday, after $197 million on Friday and $41 million on Thursday, about $527 million in three sessions, according to Farside and SoSoValue data. Ether ETFs lost $46.5 million. This answers the morning's open question: fund holders, not only leveraged traders, are selling.",
+   "caveat": "Outlets quote $288.9 million to $293 million for Monday depending on data provider.",
    "note": {
-    "horizon": "intraday",
-    "read": "ZEC is behaving like a high-beta token in a market-wide sell-off, possibly with some caution ahead of the upgrade.",
-    "alt": "Holders may be de-risking specifically around NU8 because of the testnet split in the first release candidate.",
-    "change": "A ZEC-specific report (exchange suspension, upgrade delay) would change this from market-driven to upgrade-driven."
+    "horizon": "swing",
+    "read": "Steady institutional selling into year-end, possibly including tax-loss harvesting, is a headwind that does not depend on any single data release.",
+    "alt": "Three days of outflows after last week's inflows may simply be profit-taking on the rebound to $51,000, not a change in trend.",
+    "change": "A return to inflows this week, especially after PPI, would ease this concern."
    },
    "sources": [
     {
-     "name": "TokenPost",
-     "url": "https://www.tokenpost.com/news/investing/75177"
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411"
     },
     {
-     "name": "Kraken",
-     "url": "https://www.kraken.com/prices/zcash"
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/75143"
+    },
+    {
+     "name": "FinanceFeeds",
+     "url": "https://financefeeds.com/bitcoin-price-45800-tuesday-rebounds-from-43655-low-after-ppi-bull-51000-bear-41000/"
     }
    ]
   },
   {
    "section": "Macro",
    "impact": "🟠",
-   "confidence": "Medium",
+   "confidence": "High",
    "date": "2026-12-15",
    "status": "New",
-   "title": "Dollar nears 106 and China's November data misses",
-   "why": "CoinDesk reported the Dollar Index near 106, up 4.43% this quarter, with the US 10-year yield near 5% and China's 10-year at a record low near 1.5%. Chinese industrial output rose 4.6% (5.0% expected), retail sales 0.5% (0.7% expected), and Hong Kong stocks fell to near three-week lows. A strong dollar usually tightens conditions for bitcoin.",
+   "title": "US producer prices mixed: headline dips, core runs hot",
+   "why": "Headline PPI fell 0.1% in November and the annual rate eased to 5.7% from a revised 6.3%, below forecasts. But core PPI rose 0.4% on the month, about double the 0.2% expected, XTB and FinanceFeeds reported. The 10-year Treasury yield rose to about 4.87%, and US stocks gave up early gains. Sticky core inflation supports the Fed's hawkish tone.",
+   "caveat": "Forecasts for the annual headline rate are quoted as 5.8% (Seeking Alpha) or 5.9% (XTB).",
    "note": {
     "horizon": "swing",
-    "read": "The dollar has joined the Fed's hawkish tone as a headwind; this is the macro backdrop for US PPI today.",
-    "alt": "Asia's weakness may be a one-session reaction to China data rather than a lasting shift.",
-    "change": "A softer-than-expected PPI that pulls yields and the dollar lower."
+    "read": "Falling energy prices flattered the headline; the hotter core figure keeps pressure on yields and the dollar, which have been weighing on bitcoin.",
+    "alt": "One month of hot core PPI may not carry into consumer prices, and markets may focus on the cooling headline instead.",
+    "change": "Soft US retail sales tomorrow or a drop in the 10-year yield below about 4.8%."
    },
    "sources": [
     {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news"
+     "name": "Seeking Alpha",
+     "url": "https://seekingalpha.com/news/4682520-producer-price-index-ticks-down-in-november-while-core-ppi-accelerates"
+    },
+    {
+     "name": "XTB",
+     "url": "https://www.xtb.com/cy/market-analysis/news-and-research/us-open-oracle-lifts-sentiment-but-inflation-and-nvidia-weigh-on-the-market"
+    },
+    {
+     "name": "FinanceFeeds",
+     "url": "https://financefeeds.com/bitcoin-price-45800-tuesday-rebounds-from-43655-low-after-ppi-bull-51000-bear-41000/"
+    }
+   ]
+  },
+  {
+   "section": "ZEC",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-15",
+   "status": "Developing",
+   "title": "Zebra 8.0.0 ships for NU8 as ZEC slips to about $609",
+   "why": "The Zcash Foundation released Zebra 8.0.0 on Tuesday; NU8 activates at block 3,685,000, around 03:22 UK on Thursday 17 December. Nodes left on Zebra 7.x stop at block 3,684,728, about 01:20 UK. NU8 adds post-quantum transparent addresses, a V7 transaction format, closes Sapling to new deposits and moves the 8% grants stream to the lockbox. ZEC traded near $609 on Kraken at 16:30 UK after a low near $594.",
+   "caveat": "Exchange readiness (Kraken, Coinbase) has not been confirmed in what we have read; some exchanges pause ZEC deposits around upgrades.",
+   "note": {
+    "horizon": "intraday",
+    "read": "The release closes the morning's open question on NU8 readiness; ZEC's further slide still looks like market-wide selling rather than upgrade fear.",
+    "alt": "Some holders may still be cutting risk ahead of a complex upgrade with a one-way database change for node operators.",
+    "change": "An exchange suspension notice, or any report of nodes splitting after activation."
+   },
+   "sources": [
+    {
+     "name": "Zcash Foundation",
+     "url": "https://zfnd.org/zebra-8-0-0-is-out-nu8-activates-on-mainnet-at-block-3-685-000"
+    },
+    {
+     "name": "Kraken",
+     "url": "https://www.kraken.com/prices/zcash"
     }
    ]
   },
@@ -107,98 +146,72 @@
    "confidence": "Medium",
    "date": "2026-12-15",
    "status": "New",
-   "title": "More than $660 million of crypto positions liquidated",
-   "why": "TokenPost reported over $660 million liquidated in 24 hours across at least 131,000 traders, the largest a $14.4 million position on Hyperliquid. That is far above the $177 million CoinGlass showed by Monday evening, so most of the forced selling happened overnight.",
-   "caveat": "TokenPost did not name its data source or give a long/short split; other outlets quoted lower interim figures.",
+   "title": "US stocks fade early gains; Nvidia reportedly halts China chip deliveries",
+   "why": "By 15:50 UK the Nasdaq 100 was up about 0.1%, the S&P 500 flat and the Dow down about 0.4%, with the S&P down about 3.8% for December, XTB reported. It said Nvidia had reportedly halted deliveries of four AI chip models to Chinese clients. Monday's tech-led selloff, with Nvidia at its lowest since May 2025, has been dragging on bitcoin.",
    "sources": [
     {
-     "name": "TokenPost",
-     "url": "https://www.tokenpost.com/news/investing/75177"
-    }
-   ]
-  },
-  {
-   "section": "ETFs",
-   "impact": "🟠",
-   "confidence": "High",
-   "date": "2026-12-14",
-   "status": "New",
-   "title": "Bitcoin treasury and miner shares close at new lows",
-   "why": "Strategy closed at $59.05, its lowest since February 2024, with its shares worth just 1.01 times its 853,500 BTC, bought at an average of $75,392 each, Bitcoin Magazine reported. The Block said it bought another 500 BTC last week at about $47,590. MARA, CleanSpark and IREN hit 52-week lows. A premium near 1x limits how much these companies can raise to keep buying.",
-   "sources": [
-    {
-     "name": "Bitcoin Magazine",
-     "url": "https://bitcoinmagazine.com/news/strategy-mstr-and-strive-asst-sink"
+     "name": "XTB",
+     "url": "https://www.xtb.com/cy/market-analysis/news-and-research/us-open-oracle-lifts-sentiment-but-inflation-and-nvidia-weigh-on-the-market"
     },
     {
      "name": "The Block",
-     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359"
-    }
-   ]
-  },
-  {
-   "section": "UK",
-   "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-15",
-   "status": "New",
-   "title": "Kraken lets UK users borrow USDC against bitcoin",
-   "why": "Eligible Kraken Pro users in the UK, EEA and elsewhere can borrow USDC against BTC through an Aave v3 market on the Ink network, capped at 84% of collateral at about 6.5% a year, The Block reported. Loans can be liquidated if bitcoin falls, as this week shows, and HMRC's treatment of crypto used as DeFi collateral can affect capital gains tax.",
-   "sources": [
-    {
-     "name": "The Block",
-     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359"
+     "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411"
     }
    ]
   },
   {
    "section": "Policy",
    "impact": "🟢",
-   "confidence": "High",
-   "date": "2026-12-14",
+   "confidence": "Medium",
+   "date": "2026-12-15",
    "status": "New",
-   "title": "24 US states sue the CFTC over prediction-market rule",
-   "why": "A coalition of 24 states sued to block the CFTC's new prediction-market rule, CoinDesk and Cointelegraph reported, and New York City councillors threatened Polymarket with a subpoena. Background: a growing state-versus-federal fight over crypto-linked markets.",
+   "title": "Trump-Xi dinner tonight; White House expects no announcements",
+   "why": "Donald Trump hosts Xi Jinping for a small bilateral dinner on Tuesday evening in Miami, on the G20 sidelines. The White House said no announcements are expected, SCMP reported, which lowers the odds of a trade surprise overnight.",
    "sources": [
     {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule"
+     "name": "SCMP",
+     "url": "https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says"
     },
     {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade"
+    }
+   ]
+  },
+  {
+   "section": "Beyond",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-15",
+   "status": "New",
+   "title": "Crypto hacks hit a record $9.6 billion in 2026, CertiK says",
+   "why": "CertiK counted $9.6 billion stolen in 2026, up 149% on 2025, mostly from October's $6.4 billion Binance hack, Cointelegraph reported. About $3.4 billion was frozen or returned. Background on exchange counterparty risk.",
+   "sources": [
+    {
      "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule"
+     "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik"
     }
    ]
   }
  ],
  "explained": {
-  "title": "Why a strong dollar weighs on bitcoin",
+  "title": "Headline versus core inflation",
   "body": [
-   "Bitcoin is priced in dollars, and most of the borrowing that funds leveraged crypto trades is in dollars too. When the dollar rises and US yields climb, holding cash pays more, borrowing costs more, and investors abroad find dollar assets dearer, so speculative assets such as bitcoin tend to lose buyers.",
-   "The link is loose rather than mechanical, but the Dollar Index is one of the simplest macro gauges to watch alongside Fed rate expectations."
+   "Headline inflation counts everything, including food and energy, whose prices swing a lot. Core inflation strips those out to show the underlying trend. Today's US producer prices showed the gap: headline prices fell, helped by cheaper energy, while core prices rose twice as fast as expected.",
+   "Central banks tend to watch core more closely, so a hot core reading can keep rates and yields higher even when the headline looks benign. That matters for bitcoin because higher yields and a firmer dollar have been weighing on it."
   ]
  },
  "investigating": [
-  "Were Monday's US spot bitcoin ETF flows negative? SoSoValue or Farside data, out later today, would answer it.",
-  "Has the Zebra release needed for NU8 on mainnet shipped, and have Kraken and Coinbase confirmed support? Zcash Foundation and exchange notices would answer it.",
-  "Is ZEC's extra weakness about NU8 or just high beta? A reputable report on ZEC flows or exchange actions would answer it."
+  "Did ETF outflows continue on Tuesday? Farside or SoSoValue data, out overnight, would answer it.",
+  "Have Kraken and Coinbase confirmed NU8 support or any pause in ZEC deposits? Exchange status pages or notices would answer it.",
+  "The Wire's news inbox last refreshed at 10:07 UTC, so this edition relied on web searches after that; the inbox job's run log would show why."
  ],
  "corrections": [],
  "ahead": [
   {
-   "when": "Tue 15 Dec 07:00 UK",
+   "when": "Tue 15 Dec evening (US time)",
    "impact": "🟢",
-   "what": "UK unemployment"
-  },
-  {
-   "when": "Tue 15 Dec 13:30 UK",
-   "impact": "🟠",
-   "what": "US PPI (November) and Empire State survey"
-  },
-  {
-   "when": "Tue 15 Dec (time TBC)",
-   "impact": "🟠",
-   "what": "Trump-Xi dinner at G20 in Miami, trade truce extension"
+   "what": "Trump-Xi dinner in Miami, no announcements expected"
   },
   {
    "when": "Wed 16 Dec 07:00 UK",
@@ -226,6 +239,11 @@
    "what": "ECB rate decision (hike expected)"
   },
   {
+   "when": "Thu 17 Dec 13:30 UK",
+   "impact": "🟢",
+   "what": "US weekly jobless claims"
+  },
+  {
    "when": "Fri 18 Dec (early UK)",
    "impact": "🟠",
    "what": "Bank of Japan rate decision (hike expected)"
@@ -241,5 +259,5 @@
    "what": "Quarterly BTC options and futures expiry"
   }
  ],
- "id": "2026-12-15-0631"
+ "id": "2026-12-15-1631"
 }
