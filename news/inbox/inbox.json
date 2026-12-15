@@ -1,5 +1,25 @@
 [
 {
+"id": "36ad3a18ad218719",
+"title": "Quantum computers are prone to errors. Researchers may have a way to fix that.",
+"link": "https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that",
+"published": "2026-12-15T07:53:16Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-15T08:07:09Z"
+},
+{
+"id": "6d41ded663dbcf60",
+"title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+"link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-15T07:49:13Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-15T08:07:09Z"
+},
+{
 "id": "3eb277012d68e9b1",
 "title": "Compact-block retry tests for Zcash light wallets | US$4,500",
 "link": "https://forum.zcashcommunity.com/t/compact-block-retry-tests-for-zcash-light-wallets-us-4-500/60172",
