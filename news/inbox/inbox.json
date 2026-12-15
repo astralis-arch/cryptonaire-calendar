@@ -1,5 +1,35 @@
 [
 {
+"id": "44c7c0e15fada898",
+"title": "NYC Council threatens Polymarket with subpoena at heated prediction market hearing",
+"link": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
+"published": "2026-12-14T23:59:32Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-15T00:07:11Z"
+},
+{
+"id": "faab9771e1b6a3e8",
+"title": "Introducing a Visual Zcash Block Explorer on Tor (Beta)",
+"link": "https://forum.zcashcommunity.com/t/introducing-a-visual-zcash-block-explorer-on-tor-beta/60164",
+"published": "2026-12-14T23:58:51Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-15T00:07:11Z"
+},
+{
+"id": "ebc8335df670f0b9",
+"title": "Trezor says more data leaked from Skladon, affecting 114K customers",
+"link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-14T23:39:02Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-15T00:07:11Z"
+},
+{
 "id": "7783ede9428f18e2",
 "title": "Strategy (MSTR) and Strive (ASST) Sink as Bitcoin-Linked Stocks Close at New Lows",
 "link": "https://bitcoinmagazine.com/news/strategy-mstr-and-strive-asst-sink",
