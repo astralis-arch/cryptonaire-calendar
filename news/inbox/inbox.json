@@ -5130,16 +5130,6 @@
 "first_seen": "2026-12-08T05:37:11Z"
 },
 {
-"id": "00210aff3cd6d751",
-"title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
-"link": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains",
-"published": "2026-12-08T04:02:52Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-08T04:07:11Z"
-},
-{
 "id": "815ec0cda3f360f6",
 "title": "Bitcoin Optech Newsletter #434 Recap Podcast",
 "link": "https://bitcoinops.org/en/podcast/2026/12/08/",
@@ -5588,26 +5578,6 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-09T00:07:08Z"
-},
-{
-"id": "790d27d634733615",
-"title": "Zebra 7.1.0: Security Fixes for Sync and Memory Exhaustion",
-"link": "https://zfnd.org/zebra-7-1-0-security-fixes-for-sync-and-memory-exhaustion/",
-"published": "2026-11-16T21:34:42Z",
-"source": "Zcash Foundation",
-"desk": "ZEC",
-"kind": "official",
-"first_seen": "2026-12-08T04:07:11Z"
-},
-{
-"id": "723341c0cff8ca32",
-"title": "ZCAP Poll Now Open: NU7.1",
-"link": "https://zfnd.org/zcap-poll-now-open-nu7-1/",
-"published": "2026-11-16T20:41:27Z",
-"source": "Zcash Foundation",
-"desk": "ZEC",
-"kind": "official",
-"first_seen": "2026-12-08T04:07:11Z"
 },
 {
 "id": "21d2dfd3cfaf6988",
