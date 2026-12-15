@@ -1,5 +1,15 @@
 [
 {
+"id": "2819bb09e83ad50d",
+"title": "[Grant Application] ZecGuard-402 ($35K, $0 Startup): Strict ZIP-321/ZIP-316 Parser, Transparent-Downgrade Firewall, 10K Differential Fuzzer & Shielded x402 Agent SDK",
+"link": "https://forum.zcashcommunity.com/t/grant-application-zecguard-402-35k-0-startup-strict-zip-321-zip-316-parser-transparent-downgrade-firewall-10k-differential-fuzzer-shielded-x402-agent-sdk/60168",
+"published": "2026-12-15T01:17:03Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-15T01:37:10Z"
+},
+{
 "id": "5a7ea890375e4784",
 "title": "Grant Application - Testing post-quantum note encryption for Zcash NU9",
 "link": "https://forum.zcashcommunity.com/t/grant-application-testing-post-quantum-note-encryption-for-zcash-nu9/60165",
@@ -5128,36 +5138,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-08T03:37:09Z"
-},
-{
-"id": "e18407af58d449c9",
-"title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
-"link": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
-"published": "2026-12-08T01:27:08Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-08T01:37:08Z"
-},
-{
-"id": "8de2d93db9ccaaff",
-"title": "Zcash Brazil | 2027",
-"link": "https://forum.zcashcommunity.com/t/zcash-brazil-2027/60009",
-"published": "2026-12-08T01:05:46Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-08T01:07:10Z"
-},
-{
-"id": "f41ec8724ccd0f56",
-"title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
-"link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-08T00:57:41Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-08T01:37:08Z"
 },
 {
 "id": "815ec0cda3f360f6",
