@@ -5580,6 +5580,26 @@
 "first_seen": "2026-12-09T00:07:08Z"
 },
 {
+"id": "790d27d634733615",
+"title": "Zebra 7.1.0: Security Fixes for Sync and Memory Exhaustion",
+"link": "https://zfnd.org/zebra-7-1-0-security-fixes-for-sync-and-memory-exhaustion/",
+"published": "2026-11-16T21:34:42Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-15T04:37:13Z"
+},
+{
+"id": "723341c0cff8ca32",
+"title": "ZCAP Poll Now Open: NU7.1",
+"link": "https://zfnd.org/zcap-poll-now-open-nu7-1/",
+"published": "2026-11-16T20:41:27Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-15T04:37:13Z"
+},
+{
 "id": "21d2dfd3cfaf6988",
 "title": "Warsh, Opening Remarks",
 "link": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",
