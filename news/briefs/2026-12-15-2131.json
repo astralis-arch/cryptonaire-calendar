@@ -1,0 +1,92 @@
+{
+  "generated": "2026-12-15T21:31:00Z",
+  "mood": "risk-off",
+  "briefing": {
+    "developments": [
+      "US stocks closed sharply lower: the Dow fell 786 points (1.6%) and gave up its 2026 gains, the S&P 500 fell 1.3% and the Nasdaq 0.9%, with Nvidia at its lowest close since May 2025, according to AP figures.",
+      "The dollar index hit about 106, a 21-month high, as hot core producer prices lifted bets on another Fed rate hike in January.",
+      "Bitcoin held up better than shares, ending the US session near $45,225 on Kraken, about 1% down on the day and above its $43,640 low; ZEC recovered to about $632."
+    ],
+    "changed": "At 16:30 UK stocks were roughly flat; by the close the selloff had broadened into the Dow's worst day in weeks. Bitcoin did not follow shares lower and climbed back from about $44,780, and ZEC bounced about 4% from the afternoon's $609.",
+    "question": "Is bitcoin's steadiness during a heavy stock selloff a sign that forced selling is exhausted, or will a stronger dollar and January hike bets catch up with it overnight?",
+    "watch": "UK CPI for November at 07:00 UK tomorrow (Wednesday), then Tuesday's US bitcoin ETF flows and US retail sales at 13:30 UK."
+  },
+  "lead": {
+    "headline": "Dow erases 2026 gains as bitcoin holds above $45,000",
+    "standfirst": "Hot inflation data and a slump in Nvidia sent US shares to their worst close in weeks, but bitcoin finished the US session little changed from the afternoon.",
+    "body": [
+      "The Dow Jones Industrial Average fell 786 points, or 1.6%, to 47,713.51 on Tuesday, wiping out its gains for 2026, according to AP closing figures. The S&P 500 lost 1.3% and the Nasdaq Composite 0.9%.",
+      "Stocks opened higher on strong Oracle earnings but reversed by mid-morning in New York after November's core producer prices rose 0.4%, double forecasts, raising bets on another Federal Reserve rate hike in January, Yahoo Finance reported. Nvidia fell 3.6% to its lowest close since May 2025. The dollar index rose to about 106, its highest since March 2025, ByteWire reported.",
+      "Bitcoin traded near $45,225 on Kraken at 21:30 UK time, about 1% below its level at midnight UTC and up from about $44,780 at 16:30 UK. Its day low was about $43,640. Yahoo Finance strategists described bitcoin's December slide as a warning for other risk assets.",
+      "US spot bitcoin funds had lost about $527 million over the three sessions to Monday, Farside Investors data showed. Tuesday's figures are due overnight.",
+      "ZEC recovered to about $632 on Kraken, from a low near $594, a day before its NU8 network upgrade activates early on Thursday UK time. UK inflation figures follow at 07:00 on Wednesday, ahead of Thursday's Bank of England decision."
+    ]
+  },
+  "headline": "US stocks slid into the close, with the Dow erasing its 2026 gains on hot inflation and Fed hike bets. Bitcoin held near $45,225 and ZEC bounced to about $632.",
+  "spoken": "Cryptonaire Post, evening edition. US shares closed sharply lower. The Dow fell almost eight hundred points and has now given up all its gains for the year, after hot producer prices raised bets on another Fed rate hike in January and Nvidia slumped. The dollar hit a twenty one month high. Bitcoin held up better, ending the US session near forty five thousand two hundred dollars, about one per cent down on the day. Zcash bounced to around six hundred and thirty dollars ahead of Thursday's upgrade. Tomorrow, watch UK inflation at seven, UK time. Information only, not advice.",
+  "stories": [
+    {
+      "section": "Markets", "impact": "🔴", "confidence": "High", "date": "2026-12-15", "status": "Outlook changed",
+      "title": "Dow falls 786 points and erases 2026 gains; Nvidia at lowest since May 2025",
+      "why": "The Dow closed down 1.6% at 47,713.51, the S&P 500 down 1.3% at 6,893.46 and the Nasdaq down 0.9%, AP figures show. At 16:30 UK the indices were roughly flat; the selloff deepened after hot core PPI lifted January hike bets. Nvidia fell 3.6% to $119.22, about half its October peak, while Oracle rose about 9.7% on earnings, Yahoo Finance reported.",
+      "note": {"horizon": "swing", "read": "A broad risk-off close led by AI stocks and rate fears is the backdrop bitcoin has been trading with all month, so it keeps pressure on crypto.", "alt": "Year-end positioning and thin liquidity may be exaggerating the move, with Oracle's strong results showing AI demand is intact.", "change": "A rebound in Nvidia and the Nasdaq, or softer US retail sales tomorrow, would ease the pressure."},
+      "sources": [{"name": "AP via Yahoo Finance", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"}, {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-slips-sp-500-and-nasdaq-pare-gains-as-oracle-stock-rises-bitcoin-drops-154553516.html"}]
+    },
+    {
+      "section": "BTC", "impact": "🔴", "confidence": "High", "date": "2026-12-15", "status": "Developing",
+      "title": "Bitcoin ends US session near $45,225, above the day's low",
+      "why": "Kraken showed bitcoin near $45,225 at 21:30 UK, about 1% below midnight UTC's $45,700 and up from about $44,780 at 16:30 UK, with a day low near $43,640. It held steady while US stocks fell into the close. FX Leaders reported about $646 million of crypto liquidations, mostly longs, in the 24 hours to Tuesday morning.",
+      "note": {"horizon": "intraday", "read": "Not following stocks lower in the last hours of the US session hints that sellers were less active late on, after the earlier liquidations.", "alt": "Bitcoin often lags stocks by a session; the strong dollar and hike bets could still weigh on it during Asian trading.", "change": "A drop back below about $43,600 overnight, or a fourth day of ETF outflows, would undo this read."},
+      "sources": [{"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"}, {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-slips-sp-500-and-nasdaq-pare-gains-as-oracle-stock-rises-bitcoin-drops-154553516.html"}, {"name": "FX Leaders", "url": "https://www.fxleaders.com/news/2026/12/15/bitcoin-slips-back-below-45000-as-macro-jitters-trigger-wave-of-liquidations/"}]
+    },
+    {
+      "section": "Macro", "impact": "🟠", "confidence": "Medium", "date": "2026-12-15", "status": "Developing",
+      "title": "Dollar at 21-month high as January Fed hike bets rise",
+      "why": "The dollar index rose to about 106.1, its highest since March 2025, ByteWire reported, after core PPI ran hot. Yahoo Finance said the data raised bets on a January Fed hike. The 10-year Treasury yield was about 4.84% to 4.86%, AP and Yahoo reported. A stronger dollar has tended to weigh on bitcoin.",
+      "caveat": "Reported January hike odds vary: about 73.5% (FX Leaders, Tuesday morning) and 85% (ByteWire, after PPI). We have not checked CME FedWatch directly.",
+      "note": {"horizon": "swing", "read": "Markets are pricing a Fed that keeps hiking into 2027, which tightens conditions for risk assets including crypto.", "alt": "Long-dollar bets are the most crowded trade in a BofA survey, Yahoo reported, so a reversal could come quickly.", "change": "A softer US retail sales print, or the 10-year yield falling below about 4.8%."},
+      "sources": [{"name": "ByteWire", "url": "https://bytewire.news/bitcoin-slumps-to-43666-as-dollar-surges-to-21-month-high/"}, {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-slips-sp-500-and-nasdaq-pare-gains-as-oracle-stock-rises-bitcoin-drops-154553516.html"}, {"name": "AP via KVOA", "url": "https://www.kvoa.com/news/national/stocks-waver-on-wall-street-as-big-tech-remains-unsteady-following-monday-s-slide/article_cb6da9ff-1281-5e87-84ee-87b227b816f6.html"}]
+    },
+    {
+      "section": "ZEC", "impact": "🟠", "confidence": "High", "date": "2026-12-15", "status": "Developing",
+      "title": "ZEC bounces to about $632 with NU8 about 30 hours away",
+      "why": "ZEC traded near $632 on Kraken at 21:30 UK, up about 4% from $609 at 16:30 and from a day low near $594, roughly flat since midnight UTC. NU8 activates at block 3,685,000, around 03:22 UK on Thursday; nodes on Zebra 7.x stop at about 01:20 UK, the Zcash Foundation said.",
+      "caveat": "We have still not seen exchange notices from Kraken or Coinbase on NU8 support or deposit pauses.",
+      "sources": [{"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"}, {"name": "Zcash Foundation", "url": "https://zfnd.org/zebra-8-0-0-is-out-nu8-activates-on-mainnet-at-block-3-685-000"}]
+    },
+    {
+      "section": "ETFs", "impact": "🟠", "confidence": "High", "date": "2026-12-14", "status": "No material change",
+      "title": "Tuesday's bitcoin ETF flows still to come",
+      "why": "No new flow data since the afternoon: the latest is Monday's $289 million outflow, about $527 million over three days, with BlackRock's IBIT losing $153.9 million, Coinotag reported. Tuesday's figures are due overnight.",
+      "sources": [{"name": "TokenPost", "url": "https://www.tokenpost.com/news/investing/75143"}, {"name": "Coinotag", "url": "https://en.coinotag.com/bitcoin-btc-etf-third-straight-outflow-day-ibit"}]
+    },
+    {
+      "section": "Policy", "impact": "🟢", "confidence": "Medium", "date": "2026-12-15", "status": "No material change",
+      "title": "Trump-Xi dinner in Miami tonight, no announcements expected",
+      "why": "Nothing new: the White House still says no announcements are expected from the dinner on the G20 sidelines, SCMP reported.",
+      "sources": [{"name": "SCMP", "url": "https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says"}]
+    }
+  ],
+  "explained": {
+    "title": "Why a strong dollar weighs on bitcoin",
+    "body": ["Bitcoin is priced in US dollars, so when the dollar strengthens against other currencies, the same bitcoin is worth fewer dollars to buyers paying in euros, yen or pounds. A rising dollar also usually reflects higher US interest rates, which make cash and bonds more attractive than assets that pay no yield.", "Today the dollar index reached a 21-month high as markets bet on another Fed hike. For a UK holder, a stronger dollar also means a falling GBP/USD rate, which can cushion a bitcoin fall measured in pounds."]
+  },
+  "investigating": [
+    "Did US bitcoin ETFs see a fourth day of outflows on Tuesday? Farside or SoSoValue data, out overnight, would answer it.",
+    "Have Kraken and Coinbase confirmed NU8 support or any pause in ZEC deposits? Exchange status pages or notices would answer it.",
+    "The Wire's news inbox has not refreshed since 10:07 UTC, so this edition again relied on web searches; the inbox job's run log would show why."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Tue 15 Dec evening (US time)", "impact": "🟢", "what": "Trump-Xi dinner in Miami, no announcements expected"},
+    {"when": "Wed 16 Dec 07:00 UK", "impact": "🟢", "what": "UK CPI (November)"},
+    {"when": "Wed 16 Dec 13:30 UK", "impact": "🟢", "what": "US retail sales (November)"},
+    {"when": "Thu 17 Dec about 03:22 UK", "impact": "🟠", "what": "Zcash NU8 activates at block 3,685,000"},
+    {"when": "Thu 17 Dec 12:00 UK", "impact": "🟠", "what": "Bank of England rate decision (hike to 4.25% expected)"},
+    {"when": "Thu 17 Dec 13:15 UK", "impact": "🟠", "what": "ECB rate decision (hike expected)"},
+    {"when": "Thu 17 Dec 13:30 UK", "impact": "🟢", "what": "US weekly jobless claims"},
+    {"when": "Fri 18 Dec (early UK)", "impact": "🟠", "what": "Bank of Japan rate decision (hike expected)"},
+    {"when": "Fri 18 Dec", "impact": "🟢", "what": "US triple-witching options expiry"},
+    {"when": "Fri 25 Dec 08:00 UK", "impact": "🔴", "what": "Quarterly BTC options and futures expiry"}
+  ]
+}
