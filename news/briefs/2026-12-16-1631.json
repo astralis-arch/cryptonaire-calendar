@@ -1,0 +1,116 @@
+{
+  "generated": "2026-12-16T16:31:00Z",
+  "mood": "risk-off",
+  "briefing": {
+    "developments": [
+      "Bitcoin fell below $43,000 for the first time since early December during the US morning and was near $42,640 on Kraken at 16:30 UK, about 4% down since this morning's edition.",
+      "US stocks rose while bitcoin fell: the Nasdaq was up about 1.25% and the dollar index hit another cycle high after November retail sales came in flat, CoinDesk reported.",
+      "UK inflation held at 3.6% in November against a 3.7% forecast, but markets still expect the Bank of England to raise rates to 4.25% on Thursday, AP reported."
+    ],
+    "changed": "This morning the selling was broad, with Asian shares down. This afternoon shares bounced but bitcoin kept falling, so the weakness now looks specific to crypto. ZEC followed, down about 5% to near $598 ahead of NU8 overnight Thursday.",
+    "question": "Does bitcoin hold above the 5 December low of about $40,790, or does a fifth day of ETF outflows push it through?",
+    "watch": "Tonight's US spot bitcoin ETF flow figures, then the US close at 21:00 UK."
+  },
+  "lead": {
+    "headline": "Bitcoin breaks below $43,000 as stocks rally without it",
+    "standfirst": "The world's largest cryptocurrency fell to its lowest level since 5 December on Wednesday, even as US shares rose and the dollar hit a new cycle high.",
+    "body": [
+      "Bitcoin dropped below $43,000 during the US morning session on Wednesday, its first trade under that level since early December, according to CoinDesk. Kraken showed it near $42,640 at 16:30 UK after a low of about $42,530, roughly 4% below where it stood at 06:30 UK.",
+      "The fall came as US equities moved the other way. CoinDesk reported the Nasdaq up about 1.25% and the S&P 500 up 0.5% mid-morning in New York, helped by a 6.5% jump in Micron, while the dollar index set another cycle high.",
+      "US retail sales for November were flat on the month, in line with forecasts, though the control group rose 0.7% against an expected 0.4%, CoinDesk reported. Fed Governor Michelle Bowman said in a speech that she was 'more focused on upside risks to inflation', a day after New York Fed President John Williams said more tightening would likely be appropriate next year.",
+      "Bitcoin Magazine said US spot bitcoin ETFs had lost about $778 million since 10 December, with Tuesday's $251 million outflow the fourth in a row, and that crypto liquidations reached $336 million over 24 hours, mostly long positions, citing CoinGlass.",
+      "Shares in Strategy, the largest corporate holder of bitcoin, fell about 7%, CoinDesk reported. The company said its 'bitcoin floor', the price at which its holdings would only just cover debt and preferred claims, had fallen to $16,152.",
+      "The next tests are tonight's ETF flow data and the Bank of England decision at 12:00 UK on Thursday."
+    ]
+  },
+  "headline": "Bitcoin broke below $43,000 to its lowest since 5 December even as US stocks rose, with ETF outflows and rate-hike talk weighing on crypto. UK inflation held at 3.6%, leaving a close Bank of England call for Thursday.",
+  "spoken": "Cryptonaire Post, afternoon edition. Bitcoin has fallen below forty-three thousand dollars for the first time since early December and was near forty-two thousand six hundred at half past four UK time, about four percent down since this morning. Unusually, US shares rose while it fell, and the dollar hit a new high. US retail sales were flat. UK inflation held at three point six percent, a touch below forecast, but markets still expect a Bank of England rate rise at noon on Thursday. Zcash fell about five percent to near five hundred and ninety-eight dollars ahead of its NU8 upgrade overnight Thursday. Watch tonight's ETF flows. Information only, not advice.",
+  "stories": [
+    {
+      "section": "BTC", "impact": "🔴", "confidence": "High", "date": "2026-12-16", "status": "Developing",
+      "title": "Bitcoin breaks below $43,000, lowest since 5 December",
+      "why": "Bitcoin fell below $43,000 during the US morning for the first time since early December and was near $42,640 on Kraken at 16:30 UK, down about 4% from $44,370 at 06:30 UK, with a low near $42,530. The 5 December low of about $40,790 is now roughly $1,850 away, Bitcoin Magazine noted.",
+      "note": {"horizon": "swing", "read": "Falling while shares rise points to crypto-specific selling, with ETF outflows and leveraged longs being cleared rather than a general flight from risk.", "alt": "The strong dollar and higher rate expectations may be hitting bitcoin harder than tech shares, which had their own lift from Micron.", "change": "A return above about $44,000, or a day of ETF inflows, would weaken the crypto-specific selling read."},
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge"},
+        {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/markets/bitcoin-price-continues-falling-near-43000"},
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"}
+      ]
+    },
+    {
+      "section": "Markets", "impact": "🟠", "confidence": "Medium", "date": "2026-12-16", "status": "Outlook changed",
+      "title": "US shares bounce and dollar hits new high after flat retail sales",
+      "why": "November retail sales were flat on the month, as forecast, but the control group rose 0.7% against 0.4% expected. The Nasdaq was up about 1.25% mid-morning and the dollar index set another cycle high, CoinDesk reported. This morning's story was a broad selloff; this afternoon shares recovered and crypto did not.",
+      "note": {"horizon": "intraday", "read": "A firm consumer plus a strong dollar keeps rate-hike fears alive, which suits the dollar more than bitcoin.", "alt": "The equity bounce may be a relief move after three heavy days and could fade by the close.", "change": "If shares give back their gains by 21:00 UK, the split between stocks and crypto matters less."},
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge"}
+      ]
+    },
+    {
+      "section": "UK", "impact": "🟠", "confidence": "High", "date": "2026-12-16", "status": "Developing",
+      "title": "UK inflation holds at 3.6%, Bank of England still a close call",
+      "why": "November CPI was 3.6%, unchanged and just below the 3.7% forecast, AP reported. Markets still lean towards a rise in Bank Rate to 4.25% on Thursday at 12:00 UK, though Aberdeen's Felix Feather expects a hold and called it 'a very close call'.",
+      "sources": [
+        {"name": "AP via WDIV", "url": "https://www.clickondetroit.com/business/2026/12/16/uk-inflation-holds-steady-as-pump-prices-slide-but-it-may-not-be-enough-to-stop-another-rate-hike/"},
+        {"name": "investingLive", "url": "https://investinglive.com/news/uk-inflation-comes-in-a-touch-softer-in-november-but-the-boe-is-unlikely-to-budge/"}
+      ]
+    },
+    {
+      "section": "ZEC", "impact": "🟠", "confidence": "High", "date": "2026-12-16", "status": "Developing",
+      "title": "ZEC falls about 5% as Zebra 8.0.0 readies NU8",
+      "why": "ZEC was near $598 on Kraken at 16:30 UK, down from $627 this morning, with a low near $593. The Zcash Foundation's mandatory Zebra 8.0.0 node release is out; older 7.x nodes stop about two hours before NU8 activates at block 3,685,000, expected around 03:22 UK on Thursday. NU8 adds quantum-resistant 'Bonsai' signatures and blocks new deposits into the old Sapling pool, Cointelegraph reported.",
+      "caveat": "Block timing can drift, so the activation time is an estimate.",
+      "note": {"horizon": "intraday", "read": "ZEC is moving with bitcoin today rather than on upgrade news.", "alt": "Some traders may be stepping back from ZEC until NU8 activates cleanly.", "change": "A smooth activation with exchanges reopening deposits quickly would remove an overhang."},
+      "sources": [
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade"},
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"}
+      ]
+    },
+    {
+      "section": "ETFs", "impact": "🟠", "confidence": "Medium", "date": "2026-12-16", "status": "No material change",
+      "title": "ETF outflows near $778 million since 10 December",
+      "why": "No new flow data until tonight. Bitcoin Magazine totalled about $778 million out of US spot bitcoin ETFs since 10 December, with Tuesday's $251 million led by IBIT ($141 million) and Fidelity's FBTC ($111 million). It also cited $336 million of crypto liquidations in 24 hours, 68% longs, from CoinGlass.",
+      "sources": [
+        {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/markets/bitcoin-price-continues-falling-near-43000"}
+      ]
+    },
+    {
+      "section": "Macro", "impact": "🟠", "confidence": "High", "date": "2026-12-16", "status": "Developing",
+      "title": "Fed's Bowman 'more focused on upside risks to inflation'",
+      "why": "Governor Michelle Bowman said bringing inflation down 'remains my priority', noted core PCE rose to 3.4% in November and said policy 'is not on a preset course'. Coming a day after Williams, it adds to the sense that rates could rise again next year.",
+      "caveat": "CoinDesk described her tone as dovish; the speech text itself leans towards inflation risk.",
+      "sources": [
+        {"name": "Federal Reserve", "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"}
+      ]
+    },
+    {
+      "section": "Whales", "impact": "🟢", "confidence": "High", "date": "2026-12-16", "status": "New",
+      "title": "Strategy's 'bitcoin floor' falls to $16,152, shares down about 7%",
+      "why": "Strategy said the price at which its 853,500 bitcoin would only just cover debt and preferred claims fell to $16,152 as of 14 December, and admitted it 'did over-issue' its STRC preferred shares. It holds $4.53 billion in cash and reserves against about $6.7 billion of debt, CoinDesk reported. Its shares fell about 7% today.",
+      "caveat": "Lookonchain linked about 27,000 BTC moving from Strategy-associated wallets to Coinbase's post-quantum migration; this is unconfirmed and Strategy has not commented.",
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks"},
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns"}
+      ]
+    }
+  ],
+  "explained": {
+    "title": "What a 'bitcoin floor' means",
+    "body": ["Strategy's 'bitcoin floor' is the price at which the value of its bitcoin would equal its net debt plus what it owes preferred shareholders, after counting cash. Above it, the bitcoin more than covers those claims; below it, they would not be fully covered.", "Bitcoin near $42,600 is about 2.6 times today's $16,152 floor, so the figure says the company is far from forced selling on that measure, though it does not cover every risk."]
+  },
+  "investigating": [
+    "Did the outflow streak reach a fifth day? Tonight's SoSoValue or Farside ETF figures will show.",
+    "Is today's stocks-up, bitcoin-down split a one-day event? The US close at 21:00 UK and Asian trading overnight will tell."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Wed 16 Dec evening UK", "impact": "🟢", "what": "US spot bitcoin ETF flows for Wednesday"},
+    {"when": "Thu 17 Dec about 03:22 UK", "impact": "🟠", "what": "Zcash NU8 activates at block 3,685,000"},
+    {"when": "Thu 17 Dec 12:00 UK", "impact": "🟠", "what": "Bank of England rate decision (hold or hike to 4.25%)"},
+    {"when": "Thu 17 Dec 13:15 UK", "impact": "🟠", "what": "ECB rate decision (hike expected)"},
+    {"when": "Thu 17 Dec 13:30 UK", "impact": "🟢", "what": "US weekly jobless claims"},
+    {"when": "Thu 17 Dec evening UK", "impact": "🟢", "what": "Micron earnings (AI chip demand read)"},
+    {"when": "Fri 18 Dec (early UK)", "impact": "🟠", "what": "Bank of Japan rate decision (hike expected)"},
+    {"when": "Fri 18 Dec", "impact": "🟢", "what": "US triple-witching options expiry"}
+  ]
+}
