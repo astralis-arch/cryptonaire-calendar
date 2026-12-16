@@ -1,0 +1,237 @@
+{
+  "generated": "2026-12-16T06:31:00Z",
+  "mood": "risk-off",
+  "briefing": {
+    "developments": [
+      "Asian shares followed Wall Street lower: the Nikkei fell about 1.8%, Taiwan about 2.9% and the Hang Seng about 1.4%, with chipmakers hit hardest, CNBC TV18 reported.",
+      "Bitcoin slipped to about $44,090 just before midnight UK, bounced to $45,200 around 04:00 and was back near $44,370 on Kraken at 06:30 UK, about 2% below last night's close.",
+      "US bitcoin ETFs lost $251 million on Tuesday, a fourth straight day of outflows, led by BlackRock's IBIT at $141 million, according to SoSoValue data."
+    ],
+    "changed": "Last night bitcoin was holding up while shares fell; overnight it gave back about 2% as the selling spread to Asia. ZEC was little changed near $627, and NU8 is now about 21 hours away.",
+    "question": "Will today's UK and US data add to rate-hike fears, or give risk assets room to steady after three heavy days?",
+    "watch": "UK CPI for November at 07:00 UK, forecast 3.7%, then US retail sales for November at 13:30 UK."
+  },
+  "lead": {
+    "headline": "Selloff spreads to Asia as bitcoin slips back towards $44,000",
+    "standfirst": "Chip stocks led Asian markets lower overnight, and bitcoin gave back the steadiness it showed during Wall Street's slide, as US bitcoin funds extended their losing streak to four days.",
+    "body": [
+      "Bitcoin traded near $44,370 on Kraken at 06:30 UK time on Wednesday, about 2% below where it stood at 21:30 UK on Tuesday. It fell to about $44,090 shortly before midnight, recovered to $45,200 around 04:00 UK and then drifted lower again.",
+      "The move followed a broad retreat in Asia. The Nikkei 225 fell 1.79%, Taiwan's TAIEX 2.92% and the Hang Seng 1.44%, while South Korea's Kospi dropped as much as 3% at one point, CNBC TV18 reported. Samsung Electronics and SK Hynix each fell at least 2.6% as worries about the cost of the AI build-out hit chipmakers again.",
+      "The selling picked up from Wall Street, where the Dow fell about 800 points on Tuesday after firm US producer prices lifted bets on a January Fed rate hike. New York Fed President John Williams said on Tuesday that some further tightening would likely be appropriate next year, according to the text of his speech.",
+      "Fund flows offered no support. US spot bitcoin ETFs saw a net outflow of $251 million on Tuesday, the fourth day in a row, with BlackRock's IBIT losing $141 million, according to SoSoValue data reported by PANews.",
+      "Attention now turns to UK inflation for November at 07:00 UK, forecast to rise to 3.7% a day before the Bank of England decides on rates, and to US retail sales at 13:30 UK. Zcash's NU8 upgrade is due to activate at about 03:22 UK on Thursday."
+    ]
+  },
+  "headline": "The selloff spread to Asia overnight and bitcoin slipped about 2% to near $44,370 as US bitcoin ETFs logged a fourth day of outflows. UK inflation at 07:00 and US retail sales at 13:30 are today's tests.",
+  "spoken": "Cryptonaire Post, morning edition. The stock selloff spread to Asia overnight, led by chipmakers, with Japan down nearly two per cent and Taiwan down nearly three. Bitcoin gave back about two per cent and is near forty-four thousand, four hundred dollars. American bitcoin funds lost about two hundred and fifty million dollars on Tuesday, a fourth day of outflows. Zcash is steady near six hundred and twenty-seven dollars, with its NU8 upgrade due at about twenty past three tomorrow morning. Today, UK inflation lands at seven o'clock, forecast at three point seven per cent, then US retail sales at half past one. Information only, not advice.",
+  "stories": [
+    {
+      "section": "BTC",
+      "impact": "🔴",
+      "confidence": "High",
+      "date": "2026-12-16",
+      "status": "Developing",
+      "title": "Bitcoin gives back about 2% overnight, near $44,370",
+      "why": "Kraken showed bitcoin near $44,370 at 06:30 UK, down from about $45,225 at 21:30 UK. It touched about $44,090 just before midnight and bounced to $45,200 around 04:00 before fading. Last night's steadiness while shares fell did not last once Asia opened lower; Tuesday's $43,640 low is still about $700 below.",
+      "note": {
+        "horizon": "intraday",
+        "read": "Bitcoin is trading as a risk asset again: it slipped as Asian chip stocks and US futures fell, after briefly decoupling during the US session.",
+        "alt": "Thin pre-holiday liquidity may be exaggerating small moves either way, so the overnight dip may say little about direction.",
+        "change": "A break below Tuesday's $43,640 low, or a firm move back above $45,200, would change the read."
+      },
+      "sources": [
+        {
+          "name": "Kraken (price data)",
+          "url": "https://www.kraken.com/prices/bitcoin"
+        },
+        {
+          "name": "KuCoin daily market report",
+          "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-16-2026"
+        }
+      ]
+    },
+    {
+      "section": "Markets",
+      "impact": "🔴",
+      "confidence": "High",
+      "date": "2026-12-16",
+      "status": "New",
+      "title": "Asian shares slide, led by chipmakers",
+      "why": "The MSCI Asia-Pacific index fell 1.3%, the Nikkei 1.79%, Taiwan 2.92% and the Hang Seng 1.44%, while the Kospi fell as much as 3%, CNBC TV18 reported. Bloomberg said US futures pointed lower and JPMorgan cut its US stock forecast. Brent was near $83 and the 10-year Treasury yield about 4.82%.",
+      "note": {
+        "horizon": "swing",
+        "read": "Two pressures, AI spending doubts and Fed hike bets, are hitting the same growth assets bitcoin has been tracking.",
+        "alt": "Year-end position trimming in thin markets may be driving much of the move rather than any new information.",
+        "change": "Soft US retail sales that cool January hike bets, or a strong Micron result on Thursday, could ease the pressure on tech."
+      },
+      "sources": [
+        {
+          "name": "CNBC TV18 via TradingView",
+          "url": "https://www.tradingview.com/news/cnbctv:e7bf8c9ce094b:0/"
+        },
+        {
+          "name": "Bloomberg via Swissinfo",
+          "url": "https://www.swissinfo.ch/eng/asian-stocks-set-to-drop-as-fed-hike-bets-firm:-markets-wrap/92549032"
+        }
+      ]
+    },
+    {
+      "section": "ETFs",
+      "impact": "🟠",
+      "confidence": "Medium",
+      "date": "2026-12-15",
+      "status": "Developing",
+      "title": "Bitcoin ETFs lose $251 million, fourth straight day of outflows",
+      "why": "Tuesday's net outflow was $251 million, with BlackRock's IBIT losing $141 million, according to SoSoValue data reported by PANews. That answers last night's open question: the streak now runs to four days and roughly $780 million, adding to Monday's $289 million and the prior two days.",
+      "caveat": "Several outlets carry the SoSoValue figure ($250.8 million); Farside's tally may differ slightly.",
+      "note": {
+        "horizon": "swing",
+        "read": "Steady US fund selling removes one of the main sources of demand while prices are weak.",
+        "alt": "Outflows of this size are modest against about $52.6 billion in fund assets and may reflect year-end rebalancing.",
+        "change": "A day of net inflows would break the streak and weaken this read."
+      },
+      "sources": [
+        {
+          "name": "Phemex (SoSoValue data)",
+          "url": "https://phemex.com/news/article/bitcoin-spot-etfs-bleed-251m-as-outflow-streak-hits-four-days-ibit-leads-losses-106763"
+        },
+        {
+          "name": "TokenPost",
+          "url": "https://www.tokenpost.com/news/investing/76362"
+        }
+      ]
+    },
+    {
+      "section": "UK",
+      "impact": "🟠",
+      "confidence": "Medium",
+      "date": "2026-12-16",
+      "status": "New",
+      "title": "UK inflation due at 07:00, a day before the Bank of England",
+      "why": "Economists expect November CPI to rise to 3.7% from 3.6%, Kalkine reported. Bank Rate is 4.00% and a poll of 56 economists was split 30 to 26 between a hold and a quarter-point hike on Thursday, while markets priced about a 90% chance of a move. A hot figure would firm hike bets and could lift the pound against the dollar, which changes the sterling value of US$ crypto prices.",
+      "sources": [
+        {
+          "name": "Kalkine",
+          "url": "https://kalkine.co.uk/news/financial/will-uk-inflation-climb-to-37-on-wednesday-a-day-before-the-bank-of-england-decides"
+        }
+      ]
+    },
+    {
+      "section": "ZEC",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-12-16",
+      "status": "No material change",
+      "title": "ZEC steady near $627 with NU8 about 21 hours away",
+      "why": "ZEC traded near $627 on Kraken at 06:30 UK, little changed from $632 last night, in a $612 to $633 range since midnight. NU8 activates at block 3,685,000, expected around 03:22 UK on Thursday, and node operators need Zebra 8.0.0. No exchange notices on ZEC deposits found yet.",
+      "sources": [
+        {
+          "name": "Zcash Foundation",
+          "url": "https://zfnd.org/zebra-8-0-0-is-out-nu8-activates-on-mainnet-at-block-3-685-000/"
+        },
+        {
+          "name": "CryptoSlate",
+          "url": "https://cryptoslate.com/zcash-activates-quantum-protection-but-roughly-12-million-zec-may-need-to-move/"
+        },
+        {
+          "name": "Kraken (price data)",
+          "url": "https://www.kraken.com/prices/zcash"
+        }
+      ]
+    },
+    {
+      "section": "Macro",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-12-15",
+      "status": "New",
+      "title": "Fed's Williams sees more tightening next year",
+      "why": "New York Fed President John Williams said 'some further tightening of the stance of policy will likely be appropriate next year', with PCE inflation at 3.75% seen easing to 2% only in 2029, according to his speech text. It backs the January hike bets that pushed the dollar to a 21-month high. The next Fed meeting is 26 to 27 January.",
+      "sources": [
+        {
+          "name": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/news/new-york-feds-williams-sees-tightening"
+        }
+      ]
+    },
+    {
+      "section": "UK",
+      "impact": "🟢",
+      "confidence": "High",
+      "date": "2026-12-15",
+      "status": "New",
+      "title": "Bank of England sets final rules for big sterling stablecoins",
+      "why": "The Bank kept a temporary £40 billion cap per systemic stablecoin, cut the share of backing held at the Bank to 30% from 40%, allowed up to 70% in short-term gilts and banned paying interest on holdings, Cointelegraph reported. The rules start only after secondary legislation; no date is set.",
+      "sources": [
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins"
+        },
+        {
+          "name": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stable"
+        }
+      ]
+    }
+  ],
+  "explained": {
+    "title": "Why a UK inflation number matters for a US$ bitcoin price",
+    "body": [
+      "Bitcoin is priced in dollars, but a UK holder counts gains and losses in pounds for tax. If hot UK inflation makes a Bank of England hike more likely, the pound tends to rise against the dollar, so the same US$ bitcoin price is worth fewer pounds.",
+      "For capital gains tax, HMRC uses the sterling value on the day of each disposal, so currency moves can change a taxable gain even when the dollar price has not moved."
+    ]
+  },
+  "investigating": [
+    "Did the Trump-Xi dinner in Miami produce any announcement? White House or Chinese readouts later today would answer it.",
+    "Have Kraken, Coinbase or UK venues posted notices about ZEC deposits around NU8? Exchange status pages would answer it.",
+    "The Wire's news inbox refreshed only once overnight (02:37 UTC) after a gap since Tuesday morning, so this edition leaned on web searches; the inbox job's run log would show why."
+  ],
+  "corrections": [],
+  "ahead": [
+    {
+      "when": "Wed 16 Dec 07:00 UK",
+      "impact": "🟠",
+      "what": "UK CPI (November), forecast 3.7%"
+    },
+    {
+      "when": "Wed 16 Dec 13:30 UK",
+      "impact": "🟠",
+      "what": "US retail sales (November)"
+    },
+    {
+      "when": "Thu 17 Dec about 03:22 UK",
+      "impact": "🟠",
+      "what": "Zcash NU8 activates at block 3,685,000"
+    },
+    {
+      "when": "Thu 17 Dec 12:00 UK",
+      "impact": "🟠",
+      "what": "Bank of England rate decision (hold or hike to 4.25%)"
+    },
+    {
+      "when": "Thu 17 Dec 13:15 UK",
+      "impact": "🟠",
+      "what": "ECB rate decision (hike expected)"
+    },
+    {
+      "when": "Thu 17 Dec 13:30 UK",
+      "impact": "🟢",
+      "what": "US weekly jobless claims"
+    },
+    {
+      "when": "Thu 17 Dec evening UK",
+      "impact": "🟢",
+      "what": "Micron earnings (AI chip demand read)"
+    },
+    {
+      "when": "Fri 18 Dec (early UK)",
+      "impact": "🟠",
+      "what": "Bank of Japan rate decision (hike expected)"
+    },
+    {
+      "when": "Fri 18 Dec",
+      "impact": "🟢",
+      "what": "US triple-witching options expiry"
+    }
+  ]
+}
