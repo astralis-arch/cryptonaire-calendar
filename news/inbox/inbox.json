@@ -1,5 +1,345 @@
 [
 {
+"id": "e5b7c994bd199568",
+"title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+"published": "2026-12-17T16:28:17Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "3eb60bbfaec1e068",
+"title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
+"link": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
+"published": "2026-12-17T16:20:22Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "d07b7bba3c55d381",
+"title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
+"link": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
+"published": "2026-12-17T16:11:38Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "ea458af3db7da51c",
+"title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
+"link": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
+"published": "2026-12-17T16:09:17Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "d16138edb5839383",
+"title": "CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT",
+"link": "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953",
+"published": "2026-12-17T16:01:35Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "657db3d308b5e142",
+"title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+"published": "2026-12-17T16:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "8bfcff3c68583960",
+"title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+"published": "2026-12-17T16:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "a2de7661421e197e",
+"title": "US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000",
+"link": "https://bitcoinmagazine.com/news/us-jobless-claims-fall-to-181000",
+"published": "2026-12-17T15:45:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "3807ad6c48f532dd",
+"title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+"link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
+"published": "2026-12-17T15:27:34Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "293a42fd6052e0e7",
+"title": "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds",
+"link": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938",
+"published": "2026-12-17T15:17:39Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "51b078bf9cfb0b28",
+"title": "Kraken parent Payward launches xPO to tokenize shares in private companies",
+"link": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
+"published": "2026-12-17T15:09:30Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "92426dad69cdc30e",
+"title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+"link": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+"published": "2026-12-17T15:00:00Z",
+"source": "Bank of England",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "09fe5d845ecaf7f0",
+"title": "SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws",
+"link": "https://bitcoinmagazine.com/news/sec-staff-says-permissionless-lending",
+"published": "2026-12-17T14:58:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "6c14c6fdee0d47c4",
+"title": "Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds",
+"link": "https://bitcoinmagazine.com/news/brazil-senate-passes-bill-to-ring-fence",
+"published": "2026-12-17T14:25:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "09d3e45162775354",
+"title": "Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally",
+"link": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from",
+"published": "2026-12-17T14:00:50Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "94facd5c596aa657",
+"title": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
+"published": "2026-12-17T14:00:00Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "c816839f9c688ef3",
+"title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+"link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-17T14:00:00Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "fd98a498242a3780",
+"title": "CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers",
+"link": "https://bitcoinmagazine.com/news/cleanspark-clsk-sells-7442-bitcoin",
+"published": "2026-12-17T13:53:40Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "204799bf70ab8fe6",
+"title": "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
+"published": "2026-12-17T13:31:40Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "2ff820619fee733c",
+"title": "Onramp Says Bitcoin’s 68% Drop Came From Weak Support Around It, Not Bitcoin Itself",
+"link": "https://bitcoinmagazine.com/news/onramp-says-bitcoins-68-drop",
+"published": "2026-12-17T13:30:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "65d953660212ce3d",
+"title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+"link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-17T13:13:17Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "1711f5af13e0cc4a",
+"title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
+"link": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
+"published": "2026-12-17T13:00:00Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "fba8a3eee1264821",
+"title": "Tokenized stocks find an unlikely growth engine in memecoins",
+"link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-17T13:00:00Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "2396e77ec80f9552",
+"title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+"link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-17T12:30:46Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "a23a7a90bf81c519",
+"title": "Bitcoin's scariest signal is here and it has a bullish history",
+"link": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
+"published": "2026-12-17T12:22:17Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "9c5d63b510e6af10",
+"title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+"link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+"published": "2026-12-17T12:00:00Z",
+"source": "Bank of England",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "9f1bd03f87dfba06",
+"title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+"link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+"published": "2026-12-17T12:00:00Z",
+"source": "Bank of England",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "78158eefa30ebdad",
+"title": "Monetary Policy Committee dates for 2028",
+"link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+"published": "2026-12-17T12:00:00Z",
+"source": "Bank of England",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "8a450246f6e9a756",
+"title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+"link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-17T11:39:11Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "e2f5b0c8406b9ae5",
+"title": "Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903",
+"published": "2026-12-17T11:08:57Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "4e67174fa9be66aa",
+"title": "Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday",
+"link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+"published": "2026-12-17T11:06:15Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "b105587e5f2b422c",
+"title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+"link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-17T10:51:54Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "2b80eda83ccc0520",
+"title": "NU8 is live: post-quantum signatures arrive on Zcash Mainnet",
+"link": "https://forum.zcashcommunity.com/t/nu8-is-live-post-quantum-signatures-arrive-on-zcash-mainnet/60258",
+"published": "2026-12-17T10:03:01Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
+"id": "95b76434d4214d0f",
+"title": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
+"link": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896",
+"published": "2026-12-17T09:56:37Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T16:29:13Z"
+},
+{
 "id": "40ef57f37e7ebf52",
 "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
 "link": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
@@ -28,6 +368,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-17T09:39:42Z"
+},
+{
+"id": "13a089fef56593f3",
+"title": "NU8 is live: post-quantum signatures arrive on Zcash Mainnet",
+"link": "https://zfnd.org/nu8-is-live-post-quantum-signatures-arrive-on-zcash-mainnet/",
+"published": "2026-12-17T08:00:00Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-17T16:29:13Z"
 },
 {
 "id": "a4f9e22bb4ff6771",
@@ -4550,376 +4900,6 @@
 "first_seen": "2026-12-10T16:37:09Z"
 },
 {
-"id": "a19fbdaa668b1000",
-"title": "Remixpoint Approves Up to ¥500 Million More Bitcoin, Funded With Surplus Cash",
-"link": "https://bitcoinmagazine.com/news/remixpoint-approves-million-more-bitcoin",
-"published": "2026-12-10T16:03:59Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-10T16:07:11Z"
-},
-{
-"id": "813a2ce9748ea946",
-"title": "NYSE picks Clear Street to handle tokenized stock trades in race with Nasdaq",
-"link": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq",
-"published": "2026-12-10T15:20:32Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T15:37:10Z"
-},
-{
-"id": "92dad88c0cd8a557",
-"title": "Selling everything is not a security plan",
-"link": "https://www.coindesk.com/opinion/2026/12/10/selling-everything-is-not-a-security-plan",
-"published": "2026-12-10T15:13:14Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T15:37:10Z"
-},
-{
-"id": "0d89b395fd29f6e7",
-"title": "Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall",
-"link": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
-"published": "2026-12-10T15:01:13Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T15:07:09Z"
-},
-{
-"id": "9e1ee73c7b065731",
-"title": "sealForge: raising 5 ZEC on Zecfund for V12 security scans before mainnet",
-"link": "https://forum.zcashcommunity.com/t/sealforge-raising-5-zec-on-zecfund-for-v12-security-scans-before-mainnet/60045",
-"published": "2026-12-10T14:55:59Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-10T15:07:09Z"
-},
-{
-"id": "665a7c96447a6d2d",
-"title": "Bybit targets September 2027 for security upgrade against future quantum attacks",
-"link": "https://www.coindesk.com/tech/2026/12/10/bybit-sets-september-2027-deadline-to-upgrade-its-security-against-future-quantum-attacks",
-"published": "2026-12-10T14:54:14Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T15:07:09Z"
-},
-{
-"id": "a4e346c4b9bfba5d",
-"title": "Bitcoin Price Falls Below $48,000 Overnight, Losing Its Rebound Above $50,000",
-"link": "https://bitcoinmagazine.com/news/bitcoin-price-falls-below-48000",
-"published": "2026-12-10T14:31:16Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-10T14:37:11Z"
-},
-{
-"id": "526ee29ae3ef9dd4",
-"title": "Coinbase Targets Jan. 19 to Make All Its Stored Bitcoin Quantum-Resistant as Exchanges Move Wallets",
-"link": "https://bitcoinmagazine.com/news/coinbase-targets-jan-19-to-make-all",
-"published": "2026-12-10T14:24:51Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-10T14:37:11Z"
-},
-{
-"id": "70380bf86c6a9964",
-"title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
-"link": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
-"published": "2026-12-10T14:11:40Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T14:37:11Z"
-},
-{
-"id": "83f5f0517a49cdda",
-"title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
-"link": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
-"published": "2026-12-10T14:02:20Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T14:07:10Z"
-},
-{
-"id": "2edfcc3bf170b9d0",
-"title": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
-"link": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
-"published": "2026-12-10T14:00:00Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T14:07:10Z"
-},
-{
-"id": "46e6458d79b3c3c8",
-"title": "Nasdaq's tokenized stock market gets 2027 launch target with BNY, Kraken parent on board",
-"link": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board",
-"published": "2026-12-10T13:55:11Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T14:07:10Z"
-},
-{
-"id": "87f0a52d8cb3e308",
-"title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
-"link": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
-"published": "2026-12-10T13:34:20Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T13:37:17Z"
-},
-{
-"id": "08aa23cac09a8d7a",
-"title": "Crypto Regulation Explained",
-"link": "https://www.theblock.co/learn/campus/crypto-regulation-explained-450172",
-"published": "2026-12-10T13:26:20Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T13:37:17Z"
-},
-{
-"id": "02e8e168de07fb1c",
-"title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
-"link": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-10T13:20:33Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T13:37:17Z"
-},
-{
-"id": "af02c954c2132d01",
-"title": "BitGo launches AI-assisted security service for businesses in and beyond crypto",
-"link": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
-"published": "2026-12-10T13:01:19Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T13:07:12Z"
-},
-{
-"id": "a5e0577bd60b272c",
-"title": "Dolomite’s USD1 pool has less than a cent available for withdrawals",
-"link": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-10T12:49:50Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T13:07:12Z"
-},
-{
-"id": "d9b55c260268b029",
-"title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
-"link": "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
-"published": "2026-12-10T12:31:57Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T12:37:10Z"
-},
-{
-"id": "2e292ca481dbbb64",
-"title": "Bitcoin traders still have their seat belts on",
-"link": "https://www.coindesk.com/daybook-us/2026/12/10/bitcoin-traders-still-have-their-seat-belts-on",
-"published": "2026-12-10T12:22:25Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T12:37:10Z"
-},
-{
-"id": "0512ac2b6686dc25",
-"title": "US bill targets anonymous access to foreign AI hacking tools",
-"link": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-10T12:06:40Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T12:37:10Z"
-},
-{
-"id": "7675ae0a615a1385",
-"title": "Dormant bitcoin address moves $28 million after 15 years",
-"link": "https://www.coindesk.com/markets/2026/12/10/dormant-bitcoin-address-moves-usd28-million-after-15-years",
-"published": "2026-12-10T11:48:21Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T12:37:10Z"
-},
-{
-"id": "c25ae023f8ec31f6",
-"title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
-"link": "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs",
-"published": "2026-12-10T11:41:57Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T12:07:09Z"
-},
-{
-"id": "dfc157a96f290a29",
-"title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
-"link": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-10T11:34:16Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T12:07:09Z"
-},
-{
-"id": "1d0670a3d21e734b",
-"title": "Optimism developer OP Labs lays off roughly half its workforce, engineer says",
-"link": "https://www.coindesk.com/business/2026/12/10/optimism-developer-op-labs-lays-off-roughly-half-its-workforce-engineer-says",
-"published": "2026-12-10T11:30:16Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T11:32:42Z"
-},
-{
-"id": "d93a16b00550bdf8",
-"title": "Nvidia cuts Jensen Huang’s salary to $1 and warns of ‘material’ export-control fines",
-"link": "https://www.coindesk.com/markets/2026/12/10/nvidia-cuts-jensen-huang-s-salary-to-usd1-and-warns-of-material-export-control-fines",
-"published": "2026-12-10T11:17:50Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T11:32:42Z"
-},
-{
-"id": "a988c49fb8c4adbf",
-"title": "U.S. CPI fell in November, but core inflation pressures remained well above Fed's 2% target",
-"link": "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target",
-"published": "2026-12-10T11:11:25Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T13:37:17Z"
-},
-{
-"id": "a6bc6aea28cdda7d",
-"title": "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts",
-"link": "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-10T11:11:15Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T11:32:42Z"
-},
-{
-"id": "9741c381a7298e40",
-"title": "Litigation funding: access to justice does not justify breaking the law",
-"link": "https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law",
-"published": null,
-"source": "FCA",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-12-10T11:07:09Z"
-},
-{
-"id": "f8961d25640c147f",
-"title": "Securitize partners with Finstreet, Hanwha to expand tokenization across Middle East and Asia",
-"link": "https://www.theblock.co/news/business/2026-12-10-securitize-finstreet-hanwha-tokenization-453201",
-"published": "2026-12-10T11:02:06Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T11:07:09Z"
-},
-{
-"id": "47dd032cdc8f7793",
-"title": "Coinbase, PayPal among crypto firms pledging to publish quantum security roadmaps",
-"link": "https://www.coindesk.com/business/2026/12/10/coinbase-paypal-among-crypto-firms-pledging-to-publish-quantum-security-roadmaps",
-"published": "2026-12-10T10:56:46Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T11:07:09Z"
-},
-{
-"id": "2d256cf9fc062148",
-"title": "Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats",
-"link": "https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197",
-"published": "2026-12-10T10:51:39Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T11:07:09Z"
-},
-{
-"id": "714c0560e3235ef3",
-"title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
-"link": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries",
-"published": "2026-12-10T10:39:26Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T11:07:09Z"
-},
-{
-"id": "d8adebec362f6c98",
-"title": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
-"link": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-10T10:26:36Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T10:37:09Z"
-},
-{
-"id": "22be55c0375e54b7",
-"title": "EU institutions reach digital euro deal, paving way for 2027 pilot",
-"link": "https://www.theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187",
-"published": "2026-12-10T10:09:13Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T10:37:09Z"
-},
-{
-"id": "64b65573515b64c3",
-"title": "EU Council and Parliament reach agreement on digital euro rules",
-"link": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-10T09:54:53Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T10:07:11Z"
-},
-{
-"id": "f27322ed5419252d",
-"title": "Live updates: Bitcoin slips under $48,000 as traders brace for CPI after Fed hike",
-"link": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
-"published": "2026-12-10T09:52:39Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T10:07:11Z"
-},
-{
-"id": "e36fc2f5b93fdda8",
-"title": "Hong Kong passes crypto tax break bill for private funds and family offices",
-"link": "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183",
-"published": "2026-12-10T09:37:13Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T10:07:11Z"
-},
-{
 "id": "7d236629684d16d9",
 "title": "Federal Reserve issues FOMC statement",
 "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
@@ -5030,56 +5010,6 @@
 "first_seen": "2026-12-10T16:37:09Z"
 },
 {
-"id": "9dc8d68a8274694b",
-"title": "Delta Execution Arguments: Adding programmability to Zcash, now formally verified!",
-"link": "https://forum.zcashcommunity.com/t/delta-execution-arguments-adding-programmability-to-zcash-now-formally-verified/59893",
-"published": "2026-12-03T14:33:13Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-10T15:37:10Z"
-},
-{
-"id": "3909e17a92b8eee7",
-"title": "Conflicts of Interest",
-"link": "https://forum.zcashcommunity.com/t/conflicts-of-interest/59892",
-"published": "2026-12-03T14:26:59Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-10T15:37:10Z"
-},
-{
-"id": "73c0ab7a1c8e5704",
-"title": "Serving Zcash wallets globally, and across continents",
-"link": "https://forum.zcashcommunity.com/t/serving-zcash-wallets-globally-and-across-continents/59891",
-"published": "2026-12-03T14:22:20Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-10T15:37:10Z"
-},
-{
-"id": "41a498601c502595",
-"title": "AI, Quantum Computing & The Future of Zcash",
-"link": "https://forum.zcashcommunity.com/t/ai-quantum-computing-the-future-of-zcash/59890",
-"published": "2026-12-03T12:54:47Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-10T13:37:17Z"
-},
-{
-"id": "06f31233bcba50f4",
-"title": "Donation matching as a promotion vehicle",
-"link": "https://forum.zcashcommunity.com/t/donation-matching-as-a-promotion-vehicle/59889",
-"published": "2026-12-03T10:44:45Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-10T11:37:10Z"
-},
-{
 "id": "cbcaa1ffd1177ac5",
 "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
 "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
@@ -5138,16 +5068,6 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-11T15:37:10Z"
-},
-{
-"id": "e6520a247e2b33f9",
-"title": "Financial Policy Committee Record – November 2026",
-"link": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-"published": "2026-11-26T10:30:00Z",
-"source": "Bank of England",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-12-10T12:07:09Z"
 },
 {
 "id": "f0784a636c3b35c0",
@@ -5338,16 +5258,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-10T16:37:09Z"
-},
-{
-"id": "2d9adea4acffddf4",
-"title": "Minutes of the Market Participants Group meeting – 18 November 2026",
-"link": "https://www.bankofengland.co.uk/minutes/2026/november/market-participants-group-meeting-18-november-2026",
-"published": "2026-11-19T07:30:00Z",
-"source": "Bank of England",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-12-10T10:07:11Z"
 },
 {
 "id": "dbea10a75a84833c",
