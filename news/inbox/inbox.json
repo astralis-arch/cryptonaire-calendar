@@ -1,5 +1,65 @@
 [
 {
+"id": "9e005fc24418b42e",
+"title": "Engineering Behind Ironwood and Beyond",
+"link": "https://forum.zcashcommunity.com/t/engineering-behind-ironwood-and-beyond/60255",
+"published": "2026-12-17T01:52:30Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-17T02:46:34Z"
+},
+{
+"id": "c04020a82f89c81a",
+"title": "SEC staff says certain DeFi lending activities don’t require registration",
+"link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-17T00:44:15Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T02:46:34Z"
+},
+{
+"id": "2595e7b9889c9b66",
+"title": "Grant Application - Amanah Shielded: Privacy-Preserving Community Trust Funds with Zcash ($7,800)",
+"link": "https://forum.zcashcommunity.com/t/grant-application-amanah-shielded-privacy-preserving-community-trust-funds-with-zcash-7-800/60254",
+"published": "2026-12-17T00:23:45Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-17T02:46:34Z"
+},
+{
+"id": "a363cf264a2930dc",
+"title": "Robinhood joins crypto firms seeking US national bank charters",
+"link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-16T23:54:23Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T02:46:34Z"
+},
+{
+"id": "53edc431cfff3c80",
+"title": "Grant Application - Zcash Indonesia Pilot: Bahasa Indonesia ZecHub Pages + Short Explainer Videos",
+"link": "https://forum.zcashcommunity.com/t/grant-application-zcash-indonesia-pilot-bahasa-indonesia-zechub-pages-short-explainer-videos/60249",
+"published": "2026-12-16T23:34:39Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-17T02:46:34Z"
+},
+{
+"id": "5501f3df50c0a44c",
+"title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+"link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+"published": "2026-12-16T22:35:09Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T02:46:34Z"
+},
+{
 "id": "9cfe4d310efcc2c5",
 "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
 "link": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
@@ -18,6 +78,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-16T22:19:54Z"
+},
+{
+"id": "fc7695b230850d00",
+"title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
+"link": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
+"published": "2026-12-16T21:30:12Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-17T02:46:34Z"
 },
 {
 "id": "84f27e3b327e9fc3",
@@ -4840,124 +4910,24 @@
 "first_seen": "2026-12-10T03:37:09Z"
 },
 {
-"id": "601d57132961e46e",
-"title": "UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower",
-"link": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower",
-"published": "2026-12-10T02:23:51Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T02:37:13Z"
+"id": "7d236629684d16d9",
+"title": "Federal Reserve issues FOMC statement",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+"published": "2026-12-09T19:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-17T02:46:34Z"
 },
 {
-"id": "0b256c1f11491faa",
-"title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
-"link": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-10T01:03:24Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T01:37:13Z"
-},
-{
-"id": "da930a718270d1a6",
-"title": "A private and post-quantum migration path for Sapling: zero-indexer v0.2.0",
-"link": "https://forum.zcashcommunity.com/t/a-private-and-post-quantum-migration-path-for-sapling-zero-indexer-v0-2-0/60042",
-"published": "2026-12-10T00:48:10Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-10T01:07:09Z"
-},
-{
-"id": "54aa2a7729673cdb",
-"title": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days",
-"link": "https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold",
-"published": "2026-12-10T00:45:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-10T01:07:09Z"
-},
-{
-"id": "23bd511db5412da0",
-"title": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?",
-"link": "https://bitcoinmagazine.com/videos/joshua-lim-bitcoin-back-above-50k-short-squeeze-next",
-"published": "2026-12-09T23:48:43Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-10T00:37:10Z"
-},
-{
-"id": "7c48a5e6cbe0f5bd",
-"title": "Jack Mallers Tells AI Labs to ‘Prove You Broke Cryptography or Shut Up’",
-"link": "https://bitcoinmagazine.com/news/jack-mallers-tells-ai-labs-to-prove",
-"published": "2026-12-09T23:45:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-10T00:07:10Z"
-},
-{
-"id": "58d52175155a8a8b",
-"title": "Some U.S. House Democrats think there’s still a place for next version of Clarity Act",
-"link": "https://www.coindesk.com/policy/2026/12/09/some-u-s-house-democrats-think-there-s-still-a-place-for-next-version-of-clarity-act",
-"published": "2026-12-09T23:37:07Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T00:07:10Z"
-},
-{
-"id": "1250957c2ecd7e23",
-"title": "Broadridge pilots stock tokenization for employee shareholders",
-"link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-09T23:10:25Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-09T23:23:29Z"
-},
-{
-"id": "f7e8a22ac228d24f",
-"title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
-"link": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-09T22:23:37Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-09T22:37:10Z"
-},
-{
-"id": "e31a5a346c030f69",
-"title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
-"link": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
-"published": "2026-12-09T22:20:42Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-09T22:37:10Z"
-},
-{
-"id": "4e2bcc99b4e7da63",
-"title": "AI threat isn't immediate, but companies and networks should be moving to PQC compliance, CISA official says",
-"link": "https://www.coindesk.com/policy/2026/12/09/ai-threat-isn-t-immediate-but-companies-and-networks-should-be-moving-to-pqc-compliance-cisa-official-says",
-"published": "2026-12-09T22:19:59Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-09T22:37:10Z"
-},
-{
-"id": "d1bea37fd5d7e669",
-"title": "Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages",
-"link": "https://bitcoinmagazine.com/videos/bitcoin-fires-back-at-cloudflare-ceo-with-reported-widespread-outages",
-"published": "2026-12-09T21:55:13Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-09T22:37:10Z"
+"id": "df5e436ca74d4a86",
+"title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+"published": "2026-12-09T19:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-17T02:46:34Z"
 },
 {
 "id": "eb73433af6acc707",
@@ -5180,6 +5150,36 @@
 "first_seen": "2026-12-10T12:07:09Z"
 },
 {
+"id": "f0784a636c3b35c0",
+"title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+"published": "2026-11-25T20:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-17T02:46:34Z"
+},
+{
+"id": "7486b0f51365d676",
+"title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+"published": "2026-11-25T20:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-17T02:46:34Z"
+},
+{
+"id": "d7ab0029cc21de16",
+"title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
+"link": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
+"published": "2026-11-25T14:10:24Z",
+"source": "SEC (press)",
+"desk": "Policy",
+"kind": "official",
+"first_seen": "2026-12-17T02:46:34Z"
+},
+{
 "id": "c7e293a85e523b2a",
 "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
 "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
@@ -5348,6 +5348,26 @@
 "desk": "UK",
 "kind": "official",
 "first_seen": "2026-12-10T10:07:11Z"
+},
+{
+"id": "dbea10a75a84833c",
+"title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+"published": "2026-11-18T19:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-17T02:46:34Z"
+},
+{
+"id": "8a3dc2d04dd62c08",
+"title": "Barr, Investing in America’s Underserved Communities",
+"link": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
+"published": "2026-11-18T18:35:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-17T02:46:34Z"
 },
 {
 "id": "64aad33a1b6b741d",
