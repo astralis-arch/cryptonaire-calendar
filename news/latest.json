@@ -1,43 +1,43 @@
 {
- "generated": "2026-12-16T21:31:00Z",
+ "generated": "2026-12-17T06:31:00Z",
  "mood": "mixed",
  "briefing": {
   "developments": [
-   "Bitcoin bounced from a low near $42,450 around 18:00 UK to about $43,990 on Kraken at 21:30 UK, up roughly 3% since the afternoon edition but still slightly down on the day.",
-   "Wall Street closed firmly higher, with the Nasdaq up 1.44% and the S&P 500 up 1.11% as chip stocks led, Invezz reported.",
-   "ZEC recovered about 5% to near $626, hours before the NU8 upgrade expected around 03:22 UK."
+   "Bitcoin climbed overnight to about $45,020 on Kraken at 06:30 UK, up about 2.3% since the evening edition, after touching $45,320 in the early hours.",
+   "US spot bitcoin ETFs lost $281.6 million on Wednesday, a fifth straight day of outflows totalling about $1.06 billion since 10 December, according to Farside data.",
+   "Zcash's NU8 upgrade activated on mainnet at block 3,685,000 with no reported problems, and ZEC rose about 6% overnight to near $665."
   ],
-  "changed": "This afternoon bitcoin was falling while shares rose. Tonight it followed shares back up, so the split that looked crypto-specific narrowed into the US close. The dollar and US yields stayed high, and the pound fell.",
-  "question": "Was tonight's bounce more than a relief move? Wednesday's ETF flows, not yet published, will show whether the four-day outflow streak broke.",
-  "watch": "Zcash NU8 activation around 03:22 UK, then the Bank of England decision at 12:00 UK on Thursday."
+  "changed": "Last night bitcoin was bouncing off its lows. Overnight the bounce carried on past $45,000 as Asian tech shares rallied, but the ETF figures confirmed that big funds kept selling on Wednesday. Zcash's upgrade has gone from a risk to a done event.",
+  "question": "Can the overnight rise hold with ETF money still leaving? A sixth day of outflows would suggest the bounce is not backed by fund demand.",
+  "watch": "Bank of England decision at 12:00 UK, then the ECB at 13:15 UK."
  },
  "lead": {
-  "headline": "Bitcoin claws back towards $44,000 as chip rally lifts Wall Street",
-  "standfirst": "The largest cryptocurrency recovered from its lowest level since early December during the US afternoon, following a strong close for US technology shares.",
+  "headline": "Bitcoin climbs past $45,000 as funds keep heading for the exit",
+  "standfirst": "Bitcoin extended its rebound overnight as Asian tech shares rallied, even as US spot ETFs recorded a fifth day of outflows. Zcash's NU8 upgrade went live without incident.",
   "body": [
-   "Bitcoin rose back to about $43,990 on Kraken by 21:30 UK on Wednesday, having touched a low near $42,450 around 18:00 UK. That left it about 3% above its afternoon level, though still slightly below where the day began.",
-   "The rebound tracked US shares. The Nasdaq Composite closed 1.44% higher and the S&P 500 1.11% higher, according to Invezz, with Micron up about 7% after an $8.5 billion memory-chip deal with Apple. CoinDesk said stocks had been 'adding to' early gains rather than reversing them as bitcoin recovered about $1,000 from its lows.",
-   "The wider backdrop stayed tight. Bloomberg reported the US 10-year Treasury yield up six basis points to 4.89% in the afternoon, the dollar up 0.6%, sterling down 0.8% to $1.2745 and US oil up 3.1% to $78.47 a barrel.",
-   "The earlier slide had cleared out leveraged bets. Bitcoin.com, citing CoinGlass, said more than $485 million of crypto positions were liquidated over 24 hours, about $380 million of them longs.",
-   "Zcash also recovered, to about $626, ahead of its NU8 network upgrade, expected around 03:22 UK on Thursday. The Bank of England announces its rate decision at 12:00 UK."
+   "Bitcoin rose to about $45,020 on Kraken by 06:30 UK on Thursday, up about 2.3% since late Wednesday evening, after reaching an overnight high near $45,320. It had traded as low as about $42,450 on Wednesday evening.",
+   "The rise came despite fresh fund selling. US spot bitcoin ETFs recorded net outflows of $281.6 million on Wednesday, led by Fidelity's FBTC at $137.9 million and BlackRock's IBIT at $120.8 million, according to Farside data reported by Bloomingbit. That made five straight days of outflows, about $1.06 billion in all, more than reversing the $809 million that came in from 7 to 9 December.",
+   "Risk appetite in Asia was strong. Japan's Nikkei 225 rose 2.7% and South Korea's Kospi 1.4%, led by chip stocks after Wall Street's best day in weeks, the Associated Press reported. Brent crude rose 2.1% to $88.02 a barrel.",
+   "In Zcash, the NU8 network upgrade activated on mainnet at block 3,685,000, NewsBTC and TokenPost reported, with no outage reported. It adds post-quantum Bonsai addresses for transparent coins and closes the older Sapling pool to new deposits. ZEC rose about 6% overnight to near $665 on Kraken.",
+   "Attention now turns to the Bank of England at noon UK. The Associated Press said a rise from 4% to 4.25% was expected, though a hold would not be a big surprise. The European Central Bank follows at 13:15 UK."
   ]
  },
- "headline": "Bitcoin recovered towards $44,000 tonight as US tech shares closed sharply higher, narrowing the afternoon's split between crypto and stocks. Zcash's NU8 upgrade is due overnight and the Bank of England decides at noon.",
- "spoken": "Cryptonaire Post, evening edition. Bitcoin has bounced. After touching about forty-two thousand four hundred and fifty dollars around six o'clock UK time, it was near forty-four thousand at half past nine, about three percent up since this afternoon but still a little down on the day. US shares closed strongly, with the Nasdaq up nearly one and a half percent on a chip rally. The dollar and US bond yields stayed high and the pound slipped. Zcash recovered about five percent to near six hundred and twenty-six dollars, ahead of its upgrade at about twenty past three tonight. The Bank of England decides at noon. Information only, not advice.",
+ "headline": "Bitcoin pushed past $45,000 overnight as Asian tech shares rallied, but US spot ETFs lost another $281.6 million on Wednesday. Zcash's NU8 upgrade went live cleanly and the Bank of England decides at noon.",
+ "spoken": "Cryptonaire Post, morning edition. Bitcoin climbed overnight to about forty-five thousand dollars, up around two percent since last night, as Asian tech shares rallied. But US bitcoin funds lost another two hundred and eighty million dollars on Wednesday, the fifth day of outflows in a row, about one billion dollars in all. Zcash's NU8 upgrade went live overnight with no reported problems, and Zcash rose about six percent to around six hundred and sixty-five dollars. Today, the Bank of England decides at noon, with a rise to four and a quarter percent expected, and the European Central Bank follows at quarter past one. Information only, not advice.",
  "stories": [
   {
    "section": "BTC",
    "impact": "🔴",
    "confidence": "High",
-   "date": "2026-12-16",
-   "status": "Outlook changed",
-   "title": "Bitcoin bounces from $42,450 low to near $44,000",
-   "why": "Bitcoin hit about $42,450 on Kraken around 18:00 UK, then climbed to about $43,990 by 21:30 UK, roughly 3% above the afternoon edition's $42,640 and about 0.6% below the day's open. CoinDesk said it had recovered about $1,000 from its worst levels as US stocks added to gains. Bitcoin.com, citing CoinGlass, put 24-hour crypto liquidations above $485 million, about $380 million of them longs.",
+   "date": "2026-12-17",
+   "status": "Developing",
+   "title": "Bitcoin extends bounce above $45,000 overnight",
+   "why": "Bitcoin was about $45,020 on Kraken at 06:30 UK, up about 2.3% from $43,990 at the evening edition, after an overnight high near $45,320. Crypto.news, at 06:01 UTC, put the 24-hour range at $42,516 to $45,226 and noted bitcoin was still down about 8% over seven days.",
    "note": {
     "horizon": "swing",
-    "read": "The afternoon's crypto-specific selling eased once leveraged longs were cleared and US shares kept rising, so the move looks like a relief bounce within a downtrend.",
-    "alt": "Bitcoin may simply be tracking risk appetite in tech shares again, which would leave it exposed if Thursday's central-bank decisions hit stocks.",
-    "change": "A daily close back above about $45,000, or a break below the 5 December low near $40,790, would change this read."
+    "read": "The rebound has now recovered about $2,500 from Wednesday's low, helped by a broad rally in Asian tech shares, but it is still a bounce inside a downtrend from the $51,000 area on 9 December.",
+    "alt": "With ETF outflows continuing, the move may be short covering after heavy long liquidations earlier in the week rather than new buying.",
+    "change": "A daily close above about $46,000 with ETF inflows returning would strengthen the recovery case; a drop back below $43,000 would weaken it."
    },
    "sources": [
     {
@@ -45,53 +45,34 @@
      "url": "https://www.kraken.com/prices/bitcoin"
     },
     {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge"
-    },
-    {
-     "name": "Bitcoin.com News",
-     "url": "https://news.bitcoin.com/market-updates/bitcoin-price-slides-toward-42k-485-million-crypto-bets-wiped-out"
+     "name": "crypto.news",
+     "url": "https://crypto.news/bitcoin-price-45000-etf-outflows-40000-risk/"
     }
    ]
   },
   {
-   "section": "Markets",
-   "impact": "🟠",
-   "confidence": "Medium",
+   "section": "ETFs",
+   "impact": "🔴",
+   "confidence": "High",
    "date": "2026-12-16",
-   "status": "Developing",
-   "title": "Wall Street closes higher as chip stocks rally",
-   "why": "The Nasdaq Composite closed up 1.44% at 23,439, the S&P 500 up 1.11% at 6,970 and the Dow up 0.40%, Invezz reported, with Micron up about 7% on an $8.5 billion Apple deal. The afternoon bounce held into the close rather than fading.",
-   "caveat": "Closing figures come from one outlet; Bloomberg's mid-afternoon wrap showed similar gains.",
+   "status": "Outlook changed",
+   "title": "ETF outflows reach a fifth day, about $1.06 billion in all",
+   "why": "US spot bitcoin ETFs lost $281.6 million on Wednesday, more than Tuesday's $250.8 million, with FBTC down $137.9 million, IBIT $120.8 million and GBTC $22.9 million and no fund taking in money, according to Farside data. Since 10 December outflows total about $1.06 billion, wiping out the prior three days of inflows.",
+   "caveat": "Early reports overnight put Wednesday's outflow at only $22.9 million because IBIT and FBTC figures were not yet in; the $281.6 million total is the complete Farside figure.",
    "note": {
-    "horizon": "intraday",
-    "read": "A strong tech close gave bitcoin room to recover; the two moved together again in the last hours of trading.",
-    "alt": "One good day after a $4 trillion December slide in US shares may be a short-covering bounce.",
-    "change": "If Micron's results on Thursday evening disappoint, the support from tech could fade quickly."
+    "horizon": "swing",
+    "read": "The overnight price rise happened without fund support, which makes it more fragile than a rally driven by ETF buying.",
+    "alt": "ETF flows often lag price by a day; Thursday's figure could turn positive if the bounce draws buyers back.",
+    "change": "A clear inflow day, or a sixth outflow above $250 million, would shift this read."
    },
    "sources": [
     {
-     "name": "Invezz",
-     "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/"
+     "name": "Bloomingbit (Farside data)",
+     "url": "https://en.bloomingbit.io/feed/news/126785"
     },
     {
-     "name": "Bloomberg via swissinfo",
-     "url": "https://www.swissinfo.ch/eng/us-stocks-extend-gains;-treasuries-decline:-markets-wrap/92549032"
-    }
-   ]
-  },
-  {
-   "section": "Macro",
-   "impact": "🟠",
-   "confidence": "Medium",
-   "date": "2026-12-16",
-   "status": "New",
-   "title": "Dollar and yields climb, pound slips, oil jumps 3%",
-   "why": "Bloomberg reported the US 10-year yield up six basis points to 4.89%, its dollar index up 0.6%, sterling down 0.8% to $1.2745 and WTI crude up 3.1% to $78.47, with Brent above $85, in mid-afternoon New York trading. A weaker pound means bitcoin fell less in sterling terms than in dollars today.",
-   "sources": [
-    {
-     "name": "Bloomberg via swissinfo",
-     "url": "https://www.swissinfo.ch/eng/us-stocks-extend-gains;-treasuries-decline:-markets-wrap/92549032"
+     "name": "crypto.news",
+     "url": "https://crypto.news/bitcoin-price-45000-etf-outflows-40000-risk/"
     }
    ]
   },
@@ -99,19 +80,29 @@
    "section": "ZEC",
    "impact": "🟠",
    "confidence": "High",
-   "date": "2026-12-16",
-   "status": "Developing",
-   "title": "ZEC rebounds about 5% hours before NU8",
-   "why": "ZEC was near $626 on Kraken at 21:30 UK, up from $598 at the afternoon edition and about 1.5% above the day's open, after a low near $593. NU8 is still expected at block 3,685,000 around 03:22 UK on Thursday; nodes on older Zebra 7.x software stop about two hours before activation, Cointelegraph reported.",
-   "caveat": "Block timing can drift, so the activation time is an estimate. Exchanges may pause ZEC deposits around the upgrade.",
+   "date": "2026-12-17",
+   "status": "Outlook changed",
+   "title": "Zcash NU8 goes live cleanly; ZEC up about 6%",
+   "why": "NU8 activated on mainnet at block 3,685,000 with no reported outage, NewsBTC and TokenPost reported. It adds post-quantum Bonsai addresses for transparent coins, a new V7 transaction format, closes the Sapling pool to new deposits and redirects the 8% grants share of block rewards to the dev-fund lockbox. ZEC was near $665 on Kraken at 06:30 UK, up from $626 at the evening edition.",
+   "caveat": "NewsBTC noted early use is tiny, about 2.5 ZEC in Bonsai addresses, and Bonsai protects only coins moved to the new addresses and only transparent spends.",
+   "note": {
+    "horizon": "swing",
+    "read": "The main risk around the upgrade, a chain split like the one seen on testnet, has passed, which may explain part of the overnight rise.",
+    "alt": "ZEC may simply have moved with the wider crypto bounce, and 'sell the news' selling can follow a completed upgrade.",
+    "change": "Exchanges delaying deposit reopenings, or any node bug reports on the Zcash forum, would change this."
+   },
    "sources": [
+    {
+     "name": "NewsBTC",
+     "url": "https://www.newsbtc.com/altcoin-news/zcash-nu8-upgrade-quantum-resistant-payments"
+    },
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/technology/77069"
+    },
     {
      "name": "Kraken",
      "url": "https://www.kraken.com/prices/zcash"
-    },
-    {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade"
     }
    ]
   },
@@ -119,61 +110,62 @@
    "section": "UK",
    "impact": "🟠",
    "confidence": "High",
-   "date": "2026-12-16",
-   "status": "No material change",
-   "title": "Bank of England decides at noon, still a close call",
-   "why": "Nothing new since the afternoon. Markets lean towards a rise to 4.25% after November CPI held at 3.6%, but Bloomberg noted steady inflation complicates the case for back-to-back hikes.",
+   "date": "2026-12-17",
+   "status": "Developing",
+   "title": "Bank of England expected to raise to 4.25% at noon",
+   "why": "The Associated Press said a quarter-point rise from 4% to 4.25% was expected, with a majority of the nine-member committee seen backing it, but a hold would not be a big surprise after November inflation held at 3.6% and growth slowed. A hike would add to the high global yields that have weighed on bitcoin this month.",
    "sources": [
     {
-     "name": "AP via WDIV",
-     "url": "https://www.clickondetroit.com/business/2026/12/16/uk-inflation-holds-steady-as-pump-prices-slide-but-it-may-not-be-enough-to-stop-another-rate-hike/"
-    },
-    {
-     "name": "Bloomberg via swissinfo",
-     "url": "https://www.swissinfo.ch/eng/us-stocks-extend-gains;-treasuries-decline:-markets-wrap/92549032"
+     "name": "Associated Press via WRAL",
+     "url": "https://wral.com/news/ap/e59bc-bank-of-england-expected-to-raise-interest-rates-again-but-decision-set-to-be-close"
     }
    ]
   },
   {
-   "section": "ETFs",
+   "section": "Markets",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-17",
+   "status": "New",
+   "title": "Asian chip stocks rally; Nikkei up 2.7%, oil climbs",
+   "why": "The Nikkei 225 rose 2.7% and the Kospi 1.4% after Wall Street's best day in weeks, while Hong Kong and Shanghai slipped slightly, the Associated Press reported. Brent rose 2.1% to $88.02 and US futures gained. Bitcoin's overnight rise tracked the tech rally.",
+   "sources": [
+    {
+     "name": "Associated Press via ClickOnDetroit",
+     "url": "https://www.clickondetroit.com/business/2026/12/17/asian-shares-advance-led-by-tech-stocks-after-wall-street-rallies-to-its-best-day-in-weeks/"
+    }
+   ]
+  },
+  {
+   "section": "Policy",
    "impact": "🟢",
    "confidence": "Medium",
    "date": "2026-12-16",
-   "status": "No material change",
-   "title": "Wednesday's ETF flows not yet published",
-   "why": "No new figures at 21:30 UK. The streak stands at four days and about $778 million out since 10 December, with Tuesday's $251 million outflow, The Crypto Basic reported, citing Farside.",
+   "status": "New",
+   "title": "SEC staff say some DeFi lending pools need no registration",
+   "why": "The SEC's Division of Corporation Finance issued a staff statement saying permissionless smart-contract pools lending non-security crypto assets do not involve securities, The Block reported. It is staff guidance, not a Commission rule, so it has no legal force.",
    "sources": [
     {
-     "name": "The Crypto Basic",
-     "url": "https://thecryptobasic.com/2026/12/16/bitcoin-etfs-lose-777-8-million-in-four-trading-days-as-ethereum-etfs-return-to-positive-inflows/"
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866"
     }
    ]
   }
  ],
  "explained": {
-  "title": "Why a weaker pound cushions a UK holder",
+  "title": "Why ETF flow numbers change overnight",
   "body": [
-   "Bitcoin is priced in dollars, so a UK holder's value in pounds depends on both the bitcoin price and the exchange rate. When the pound falls against the dollar, each dollar of bitcoin is worth more pounds.",
-   "Today sterling fell about 0.8%, so bitcoin's small dollar loss on the day was smaller still in pounds. It works the other way when the pound strengthens."
+   "US spot bitcoin ETFs publish their daily flows at different times after the US close. Trackers such as Farside fill in each fund as it reports, so an early total can miss the biggest funds.",
+   "On Wednesday the first figure was a $22.9 million outflow, from Grayscale alone. Once BlackRock and Fidelity reported, the total became $281.6 million. Wait for the complete row before reading much into a day."
   ]
  },
  "investigating": [
-  "Did ETF outflows reach a fifth day on Wednesday? Farside or SoSoValue figures, due overnight, will show.",
-  "Does NU8 activate cleanly? Block 3,685,000 passing without a chain split, and exchanges reopening ZEC deposits, will answer it.",
-  "Our news inbox has not refreshed since 14:13 UTC, so this edition relied on direct web checks; the next inbox run will show whether the feed job has recovered."
+  "Does the ETF outflow streak break on Thursday? Farside figures, due overnight, will show whether the bounce drew fund buyers back.",
+  "Are UK exchanges reopening ZEC deposits and withdrawals after NU8? Exchange status pages and announcements during the day will answer it.",
+  "Our news inbox last refreshed at 02:46 UTC rather than every 30 minutes, so this edition leaned on direct web checks; the next inbox runs will show whether the feed job has recovered."
  ],
  "corrections": [],
  "ahead": [
-  {
-   "when": "Thu 17 Dec about 03:22 UK",
-   "impact": "🟠",
-   "what": "Zcash NU8 activates at block 3,685,000"
-  },
-  {
-   "when": "Thu 17 Dec early UK",
-   "impact": "🟢",
-   "what": "US spot bitcoin ETF flows for Wednesday"
-  },
   {
    "when": "Thu 17 Dec 12:00 UK",
    "impact": "🟠",
@@ -195,6 +187,11 @@
    "what": "Micron earnings (AI chip demand read)"
   },
   {
+   "when": "Fri 18 Dec early UK",
+   "impact": "🟢",
+   "what": "US spot bitcoin ETF flows for Thursday"
+  },
+  {
    "when": "Fri 18 Dec (early UK)",
    "impact": "🟠",
    "what": "Bank of Japan rate decision (hike expected)"
@@ -210,5 +207,5 @@
    "what": "Quarterly BTC options and futures expiry"
   }
  ],
- "id": "2026-12-16-2131"
+ "id": "2026-12-17-0631"
 }
