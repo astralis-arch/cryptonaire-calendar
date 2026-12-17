@@ -1,5 +1,85 @@
 [
 {
+"id": "40ef57f37e7ebf52",
+"title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
+"link": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
+"published": "2026-12-17T09:38:54Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T09:39:42Z"
+},
+{
+"id": "fbeaa72e2245839f",
+"title": "Zcash activates quantum-resistant payments in latest network upgrade",
+"link": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-17T09:26:02Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T09:39:42Z"
+},
+{
+"id": "ea2f6d4f364d963d",
+"title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+"link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-17T08:17:35Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T09:39:42Z"
+},
+{
+"id": "a4f9e22bb4ff6771",
+"title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
+"link": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
+"published": "2026-12-17T07:16:27Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T09:39:42Z"
+},
+{
+"id": "48f995294cb964b5",
+"title": "Major privacy coin debuts quantum defenses on its mainnet",
+"link": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
+"published": "2026-12-17T05:19:56Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T09:39:42Z"
+},
+{
+"id": "8335677f4d89fa4a",
+"title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+"link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-17T05:14:29Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T09:39:42Z"
+},
+{
+"id": "18148638c03e3380",
+"title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+"link": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+"published": "2026-12-17T05:09:21Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T09:39:42Z"
+},
+{
+"id": "b9b961aadfef660f",
+"title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+"link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+"published": "2026-12-17T04:35:00Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-17T09:39:42Z"
+},
+{
 "id": "9e005fc24418b42e",
 "title": "Engineering Behind Ironwood and Beyond",
 "link": "https://forum.zcashcommunity.com/t/engineering-behind-ironwood-and-beyond/60255",
@@ -4840,76 +4920,6 @@
 "first_seen": "2026-12-10T10:07:11Z"
 },
 {
-"id": "5586ec5bc6415411",
-"title": "EU announces digital Euro deal, laying groundwork for future offline payments",
-"link": "https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments",
-"published": "2026-12-10T06:15:57Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T06:37:08Z"
-},
-{
-"id": "139f093b022da887",
-"title": "This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000",
-"link": "https://www.coindesk.com/tech/2026/12/10/this-usd137-desktop-bitcoin-miner-offers-a-one-in-25-400-annual-shot-at-usd150-000",
-"published": "2026-12-10T06:03:54Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T06:07:10Z"
-},
-{
-"id": "002a2ab28c05e727",
-"title": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
-"link": "https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork",
-"published": "2026-12-10T05:55:04Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T06:07:10Z"
-},
-{
-"id": "88ee26e2e1084dd3",
-"title": "CryptoQuant says Bitcoin’s quantum upgrade could take all of 2027 or longer, 83 crypto firms join forces on post-quantum security, and more",
-"link": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
-"published": "2026-12-10T05:20:00Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T05:37:10Z"
-},
-{
-"id": "10d62ddb4024b62e",
-"title": "Bitcoin falls back to $49,000 ahead of U.S. CPI inflation report",
-"link": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report",
-"published": "2026-12-10T04:48:57Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T05:07:10Z"
-},
-{
-"id": "3103d26b49827f26",
-"title": "SEC’s Trading and Markets Division to prioritize framework for self-custodial wallets",
-"link": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
-"published": "2026-12-10T03:17:20Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T03:37:09Z"
-},
-{
-"id": "bdc0f7198413337d",
-"title": "Hong Kong passes crypto tax break, courting funds and family offices",
-"link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-10T03:03:46Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T03:37:09Z"
-},
-{
 "id": "7d236629684d16d9",
 "title": "Federal Reserve issues FOMC statement",
 "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
@@ -5068,16 +5078,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-10T11:37:10Z"
-},
-{
-"id": "df5a2ed7c01378c9",
-"title": "Privacy Goes Beyond Your Transactions — AMA with Nym",
-"link": "https://forum.zcashcommunity.com/t/privacy-goes-beyond-your-transactions-ama-with-nym/59884",
-"published": "2026-12-03T06:11:06Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-10T07:37:11Z"
 },
 {
 "id": "cbcaa1ffd1177ac5",
