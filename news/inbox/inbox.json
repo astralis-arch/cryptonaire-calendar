@@ -4330,14 +4330,14 @@
 "first_seen": "2026-12-11T20:37:11Z"
 },
 {
-"id": "65684cc501b5cea9",
-"title": "Ledger finds seven more apps affected by private key vulnerability",
-"link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-11T19:59:39Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-11T20:07:10Z"
+"id": "6256d5536e711417",
+"title": "Cook, Continuous Improvement in Financial Stability Analysis",
+"link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+"published": "2026-12-11T19:15:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-18T20:07:15Z"
 },
 {
 "id": "96fd2e1992b16fb3",
@@ -4358,16 +4358,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-18T16:37:39Z"
-},
-{
-"id": "d9d52034c9a9a4bd",
-"title": "NU8 updates",
-"link": "https://forum.zcashcommunity.com/t/nu8-updates/60063",
-"published": "2026-12-11T14:51:55Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-11T20:07:10Z"
 },
 {
 "id": "ea20ffdfae20adfc",
