@@ -1,5 +1,45 @@
 [
 {
+"id": "50386c518466b9ff",
+"title": "French Parliament passes 2027 budget without stablecoin swap tax",
+"link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-18T20:49:01Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-18T21:07:11Z"
+},
+{
+"id": "0f235574d97e745d",
+"title": "Kalshi and five Native American tribes launch prediction-markets consortium",
+"link": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+"published": "2026-12-18T20:48:09Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-18T21:07:11Z"
+},
+{
+"id": "5e75b24b3cbbe657",
+"title": "Navigating NU8 with Zodl",
+"link": "https://forum.zcashcommunity.com/t/navigating-nu8-with-zodl/60295",
+"published": "2026-12-18T20:47:02Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-18T21:07:11Z"
+},
+{
+"id": "e5e79ffa453eb7be",
+"title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+"link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-18T20:42:03Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-18T21:07:11Z"
+},
+{
 "id": "b1ebd8aecb9c488e",
 "title": "Grant Application - Zebra and Zakura Consensus Agreement: Differential Testing of Transaction Parsing and Validation",
 "link": "https://forum.zcashcommunity.com/t/grant-application-zebra-and-zakura-consensus-agreement-differential-testing-of-transaction-parsing-and-validation/60294",
