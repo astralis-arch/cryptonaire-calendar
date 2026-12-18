@@ -1,5 +1,15 @@
 [
 {
+"id": "9d2e417a5aaa3418",
+"title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+"link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-18T17:40:44Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-18T17:52:48Z"
+},
+{
 "id": "b3010038e9e54d7b",
 "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
 "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
@@ -4718,6 +4728,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-11T19:07:09Z"
+},
+{
+"id": "62496b2db1339ced",
+"title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+"published": "2026-11-20T15:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-18T17:52:48Z"
 },
 {
 "id": "b31d9867d890f456",
