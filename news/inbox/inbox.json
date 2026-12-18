@@ -1,5 +1,95 @@
 [
 {
+"id": "e5ca8c48a9863519",
+"title": "Zunker Cosign: an authenticated cosigner channel for post-quantum (Bonsai) multisig",
+"link": "https://forum.zcashcommunity.com/t/zunker-cosign-an-authenticated-cosigner-channel-for-post-quantum-bonsai-multisig/60287",
+"published": "2026-12-18T14:31:33Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-18T14:37:35Z"
+},
+{
+"id": "0456e27218a1280d",
+"title": "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
+"link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron",
+"published": "2026-12-18T14:03:57Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-18T14:37:35Z"
+},
+{
+"id": "7afde620551d0ec5",
+"title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
+"link": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
+"published": "2026-12-18T14:00:00Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-18T14:37:35Z"
+},
+{
+"id": "4a0e3bff85c207d3",
+"title": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
+"published": "2026-12-18T14:00:00Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-18T14:37:35Z"
+},
+{
+"id": "bd9e722d0710a1be",
+"title": "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
+"link": "https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish",
+"published": "2026-12-18T13:54:50Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-18T14:37:35Z"
+},
+{
+"id": "e6b4a6d22cf48c8a",
+"title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+"link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-18T13:51:47Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-18T14:37:35Z"
+},
+{
+"id": "0fe753c7b8203e43",
+"title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+"link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+"published": "2026-12-18T13:18:36Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-18T14:37:35Z"
+},
+{
+"id": "719e087891e268cf",
+"title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
+"link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
+"published": "2026-12-18T13:07:43Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-18T14:37:35Z"
+},
+{
+"id": "b5248c7b5e9f1128",
+"title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
+"link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
+"published": "2026-12-18T12:55:58Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-18T14:37:35Z"
+},
+{
 "id": "e91f0aebeeeac455",
 "title": "Bitcoin’s year in summary: More pain, less gain",
 "link": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
@@ -4410,136 +4500,6 @@
 "first_seen": "2026-12-11T15:07:20Z"
 },
 {
-"id": "37d67a254195a0f2",
-"title": "Ledger Confirms Flaw in Older Bitcoin App Can Expose Taproot Keys, Galaxy Says 1,211 BTC At Risk",
-"link": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
-"published": "2026-12-11T14:26:59Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-11T14:37:10Z"
-},
-{
-"id": "f530306f6d63492d",
-"title": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
-"link": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
-"published": "2026-12-11T14:02:30Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-11T14:37:10Z"
-},
-{
-"id": "1173b5625eb624cb",
-"title": "Bitcoin Price Slides Below $47,000 Overnight After Wall Street’s Worst Day Since November",
-"link": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-below-47000",
-"published": "2026-12-11T14:01:22Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-11T14:07:10Z"
-},
-{
-"id": "a0d92b05860068f7",
-"title": "Zebra 8.0.0-rc.1",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0-rc.1",
-"published": "2026-12-11T14:00:31Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-11T14:07:10Z"
-},
-{
-"id": "a28531260dc275de",
-"title": "zebra-utils-v11.1.1",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-utils-v11.1.1",
-"published": "2026-12-11T13:57:43Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-11T14:07:10Z"
-},
-{
-"id": "27df1efe71e39bf4",
-"title": "zebra-state-v21.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-state-v21.0.0",
-"published": "2026-12-11T13:57:41Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-11T14:07:10Z"
-},
-{
-"id": "667a3c0bab43b48f",
-"title": "zebra-script-v19.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-script-v19.0.0",
-"published": "2026-12-11T13:57:39Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-11T14:07:10Z"
-},
-{
-"id": "8519d299cade9db4",
-"title": "zebra-rpc-v24.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-rpc-v24.0.0",
-"published": "2026-12-11T13:57:38Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-11T14:07:10Z"
-},
-{
-"id": "8127f8a8066acf80",
-"title": "zebra-node-services-v18.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-node-services-v18.0.0",
-"published": "2026-12-11T13:57:36Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-11T14:07:10Z"
-},
-{
-"id": "46d0d78d8fbd296d",
-"title": "zebra-network-v20.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-network-v20.0.0",
-"published": "2026-12-11T13:57:34Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-11T14:07:10Z"
-},
-{
-"id": "6150a7c68451c349",
-"title": "zebra-consensus-v23.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-consensus-v23.0.0",
-"published": "2026-12-11T13:57:33Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-11T14:07:10Z"
-},
-{
-"id": "15ecf5a59c4c6281",
-"title": "zebra-chain-v19.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-chain-v19.0.0",
-"published": "2026-12-11T13:57:31Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-11T14:07:10Z"
-},
-{
-"id": "1df069ff6170538d",
-"title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
-"link": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
-"published": "2026-12-11T13:33:44Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-11T14:07:10Z"
-},
-{
 "id": "ea20ffdfae20adfc",
 "title": "NU8 update",
 "link": "https://zfnd.org/nu8-update/",
@@ -4548,66 +4508,6 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-12-11T15:07:20Z"
-},
-{
-"id": "18330edb028a8c19",
-"title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
-"link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-11T13:15:00Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-11T13:37:14Z"
-},
-{
-"id": "c7476e92a5c815e5",
-"title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
-"link": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
-"published": "2026-12-11T13:14:57Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-11T13:37:14Z"
-},
-{
-"id": "10cba39197f2b877",
-"title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
-"link": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-11T12:41:31Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-11T13:07:14Z"
-},
-{
-"id": "d664d4d2bc5100f2",
-"title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
-"link": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
-"published": "2026-12-11T12:37:49Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-11T13:07:14Z"
-},
-{
-"id": "1955df98edfa502d",
-"title": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
-"link": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse",
-"published": "2026-12-11T12:15:38Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-11T12:37:10Z"
-},
-{
-"id": "37f096acc0080907",
-"title": "Bitcoin Optech Newsletter #435",
-"link": "https://bitcoinops.org/en/newsletters/2026/12/11/",
-"published": "2026-12-11T00:00:00Z",
-"source": "Bitcoin Optech",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-12-11T12:37:10Z"
 },
 {
 "id": "20c417314d0e93bf",
@@ -4708,16 +4608,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-11T21:53:27Z"
-},
-{
-"id": "7d4f77f99c89df88",
-"title": "Bitcoin Optech Newsletter #434",
-"link": "https://bitcoinops.org/en/newsletters/2026/12/04/",
-"published": "2026-12-04T00:00:00Z",
-"source": "Bitcoin Optech",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-12-11T13:37:14Z"
 },
 {
 "id": "3b802bfa09d202d5",
