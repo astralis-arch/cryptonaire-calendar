@@ -1,5 +1,15 @@
 [
 {
+"id": "b1ebd8aecb9c488e",
+"title": "Grant Application - Zebra and Zakura Consensus Agreement: Differential Testing of Transaction Parsing and Validation",
+"link": "https://forum.zcashcommunity.com/t/grant-application-zebra-and-zakura-consensus-agreement-differential-testing-of-transaction-parsing-and-validation/60294",
+"published": "2026-12-18T20:12:08Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-18T20:37:13Z"
+},
+{
 "id": "70a2b735fb423966",
 "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
 "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
@@ -8,6 +18,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-18T19:37:11Z"
+},
+{
+"id": "316ad67384ddfafc",
+"title": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades",
+"link": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
+"published": "2026-12-18T19:16:12Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-18T20:37:13Z"
 },
 {
 "id": "fd9884512da980cb",
@@ -4320,16 +4340,6 @@
 "first_seen": "2026-12-11T22:37:10Z"
 },
 {
-"id": "1780cf8c15a18b50",
-"title": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
-"link": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
-"published": "2026-12-11T20:16:59Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-11T20:37:11Z"
-},
-{
 "id": "6256d5536e711417",
 "title": "Cook, Continuous Improvement in Financial Stability Analysis",
 "link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
@@ -4868,16 +4878,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-12T01:37:12Z"
-},
-{
-"id": "9c459691928d5f6a",
-"title": "Bitcoin Optech Newsletter #431",
-"link": "https://bitcoinops.org/en/newsletters/2026/11/13/",
-"published": "2026-11-13T00:00:00Z",
-"source": "Bitcoin Optech",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-12-11T20:37:11Z"
 },
 {
 "id": "82ba770a292c7512",
