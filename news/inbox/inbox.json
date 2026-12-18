@@ -1,5 +1,25 @@
 [
 {
+"id": "8730673310f1cfe0",
+"title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
+"link": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
+"published": "2026-12-18T18:06:12Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-18T18:07:33Z"
+},
+{
+"id": "81545e9c95af3846",
+"title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+"link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+"published": "2026-12-18T17:52:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-18T18:07:33Z"
+},
+{
 "id": "9d2e417a5aaa3418",
 "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
 "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4368,46 +4388,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-11T18:37:09Z"
-},
-{
-"id": "d70c14369f0a07c6",
-"title": "Grant Application - Zallet Reliability Engineering and Zebra Release Verification ($10,000)",
-"link": "https://forum.zcashcommunity.com/t/grant-application-zallet-reliability-engineering-and-zebra-release-verification-10-000/60067",
-"published": "2026-12-11T18:01:44Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-11T18:07:11Z"
-},
-{
-"id": "730acd21e09fc6da",
-"title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
-"link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
-"published": "2026-12-11T17:51:22Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-11T18:07:11Z"
-},
-{
-"id": "dfc3a13ae56b341f",
-"title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-"link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-11T17:43:44Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-11T18:07:11Z"
-},
-{
-"id": "c77315c360991d76",
-"title": "The Forge Report #006: Finding Our Rhythm",
-"link": "https://forum.zcashcommunity.com/t/the-forge-report-006-finding-our-rhythm/60065",
-"published": "2026-12-11T17:40:56Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-11T18:07:11Z"
 },
 {
 "id": "31fe06af1fc178d8",
