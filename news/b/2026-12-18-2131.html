@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Cryptonaire Post</title>
+<meta name="description" content="Bitcoin holds $45,000 as ETF outflows stretch to six days">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Cryptonaire Post">
+<link rel="alternate" type="application/rss+xml" title="The Cryptonaire Post" href="https://astralis-arch.github.io/cryptonaire-calendar/news/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:wght@700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Archivo:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{--paper:#f4efe4;--ink:#1b1a17;--muted:#5e5a50;--rule:#1b1a17;--hair:#cfc6b4;--red:#a61e1e;--amber:#9a5b00;--green:#2b6b3c;--accent:#7a1414;
+--mast:"UnifrakturMaguntia","Old English Text MT",serif;--head:"Playfair Display",Georgia,serif;--body:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:"Archivo",system-ui,-apple-system,sans-serif;--num:"JetBrains Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#16150f;--ink:#ece6d8;--muted:#a59e8e;--rule:#ece6d8;--hair:#3b382f;--red:#ff7a6b;--amber:#f2b552;--green:#7fd197;--accent:#ff9b8b;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#16150f;--ink:#ece6d8;--muted:#a59e8e;--rule:#ece6d8;--hair:#3b382f;--red:#ff7a6b;--amber:#f2b552;--green:#7fd197;--accent:#ff9b8b;color-scheme:dark}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--body);padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{max-width:980px;margin:0 auto;padding:14px 16px 40px}
+h2,h4,.copy p:first-child::first-letter{font-variant-numeric:lining-nums}
+a{color:inherit;text-decoration-color:var(--hair);text-underline-offset:2px}
+.ears{display:flex;justify-content:space-between;gap:12px;font:11px/1.3 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.mast{text-align:center;margin:6px 0 4px}
+.mast h1{font:400 clamp(40px,11vw,84px)/1 var(--mast);margin:0;letter-spacing:.01em}
+.motto{font:italic 13px var(--body);color:var(--muted);margin-top:4px}
+.dateline{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;border-top:3px double var(--rule);border-bottom:1px solid var(--rule);padding:5px 0;margin-top:8px;font:12px var(--sans);text-transform:uppercase;letter-spacing:.06em}
+.mood{font-weight:700}.mood.risk-off{color:var(--red)}.mood.risk-on{color:var(--green)}.mood.mixed,.mood.calm{color:var(--amber)}
+.markets{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;border-bottom:1px solid var(--rule);padding:6px 0;font:13px var(--num)}
+.markets b{font-family:var(--sans);font-size:11px;letter-spacing:.08em;margin-right:6px}
+.up{color:var(--green)}.down{color:var(--red)}
+.front{display:grid;grid-template-columns:1fr;gap:0 28px;margin-top:16px}
+@media (min-width:820px){.front{grid-template-columns:2.1fr 1fr}.side{border-left:1px solid var(--hair);padding-left:24px}}
+.kicker{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.12em;color:var(--accent)}
+.lead h2{font:800 clamp(30px,7vw,46px)/1.08 var(--head);margin:6px 0 10px;letter-spacing:-.01em}
+.stand{font:italic 19px/1.45 var(--body);color:var(--muted);margin:0 0 10px}
+.byline{font:12px var(--sans);color:var(--muted);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:5px 0;margin-bottom:12px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center}
+.listen{font:600 12px var(--sans);text-transform:uppercase;letter-spacing:.06em;background:none;color:var(--ink);border:1px solid var(--ink);border-radius:2px;padding:4px 10px;cursor:pointer}
+.copy{hyphens:auto;-webkit-hyphens:auto}
+@media (min-width:620px){.copy{text-align:justify;column-count:2;column-gap:26px;column-rule:1px solid var(--hair)}}
+.copy p{margin:0 0 .8em}
+.copy p:first-child::first-letter{float:left;font:800 3.6em/.82 var(--head);padding:.06em .08em 0 0}
+.side h3,.also h3.sec{font:700 12px var(--sans);text-transform:uppercase;letter-spacing:.1em;border-top:3px solid var(--rule);padding-top:6px;margin:18px 0 8px}
+@media (min-width:820px){.side h3:first-child{margin-top:0}}
+.diary{list-style:none;margin:0;padding:0}
+.diary li{padding:7px 0;border-bottom:1px solid var(--hair);font-size:15px;line-height:1.35}
+.diary .when{display:block;font:500 12px var(--num);color:var(--muted)}
+.inbrief{font-size:15px;line-height:1.45;margin:0}
+.also{margin-top:22px}
+.cols{display:grid;grid-template-columns:1fr;gap:0 24px}
+@media (min-width:620px){.cols{grid-template-columns:1fr 1fr}}
+@media (min-width:900px){.cols{grid-template-columns:1fr 1fr 1fr}}
+.story{border-top:1px solid var(--rule);padding:10px 0 14px}
+.story h4{font:700 20px/1.2 var(--head);margin:4px 0 6px}
+.story p{margin:0 0 6px;font-size:15.5px}
+.meta{font:11px var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap}
+.imp{font-weight:700}.imp.r{color:var(--red)}.imp.a{color:var(--amber)}.imp.g{color:var(--green)}
+.conf.Low{color:var(--red);font-weight:700}
+.src{font:12px/1.4 var(--sans);color:var(--muted)}.caveat{font:italic 13px var(--body);color:var(--amber)}
+footer{margin-top:26px;border-top:3px double var(--rule);padding-top:8px;font:12.5px/1.5 var(--sans);color:var(--muted)}footer p{margin:6px 0}
+.routes{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--hair);padding:5px 0;font:12px var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.routes a{color:var(--ink);font-weight:700;text-decoration:none;margin-left:10px}.routes button{font:700 12px var(--sans);background:none;color:var(--ink);border:1px solid var(--hair);border-radius:2px;padding:2px 8px;margin-left:4px;cursor:pointer}
+.briefing{border:2px solid var(--rule);padding:12px 14px;margin-top:14px;display:grid;grid-template-columns:1fr;gap:6px 26px}
+@media (min-width:700px){.briefing{grid-template-columns:1.3fr 1fr}}
+.briefing h3{grid-column:1/-1;font:700 12px var(--sans);text-transform:uppercase;letter-spacing:.1em;margin:0;color:var(--accent)}
+.briefing ol{margin:0;padding-left:1.3em;font-size:16px;line-height:1.45}.briefing li{margin-bottom:5px}
+.briefing dl{margin:0;font-size:15px;line-height:1.4}.briefing dt{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-top:6px}.briefing dt:first-child{margin-top:0}.briefing dd{margin:1px 0 0}
+.status{font:700 10px var(--sans);text-transform:uppercase;letter-spacing:.08em;border:1px solid currentColor;padding:0 4px;border-radius:2px}
+.status.n{color:var(--accent)}.status.o{color:var(--red)}.status.d{color:var(--amber)}.status.q{color:var(--muted)}
+.note{border-left:3px solid var(--hair);padding:2px 0 2px 10px;margin:6px 0 8px;font-size:14px;line-height:1.4}
+.note b{font:700 10.5px var(--sans);text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-right:4px}.note p{margin:0 0 4px;font-size:14px}
+.explain p,.inv li{font-size:14.5px;line-height:1.45}.explain h4{font:700 17px/1.25 var(--head);margin:0 0 4px}.inv{margin:0;padding-left:1.1em}.inv li{margin-bottom:6px}
+.corr{font:13px var(--sans);border-top:1px solid var(--hair);padding-top:6px;color:var(--muted)}
+.arch{display:flex;flex-wrap:wrap;gap:4px 14px;font:12px var(--num)}
+</style></head><body><main>
+<div class="ears"><span>No. 40</span><span>BTC · ZEC · Markets</span></div>
+<header class="mast"><h1>The Cryptonaire Post</h1><div class="motto">All the market news that matters, three editions a day</div></header>
+<div class="dateline"><span>Friday 18 December 2026</span><span>Evening edition · 21:31 UK</span><span>Mood: <span class="mood mixed">mixed</span></span></div>
+<div class="markets"><span id="BTCUSDT"><b>BTC</b><span>…</span> <i></i></span><span id="ZECUSDT"><b>ZEC</b><span>…</span> <i></i></span><span style="color:var(--muted)">live US$</span></div>
+<nav class="routes"><span>Read:<a href="#briefing">1 min</a><a href="#lead">5 min</a><a href="#stories">Full edition</a></span><span>Text <button id="zout" type="button" aria-label="Smaller text">A−</button><button id="zin" type="button" aria-label="Larger text">A+</button></span></nav>
+<section class="briefing" id="briefing"><h3>The 60-second briefing</h3><ol><li>Bitcoin held its afternoon recovery into the US close, at about $45,600 on Kraken at 21:30 UK, about 1.8% above where it stood 24 hours earlier.</li><li>Farside data confirmed Thursday&#x27;s US spot bitcoin ETF outflow of $89.4 million, taking six straight days of net outflows to about $1.15 billion, Cointelegraph reported.</li><li>Bitcoin developers including Pieter Wuille and Matt Corallo published Waystone, a revised post-quantum upgrade proposal that drops the contested Tripwire, Bitcoin Magazine reported.</li></ol><dl><dt>What changed</dt><dd>Little has moved on price since the afternoon edition: bitcoin is roughly flat at about $45,600 and ZEC slightly lower at about $661. What is new is confirmation of a sixth day of ETF outflows, a firmer US stock rally into the close, and a $964 million US settlement by Cash App owner Block.</dd><dt>Biggest open question</dt><dd>Can bitcoin hold above $45,000 into a thin holiday week with ETF outflows still running and the big Christmas Day options expiry ahead?</dd><dt>Next to watch</dt><dd>Friday&#x27;s US spot ETF flows, due Monday morning UK, then the quarterly BTC options expiry at 08:00 UK on Friday 25 December.</dd></dl></section>
+<div class="front">
+<article class="lead" id="lead"><div class="kicker">The lead</div><h2>Bitcoin holds $45,000 as ETF outflows stretch to six days</h2><p class="stand">Bitcoin kept its afternoon gains into the US close, but fund data confirmed investors pulled money from US spot bitcoin ETFs for a sixth straight session.</p>
+<div class="byline"><span>By the Cryptonaire desk (Claude) · 18 Dec 2026</span><button class="listen" id="listen" type="button">▶ Listen</button></div>
+<div class="copy"><p>Bitcoin was trading at about $45,600 on Kraken at 21:30 UK on Friday, roughly 1.8% higher than a day earlier, after recovering from a low of $43,773 earlier in the session.</p><p>The rebound came alongside a third day of gains on Wall Street. In late trading the S&amp;P 500 was up about 1.3% and the Nasdaq about 1.6%, Reuters reported, even as Micron fell more than 6% after a cautious forecast.</p><p>Fund flows remained weak. US spot bitcoin ETFs lost $89.4 million on Thursday, according to Farside data cited by Cointelegraph, bringing net outflows over six sessions to about $1.15 billion. Grayscale&#x27;s GBTC led the outflows with $62.1 million.</p><p>Leverage was cleared on both sides. More than $224 million of bitcoin positions were liquidated in the 24 hours to Friday afternoon, CoinGlass data showed, split fairly evenly between longs and shorts.</p><p>Separately, Block, the owner of Cash App, agreed to pay $964.4 million to settle a US charge that it failed to run an effective anti-money laundering programme, Bitcoin Magazine reported. Attention now turns to bitcoin&#x27;s quarterly options expiry on Christmas Day.</p></div></article>
+<aside class="side"><h3>In brief</h3><p class="inbrief">Bitcoin held about $45,600 into the US close as Wall Street rallied a third day. US spot bitcoin ETFs logged a sixth straight day of outflows, about $1.15 billion in all.</p>
+<h3>The week ahead</h3><ul class="diary"><li><span class="when">Mon 21 Dec morning UK</span>🟢 US spot bitcoin ETF flows for Friday 18 December</li><li><span class="when">Thu 24 Dec</span>🟢 Early closes in US and UK markets for Christmas Eve</li><li><span class="when">Fri 25 Dec</span>🟢 US and UK markets closed for Christmas</li><li><span class="when">Fri 25 Dec 08:00 UK</span>🔴 Quarterly BTC options and futures expiry</li></ul><h3>One thing explained</h3><div class="explain"><h4>Deferred prosecution agreement</h4><p>A deferred prosecution agreement lets a company avoid trial by paying penalties and promising to fix its failings. Prosecutors file the charge but agree to drop it if the company keeps to the terms for a set period, three years in Block&#x27;s case.</p><p>For markets, it usually closes off legal uncertainty: the bill is known, and the company keeps operating. It also signals how seriously US authorities treat weak identity checks around bitcoin services.</p></div><h3>What we are investigating</h3><ul class="inv"><li>Did Friday bring a seventh day of ETF outflows? Farside&#x27;s figures, due Monday morning UK, will answer it.</li><li>Were UK Coinbase customers among those hit by the Au10tix breach? A Coinbase or ICO statement would show it.</li><li>When will NU8 activate on Zcash mainnet? The Zcash Foundation has said it will publish the height and node versions once final.</li></ul></aside>
+</div>
+<p id="spoken" hidden>Cryptonaire Post, evening edition. Bitcoin held its afternoon recovery and was around forty-five thousand six hundred dollars at half past nine UK time, up nearly two percent on the day. US stocks rallied for a third day, with the Nasdaq up about one and a half percent in late trading. But US bitcoin funds saw a sixth straight day of outflows, about one point one five billion dollars in all. Cash App owner Block agreed a nine hundred and sixty-four million dollar settlement over money laundering controls. Zcash was around six hundred and sixty dollars. Next, Friday&#x27;s fund flows on Monday morning, and the big options expiry at eight on Christmas morning. Information only, not advice.</p>
+<section class="also" id="stories"><h3 class="sec">Also in today's edition, ranked</h3><div class="cols"><article class="story"><div class="meta"><span class="kicker">ETFs and Institutions</span><span class="status d">Developing</span><span class="imp a">🟠 Worth knowing</span>
+<span class="conf High">High confidence</span><span>18 Dec</span></div>
+<h4>ETF outflows confirmed for a sixth day: $1.15 billion in all</h4><p>Farside data now confirms Thursday&#x27;s $89.4 million net outflow from US spot bitcoin ETFs, about 68% smaller than Wednesday&#x27;s $281.6 million, Cointelegraph reported. That makes six straight days and about $1.15 billion out. GBTC lost $62.1 million and IBIT $36.4 million. This confirms the BlockBeats figure in the morning edition.</p><div class="note"><p><b>Our read · swing</b>Outflows are shrinking day by day, which fits selling pressure easing rather than accelerating, but there is still no sign of buyers returning.</p><p><b>Another explanation</b>Pre-holiday position squaring may simply pause and resume in January.</p><p><b>What would change this</b>A day of net inflows on Friday&#x27;s figures, due Monday, would end the streak.</p></div><div class="src">Sources: <a href="https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high" rel="noopener">Cointelegraph</a> · <a href="https://farside.co.uk/btc/" rel="noopener">Farside Investors</a></div></article><article class="story"><div class="meta"><span class="kicker">Bitcoin Desk</span><span class="status q">No material change</span><span class="imp a">🟠 Worth knowing</span>
+<span class="conf High">High confidence</span><span>18 Dec</span></div>
+<h4>Bitcoin holds about $45,600 into the US close</h4><p>Bitcoin was about $45,574 on Kraken at 21:30 UK, little changed from the afternoon edition and about 1.8% above its level 24 hours earlier, after a day&#x27;s range of $43,773 to $45,978. CoinGlass data cited by Cointelegraph showed $224 million of bitcoin liquidations in the 24 hours to Friday afternoon, $122 million of longs and $102 million of shorts.</p><div class="note"><p><b>Our read · intraday</b>The bounce held through the US session, so buyers near $44,000 have now defended it twice this week; the $44,000 to $46,500 range is intact.</p><p><b>Another explanation</b>Weekend trading is thin, and gains made on an expiry day can fade once options roll off.</p><p><b>What would change this</b>A weekend move below $43,773 or above Thursday&#x27;s $46,400 high.</p></div><div class="src">Sources: <a href="https://www.kraken.com/prices/bitcoin" rel="noopener">Kraken (BTC/USD)</a> · <a href="https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high" rel="noopener">Cointelegraph</a></div></article><article class="story"><div class="meta"><span class="kicker">Markets</span><span class="status d">Developing</span><span class="imp a">🟠 Worth knowing</span>
+<span class="conf High">High confidence</span><span>18 Dec</span></div>
+<h4>US stocks rally a third day despite Micron</h4><p>In late trading the S&amp;P 500 was up about 1.3% at 7,293 and the Nasdaq up about 1.6% at 24,798, Reuters reported, while Micron fell more than 6%. Earlier, Yahoo Finance showed the 10-year Treasury yield near 4.98% and WTI oil around $81.</p><p class="caveat">Figures are from late in the session, shortly before the 21:00 UK close; final closing levels may differ slightly.</p><div class="note"><p><b>Our read · intraday</b>Strong US equities on expiry day gave bitcoin a floor; the Micron warning stayed contained to chipmakers.</p><p><b>Another explanation</b>Record options expiry flows may have flattered prices, and Monday could look different.</p><p><b>What would change this</b>A reversal in tech stocks early next week.</p></div><div class="src">Sources: <a href="https://wtvbam.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/" rel="noopener">Reuters via WTVB</a> · <a href="https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html" rel="noopener">Yahoo Finance</a></div></article><article class="story"><div class="meta"><span class="kicker">Policy</span><span class="status n">New</span><span class="imp g">🟢 Background</span>
+<span class="conf Medium">Medium confidence</span><span>18 Dec</span></div>
+<h4>Cash App owner Block agrees $964 million US settlement</h4><p>Block was charged by Manhattan federal prosecutors with failing to keep an effective anti-money laundering programme from 2019 to 2023, and agreed to pay $964.4 million under a three-year deferred prosecution deal, Bitcoin Magazine reported. The filing said Cash App&#x27;s bitcoin features were used to launder fraud proceeds.</p><div class="src">Sources: <a href="https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy" rel="noopener">Bitcoin Magazine</a></div></article><article class="story"><div class="meta"><span class="kicker">Protocol and Development</span><span class="status n">New</span><span class="imp g">🟢 Background</span>
+<span class="conf Medium">Medium confidence</span><span>18 Dec</span></div>
+<h4>Waystone: revised post-quantum upgrade proposal for bitcoin</h4><p>Developers including Pieter Wuille and Matt Corallo published Waystone on Delving Bitcoin, Bitcoin Magazine reported. It would add a new output type (draft BIP-360) with quantum-resistant signature options, and drops the earlier Tripwire design that wallets objected to. It is a proposal only, with no activation timeline.</p><div class="src">Sources: <a href="https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone" rel="noopener">Bitcoin Magazine</a></div></article><article class="story"><div class="meta"><span class="kicker">UK</span><span class="status n">New</span><span class="imp g">🟢 Background</span>
+<span class="conf Medium">Medium confidence</span><span>18 Dec</span></div>
+<h4>Coinbase drops ID-check provider Au10tix after data breach</h4><p>Coinbase cut ties with Au10tix, which ran its identity checks, after a breach that involved some customer data, Decrypt reported. Coinbase said no funds, logins or banking details were accessed and it had notified a small group of customers. It did not say whether UK customers were affected.</p><p class="caveat">Be wary of any message claiming to be from Coinbase about this breach; criminals often follow data leaks with phishing.</p><div class="src">Sources: <a href="https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach" rel="noopener">Decrypt</a></div></article><article class="story"><div class="meta"><span class="kicker">Zcash Desk</span><span class="status q">No material change</span><span class="imp g">🟢 Background</span>
+<span class="conf Medium">Medium confidence</span><span>18 Dec</span></div>
+<h4>ZEC steady around $661; NU8 mainnet date still not set</h4><p>ZEC was about $661 on Kraken at 21:30 UK, slightly below the afternoon edition&#x27;s $665, within a 24-hour range of $633 to $679. The Zcash Foundation&#x27;s NU8 page still says the mainnet activation height is not yet set.</p><div class="src">Sources: <a href="https://www.kraken.com/prices/zcash" rel="noopener">Kraken (ZEC/USD)</a> · <a href="https://zfnd.org/nu8-update/" rel="noopener">Zcash Foundation</a></div></article></div></section>
+<footer><p>Written and ranked by Claude from public sources. Confidence: <b>High</b> means a primary source or 2+ independent outlets agree, <b>Medium</b> means one reputable outlet, <b>Low</b> means unconfirmed. Prices in stories are as reported; the market strip is live from Binance.</p>
+<p><b>Information only, not financial advice or a buy/sell signal.</b></p>
+<p>Back issues:</p><div class="arch"><a href="../b/2026-12-18-2131.html">18 Dec 21:31</a><a href="../b/2026-12-18-1631.html">18 Dec 16:31</a><a href="../b/2026-12-18-0631.html">18 Dec 06:31</a><a href="../b/2026-12-17-2131.html">17 Dec 21:31</a><a href="../b/2026-12-17-1631.html">17 Dec 16:31</a><a href="../b/2026-12-17-0631.html">17 Dec 06:31</a><a href="../b/2026-12-16-2131.html">16 Dec 21:31</a><a href="../b/2026-12-16-1631.html">16 Dec 16:31</a><a href="../b/2026-12-16-0631.html">16 Dec 06:31</a><a href="../b/2026-12-15-2131.html">15 Dec 21:31</a><a href="../b/2026-12-15-1631.html">15 Dec 16:31</a><a href="../b/2026-12-15-0631.html">15 Dec 06:31</a><a href="../b/2026-12-14-2131.html">14 Dec 21:31</a><a href="../b/2026-12-14-1631.html">14 Dec 16:31</a><a href="../b/2026-12-14-0631.html">14 Dec 06:31</a><a href="../b/2026-12-13-2131.html">13 Dec 21:31</a><a href="../b/2026-12-13-1631.html">13 Dec 16:31</a><a href="../b/2026-12-13-0631.html">13 Dec 06:31</a><a href="../b/2026-12-12-2131.html">12 Dec 21:31</a><a href="../b/2026-12-12-1631.html">12 Dec 16:31</a><a href="../b/2026-12-12-0631.html">12 Dec 06:31</a><a href="../b/2026-12-11-2131.html">11 Dec 21:31</a><a href="../b/2026-12-11-1631.html">11 Dec 16:31</a><a href="../b/2026-12-11-0631.html">11 Dec 06:31</a><a href="../b/2026-12-10-2131.html">10 Dec 21:31</a><a href="../b/2026-12-10-1631.html">10 Dec 16:31</a><a href="../b/2026-12-10-0631.html">10 Dec 06:31</a><a href="../b/2026-12-09-2131.html">9 Dec 21:31</a><a href="../b/2026-12-09-1631.html">9 Dec 16:31</a><a href="../b/2026-12-09-0631.html">9 Dec 06:31</a><a href="../b/2026-12-08-2131.html">8 Dec 21:31</a><a href="../b/2026-12-08-1631.html">8 Dec 16:31</a><a href="../b/2026-12-08-0631.html">8 Dec 06:31</a><a href="../b/2026-12-07-2131.html">7 Dec 21:31</a><a href="../b/2026-12-07-1631.html">7 Dec 16:31</a><a href="../b/2026-12-07-0631.html">7 Dec 06:31</a><a href="../b/2026-12-06-2131.html">6 Dec 21:31</a><a href="../b/2026-12-06-1631.html">6 Dec 16:31</a><a href="../b/2026-12-06-0631.html">6 Dec 06:31</a><a href="../b/2026-12-05-2131.html">5 Dec 21:31</a><a href="../b/2026-12-05-1631.html">5 Dec 16:31</a><a href="../b/2026-12-05-0631.html">5 Dec 06:31</a><a href="../b/2026-12-04-2132.html">4 Dec 21:32</a><a href="../b/2026-12-04-1632.html">4 Dec 16:32</a><a href="../b/2026-12-04-0633.html">4 Dec 06:33</a></div>
+<p><a href="https://astralis-arch.github.io/cryptonaire-calendar/news/feed.xml">RSS feed</a> · <a href="https://astralis-arch.github.io/cryptonaire-calendar/news/brief.txt">Spoken text</a></p></footer>
+</main><script>
+const fmt=(n,d)=>n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+async function prices(){
+  try{
+    const r=await fetch('https://data-api.binance.vision/api/v3/ticker/24hr?symbols=%5B%22BTCUSDT%22,%22ZECUSDT%22%5D',{cache:'no-store'});
+    for(const t of await r.json()){
+      const el=document.getElementById(t.symbol);if(!el)continue;
+      const p=+t.lastPrice,c=+t.priceChangePercent;
+      el.querySelector('span').textContent='$'+fmt(p,p>=10000?0:2);
+      const i=el.querySelector('i');i.textContent=(c>=0?'▲ +':'▼ ')+c.toFixed(1)+'%';i.className=c>=0?'up':'down';
+    }
+  }catch(e){document.querySelectorAll('.markets i').forEach(i=>{i.textContent='offline';i.previousElementSibling.textContent='—'})}
+}
+prices();setInterval(prices,60000);
+const m=document.querySelector('main');let z=1;try{z=+localStorage.getItem('postZoom')||1}catch(e){}
+const zoom=d=>{z=Math.min(1.5,Math.max(.85,+(z+d).toFixed(2)));m.style.zoom=z;try{localStorage.setItem('postZoom',z)}catch(e){}};zoom(0);
+document.getElementById('zin')?.addEventListener('click',()=>zoom(.1));document.getElementById('zout')?.addEventListener('click',()=>zoom(-.1));
+const btn=document.getElementById('listen');
+btn&&btn.addEventListener('click',()=>{
+  const s=window.speechSynthesis;if(!s)return;
+  if(s.speaking){s.cancel();btn.textContent='▶ Listen';return}
+  const u=new SpeechSynthesisUtterance(document.getElementById('spoken').textContent);
+  const v=s.getVoices().find(v=>v.lang==='en-GB');if(v)u.voice=v;u.lang='en-GB';
+  u.onend=()=>btn.textContent='▶ Listen';btn.textContent='■ Stop';s.speak(u);
+});
+</script></body></html>

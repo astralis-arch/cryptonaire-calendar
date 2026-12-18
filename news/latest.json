@@ -1,74 +1,48 @@
 {
- "generated": "2026-12-18T16:31:00Z",
+ "generated": "2026-12-18T21:31:00Z",
  "mood": "mixed",
  "briefing": {
   "developments": [
-   "Bitcoin dipped to $43,774 at 13:36 UK, its lowest since Wednesday evening according to Bitcoin Magazine, then recovered to about $45,500 on Kraken by 16:30 UK as US stocks rose.",
-   "Record triple-witching options expiry, about $7.6 trillion of notional value according to Citi data cited by CoinDesk, passed calmly so far, with the Nasdaq and S&P 500 each up about 1%.",
-   "Short interest in BlackRock's bitcoin fund IBIT hit a record of about 4.2% of shares, JPMorgan data cited by CoinDesk showed."
+   "Bitcoin held its afternoon recovery into the US close, at about $45,600 on Kraken at 21:30 UK, about 1.8% above where it stood 24 hours earlier.",
+   "Farside data confirmed Thursday's US spot bitcoin ETF outflow of $89.4 million, taking six straight days of net outflows to about $1.15 billion, Cointelegraph reported.",
+   "Bitcoin developers including Pieter Wuille and Matt Corallo published Waystone, a revised post-quantum upgrade proposal that drops the contested Tripwire, Bitcoin Magazine reported."
   ],
-  "changed": "The morning edition's slide deepened into the US open, then reversed: bitcoin is about 1.6% above its 06:30 UK level and ZEC about 3% higher. Micron fell further, but the wider US market shrugged it off, and no new macro shock emerged.",
-  "question": "Is the record bet against IBIT fuel for further short covering, or a sign that big investors expect more falls after the year's roughly 50% drop?",
-  "watch": "US close at 21:00 UK on expiry day, then Friday's ETF flow figures on Monday morning UK."
+  "changed": "Little has moved on price since the afternoon edition: bitcoin is roughly flat at about $45,600 and ZEC slightly lower at about $661. What is new is confirmation of a sixth day of ETF outflows, a firmer US stock rally into the close, and a $964 million US settlement by Cash App owner Block.",
+  "question": "Can bitcoin hold above $45,000 into a thin holiday week with ETF outflows still running and the big Christmas Day options expiry ahead?",
+  "watch": "Friday's US spot ETF flows, due Monday morning UK, then the quarterly BTC options expiry at 08:00 UK on Friday 25 December."
  },
  "lead": {
-  "headline": "Bitcoin bounces off $43,800 as Wall Street shrugs off Micron",
-  "standfirst": "Bitcoin briefly touched its lowest level since Wednesday before the US open, then climbed back above $45,000 as US stocks rose on a record options expiry day.",
+  "headline": "Bitcoin holds $45,000 as ETF outflows stretch to six days",
+  "standfirst": "Bitcoin kept its afternoon gains into the US close, but fund data confirmed investors pulled money from US spot bitcoin ETFs for a sixth straight session.",
   "body": [
-   "Bitcoin fell to $43,774 at about 13:36 UK on Friday, its lowest since Wednesday evening, Bitcoin Magazine reported, extending the overnight slide that followed the Bank of Japan's rate rise and Micron's weak guidance.",
-   "It then recovered as US trading got under way. CoinDesk reported bitcoin holding above $45,000 by late morning in New York, and it was about $45,500 on Kraken at 16:30 UK, roughly 1.6% above its level at the morning edition.",
-   "US stocks helped. The Nasdaq and S&P 500 were each up about 1% by mid-morning in New York, CoinDesk said, even as Micron extended its fall to roughly 9%. Shares of bitcoin holder Strategy had fallen more than 6% before the open, Bitcoin Magazine reported.",
-   "Friday was also triple witching, with about $7.6 trillion of options notional value expiring, the largest on record according to Citi data cited by CoinDesk. Long liquidations on OKX bitcoin perpetuals totalled about $13.8 million overnight, against $3.8 million of shorts, Bitcoin Magazine reported.",
-   "Bearish bets remain heavy. Short interest in BlackRock's IBIT reached a record of about 4.2% of shares outstanding, according to JPMorgan data cited by CoinDesk, with the fund trading near its January 2024 launch price. Bitcoin's own quarterly options expiry falls on Christmas Day."
+   "Bitcoin was trading at about $45,600 on Kraken at 21:30 UK on Friday, roughly 1.8% higher than a day earlier, after recovering from a low of $43,773 earlier in the session.",
+   "The rebound came alongside a third day of gains on Wall Street. In late trading the S&P 500 was up about 1.3% and the Nasdaq about 1.6%, Reuters reported, even as Micron fell more than 6% after a cautious forecast.",
+   "Fund flows remained weak. US spot bitcoin ETFs lost $89.4 million on Thursday, according to Farside data cited by Cointelegraph, bringing net outflows over six sessions to about $1.15 billion. Grayscale's GBTC led the outflows with $62.1 million.",
+   "Leverage was cleared on both sides. More than $224 million of bitcoin positions were liquidated in the 24 hours to Friday afternoon, CoinGlass data showed, split fairly evenly between longs and shorts.",
+   "Separately, Block, the owner of Cash App, agreed to pay $964.4 million to settle a US charge that it failed to run an effective anti-money laundering programme, Bitcoin Magazine reported. Attention now turns to bitcoin's quarterly options expiry on Christmas Day."
   ]
  },
- "headline": "Bitcoin dipped to $43,774 before the US open, then recovered to about $45,500 as US stocks rose on a record options expiry day. Bets against BlackRock's bitcoin fund hit a record.",
- "spoken": "Cryptonaire Post, afternoon edition. Bitcoin fell to about forty-three thousand eight hundred dollars just after half past one UK time, its lowest since Wednesday, then recovered to around forty-five thousand five hundred as Wall Street opened higher. The Nasdaq and S and P five hundred were each up about one percent on a record options expiry day, despite Micron falling around nine percent. Bets against BlackRock's bitcoin fund reached a record, according to JPMorgan data. Zcash rose about three percent to around six hundred and sixty-five dollars. Next, the US close at nine tonight, and Bitcoin's big quarterly expiry on Christmas morning. Information only, not advice.",
+ "headline": "Bitcoin held about $45,600 into the US close as Wall Street rallied a third day. US spot bitcoin ETFs logged a sixth straight day of outflows, about $1.15 billion in all.",
+ "spoken": "Cryptonaire Post, evening edition. Bitcoin held its afternoon recovery and was around forty-five thousand six hundred dollars at half past nine UK time, up nearly two percent on the day. US stocks rallied for a third day, with the Nasdaq up about one and a half percent in late trading. But US bitcoin funds saw a sixth straight day of outflows, about one point one five billion dollars in all. Cash App owner Block agreed a nine hundred and sixty-four million dollar settlement over money laundering controls. Zcash was around six hundred and sixty dollars. Next, Friday's fund flows on Monday morning, and the big options expiry at eight on Christmas morning. Information only, not advice.",
  "stories": [
-  {
-   "section": "BTC",
-   "impact": "🟠",
-   "confidence": "High",
-   "date": "2026-12-18",
-   "status": "Outlook changed",
-   "title": "Bitcoin dips to $43,774, then recovers above $45,000",
-   "why": "Bitcoin touched $43,774 at about 13:36 UK, its lowest since Wednesday evening, Bitcoin Magazine reported, before climbing back to about $45,500 on Kraken by 16:30 UK. That is about 1.6% above the morning edition's $44,800, so the morning's slide reversed once US trading began. Long liquidations on OKX outweighed shorts by about $13.8 million to $3.8 million overnight.",
-   "note": {
-    "horizon": "intraday",
-    "read": "Buyers stepped in near $44,000 for a second time this week, helped by firm US stocks; the market is swinging in a $44,000 to $46,500 range rather than trending.",
-    "alt": "Thin pre-holiday trading and expiry-day hedging can produce bounces that fade once the options roll off.",
-    "change": "A close below Friday's $43,774 low, or a break above Thursday's $46,400 high."
-   },
-   "sources": [
-    {
-     "name": "Bitcoin Magazine",
-     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
-    }
-   ]
-  },
   {
    "section": "ETFs",
    "impact": "🟠",
-   "confidence": "Medium",
+   "confidence": "High",
    "date": "2026-12-18",
-   "status": "New",
-   "title": "Record short interest in BlackRock's IBIT",
-   "why": "Short interest in IBIT reached about 4.2% of shares outstanding, a record and up from about 1.3% at its recent low, according to JPMorgan data cited by CoinDesk. IBIT traded around $24, near its January 2024 launch price. Thursday's ETF flow figures were still not posted on Farside when checked; BlockBeats reported a $89.4 million outflow, as noted this morning.",
-   "caveat": "Short interest in an ETF can reflect hedging by arbitrage traders, not only outright bets on lower prices.",
+   "status": "Developing",
+   "title": "ETF outflows confirmed for a sixth day: $1.15 billion in all",
+   "why": "Farside data now confirms Thursday's $89.4 million net outflow from US spot bitcoin ETFs, about 68% smaller than Wednesday's $281.6 million, Cointelegraph reported. That makes six straight days and about $1.15 billion out. GBTC lost $62.1 million and IBIT $36.4 million. This confirms the BlockBeats figure in the morning edition.",
    "note": {
     "horizon": "swing",
-    "read": "Heavy shorting fits JPMorgan's report of record bearish positioning; crowded shorts can make rallies sharper when they are forced to cover.",
-    "alt": "Much of it may be basis or options hedging by market makers, which says less about direction.",
-    "change": "Short interest falling alongside ETF inflows returning would signal the bearish wave is easing."
+    "read": "Outflows are shrinking day by day, which fits selling pressure easing rather than accelerating, but there is still no sign of buyers returning.",
+    "alt": "Pre-holiday position squaring may simply pause and resume in January.",
+    "change": "A day of net inflows on Friday's figures, due Monday, would end the streak."
    },
    "sources": [
     {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high"
     },
     {
      "name": "Farside Investors",
@@ -77,54 +51,99 @@
    ]
   },
   {
-   "section": "Markets",
+   "section": "BTC",
    "impact": "🟠",
-   "confidence": "Medium",
+   "confidence": "High",
    "date": "2026-12-18",
-   "status": "Developing",
-   "title": "US stocks up about 1% on record triple witching; Micron down 9%",
-   "why": "The Nasdaq and S&P 500 were each up about 1% by mid-morning in New York, CoinDesk reported, holding Thursday's big gains. About $7.6 trillion of options notional expired, the largest on record per Citi data. Micron fell roughly 9 to 10%, while WTI oil was near $80 and the dollar index above 106.3.",
+   "status": "No material change",
+   "title": "Bitcoin holds about $45,600 into the US close",
+   "why": "Bitcoin was about $45,574 on Kraken at 21:30 UK, little changed from the afternoon edition and about 1.8% above its level 24 hours earlier, after a day's range of $43,773 to $45,978. CoinGlass data cited by Cointelegraph showed $224 million of bitcoin liquidations in the 24 hours to Friday afternoon, $122 million of longs and $102 million of shorts.",
    "note": {
     "horizon": "intraday",
-    "read": "Firm tech stocks are giving bitcoin a floor today; the Micron miss has not spread to the wider market.",
-    "alt": "Expiry-day flows can flatter prices until the close, and Monday may look different.",
-    "change": "A sharp late sell-off into the 21:00 UK close."
+    "read": "The bounce held through the US session, so buyers near $44,000 have now defended it twice this week; the $44,000 to $46,500 range is intact.",
+    "alt": "Weekend trading is thin, and gains made on an expiry day can fade once options roll off.",
+    "change": "A weekend move below $43,773 or above Thursday's $46,400 high."
    },
    "sources": [
     {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
+     "name": "Kraken (BTC/USD)",
+     "url": "https://www.kraken.com/prices/bitcoin"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high"
     }
    ]
   },
   {
-   "section": "Whales",
-   "impact": "🟢",
-   "confidence": "Medium",
+   "section": "Markets",
+   "impact": "🟠",
+   "confidence": "High",
    "date": "2026-12-18",
-   "status": "New",
-   "title": "Four dormant wallets move 2,038 BTC after over a decade",
-   "why": "Four addresses last active in 2011 and 2016 moved a combined 2,037.79 BTC, about $92 million, between Thursday evening and Friday morning, The Block reported from Mempool data. All went to new addresses; there is no evidence yet that any was sold.",
-   "caveat": "Moving coins to new addresses is not the same as selling; owners may be upgrading security.",
+   "status": "Developing",
+   "title": "US stocks rally a third day despite Micron",
+   "why": "In late trading the S&P 500 was up about 1.3% at 7,293 and the Nasdaq up about 1.6% at 24,798, Reuters reported, while Micron fell more than 6%. Earlier, Yahoo Finance showed the 10-year Treasury yield near 4.98% and WTI oil around $81.",
+   "caveat": "Figures are from late in the session, shortly before the 21:00 UK close; final closing levels may differ slightly.",
+   "note": {
+    "horizon": "intraday",
+    "read": "Strong US equities on expiry day gave bitcoin a floor; the Micron warning stayed contained to chipmakers.",
+    "alt": "Record options expiry flows may have flattered prices, and Monday could look different.",
+    "change": "A reversal in tech stocks early next week."
+   },
    "sources": [
     {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093"
+     "name": "Reuters via WTVB",
+     "url": "https://wtvbam.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
     }
    ]
   },
   {
-   "section": "Whales",
+   "section": "Policy",
    "impact": "🟢",
    "confidence": "Medium",
    "date": "2026-12-18",
    "status": "New",
-   "title": "VanEck: recent 'whale buying' is mostly coins changing addresses",
-   "why": "VanEck said 1.01 million aged BTC moved over 30 days, but only about 0.42 million after stripping out transfers between a holder's own addresses, Bitcoin Magazine reported. The 10,000 to 100,000 BTC cohort grew about 35,000 BTC, not the roughly 517,000 raw data implied, so headlines about huge whale accumulation overstate it. Holders realised $67 billion of losses in the period, the most in at least six years.",
+   "title": "Cash App owner Block agrees $964 million US settlement",
+   "why": "Block was charged by Manhattan federal prosecutors with failing to keep an effective anti-money laundering programme from 2019 to 2023, and agreed to pay $964.4 million under a three-year deferred prosecution deal, Bitcoin Magazine reported. The filing said Cash App's bitcoin features were used to launder fraud proceeds.",
    "sources": [
     {
      "name": "Bitcoin Magazine",
-     "url": "https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying"
+     "url": "https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy"
+    }
+   ]
+  },
+  {
+   "section": "Protocol",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-18",
+   "status": "New",
+   "title": "Waystone: revised post-quantum upgrade proposal for bitcoin",
+   "why": "Developers including Pieter Wuille and Matt Corallo published Waystone on Delving Bitcoin, Bitcoin Magazine reported. It would add a new output type (draft BIP-360) with quantum-resistant signature options, and drops the earlier Tripwire design that wallets objected to. It is a proposal only, with no activation timeline.",
+   "sources": [
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone"
+    }
+   ]
+  },
+  {
+   "section": "UK",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-18",
+   "status": "New",
+   "title": "Coinbase drops ID-check provider Au10tix after data breach",
+   "why": "Coinbase cut ties with Au10tix, which ran its identity checks, after a breach that involved some customer data, Decrypt reported. Coinbase said no funds, logins or banking details were accessed and it had notified a small group of customers. It did not say whether UK customers were affected.",
+   "caveat": "Be wary of any message claiming to be from Coinbase about this breach; criminals often follow data leaks with phishing.",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach"
     }
    ]
   },
@@ -133,59 +152,39 @@
    "impact": "🟢",
    "confidence": "Medium",
    "date": "2026-12-18",
-   "status": "Developing",
-   "title": "ZEC recovers about 3% with bitcoin",
-   "why": "ZEC was about $665 on Kraken at 16:30 UK, up from about $645 at the morning edition, after trading between roughly $633 and $689 over the past 24 hours. No new exchange or network notice explained the overnight drop.",
+   "status": "No material change",
+   "title": "ZEC steady around $661; NU8 mainnet date still not set",
+   "why": "ZEC was about $661 on Kraken at 21:30 UK, slightly below the afternoon edition's $665, within a 24-hour range of $633 to $679. The Zcash Foundation's NU8 page still says the mainnet activation height is not yet set.",
    "sources": [
     {
      "name": "Kraken (ZEC/USD)",
      "url": "https://www.kraken.com/prices/zcash"
     },
     {
-     "name": "CoinGecko",
-     "url": "https://www.coingecko.com/en/coins/zcash"
-    }
-   ]
-  },
-  {
-   "section": "BTC",
-   "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-18",
-   "status": "New",
-   "title": "Metaplanet shareholder meeting adjourned for lack of quorum",
-   "why": "Japanese bitcoin treasury firm Metaplanet's extraordinary meeting was adjourned to 30 December after only 30.61% of voting rights were represented, short of the 33.33% needed, CoinDesk reported.",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
+     "name": "Zcash Foundation",
+     "url": "https://zfnd.org/nu8-update/"
     }
    ]
   }
  ],
  "explained": {
-  "title": "Short interest in an ETF",
+  "title": "Deferred prosecution agreement",
   "body": [
-   "Short interest is the share of a fund's units that have been borrowed and sold, usually by traders who expect the price to fall or who need a hedge. A record 4.2% in IBIT means more of it is sold short than ever before.",
-   "It is not a pure bet against bitcoin: market makers and arbitrage traders often short ETF units to balance futures or options positions. But when outright shorts are crowded, a rising price can force them to buy back quickly, which can make rallies sharper."
+   "A deferred prosecution agreement lets a company avoid trial by paying penalties and promising to fix its failings. Prosecutors file the charge but agree to drop it if the company keeps to the terms for a set period, three years in Block's case.",
+   "For markets, it usually closes off legal uncertainty: the bill is known, and the company keeps operating. It also signals how seriously US authorities treat weak identity checks around bitcoin services."
   ]
  },
  "investigating": [
-  "What were Thursday's and Friday's ETF flows? Farside's figures, due by Monday morning UK, will confirm whether outflows reached seven days.",
-  "Who moved the four dormant wallets, and will the coins reach an exchange? Follow-up on-chain tracking by Mempool or Whale Alert would show it.",
-  "Has ZEC's NU8 upgrade gone smoothly on mainnet? The Zcash Foundation's latest NU8 page still showed a Testnet-only update from 11 December when checked."
+  "Did Friday bring a seventh day of ETF outflows? Farside's figures, due Monday morning UK, will answer it.",
+  "Were UK Coinbase customers among those hit by the Au10tix breach? A Coinbase or ICO statement would show it.",
+  "When will NU8 activate on Zcash mainnet? The Zcash Foundation has said it will publish the height and node versions once final."
  ],
  "corrections": [],
  "ahead": [
   {
-   "when": "Fri 18 Dec 21:00 UK",
-   "impact": "🟠",
-   "what": "US close on triple-witching expiry day"
-  },
-  {
    "when": "Mon 21 Dec morning UK",
    "impact": "🟢",
-   "what": "US spot bitcoin ETF flows for Thursday and Friday"
+   "what": "US spot bitcoin ETF flows for Friday 18 December"
   },
   {
    "when": "Thu 24 Dec",
@@ -203,5 +202,5 @@
    "what": "Quarterly BTC options and futures expiry"
   }
  ],
- "id": "2026-12-18-1631"
+ "id": "2026-12-18-2131"
 }
