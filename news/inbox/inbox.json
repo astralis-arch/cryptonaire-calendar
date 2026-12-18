@@ -1,5 +1,95 @@
 [
 {
+"id": "cc113a77f01053d7",
+"title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+"link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-18T00:18:02Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-18T00:28:21Z"
+},
+{
+"id": "0eef05ff37579c99",
+"title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+"link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+"published": "2026-12-17T22:59:41Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-18T00:28:21Z"
+},
+{
+"id": "e662493a4196cdf3",
+"title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+"link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+"published": "2026-12-17T22:41:13Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-18T00:28:21Z"
+},
+{
+"id": "de3725e9950ae748",
+"title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
+"link": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
+"published": "2026-12-17T22:27:14Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-18T00:28:21Z"
+},
+{
+"id": "f9b23376cfec7dae",
+"title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+"link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-17T22:02:28Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-18T00:28:21Z"
+},
+{
+"id": "14a435aee2cb33bc",
+"title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+"link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+"published": "2026-12-17T21:47:02Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-18T00:28:21Z"
+},
+{
+"id": "a6e5a84920a86b25",
+"title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+"link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-17T21:44:08Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-18T00:28:21Z"
+},
+{
+"id": "a9bcffbdf0523746",
+"title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
+"link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+"published": "2026-12-17T21:35:52Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-18T00:28:21Z"
+},
+{
+"id": "bd00588f70d597ae",
+"title": "Japan’s megabanks near stablecoin trading approval: Report",
+"link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-17T20:55:43Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-18T00:28:21Z"
+},
+{
 "id": "9741c381a7298e40",
 "title": "Litigation funding: access to justice does not justify breaking the law",
 "link": "https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law",
@@ -20,6 +110,16 @@
 "first_seen": "2026-12-17T20:45:13Z"
 },
 {
+"id": "7aa69bb80874803c",
+"title": "Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027",
+"link": "https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027",
+"published": "2026-12-17T20:35:38Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-18T00:28:21Z"
+},
+{
 "id": "b4314e635f408fe8",
 "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
 "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
@@ -38,6 +138,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-17T20:45:13Z"
+},
+{
+"id": "8cfd868d29899d27",
+"title": "Zcash Community Grants Committee Election Results – December 2026",
+"link": "https://zfnd.org/zcash-community-grants-committee-election-results--december-2026/",
+"published": "2026-12-17T20:22:00Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-18T00:28:21Z"
 },
 {
 "id": "cea747ae1815b741",
@@ -4550,244 +4660,44 @@
 "first_seen": "2026-12-11T12:37:10Z"
 },
 {
-"id": "0a6442fd40e64e38",
-"title": "Zebra 8.0.0-rc.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0-rc.0",
-"published": "2026-12-10T23:56:57Z",
-"source": "Zebra releases",
-"desk": "ZEC",
+"id": "20c417314d0e93bf",
+"title": "v32.2rc1: Bitcoin Core 32.2 release candidate 1",
+"link": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2rc1",
+"published": "2026-12-10T19:10:42Z",
+"source": "Bitcoin Core releases",
+"desk": "Protocol",
 "kind": "protocol",
-"first_seen": "2026-12-11T00:07:10Z"
+"first_seen": "2026-12-18T00:28:21Z"
 },
 {
-"id": "2dcb24b448d7f97f",
-"title": "zebra-utils-v11.1.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-utils-v11.1.0",
-"published": "2026-12-10T23:43:24Z",
-"source": "Zebra releases",
-"desk": "ZEC",
+"id": "1df643e0b18cf618",
+"title": "v31.4rc1: Bitcoin Core 31.4 release candidate 1",
+"link": "https://github.com/bitcoin/bitcoin/releases/tag/v31.4rc1",
+"published": "2026-12-10T18:59:44Z",
+"source": "Bitcoin Core releases",
+"desk": "Protocol",
 "kind": "protocol",
-"first_seen": "2026-12-11T00:07:10Z"
+"first_seen": "2026-12-18T00:28:21Z"
 },
 {
-"id": "38603c6878233fe8",
-"title": "zebra-test-v6.2.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-test-v6.2.0",
-"published": "2026-12-10T23:43:22Z",
-"source": "Zebra releases",
-"desk": "ZEC",
+"id": "6de04b54eec26c52",
+"title": "v30.6rc1: Bitcoin Core 30.6 release candidate 1",
+"link": "https://github.com/bitcoin/bitcoin/releases/tag/v30.6rc1",
+"published": "2026-12-10T18:46:34Z",
+"source": "Bitcoin Core releases",
+"desk": "Protocol",
 "kind": "protocol",
-"first_seen": "2026-12-11T00:07:10Z"
+"first_seen": "2026-12-18T00:28:21Z"
 },
 {
-"id": "07d7a0a0f71c95d0",
-"title": "zebra-state-v20.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-state-v20.0.0",
-"published": "2026-12-10T23:43:20Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-11T00:07:10Z"
-},
-{
-"id": "ed24cb68137d1603",
-"title": "zebra-script-v18.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-script-v18.0.0",
-"published": "2026-12-10T23:43:18Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-11T00:07:10Z"
-},
-{
-"id": "41664805defcf32d",
-"title": "zebra-rpc-v23.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-rpc-v23.0.0",
-"published": "2026-12-10T23:43:16Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-11T00:07:10Z"
-},
-{
-"id": "61338cc614b060f0",
-"title": "zebra-node-services-v17.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-node-services-v17.0.0",
-"published": "2026-12-10T23:43:15Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-11T00:07:10Z"
-},
-{
-"id": "5010bcd238714d9b",
-"title": "zebra-network-v19.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-network-v19.0.0",
-"published": "2026-12-10T23:43:13Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-11T00:07:10Z"
-},
-{
-"id": "c036c0ba525ce5fa",
-"title": "zebra-consensus-v22.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-consensus-v22.0.0",
-"published": "2026-12-10T23:43:11Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-11T00:07:10Z"
-},
-{
-"id": "d16805fbe437de3a",
-"title": "zebra-chain-v18.0.0",
-"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-chain-v18.0.0",
-"published": "2026-12-10T23:43:09Z",
-"source": "Zebra releases",
-"desk": "ZEC",
-"kind": "protocol",
-"first_seen": "2026-12-11T00:07:10Z"
-},
-{
-"id": "08db147cac776be0",
-"title": "Bessent's U.S. financial-stability council boosts AI, sees government itself as top threat",
-"link": "https://www.coindesk.com/policy/2026/12/10/bessent-s-u-s-financial-stability-council-boosts-ai-sees-government-itself-as-top-threat",
-"published": "2026-12-10T23:29:41Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T23:37:09Z"
-},
-{
-"id": "444280603f296568",
-"title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
-"link": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-10T23:16:48Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T23:37:09Z"
-},
-{
-"id": "1ead906e13a3fed4",
-"title": "ChloHen-PQ: quantum-safe key backup and K-of-N approval, alongside Bonsai",
-"link": "https://forum.zcashcommunity.com/t/chlohen-pq-quantum-safe-key-backup-and-k-of-n-approval-alongside-bonsai/60057",
-"published": "2026-12-10T22:27:48Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-10T22:37:09Z"
-},
-{
-"id": "0d2edccd214b8237",
-"title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
-"link": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
-"published": "2026-12-10T22:16:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T22:37:09Z"
-},
-{
-"id": "73af4e996936162e",
-"title": "Preparing Zodl for NU8",
-"link": "https://forum.zcashcommunity.com/t/preparing-zodl-for-nu8/60055",
-"published": "2026-12-10T21:43:15Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-10T22:07:10Z"
-},
-{
-"id": "dec0c8b4e4fb2f3d",
-"title": "Zec Post quantum",
-"link": "https://forum.zcashcommunity.com/t/zec-post-quantum/60054",
-"published": "2026-12-10T21:33:27Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-10T21:37:09Z"
-},
-{
-"id": "f5bb7533ca2c8675",
-"title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-"link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-10T21:29:16Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T21:37:09Z"
-},
-{
-"id": "2d7fdebe923b83b3",
-"title": "US regulators push ahead with crypto rules before Democrats take control",
-"link": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-10T21:14:54Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T21:37:09Z"
-},
-{
-"id": "eb855dac8f08dc9c",
-"title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
-"link": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china",
-"published": "2026-12-10T21:07:22Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T21:37:09Z"
-},
-{
-"id": "b5abb84e64ebcac1",
-"title": "Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do",
-"link": "https://bitcoinmagazine.com/news/doomberg-says-bitcoin-could-harden",
-"published": "2026-12-10T21:03:11Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-10T21:07:10Z"
-},
-{
-"id": "6b56633000f80356",
-"title": "Mike Flaum: Bitcoin Sees “Asymmetric” Upside After Quantum Panic",
-"link": "https://bitcoinmagazine.com/videos/mike-flaum-bitcoin-sees-asymmetric-upside-after-quantum-panic",
-"published": "2026-12-10T21:00:38Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-10T21:37:09Z"
-},
-{
-"id": "07914134a2aae50c",
-"title": "Ethereum considers consensus overhaul in race against quantum threats",
-"link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-10T20:52:35Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T21:07:10Z"
-},
-{
-"id": "574770f327ed95e7",
-"title": "From Building Recovery Tools to Contributing to the Zcash Protocol — Cryppit's Journey So Far",
-"link": "https://forum.zcashcommunity.com/t/from-building-recovery-tools-to-contributing-to-the-zcash-protocol-cryppits-journey-so-far/60053",
-"published": "2026-12-10T20:48:22Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-10T21:07:10Z"
-},
-{
-"id": "287de944efa69ea8",
-"title": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
-"link": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
-"published": "2026-12-10T20:40:56Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-10T21:07:10Z"
+"id": "9e93363e538c4985",
+"title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+"published": "2026-12-10T16:45:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-18T00:28:21Z"
 },
 {
 "id": "7d236629684d16d9",
@@ -4858,6 +4768,16 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-11T13:37:14Z"
+},
+{
+"id": "3b802bfa09d202d5",
+"title": "ZCAP Poll Now Open: ZCG Election – December 2026",
+"link": "https://zfnd.org/zcap-poll-now-open-zcg-election-december-2026/",
+"published": "2026-12-03T15:54:51Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-18T00:28:21Z"
 },
 {
 "id": "cbcaa1ffd1177ac5",
@@ -5070,6 +4990,56 @@
 "first_seen": "2026-12-11T15:37:10Z"
 },
 {
+"id": "241d9c35f2a8e1cf",
+"title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+"published": "2026-11-19T16:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-18T00:28:21Z"
+},
+{
+"id": "9dab85eacea85e24",
+"title": "Miners: Have Your Say on NU7.1",
+"link": "https://zfnd.org/miners-have-your-say-on-nu7-1/",
+"published": "2026-11-19T15:03:24Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-18T00:28:21Z"
+},
+{
+"id": "ccaef4d0b7581413",
+"title": "Zebra 7.2.0-beta.1 Release",
+"link": "https://zfnd.org/zebra-7-2-0-beta-1-release/",
+"published": "2026-11-19T14:58:46Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-18T00:28:21Z"
+},
+{
+"id": "3a68823c8daed0c3",
+"title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
+"link": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
+"published": "2026-11-19T14:39:02Z",
+"source": "SEC (press)",
+"desk": "Policy",
+"kind": "official",
+"first_seen": "2026-12-18T00:28:21Z"
+},
+{
+"id": "c8279dbe23763a7a",
+"title": "Jefferson, Monetary Policy amid Frequent and Complex Shocks",
+"link": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
+"published": "2026-11-19T14:25:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-18T00:28:21Z"
+},
+{
 "id": "2d9adea4acffddf4",
 "title": "Minutes of the Market Participants Group meeting – 18 November 2026",
 "link": "https://www.bankofengland.co.uk/minutes/2026/november/market-participants-group-meeting-18-november-2026",
@@ -5190,46 +5160,6 @@
 "first_seen": "2026-12-11T20:37:11Z"
 },
 {
-"id": "82ba770a292c7512",
-"title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
-"published": "2026-11-12T18:30:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-10T23:37:09Z"
-},
-{
-"id": "b8182560b02548a6",
-"title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-"published": "2026-11-12T17:45:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-10T23:37:09Z"
-},
-{
-"id": "6baae670e70b3489",
-"title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
-"published": "2026-11-12T16:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-10T23:37:09Z"
-},
-{
-"id": "c726a8b2b0e3c236",
-"title": "Barr, American Inequality and the Future of AI",
-"link": "https://www.federalreserve.gov/newsevents/speech/barr20261112a.htm",
-"published": "2026-11-12T15:00:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-10T23:37:09Z"
-},
-{
 "id": "2b7b524d13f1a180",
 "title": "Bowman, The U.S. Economy and Considerations for Monetary Policy",
 "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm",
@@ -5278,6 +5208,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-11T03:37:16Z"
+},
+{
+"id": "26d3012260db32ae",
+"title": "Bank rate increased to 4% - November 2026 Monetary Policy Summary and Minutes",
+"link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
+"published": "2026-11-05T12:00:00Z",
+"source": "Bank of England",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-18T00:28:21Z"
 },
 {
 "id": "c7fc98affff21c9e",
