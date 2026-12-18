@@ -1,5 +1,25 @@
 [
 {
+"id": "c99f37a094dca6ec",
+"title": "UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin",
+"link": "https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire",
+"published": "2026-12-18T16:55:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-18T17:07:15Z"
+},
+{
+"id": "22887545355e223e",
+"title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+"published": "2026-12-18T16:53:55Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-18T17:07:15Z"
+},
+{
 "id": "88ff9f4a6975e1b0",
 "title": "Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire",
 "link": "https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone",
@@ -4408,16 +4428,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-11T17:37:11Z"
-},
-{
-"id": "be57417436823e1b",
-"title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
-"link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
-"published": "2026-12-11T17:00:11Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-11T17:07:11Z"
 },
 {
 "id": "d0d0930caf4f908a",
