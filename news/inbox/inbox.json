@@ -1,5 +1,25 @@
 [
 {
+"id": "7f14cd0857925d23",
+"title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+"link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+"published": "2026-12-19T13:00:00Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-19T13:07:14Z"
+},
+{
+"id": "77590c29fbaa3981",
+"title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts",
+"link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+"published": "2026-12-19T12:39:00Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-19T13:07:14Z"
+},
+{
 "id": "6fb78793a1e4260d",
 "title": "Draft ZIP: Authenticated Cosigner Channel for ZIP 48 Threshold Wallets",
 "link": "https://forum.zcashcommunity.com/t/draft-zip-authenticated-cosigner-channel-for-zip-48-threshold-wallets/60317",
@@ -4428,26 +4448,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-12T14:07:10Z"
-},
-{
-"id": "a0acc80ccbb48d2f",
-"title": "ZecForge Q1 2027: Building the Creator Development and Distribution Layer for Zcash",
-"link": "https://forum.zcashcommunity.com/t/zecforge-q1-2027-building-the-creator-development-and-distribution-layer-for-zcash/60086",
-"published": "2026-12-12T12:25:19Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-12T12:37:17Z"
-},
-{
-"id": "6af57fedd4fbb015",
-"title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-"link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-12T12:02:00Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-12T12:37:17Z"
 },
 {
 "id": "6256d5536e711417",
