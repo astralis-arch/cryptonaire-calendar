@@ -1,0 +1,94 @@
+{
+  "generated": "2026-12-19T21:31:00Z",
+  "mood": "calm",
+  "briefing": {
+    "developments": [
+      "Bitcoin held its short-squeeze gains through a quiet Saturday evening, dipping to $46,546 on Kraken around 17:00 UK before recovering to about $47,180.",
+      "ZEC recovered to about $682 on Kraken, up from about $667 at the afternoon edition and about 1% above its daily open.",
+      "A hacker took about $4.5 million from Gala Games' bridges on Friday, The Block reported, the second Gala security incident in four months."
+    ],
+    "changed": "Little has moved since the afternoon edition. Bitcoin is roughly where it was at 16:30 UK after a brief dip, ZEC has clawed back its afternoon slip, and no new market-moving news broke. With no US trading at the weekend, there was no US close to report.",
+    "question": "Can bitcoin hold above $47,000 once the short squeeze is over and weekday ETF buyers return on Monday?",
+    "watch": "Bitcoin's Sunday trading into the weekly close at midnight UTC (midnight UK), then Monday's US spot bitcoin ETF flows, published Tuesday morning UK."
+  },
+  "lead": {
+    "headline": "Bitcoin holds near $47,000 on a quiet Saturday evening",
+    "standfirst": "The world's largest cryptocurrency kept most of its short-squeeze gains after a brief dip, while ZEC recovered its afternoon losses.",
+    "body": [
+      "Bitcoin traded at about $47,180 on Kraken at 21:30 UK on Saturday, roughly unchanged from the afternoon edition and about 3% above Kraken's daily open of about $45,700.",
+      "The price slipped to $46,546 in the hour after 17:00 UK, according to Kraken's hourly data, before buyers returned through the evening. Earlier in the day more than $313 million of short positions on bitcoin and ether had been liquidated, CoinDesk reported, citing CoinGlass, as bitcoin touched $47,445.",
+      "ZEC rose to about $682 on Kraken, up from about $667 at 16:30 UK. Ether was about $1,557, little changed on the afternoon.",
+      "The evening's main security story came from outside the watchlist. A hacker minted about 188 billion GALA tokens through Gala Games' Solana and Ethereum bridges and netted about $4.5 million, The Block reported, before sending nearly all of it to Tornado Cash. GALA fell 22.4% in about eight minutes.",
+      "With US markets shut until Monday, attention turns to Monday's ETF flows and to US GDP and PCE inflation figures on Wednesday at 13:30 UK, ahead of the quarterly options expiry on Christmas Day."
+    ]
+  },
+  "headline": "A quiet Saturday evening: bitcoin held near $47,000 after a brief dip and ZEC recovered to about $682. A $4.5 million Gala Games bridge hack was the main new story.",
+  "spoken": "Cryptonaire Post, evening edition, Saturday the nineteenth of December. A quiet evening. Bitcoin is around forty seven thousand two hundred dollars, holding most of today's short squeeze gains after a brief dip to forty six thousand five hundred just after five o'clock. Zcash has recovered to about six hundred and eighty two dollars. Outside the watchlist, a hacker took about four and a half million dollars from Gala Games' token bridges. Next to watch: Monday's US bitcoin fund flows, then US growth and inflation data on Wednesday at half past one. Information only, not advice.",
+  "stories": [
+    {
+      "section": "BTC", "impact": "🟢", "confidence": "High", "date": "2026-12-19", "status": "No material change",
+      "title": "Bitcoin keeps squeeze gains after brief evening dip",
+      "why": "Bitcoin was about $47,180 on Kraken at 21:30 UK, almost unchanged from the afternoon edition. It dipped to $46,546 after 17:00 UK and recovered, still below the day's high of $47,445. No fresh driver emerged; the day's move remains the short squeeze CoinDesk reported earlier.",
+      "note": {"horizon": "intraday", "read": "Holding the gain through a dip suggests the squeeze has not yet unwound, though weekend volumes are thin.", "alt": "Thin weekend trading can keep prices steady without telling us much about demand.", "change": "A fall back below the daily open near $45,700 would suggest the squeeze has run its course; Monday's ETF flows will show whether new buyers arrive."},
+      "sources": [
+        {"name": "Kraken (BTC/USD)", "url": "https://www.kraken.com/prices/bitcoin"},
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"}
+      ]
+    },
+    {
+      "section": "ZEC", "impact": "🟢", "confidence": "High", "date": "2026-12-19", "status": "Developing",
+      "title": "ZEC recovers to about $682",
+      "why": "ZEC was about $682 on Kraken at 21:30 UK, up from about $667 at the afternoon edition, after ranging between $655 and $694 on the day. This reverses the afternoon slip; it is still below the $694 high it failed to clear.",
+      "note": {"horizon": "intraday", "read": "ZEC is moving in a wide daily range without a clear news driver.", "alt": "It may simply be catching up with bitcoin's earlier rise.", "change": "A clear move above $694, or news on NU8 activation timing, would change the picture."},
+      "sources": [
+        {"name": "Kraken (ZEC/USD)", "url": "https://www.kraken.com/prices/zcash"}
+      ]
+    },
+    {
+      "section": "DeFi", "impact": "🟢", "confidence": "Medium", "date": "2026-12-19", "status": "New",
+      "title": "Gala Games bridge hack nets attacker about $4.5 million",
+      "why": "A hacker minted about 188 billion GALA through Gala's Solana and Ethereum bridges on Friday and netted about $4.5 million, including wrapped bitcoin and ether, before moving nearly all of it to Tornado Cash, The Block reported. GALA fell 22.4% in about eight minutes. It is Gala's second incident in four months; a researcher linked it to the November Fusionist exploit, which The Block could not verify.",
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"}
+      ]
+    },
+    {
+      "section": "Protocol", "impact": "🟢", "confidence": "Low", "date": "2026-12-19", "status": "New",
+      "title": "Draft Zcash proposal on addresses that can't be paid after NU8",
+      "why": "A draft ZIP posted on the Zcash forum proposes one standard check for whether a wallet can pay a given address, including the case where an older Sapling-and-transparent-only unified address cannot be paid from funds in the new pool after NU8. It is a community draft, not an adopted change, but it points to wallet compatibility questions around the upgrade.",
+      "sources": [
+        {"name": "Zcash Community Forum", "url": "https://forum.zcashcommunity.com/t/draft-zip-recipient-payability-when-a-valid-address-cant-be-paid-from-your-funds/60330"}
+      ]
+    },
+    {
+      "section": "ETFs", "impact": "🟢", "confidence": "Medium", "date": "2026-12-19", "status": "No material change",
+      "title": "No new ETF data until Tuesday",
+      "why": "Friday's $12.6 million inflow, which ended a six-day outflow run, remains the latest figure, CoinDesk reported, citing SoSoValue. US spot ETFs do not trade at the weekend; Monday's flows are due on Tuesday morning UK.",
+      "sources": [
+        {"name": "Farside Investors", "url": "https://farside.co.uk/btc/"},
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"}
+      ]
+    }
+  ],
+  "explained": {
+    "title": "What a token bridge is",
+    "body": [
+      "A bridge lets a token move between blockchains. Usually the original token is locked on one chain and a matching copy is created on the other. Whoever controls the bridge's keys or code can create those copies.",
+      "That is why bridges are a favourite target: if an attacker gains control, they can create tokens from nothing and sell them, or drain whatever is locked. Tonight's Gala story is an example, and it is one reason wrapped bitcoin carries a risk that bitcoin held directly does not."
+    ]
+  },
+  "investigating": [
+    "Is the rise backed by new buying or only by shorts closing? Open interest turning up alongside price, and Monday's ETF flows, would show it.",
+    "Has Tether added capital since September? Its year-end attestation, usually published in late January, will answer it.",
+    "Is NU8 live on Zcash mainnet, and when? An update on the Zcash Foundation's NU8 page would settle it."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Mon 21 Dec 00:00 UK", "impact": "🟢", "what": "Bitcoin weekly candle close (Sunday midnight UTC)"},
+    {"when": "Tue 22 Dec morning UK", "impact": "🟢", "what": "US spot bitcoin ETF flows for Monday 21 December"},
+    {"when": "Wed 23 Dec 13:30 UK", "impact": "🟠", "what": "US Q3 GDP (third estimate) and November PCE inflation"},
+    {"when": "Thu 24 Dec", "impact": "🟢", "what": "Early closes in US and UK markets for Christmas Eve"},
+    {"when": "Fri 25 Dec", "impact": "🟢", "what": "US and UK markets closed for Christmas"},
+    {"when": "Fri 25 Dec 08:00 UK", "impact": "🔴", "what": "Quarterly BTC options and futures expiry"}
+  ]
+}

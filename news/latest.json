@@ -1,44 +1,43 @@
 {
- "generated": "2026-12-19T16:31:00Z",
- "mood": "risk-on",
+ "generated": "2026-12-19T21:31:00Z",
+ "mood": "calm",
  "briefing": {
   "developments": [
-   "Bitcoin pushed above $47,000, reaching $47,445 on Kraken, as more than $313 million of bets against bitcoin and ether were liquidated, CoinDesk reported, citing CoinGlass.",
-   "US spot bitcoin ETFs took in $12.6 million on Friday, ending a six-day outflow run of about $1.15 billion, CoinDesk reported, citing SoSoValue.",
-   "Tether said its excess reserves were still above $6 billion after CoinDesk calculated that falls in bitcoin and gold could have erased most of its cushion since September."
+   "Bitcoin held its short-squeeze gains through a quiet Saturday evening, dipping to $46,546 on Kraken around 17:00 UK before recovering to about $47,180.",
+   "ZEC recovered to about $682 on Kraken, up from about $667 at the afternoon edition and about 1% above its daily open.",
+   "A hacker took about $4.5 million from Gala Games' bridges on Friday, The Block reported, the second Gala security incident in four months."
   ],
-  "changed": "The morning's open question has partly been answered: Friday's ETF flows were a small inflow, not a seventh outflow, and the rise has been driven by short sellers being forced out. Bitcoin has added only about $200 since the morning edition, while ZEC has slipped back to about $667.",
+  "changed": "Little has moved since the afternoon edition. Bitcoin is roughly where it was at 16:30 UK after a brief dip, ZEC has clawed back its afternoon slip, and no new market-moving news broke. With no US trading at the weekend, there was no US close to report.",
   "question": "Can bitcoin hold above $47,000 once the short squeeze is over and weekday ETF buyers return on Monday?",
-  "watch": "Monday's US spot bitcoin ETF flows (Monday 21 December, published Tuesday morning UK), then US GDP and PCE inflation on Wednesday 23 December at 13:30 UK."
+  "watch": "Bitcoin's Sunday trading into the weekly close at midnight UTC (midnight UK), then Monday's US spot bitcoin ETF flows, published Tuesday morning UK."
  },
  "lead": {
-  "headline": "Short squeeze lifts bitcoin above $47,000 as ETF outflows end",
-  "standfirst": "More than $313 million of bearish bets on bitcoin and ether were wiped out on Saturday, while Friday's ETF figures showed the first inflow in seven sessions.",
+  "headline": "Bitcoin holds near $47,000 on a quiet Saturday evening",
+  "standfirst": "The world's largest cryptocurrency kept most of its short-squeeze gains after a brief dip, while ZEC recovered its afternoon losses.",
   "body": [
-   "Bitcoin traded at about $47,130 on Kraken at 16:30 UK on Saturday, after touching $47,445 earlier in the day. It was up about 3% from Kraken's daily open of about $45,700 and about $200 above the morning edition's level.",
-   "The climb forced out traders who had bet on further falls. More than $313 million of short positions were liquidated across bitcoin and ether, including $171.6 million in bitcoin, CoinDesk reported, citing CoinGlass. Bitcoin futures open interest fell 1.74%, consistent with positions being closed rather than new buying, the outlet said.",
-   "Friday's flow figures also turned. US spot bitcoin ETFs took in $12.6 million, ending a six-session run of outflows worth about $1.15 billion, CoinDesk reported, citing SoSoValue. Spot ether ETFs drew $43 million, and ether rose about 8.5% to around $1,565.",
-   "Pressure on the stablecoin market remained in view. CoinDesk calculated that falls in bitcoin and gold since 30 September could have erased more than $6 billion of Tether's reserve cushion; Tether replied that its excess reserves remained above $6 billion. USDT supply has fallen below $172 billion, the lowest since September 2025.",
-   "Weekend trading is likely to stay thin. US GDP and PCE inflation figures are due on Wednesday at 13:30 UK, ahead of the quarterly options expiry on Christmas Day."
+   "Bitcoin traded at about $47,180 on Kraken at 21:30 UK on Saturday, roughly unchanged from the afternoon edition and about 3% above Kraken's daily open of about $45,700.",
+   "The price slipped to $46,546 in the hour after 17:00 UK, according to Kraken's hourly data, before buyers returned through the evening. Earlier in the day more than $313 million of short positions on bitcoin and ether had been liquidated, CoinDesk reported, citing CoinGlass, as bitcoin touched $47,445.",
+   "ZEC rose to about $682 on Kraken, up from about $667 at 16:30 UK. Ether was about $1,557, little changed on the afternoon.",
+   "The evening's main security story came from outside the watchlist. A hacker minted about 188 billion GALA tokens through Gala Games' Solana and Ethereum bridges and netted about $4.5 million, The Block reported, before sending nearly all of it to Tornado Cash. GALA fell 22.4% in about eight minutes.",
+   "With US markets shut until Monday, attention turns to Monday's ETF flows and to US GDP and PCE inflation figures on Wednesday at 13:30 UK, ahead of the quarterly options expiry on Christmas Day."
   ]
  },
- "headline": "A short squeeze carried bitcoin above $47,000 and Friday's ETF flows ended a six-day outflow run with a small inflow. Tether defended its reserves after a report questioned its cushion.",
- "spoken": "Cryptonaire Post, afternoon edition, Saturday the nineteenth of December. Bitcoin is around forty seven thousand one hundred dollars, after touching forty seven thousand four hundred, as more than three hundred million dollars of bets against bitcoin and ether were wiped out. Friday's figures showed US bitcoin funds took in about thirteen million dollars, ending six days of outflows. Zcash has slipped back to about six hundred and sixty seven dollars. Tether says its reserves are still above six billion dollars after a report questioned its cushion. Next to watch: US growth and inflation data on Wednesday at half past one. Information only, not advice.",
+ "headline": "A quiet Saturday evening: bitcoin held near $47,000 after a brief dip and ZEC recovered to about $682. A $4.5 million Gala Games bridge hack was the main new story.",
+ "spoken": "Cryptonaire Post, evening edition, Saturday the nineteenth of December. A quiet evening. Bitcoin is around forty seven thousand two hundred dollars, holding most of today's short squeeze gains after a brief dip to forty six thousand five hundred just after five o'clock. Zcash has recovered to about six hundred and eighty two dollars. Outside the watchlist, a hacker took about four and a half million dollars from Gala Games' token bridges. Next to watch: Monday's US bitcoin fund flows, then US growth and inflation data on Wednesday at half past one. Information only, not advice.",
  "stories": [
   {
    "section": "BTC",
-   "impact": "🟠",
+   "impact": "🟢",
    "confidence": "High",
    "date": "2026-12-19",
-   "status": "Developing",
-   "title": "Short squeeze pushes bitcoin above $47,000",
-   "why": "Bitcoin reached $47,445 on Kraken and was about $47,130 at 16:30 UK. CoinDesk, citing CoinGlass, reported $171.6 million of bitcoin shorts and $141.8 million of ether shorts liquidated, with bitcoin futures open interest down 1.74%. This adds the explanation the morning lacked: the rise is mostly forced closing of bearish bets.",
-   "caveat": "CoinDesk put the 24-hour gain at over 6%; Kraken's change from its daily open is about 3%, as the figures use different start points.",
+   "status": "No material change",
+   "title": "Bitcoin keeps squeeze gains after brief evening dip",
+   "why": "Bitcoin was about $47,180 on Kraken at 21:30 UK, almost unchanged from the afternoon edition. It dipped to $46,546 after 17:00 UK and recovered, still below the day's high of $47,445. No fresh driver emerged; the day's move remains the short squeeze CoinDesk reported earlier.",
    "note": {
     "horizon": "intraday",
-    "read": "A squeeze lifts price fast but can fade once the forced buying is done; falling open interest says positions are being closed, not built.",
-    "alt": "With ETF flows turning positive, some genuine buying may be joining the short covering.",
-    "change": "Open interest rising alongside price, or Monday's ETF flows staying positive, would point to real demand; a slide back under $45,700 would suggest the squeeze has run its course."
+    "read": "Holding the gain through a dip suggests the squeeze has not yet unwound, though weekend volumes are thin.",
+    "alt": "Thin weekend trading can keep prices steady without telling us much about demand.",
+    "change": "A fall back below the daily open near $45,700 would suggest the squeeze has run its course; Monday's ETF flows will show whether new buyers arrive."
    },
    "sources": [
     {
@@ -52,84 +51,23 @@
    ]
   },
   {
-   "section": "ETFs",
-   "impact": "🟠",
-   "confidence": "Medium",
-   "date": "2026-12-19",
-   "status": "Outlook changed",
-   "title": "Bitcoin ETFs end six-day outflow run with $12.6m inflow",
-   "why": "US spot bitcoin ETFs took in $12.6 million on Friday, ending outflows of about $1.15 billion over six sessions, CoinDesk reported, citing SoSoValue. Spot ether ETFs added $43 million, turning their week positive after 11 weeks of outflows. The inflow is small, but it removes the steady selling the last few editions tracked.",
-   "caveat": "Farside's table had not yet shown Friday's figures when checked; the number comes from SoSoValue via CoinDesk.",
-   "note": {
-    "horizon": "swing",
-    "read": "A pause in ETF selling rather than a return of strong buying.",
-    "alt": "A single small inflow before a holiday week may say little about the trend.",
-    "change": "Several days of inflows above $100 million would mark a real shift."
-   },
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
-    },
-    {
-     "name": "Farside Investors",
-     "url": "https://farside.co.uk/btc/"
-    }
-   ]
-  },
-  {
-   "section": "Markets",
-   "impact": "🟠",
-   "confidence": "Medium",
-   "date": "2026-12-19",
-   "status": "New",
-   "title": "Tether defends reserves as USDT supply shrinks",
-   "why": "CoinDesk calculated that falls in bitcoin and gold since 30 September could have erased more than $6 billion of Tether's roughly $8 billion reserve cushion; Tether said excess reserves stay above $6 billion and it holds nearly $20 billion in a separate portfolio. USDT supply is below $172 billion, down from $190 billion in May, after about $12 billion of redemptions since October.",
-   "caveat": "The cushion estimate is CoinDesk's own calculation assuming unchanged holdings; Tether did not say whether it had added capital.",
-   "note": {
-    "horizon": "longer",
-    "read": "Stablecoin supply shrinking means less dollar liquidity sitting on crypto exchanges.",
-    "alt": "Redemptions may reflect traders leaving crypto altogether rather than doubts about Tether.",
-    "change": "Tether's year-end attestation, usually out in late January, will show the actual cushion."
-   },
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny"
-    }
-   ]
-  },
-  {
    "section": "ZEC",
    "impact": "🟢",
    "confidence": "High",
    "date": "2026-12-19",
    "status": "Developing",
-   "title": "ZEC slips back to about $667",
-   "why": "ZEC was about $667 on Kraken at 16:30 UK, down from about $685 at the morning edition, after failing to clear $694. It has lagged bitcoin's afternoon gain. No update to NU8 activation timing was found; new forum activity was grant applications for shielded ZEC payment tools.",
+   "title": "ZEC recovers to about $682",
+   "why": "ZEC was about $682 on Kraken at 21:30 UK, up from about $667 at the afternoon edition, after ranging between $655 and $694 on the day. This reverses the afternoon slip; it is still below the $694 high it failed to clear.",
+   "note": {
+    "horizon": "intraday",
+    "read": "ZEC is moving in a wide daily range without a clear news driver.",
+    "alt": "It may simply be catching up with bitcoin's earlier rise.",
+    "change": "A clear move above $694, or news on NU8 activation timing, would change the picture."
+   },
    "sources": [
     {
      "name": "Kraken (ZEC/USD)",
      "url": "https://www.kraken.com/prices/zcash"
-    },
-    {
-     "name": "Zcash Community Forum",
-     "url": "https://forum.zcashcommunity.com/t/grant-application-zecpos-open-source-point-of-sale-for-shielded-zec-18-000/60321"
-    }
-   ]
-  },
-  {
-   "section": "Protocol",
-   "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-19",
-   "status": "New",
-   "title": "Base and Arbitrum set out quantum-safe wallet plans",
-   "why": "Base is working with 33 firms including Coinbase and Ledger to support post-quantum accounts from the first quarter of 2027, and Arbitrum proposed letting users add quantum-safe keys without moving funds, Decrypt reported. Both said nobody needs to move funds now, and Base warned that requests for recovery phrases tied to 'quantum-safe' addresses are scams.",
-   "sources": [
-    {
-     "name": "Decrypt",
-     "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027"
     }
    ]
   },
@@ -139,30 +77,69 @@
    "confidence": "Medium",
    "date": "2026-12-19",
    "status": "New",
-   "title": "Hylo exploit flaw was flagged five months earlier",
-   "why": "An auditor downgraded the pricing flaw behind the 11 December Hylo exploit to 'informational' five months before an attacker used it to take nearly $9.9 million from depositors in 12 seconds, CoinDesk reported.",
+   "title": "Gala Games bridge hack nets attacker about $4.5 million",
+   "why": "A hacker minted about 188 billion GALA through Gala's Solana and Ethereum bridges on Friday and netted about $4.5 million, including wrapped bitcoin and ether, before moving nearly all of it to Tornado Cash, The Block reported. GALA fell 22.4% in about eight minutes. It is Gala's second incident in four months; a researcher linked it to the November Fusionist exploit, which The Block could not verify.",
    "sources": [
     {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
+    }
+   ]
+  },
+  {
+   "section": "Protocol",
+   "impact": "🟢",
+   "confidence": "Low",
+   "date": "2026-12-19",
+   "status": "New",
+   "title": "Draft Zcash proposal on addresses that can't be paid after NU8",
+   "why": "A draft ZIP posted on the Zcash forum proposes one standard check for whether a wallet can pay a given address, including the case where an older Sapling-and-transparent-only unified address cannot be paid from funds in the new pool after NU8. It is a community draft, not an adopted change, but it points to wallet compatibility questions around the upgrade.",
+   "sources": [
+    {
+     "name": "Zcash Community Forum",
+     "url": "https://forum.zcashcommunity.com/t/draft-zip-recipient-payability-when-a-valid-address-cant-be-paid-from-your-funds/60330"
+    }
+   ]
+  },
+  {
+   "section": "ETFs",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-19",
+   "status": "No material change",
+   "title": "No new ETF data until Tuesday",
+   "why": "Friday's $12.6 million inflow, which ended a six-day outflow run, remains the latest figure, CoinDesk reported, citing SoSoValue. US spot ETFs do not trade at the weekend; Monday's flows are due on Tuesday morning UK.",
+   "sources": [
+    {
+     "name": "Farside Investors",
+     "url": "https://farside.co.uk/btc/"
+    },
+    {
      "name": "CoinDesk",
-     "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million"
+     "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     }
    ]
   }
  ],
  "explained": {
-  "title": "What a short squeeze is",
+  "title": "What a token bridge is",
   "body": [
-   "Traders who bet on a price falling borrow or use futures to go 'short'. If the price rises instead, their losses grow, and exchanges close their positions automatically once their collateral runs low. Closing a short means buying, so each forced close adds buying pressure and can push the price higher still.",
-   "That chain reaction is a short squeeze. It can move prices quickly, but once the weakest shorts are cleared the extra buying stops, which is why traders watch whether open interest and spot demand pick up afterwards."
+   "A bridge lets a token move between blockchains. Usually the original token is locked on one chain and a matching copy is created on the other. Whoever controls the bridge's keys or code can create those copies.",
+   "That is why bridges are a favourite target: if an attacker gains control, they can create tokens from nothing and sell them, or drain whatever is locked. Tonight's Gala story is an example, and it is one reason wrapped bitcoin carries a risk that bitcoin held directly does not."
   ]
  },
  "investigating": [
   "Is the rise backed by new buying or only by shorts closing? Open interest turning up alongside price, and Monday's ETF flows, would show it.",
   "Has Tether added capital since September? Its year-end attestation, usually published in late January, will answer it.",
-  "Is NU8 live on Zcash mainnet? An update on the Zcash Foundation's NU8 page would settle it."
+  "Is NU8 live on Zcash mainnet, and when? An update on the Zcash Foundation's NU8 page would settle it."
  ],
  "corrections": [],
  "ahead": [
+  {
+   "when": "Mon 21 Dec 00:00 UK",
+   "impact": "🟢",
+   "what": "Bitcoin weekly candle close (Sunday midnight UTC)"
+  },
   {
    "when": "Tue 22 Dec morning UK",
    "impact": "🟢",
@@ -189,5 +166,5 @@
    "what": "Quarterly BTC options and futures expiry"
   }
  ],
- "id": "2026-12-19-1631"
+ "id": "2026-12-19-2131"
 }

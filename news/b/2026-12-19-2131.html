@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Cryptonaire Post</title>
+<meta name="description" content="Bitcoin holds near $47,000 on a quiet Saturday evening">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Cryptonaire Post">
+<link rel="alternate" type="application/rss+xml" title="The Cryptonaire Post" href="https://astralis-arch.github.io/cryptonaire-calendar/news/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:wght@700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Archivo:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{--paper:#f4efe4;--ink:#1b1a17;--muted:#5e5a50;--rule:#1b1a17;--hair:#cfc6b4;--red:#a61e1e;--amber:#9a5b00;--green:#2b6b3c;--accent:#7a1414;
+--mast:"UnifrakturMaguntia","Old English Text MT",serif;--head:"Playfair Display",Georgia,serif;--body:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:"Archivo",system-ui,-apple-system,sans-serif;--num:"JetBrains Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#16150f;--ink:#ece6d8;--muted:#a59e8e;--rule:#ece6d8;--hair:#3b382f;--red:#ff7a6b;--amber:#f2b552;--green:#7fd197;--accent:#ff9b8b;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#16150f;--ink:#ece6d8;--muted:#a59e8e;--rule:#ece6d8;--hair:#3b382f;--red:#ff7a6b;--amber:#f2b552;--green:#7fd197;--accent:#ff9b8b;color-scheme:dark}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--body);padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{max-width:980px;margin:0 auto;padding:14px 16px 40px}
+h2,h4,.copy p:first-child::first-letter{font-variant-numeric:lining-nums}
+a{color:inherit;text-decoration-color:var(--hair);text-underline-offset:2px}
+.ears{display:flex;justify-content:space-between;gap:12px;font:11px/1.3 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.mast{text-align:center;margin:6px 0 4px}
+.mast h1{font:400 clamp(40px,11vw,84px)/1 var(--mast);margin:0;letter-spacing:.01em}
+.motto{font:italic 13px var(--body);color:var(--muted);margin-top:4px}
+.dateline{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;border-top:3px double var(--rule);border-bottom:1px solid var(--rule);padding:5px 0;margin-top:8px;font:12px var(--sans);text-transform:uppercase;letter-spacing:.06em}
+.mood{font-weight:700}.mood.risk-off{color:var(--red)}.mood.risk-on{color:var(--green)}.mood.mixed,.mood.calm{color:var(--amber)}
+.markets{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;border-bottom:1px solid var(--rule);padding:6px 0;font:13px var(--num)}
+.markets b{font-family:var(--sans);font-size:11px;letter-spacing:.08em;margin-right:6px}
+.up{color:var(--green)}.down{color:var(--red)}
+.front{display:grid;grid-template-columns:1fr;gap:0 28px;margin-top:16px}
+@media (min-width:820px){.front{grid-template-columns:2.1fr 1fr}.side{border-left:1px solid var(--hair);padding-left:24px}}
+.kicker{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.12em;color:var(--accent)}
+.lead h2{font:800 clamp(30px,7vw,46px)/1.08 var(--head);margin:6px 0 10px;letter-spacing:-.01em}
+.stand{font:italic 19px/1.45 var(--body);color:var(--muted);margin:0 0 10px}
+.byline{font:12px var(--sans);color:var(--muted);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:5px 0;margin-bottom:12px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center}
+.listen{font:600 12px var(--sans);text-transform:uppercase;letter-spacing:.06em;background:none;color:var(--ink);border:1px solid var(--ink);border-radius:2px;padding:4px 10px;cursor:pointer}
+.copy{hyphens:auto;-webkit-hyphens:auto}
+@media (min-width:620px){.copy{text-align:justify;column-count:2;column-gap:26px;column-rule:1px solid var(--hair)}}
+.copy p{margin:0 0 .8em}
+.copy p:first-child::first-letter{float:left;font:800 3.6em/.82 var(--head);padding:.06em .08em 0 0}
+.side h3,.also h3.sec{font:700 12px var(--sans);text-transform:uppercase;letter-spacing:.1em;border-top:3px solid var(--rule);padding-top:6px;margin:18px 0 8px}
+@media (min-width:820px){.side h3:first-child{margin-top:0}}
+.diary{list-style:none;margin:0;padding:0}
+.diary li{padding:7px 0;border-bottom:1px solid var(--hair);font-size:15px;line-height:1.35}
+.diary .when{display:block;font:500 12px var(--num);color:var(--muted)}
+.inbrief{font-size:15px;line-height:1.45;margin:0}
+.also{margin-top:22px}
+.cols{display:grid;grid-template-columns:1fr;gap:0 24px}
+@media (min-width:620px){.cols{grid-template-columns:1fr 1fr}}
+@media (min-width:900px){.cols{grid-template-columns:1fr 1fr 1fr}}
+.story{border-top:1px solid var(--rule);padding:10px 0 14px}
+.story h4{font:700 20px/1.2 var(--head);margin:4px 0 6px}
+.story p{margin:0 0 6px;font-size:15.5px}
+.meta{font:11px var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap}
+.imp{font-weight:700}.imp.r{color:var(--red)}.imp.a{color:var(--amber)}.imp.g{color:var(--green)}
+.conf.Low{color:var(--red);font-weight:700}
+.src{font:12px/1.4 var(--sans);color:var(--muted)}.caveat{font:italic 13px var(--body);color:var(--amber)}
+footer{margin-top:26px;border-top:3px double var(--rule);padding-top:8px;font:12.5px/1.5 var(--sans);color:var(--muted)}footer p{margin:6px 0}
+.routes{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--hair);padding:5px 0;font:12px var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.routes a{color:var(--ink);font-weight:700;text-decoration:none;margin-left:10px}.routes button{font:700 12px var(--sans);background:none;color:var(--ink);border:1px solid var(--hair);border-radius:2px;padding:2px 8px;margin-left:4px;cursor:pointer}
+.briefing{border:2px solid var(--rule);padding:12px 14px;margin-top:14px;display:grid;grid-template-columns:1fr;gap:6px 26px}
+@media (min-width:700px){.briefing{grid-template-columns:1.3fr 1fr}}
+.briefing h3{grid-column:1/-1;font:700 12px var(--sans);text-transform:uppercase;letter-spacing:.1em;margin:0;color:var(--accent)}
+.briefing ol{margin:0;padding-left:1.3em;font-size:16px;line-height:1.45}.briefing li{margin-bottom:5px}
+.briefing dl{margin:0;font-size:15px;line-height:1.4}.briefing dt{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-top:6px}.briefing dt:first-child{margin-top:0}.briefing dd{margin:1px 0 0}
+.status{font:700 10px var(--sans);text-transform:uppercase;letter-spacing:.08em;border:1px solid currentColor;padding:0 4px;border-radius:2px}
+.status.n{color:var(--accent)}.status.o{color:var(--red)}.status.d{color:var(--amber)}.status.q{color:var(--muted)}
+.note{border-left:3px solid var(--hair);padding:2px 0 2px 10px;margin:6px 0 8px;font-size:14px;line-height:1.4}
+.note b{font:700 10.5px var(--sans);text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-right:4px}.note p{margin:0 0 4px;font-size:14px}
+.explain p,.inv li{font-size:14.5px;line-height:1.45}.explain h4{font:700 17px/1.25 var(--head);margin:0 0 4px}.inv{margin:0;padding-left:1.1em}.inv li{margin-bottom:6px}
+.corr{font:13px var(--sans);border-top:1px solid var(--hair);padding-top:6px;color:var(--muted)}
+.arch{display:flex;flex-wrap:wrap;gap:4px 14px;font:12px var(--num)}
+</style></head><body><main>
+<div class="ears"><span>No. 41</span><span>BTC · ZEC · Markets</span></div>
+<header class="mast"><h1>The Cryptonaire Post</h1><div class="motto">All the market news that matters, three editions a day</div></header>
+<div class="dateline"><span>Saturday 19 December 2026</span><span>Evening edition · 21:31 UK</span><span>Mood: <span class="mood calm">calm</span></span></div>
+<div class="markets"><span id="BTCUSDT"><b>BTC</b><span>…</span> <i></i></span><span id="ZECUSDT"><b>ZEC</b><span>…</span> <i></i></span><span style="color:var(--muted)">live US$</span></div>
+<nav class="routes"><span>Read:<a href="#briefing">1 min</a><a href="#lead">5 min</a><a href="#stories">Full edition</a></span><span>Text <button id="zout" type="button" aria-label="Smaller text">A−</button><button id="zin" type="button" aria-label="Larger text">A+</button></span></nav>
+<section class="briefing" id="briefing"><h3>The 60-second briefing</h3><ol><li>Bitcoin held its short-squeeze gains through a quiet Saturday evening, dipping to $46,546 on Kraken around 17:00 UK before recovering to about $47,180.</li><li>ZEC recovered to about $682 on Kraken, up from about $667 at the afternoon edition and about 1% above its daily open.</li><li>A hacker took about $4.5 million from Gala Games&#x27; bridges on Friday, The Block reported, the second Gala security incident in four months.</li></ol><dl><dt>What changed</dt><dd>Little has moved since the afternoon edition. Bitcoin is roughly where it was at 16:30 UK after a brief dip, ZEC has clawed back its afternoon slip, and no new market-moving news broke. With no US trading at the weekend, there was no US close to report.</dd><dt>Biggest open question</dt><dd>Can bitcoin hold above $47,000 once the short squeeze is over and weekday ETF buyers return on Monday?</dd><dt>Next to watch</dt><dd>Bitcoin&#x27;s Sunday trading into the weekly close at midnight UTC (midnight UK), then Monday&#x27;s US spot bitcoin ETF flows, published Tuesday morning UK.</dd></dl></section>
+<div class="front">
+<article class="lead" id="lead"><div class="kicker">The lead</div><h2>Bitcoin holds near $47,000 on a quiet Saturday evening</h2><p class="stand">The world&#x27;s largest cryptocurrency kept most of its short-squeeze gains after a brief dip, while ZEC recovered its afternoon losses.</p>
+<div class="byline"><span>By the Cryptonaire desk (Claude) · 19 Dec 2026</span><button class="listen" id="listen" type="button">▶ Listen</button></div>
+<div class="copy"><p>Bitcoin traded at about $47,180 on Kraken at 21:30 UK on Saturday, roughly unchanged from the afternoon edition and about 3% above Kraken&#x27;s daily open of about $45,700.</p><p>The price slipped to $46,546 in the hour after 17:00 UK, according to Kraken&#x27;s hourly data, before buyers returned through the evening. Earlier in the day more than $313 million of short positions on bitcoin and ether had been liquidated, CoinDesk reported, citing CoinGlass, as bitcoin touched $47,445.</p><p>ZEC rose to about $682 on Kraken, up from about $667 at 16:30 UK. Ether was about $1,557, little changed on the afternoon.</p><p>The evening&#x27;s main security story came from outside the watchlist. A hacker minted about 188 billion GALA tokens through Gala Games&#x27; Solana and Ethereum bridges and netted about $4.5 million, The Block reported, before sending nearly all of it to Tornado Cash. GALA fell 22.4% in about eight minutes.</p><p>With US markets shut until Monday, attention turns to Monday&#x27;s ETF flows and to US GDP and PCE inflation figures on Wednesday at 13:30 UK, ahead of the quarterly options expiry on Christmas Day.</p></div></article>
+<aside class="side"><h3>In brief</h3><p class="inbrief">A quiet Saturday evening: bitcoin held near $47,000 after a brief dip and ZEC recovered to about $682. A $4.5 million Gala Games bridge hack was the main new story.</p>
+<h3>The week ahead</h3><ul class="diary"><li><span class="when">Mon 21 Dec 00:00 UK</span>🟢 Bitcoin weekly candle close (Sunday midnight UTC)</li><li><span class="when">Tue 22 Dec morning UK</span>🟢 US spot bitcoin ETF flows for Monday 21 December</li><li><span class="when">Wed 23 Dec 13:30 UK</span>🟠 US Q3 GDP (third estimate) and November PCE inflation</li><li><span class="when">Thu 24 Dec</span>🟢 Early closes in US and UK markets for Christmas Eve</li><li><span class="when">Fri 25 Dec</span>🟢 US and UK markets closed for Christmas</li><li><span class="when">Fri 25 Dec 08:00 UK</span>🔴 Quarterly BTC options and futures expiry</li></ul><h3>One thing explained</h3><div class="explain"><h4>What a token bridge is</h4><p>A bridge lets a token move between blockchains. Usually the original token is locked on one chain and a matching copy is created on the other. Whoever controls the bridge&#x27;s keys or code can create those copies.</p><p>That is why bridges are a favourite target: if an attacker gains control, they can create tokens from nothing and sell them, or drain whatever is locked. Tonight&#x27;s Gala story is an example, and it is one reason wrapped bitcoin carries a risk that bitcoin held directly does not.</p></div><h3>What we are investigating</h3><ul class="inv"><li>Is the rise backed by new buying or only by shorts closing? Open interest turning up alongside price, and Monday&#x27;s ETF flows, would show it.</li><li>Has Tether added capital since September? Its year-end attestation, usually published in late January, will answer it.</li><li>Is NU8 live on Zcash mainnet, and when? An update on the Zcash Foundation&#x27;s NU8 page would settle it.</li></ul></aside>
+</div>
+<p id="spoken" hidden>Cryptonaire Post, evening edition, Saturday the nineteenth of December. A quiet evening. Bitcoin is around forty seven thousand two hundred dollars, holding most of today&#x27;s short squeeze gains after a brief dip to forty six thousand five hundred just after five o&#x27;clock. Zcash has recovered to about six hundred and eighty two dollars. Outside the watchlist, a hacker took about four and a half million dollars from Gala Games&#x27; token bridges. Next to watch: Monday&#x27;s US bitcoin fund flows, then US growth and inflation data on Wednesday at half past one. Information only, not advice.</p>
+<section class="also" id="stories"><h3 class="sec">Also in today's edition, ranked</h3><div class="cols"><article class="story"><div class="meta"><span class="kicker">Bitcoin Desk</span><span class="status q">No material change</span><span class="imp g">🟢 Background</span>
+<span class="conf High">High confidence</span><span>19 Dec</span></div>
+<h4>Bitcoin keeps squeeze gains after brief evening dip</h4><p>Bitcoin was about $47,180 on Kraken at 21:30 UK, almost unchanged from the afternoon edition. It dipped to $46,546 after 17:00 UK and recovered, still below the day&#x27;s high of $47,445. No fresh driver emerged; the day&#x27;s move remains the short squeeze CoinDesk reported earlier.</p><div class="note"><p><b>Our read · intraday</b>Holding the gain through a dip suggests the squeeze has not yet unwound, though weekend volumes are thin.</p><p><b>Another explanation</b>Thin weekend trading can keep prices steady without telling us much about demand.</p><p><b>What would change this</b>A fall back below the daily open near $45,700 would suggest the squeeze has run its course; Monday&#x27;s ETF flows will show whether new buyers arrive.</p></div><div class="src">Sources: <a href="https://www.kraken.com/prices/bitcoin" rel="noopener">Kraken (BTC/USD)</a> · <a href="https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts" rel="noopener">CoinDesk</a></div></article><article class="story"><div class="meta"><span class="kicker">Zcash Desk</span><span class="status d">Developing</span><span class="imp g">🟢 Background</span>
+<span class="conf High">High confidence</span><span>19 Dec</span></div>
+<h4>ZEC recovers to about $682</h4><p>ZEC was about $682 on Kraken at 21:30 UK, up from about $667 at the afternoon edition, after ranging between $655 and $694 on the day. This reverses the afternoon slip; it is still below the $694 high it failed to clear.</p><div class="note"><p><b>Our read · intraday</b>ZEC is moving in a wide daily range without a clear news driver.</p><p><b>Another explanation</b>It may simply be catching up with bitcoin&#x27;s earlier rise.</p><p><b>What would change this</b>A clear move above $694, or news on NU8 activation timing, would change the picture.</p></div><div class="src">Sources: <a href="https://www.kraken.com/prices/zcash" rel="noopener">Kraken (ZEC/USD)</a></div></article><article class="story"><div class="meta"><span class="kicker">DEX and DeFi</span><span class="status n">New</span><span class="imp g">🟢 Background</span>
+<span class="conf Medium">Medium confidence</span><span>19 Dec</span></div>
+<h4>Gala Games bridge hack nets attacker about $4.5 million</h4><p>A hacker minted about 188 billion GALA through Gala&#x27;s Solana and Ethereum bridges on Friday and netted about $4.5 million, including wrapped bitcoin and ether, before moving nearly all of it to Tornado Cash, The Block reported. GALA fell 22.4% in about eight minutes. It is Gala&#x27;s second incident in four months; a researcher linked it to the November Fusionist exploit, which The Block could not verify.</p><div class="src">Sources: <a href="https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215" rel="noopener">The Block</a></div></article><article class="story"><div class="meta"><span class="kicker">Protocol and Development</span><span class="status n">New</span><span class="imp g">🟢 Background</span>
+<span class="conf Low">Low confidence</span><span>19 Dec</span></div>
+<h4>Draft Zcash proposal on addresses that can&#x27;t be paid after NU8</h4><p>A draft ZIP posted on the Zcash forum proposes one standard check for whether a wallet can pay a given address, including the case where an older Sapling-and-transparent-only unified address cannot be paid from funds in the new pool after NU8. It is a community draft, not an adopted change, but it points to wallet compatibility questions around the upgrade.</p><div class="src">Sources: <a href="https://forum.zcashcommunity.com/t/draft-zip-recipient-payability-when-a-valid-address-cant-be-paid-from-your-funds/60330" rel="noopener">Zcash Community Forum</a></div></article><article class="story"><div class="meta"><span class="kicker">ETFs and Institutions</span><span class="status q">No material change</span><span class="imp g">🟢 Background</span>
+<span class="conf Medium">Medium confidence</span><span>19 Dec</span></div>
+<h4>No new ETF data until Tuesday</h4><p>Friday&#x27;s $12.6 million inflow, which ended a six-day outflow run, remains the latest figure, CoinDesk reported, citing SoSoValue. US spot ETFs do not trade at the weekend; Monday&#x27;s flows are due on Tuesday morning UK.</p><div class="src">Sources: <a href="https://farside.co.uk/btc/" rel="noopener">Farside Investors</a> · <a href="https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts" rel="noopener">CoinDesk</a></div></article></div></section>
+<footer><p>Written and ranked by Claude from public sources. Confidence: <b>High</b> means a primary source or 2+ independent outlets agree, <b>Medium</b> means one reputable outlet, <b>Low</b> means unconfirmed. Prices in stories are as reported; the market strip is live from Binance.</p>
+<p><b>Information only, not financial advice or a buy/sell signal.</b></p>
+<p>Back issues:</p><div class="arch"><a href="../b/2026-12-19-2131.html">19 Dec 21:31</a><a href="../b/2026-12-19-1631.html">19 Dec 16:31</a><a href="../b/2026-12-19-0631.html">19 Dec 06:31</a><a href="../b/2026-12-18-2131.html">18 Dec 21:31</a><a href="../b/2026-12-18-1631.html">18 Dec 16:31</a><a href="../b/2026-12-18-0631.html">18 Dec 06:31</a><a href="../b/2026-12-17-2131.html">17 Dec 21:31</a><a href="../b/2026-12-17-1631.html">17 Dec 16:31</a><a href="../b/2026-12-17-0631.html">17 Dec 06:31</a><a href="../b/2026-12-16-2131.html">16 Dec 21:31</a><a href="../b/2026-12-16-1631.html">16 Dec 16:31</a><a href="../b/2026-12-16-0631.html">16 Dec 06:31</a><a href="../b/2026-12-15-2131.html">15 Dec 21:31</a><a href="../b/2026-12-15-1631.html">15 Dec 16:31</a><a href="../b/2026-12-15-0631.html">15 Dec 06:31</a><a href="../b/2026-12-14-2131.html">14 Dec 21:31</a><a href="../b/2026-12-14-1631.html">14 Dec 16:31</a><a href="../b/2026-12-14-0631.html">14 Dec 06:31</a><a href="../b/2026-12-13-2131.html">13 Dec 21:31</a><a href="../b/2026-12-13-1631.html">13 Dec 16:31</a><a href="../b/2026-12-13-0631.html">13 Dec 06:31</a><a href="../b/2026-12-12-2131.html">12 Dec 21:31</a><a href="../b/2026-12-12-1631.html">12 Dec 16:31</a><a href="../b/2026-12-12-0631.html">12 Dec 06:31</a><a href="../b/2026-12-11-2131.html">11 Dec 21:31</a><a href="../b/2026-12-11-1631.html">11 Dec 16:31</a><a href="../b/2026-12-11-0631.html">11 Dec 06:31</a><a href="../b/2026-12-10-2131.html">10 Dec 21:31</a><a href="../b/2026-12-10-1631.html">10 Dec 16:31</a><a href="../b/2026-12-10-0631.html">10 Dec 06:31</a><a href="../b/2026-12-09-2131.html">9 Dec 21:31</a><a href="../b/2026-12-09-1631.html">9 Dec 16:31</a><a href="../b/2026-12-09-0631.html">9 Dec 06:31</a><a href="../b/2026-12-08-2131.html">8 Dec 21:31</a><a href="../b/2026-12-08-1631.html">8 Dec 16:31</a><a href="../b/2026-12-08-0631.html">8 Dec 06:31</a><a href="../b/2026-12-07-2131.html">7 Dec 21:31</a><a href="../b/2026-12-07-1631.html">7 Dec 16:31</a><a href="../b/2026-12-07-0631.html">7 Dec 06:31</a><a href="../b/2026-12-06-2131.html">6 Dec 21:31</a><a href="../b/2026-12-06-1631.html">6 Dec 16:31</a><a href="../b/2026-12-06-0631.html">6 Dec 06:31</a><a href="../b/2026-12-05-2131.html">5 Dec 21:31</a><a href="../b/2026-12-05-1631.html">5 Dec 16:31</a><a href="../b/2026-12-05-0631.html">5 Dec 06:31</a></div>
+<p><a href="https://astralis-arch.github.io/cryptonaire-calendar/news/feed.xml">RSS feed</a> · <a href="https://astralis-arch.github.io/cryptonaire-calendar/news/brief.txt">Spoken text</a></p></footer>
+</main><script>
+const fmt=(n,d)=>n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+async function prices(){
+  try{
+    const r=await fetch('https://data-api.binance.vision/api/v3/ticker/24hr?symbols=%5B%22BTCUSDT%22,%22ZECUSDT%22%5D',{cache:'no-store'});
+    for(const t of await r.json()){
+      const el=document.getElementById(t.symbol);if(!el)continue;
+      const p=+t.lastPrice,c=+t.priceChangePercent;
+      el.querySelector('span').textContent='$'+fmt(p,p>=10000?0:2);
+      const i=el.querySelector('i');i.textContent=(c>=0?'▲ +':'▼ ')+c.toFixed(1)+'%';i.className=c>=0?'up':'down';
+    }
+  }catch(e){document.querySelectorAll('.markets i').forEach(i=>{i.textContent='offline';i.previousElementSibling.textContent='—'})}
+}
+prices();setInterval(prices,60000);
+const m=document.querySelector('main');let z=1;try{z=+localStorage.getItem('postZoom')||1}catch(e){}
+const zoom=d=>{z=Math.min(1.5,Math.max(.85,+(z+d).toFixed(2)));m.style.zoom=z;try{localStorage.setItem('postZoom',z)}catch(e){}};zoom(0);
+document.getElementById('zin')?.addEventListener('click',()=>zoom(.1));document.getElementById('zout')?.addEventListener('click',()=>zoom(-.1));
+const btn=document.getElementById('listen');
+btn&&btn.addEventListener('click',()=>{
+  const s=window.speechSynthesis;if(!s)return;
+  if(s.speaking){s.cancel();btn.textContent='▶ Listen';return}
+  const u=new SpeechSynthesisUtterance(document.getElementById('spoken').textContent);
+  const v=s.getVoices().find(v=>v.lang==='en-GB');if(v)u.voice=v;u.lang='en-GB';
+  u.onend=()=>btn.textContent='▶ Listen';btn.textContent='■ Stop';s.speak(u);
+});
+</script></body></html>
