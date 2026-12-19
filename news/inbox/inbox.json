@@ -1,5 +1,15 @@
 [
 {
+"id": "95f11c386b5fa76d",
+"title": "Zcash Global en Español 2027",
+"link": "https://forum.zcashcommunity.com/t/zcash-global-en-espanol-2027/60331",
+"published": "2026-12-19T21:10:05Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-19T21:11:48Z"
+},
+{
 "id": "1489353948b23080",
 "title": "Draft ZIP: Recipient Payability (when a valid address can't be paid from your funds)",
 "link": "https://forum.zcashcommunity.com/t/draft-zip-recipient-payability-when-a-valid-address-cant-be-paid-from-your-funds/60330",
