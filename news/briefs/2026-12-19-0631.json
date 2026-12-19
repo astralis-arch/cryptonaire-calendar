@@ -1,0 +1,115 @@
+{
+  "generated": "2026-12-19T06:31:00Z",
+  "mood": "risk-on",
+  "briefing": {
+    "developments": [
+      "Bitcoin rose about 3% overnight, from about $45,600 at the last edition to about $46,900 on Kraken at 06:30 UK, after touching $47,230 at around 01:00 UK.",
+      "Four bitcoin wallets that had sat untouched for years, one dating from 2011, moved 2,037.79 BTC (about $91.8 million) between Thursday evening and Friday morning, The Block reported; whether any was sold is unknown.",
+      "Binance said it would stop processing transactions involving KuCoin and 15 other platforms named in the EU's 22nd Russia sanctions package, Cointelegraph reported."
+    ],
+    "changed": "Price is the change: bitcoin has added about $1,300 since the evening edition and is back near $47,000, while ZEC is up about 3.6% to about $685. The move came in thin Asian trading on below-average volume, with no single news catalyst found, and Friday's ETF flow figures are still not out.",
+    "question": "Is the overnight rise to about $47,000 real buying, or a thin-market weekend move that fades before Friday's ETF flows are known on Monday?",
+    "watch": "Friday's US spot bitcoin ETF flows, due Monday morning UK, then US GDP and PCE inflation on Wednesday 23 December (expected 13:30 UK)."
+  },
+  "lead": {
+    "headline": "Bitcoin climbs towards $47,000 in quiet overnight trade",
+    "standfirst": "Bitcoin rose about 3% while the UK slept, touching $47,230 on Kraken, as old wallets from the early years of the network stirred and Binance cut off KuCoin under new EU sanctions.",
+    "body": [
+      "Bitcoin traded at about $46,900 on Kraken at 06:30 UK on Saturday, up from about $45,600 at the close of Friday's evening edition. Most of the gain came between midnight and 02:00 UK, when the price briefly reached $47,230, according to Kraken's hourly data.",
+      "The move came on trading volume below its 30-day average, Kriptofoni reported, citing Binance data, and The Crypto Basic also noted the light volume. Neither outlet pointed to a single trigger. Bitcoin is now about 10% above its 16 December low of about $42,500.",
+      "Separately, four long-dormant addresses moved 2,037.79 BTC, worth about $91.8 million, between Thursday evening and Friday morning, The Block reported. The oldest had held 500 BTC since May 2011. The owner, the reason for the moves and whether any coins were sold are all unknown.",
+      "In regulation, Binance said on Friday it would stop processing transactions involving KuCoin and other platforms named in the European Union's 22nd sanctions package against Russia, Cointelegraph reported. KuCoin said it disagreed with the EU decision and would pursue legal remedies.",
+      "The weekend is likely to stay thin. Friday's US spot ETF flows, after six straight days of outflows, are due on Monday morning UK, and US growth and inflation figures follow on Wednesday ahead of the quarterly options expiry on Christmas Day."
+    ]
+  },
+  "headline": "Bitcoin rose about 3% overnight to near $47,000 in thin trading with no clear trigger. Old 2011-era wallets moved about $92 million of BTC, and Binance cut off KuCoin under new EU sanctions.",
+  "spoken": "Cryptonaire Post, morning edition, Saturday the nineteenth of December. Bitcoin climbed about three per cent overnight to around forty six thousand nine hundred dollars, briefly touching forty seven thousand two hundred, on light weekend volume and with no single trigger. Zcash rose to about six hundred and eighty five dollars. Four long-dormant bitcoin wallets, one from twenty eleven, moved about ninety two million dollars of coins; nobody knows yet whether any were sold. Binance has stopped dealing with KuCoin after new EU sanctions. Next to watch: Friday's ETF flows on Monday morning, then US growth and inflation data on Wednesday. Information only, not advice.",
+  "stories": [
+    {
+      "section": "BTC", "impact": "🟠", "confidence": "High", "date": "2026-12-19", "status": "Outlook changed",
+      "title": "Bitcoin climbs about 3% overnight to near $47,000",
+      "why": "Bitcoin was about $46,940 on Kraken at 06:30 UK, up from about $45,600 at the evening edition, after reaching $47,230 around 01:00 UK. The latest evidence moves the price clear of the $45,000 level the last edition was watching, but Kriptofoni (citing Binance data) and The Crypto Basic both said volume was below average.",
+      "caveat": "Exchange highs differ slightly: Kraken shows $47,230, Binance $47,279 as reported by Kriptofoni.",
+      "note": {"horizon": "intraday", "read": "A weekend rise on light volume, carrying on Friday's recovery from the 16 December low; it lifts price without new evidence of demand.", "alt": "Short sellers closing positions after six days of ETF outflows could explain a sharp move on thin books.", "change": "Monday's ETF figures turning to inflows would suggest real buying; a quick fall back under $45,600 would suggest the move was thin-market noise."},
+      "sources": [
+        {"name": "Kraken (BTC/USD)", "url": "https://www.kraken.com/prices/bitcoin"},
+        {"name": "Kriptofoni via Cryptonews.net", "url": "https://cryptonews.net/news/bitcoin/33922722/"},
+        {"name": "The Crypto Basic", "url": "https://thecryptobasic.com/2026/12/19/crypto-price-analysis-btc-eth-pepe-sol-and-sui-dec-19-ethereum-closes-above-1500-as-bitcoin-rebounds-to-46881/"}
+      ]
+    },
+    {
+      "section": "Whales", "impact": "🟠", "confidence": "Medium", "date": "2026-12-19", "status": "New",
+      "title": "2011-era wallets move 2,038 BTC (about $92 million)",
+      "why": "Four long-dormant addresses moved 2,037.79 BTC between Thursday evening and Friday morning, The Block reported; the oldest had held 500 BTC since May 2011. All four had received on-chain notices in July 2025 linked to a New York lawsuit over allegedly abandoned addresses. Movement is not proof of a sale.",
+      "note": {"horizon": "swing", "read": "Old coins waking up draws attention because it could add supply, but the size is small next to daily ETF flows.", "alt": "The moves could be security housekeeping or a legal step in the lawsuit rather than a prelude to selling.", "change": "Evidence of the coins reaching exchange deposit addresses, or a statement from the owner."},
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"}
+      ]
+    },
+    {
+      "section": "Policy", "impact": "🟠", "confidence": "Medium", "date": "2026-12-18", "status": "New",
+      "title": "Binance cuts off KuCoin after new EU sanctions",
+      "why": "Binance said it would stop processing transactions involving KuCoin, Cryptomus, Kyrgyzstan's MBANK and 13 other entities named in the EU's 22nd Russia sanctions package, Cointelegraph reported. Users have until 7 January 2027 to finish transactions that close relationships with them; KuCoin said it would pursue legal remedies.",
+      "caveat": "Binance did not say whether the restriction applies worldwide or only in some countries.",
+      "note": {"horizon": "longer", "read": "Sanctions are now reaching large offshore exchanges directly, which can split liquidity between venues.", "alt": "KuCoin's legal challenge could narrow or delay the ban.", "change": "Other major exchanges following Binance, or a court ruling for KuCoin."},
+      "sources": [
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions"}
+      ]
+    },
+    {
+      "section": "ZEC", "impact": "🟠", "confidence": "Medium", "date": "2026-12-19", "status": "Developing",
+      "title": "ZEC rises to about $685; NU8 timing unclear",
+      "why": "ZEC was about $685 on Kraken at 06:30 UK, up about 3.6% from the evening edition's $661, after a high of $694. A Zodl post on the Zcash forum describes NU8 features as already live, but the Zcash Foundation's NU8 page still said the mainnet activation height had not been set.",
+      "caveat": "The forum post is from a user account and gives no activation date or block height, so it conflicts with the Foundation's last word.",
+      "sources": [
+        {"name": "Kraken (ZEC/USD)", "url": "https://www.kraken.com/prices/zcash"},
+        {"name": "Zcash Community Forum", "url": "https://forum.zcashcommunity.com/t/navigating-nu8-with-zodl/60295"},
+        {"name": "Zcash Foundation", "url": "https://zfnd.org/nu8-update/"}
+      ]
+    },
+    {
+      "section": "Beyond", "impact": "🟢", "confidence": "Medium", "date": "2026-12-18", "status": "New",
+      "title": "Crypto thefts top a record $10 billion in 2026",
+      "why": "Chainalysis said thefts passed $10 billion this year, more than double 2025's $4.34 billion, Decrypt reported, with October's roughly $6.4 billion Binance heist about 65% of the total and suspected North Korean hackers behind about 86% of stolen value. A Coldcard hardware-wallet firmware compromise drained more than $100 million.",
+      "sources": [
+        {"name": "Decrypt", "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea"}
+      ]
+    },
+    {
+      "section": "Policy", "impact": "🟢", "confidence": "Medium", "date": "2026-12-18", "status": "New",
+      "title": "SEC staff clear Bullish and Equiniti share tokenisation",
+      "why": "The SEC's Division of Corporation Finance issued a no-action letter letting Equiniti and Bullish convert eligible shares between traditional and tokenised form, The Block reported. It is staff guidance on these facts only, not a rule.",
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203"}
+      ]
+    },
+    {
+      "section": "ETFs", "impact": "🟢", "confidence": "High", "date": "2026-12-19", "status": "No material change",
+      "title": "Friday's ETF flows still awaited",
+      "why": "No new figure since the evening edition: the six-day outflow run stands at about $1.15 billion, and Friday's US spot bitcoin ETF flows are due on Monday morning UK.",
+      "sources": [
+        {"name": "Farside Investors", "url": "https://farside.co.uk/btc/"}
+      ]
+    }
+  ],
+  "explained": {
+    "title": "Why weekend moves can mislead",
+    "body": [
+      "Bitcoin trades all weekend, but many large players, including the US spot ETFs and their market makers, do not. With fewer orders on the books, a modest burst of buying or a wave of short sellers closing positions can move the price further than it would on a weekday.",
+      "That is why traders often wait for Monday's volume and ETF flow figures before deciding whether a weekend move reflects real demand."
+    ]
+  },
+  "investigating": [
+    "Did Friday bring a seventh day of ETF outflows, or a turn to inflows alongside the price rise? Farside's figures, due Monday morning UK, will answer it.",
+    "Were any of the 2,038 BTC from the old wallets sent to exchanges? Follow-up on-chain reports from The Block or Arkham would show it.",
+    "Is NU8 live on Zcash mainnet, as one forum post suggests, or still awaiting an activation height? An update on the Zcash Foundation's NU8 page would settle it."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Mon 21 Dec morning UK", "impact": "🟢", "what": "US spot bitcoin ETF flows for Friday 18 December"},
+    {"when": "Wed 23 Dec (expected 13:30 UK)", "impact": "🟠", "what": "US Q3 GDP (third estimate) and November PCE inflation"},
+    {"when": "Thu 24 Dec", "impact": "🟢", "what": "Early closes in US and UK markets for Christmas Eve"},
+    {"when": "Fri 25 Dec", "impact": "🟢", "what": "US and UK markets closed for Christmas"},
+    {"when": "Fri 25 Dec 08:00 UK", "impact": "🔴", "what": "Quarterly BTC options and futures expiry"}
+  ]
+}
