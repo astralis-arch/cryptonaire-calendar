@@ -1,5 +1,15 @@
 [
 {
+"id": "ffbc1e2f57bdaf9b",
+"title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+"link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+"published": "2026-12-18T23:42:28Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-19T00:07:17Z"
+},
+{
 "id": "55b50ae25c610994",
 "title": "Grant Application - FROST Formal Models for Zcash ($15,000)",
 "link": "https://forum.zcashcommunity.com/t/grant-application-frost-formal-models-for-zcash-15-000/60306",
@@ -4430,16 +4440,6 @@
 "first_seen": "2026-12-12T04:37:11Z"
 },
 {
-"id": "811b2e174c1380a1",
-"title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
-"link": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
-"published": "2026-12-11T23:38:01Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-12T00:07:09Z"
-},
-{
 "id": "6256d5536e711417",
 "title": "Cook, Continuous Improvement in Financial Stability Analysis",
 "link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
@@ -4738,16 +4738,6 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-16T14:13:04Z"
-},
-{
-"id": "137217fbade893d4",
-"title": "Federal Reserve announces College Fed Challenge winners",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-"published": "2026-11-20T21:15:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-12T00:07:09Z"
 },
 {
 "id": "da9cc5ebd5f30535",
