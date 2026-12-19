@@ -1,5 +1,15 @@
 [
 {
+"id": "494833e9a3a9ab1c",
+"title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+"link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+"published": "2026-12-19T15:00:00Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-19T15:07:13Z"
+},
+{
 "id": "15b70e5bba87ef17",
 "title": "Grant Application - ZecPOS: open-source point of sale for shielded ZEC ($18,000)",
 "link": "https://forum.zcashcommunity.com/t/grant-application-zecpos-open-source-point-of-sale-for-shielded-zec-18-000/60321",
@@ -4428,16 +4438,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-12T16:37:08Z"
-},
-{
-"id": "60ee3adc4e962c63",
-"title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
-"link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
-"published": "2026-12-12T15:01:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-12T15:07:10Z"
 },
 {
 "id": "2649e484661a2498",
