@@ -1,48 +1,53 @@
 {
- "generated": "2026-12-20T06:31:00Z",
- "mood": "calm",
+ "generated": "2026-12-20T16:31:00Z",
+ "mood": "mixed",
  "briefing": {
   "developments": [
-   "Bitcoin drifted lower overnight in thin weekend trading, touching $46,118 on Kraken between 03:00 and 04:00 UK before recovering to about $46,640.",
-   "ZEC eased to about $673 on Kraken, from about $682 at the evening edition, still inside Saturday's $655 to $690 range.",
-   "Two audited DeFi protocols, Panoptic on Ethereum and EVAA on TON, lost more than $1.5 million between them in separate exploits, The Block reported."
+   "Bitcoin jumped to $47,445 on Kraken just after 13:05 UK, then fell to $45,900 at 14:00 UK, a swing of about 3% in under an hour, and was about $46,420 at 16:30 UK.",
+   "ZEC followed the same path, spiking to $708.66 and then sliding back to about $666, below this morning's $673.",
+   "The US Senate confirmed two new SEC and two new CFTC commissioners, ending Republican-only leadership at both crypto regulators, The Block reported."
   ],
-  "changed": "Only a small drift lower since the evening edition. Bitcoin gave back about 1% overnight with no clear news driver, ZEC slipped with it, and the only fresh stories were small DeFi exploits that did not move the wider market.",
-  "question": "Does the weekend drift below $47,000 mark the end of the short squeeze, or just thin Sunday trading ahead of the weekly close?",
+  "changed": "The quiet drift of this morning gave way to a sharp two-way whipsaw in thin Sunday trade, with no clear news trigger. The net change since the morning edition is small, about $220 lower for bitcoin and $7 lower for ZEC, but the swing shows how thin the market is ahead of the weekly close.",
+  "question": "Was the 13:00 to 14:00 UK whipsaw just thin weekend liquidity, or a sign that sellers are still waiting above $47,000?",
   "watch": "Bitcoin's weekly candle close at midnight UK tonight, then Monday's US spot ETF flows, published Tuesday morning UK."
  },
  "lead": {
-  "headline": "Bitcoin drifts below $47,000 in thin Sunday trading",
-  "standfirst": "Bitcoin slipped about 1% overnight to a low of $46,118 on Kraken before steadying near $46,640, with no clear news driver in a quiet weekend market.",
+  "headline": "Bitcoin whipsaws 3% in an hour in thin Sunday trade",
+  "standfirst": "Bitcoin spiked to $47,445 and then fell to $45,900 within an hour on Sunday afternoon, ending close to where it started. ZEC made the same round trip.",
   "body": [
-   "Bitcoin fell to $46,118 on Kraken between 03:00 and 04:00 UK on Sunday, its lowest level since Friday, before recovering to about $46,640 by 06:30 UK. That left it about 1% below the $47,180 seen at 21:30 UK on Saturday and below Saturday's high of $47,445.",
-   "The slide came during the Asian session, when weekend volumes are typically light, and no single news event explained it. It gave back part of the gains made in Friday's short squeeze, which had lifted bitcoin back above $47,000.",
-   "Zcash's ZEC moved with it, easing to about $673 on Kraken from about $682 on Saturday evening. It remained inside Saturday's range of $655 to $690.",
-   "Elsewhere, The Block reported that two audited DeFi protocols lost more than $1.5 million in separate exploits. Panoptic, an Ethereum options protocol, had about $351,000 in USDC drained and paused its V2 markets, while EVAA, a lending protocol on TON, lost about $1.21 million to an accounting bug.",
-   "US spot bitcoin ETFs do not trade at the weekend. Friday's $12.6 million inflow, which ended a six-day run of outflows, according to CoinDesk citing SoSoValue, remains the latest figure. Monday's flows are due on Tuesday morning UK, and bitcoin's weekly candle closes at midnight UK tonight."
+   "Bitcoin swung sharply on Sunday afternoon, rising to $47,445 on Kraken shortly after 13:05 UK before dropping to $45,900 at 14:00 UK, according to Kraken exchange data. By 16:30 UK it was trading at about $46,420, around $220 below the level at the morning edition.",
+   "No clear news trigger was reported. Bitcoin Sistemi, citing aggregated derivatives data, reported that about $28.1 million of positions were liquidated in the hour of the spike, almost all of them bets on a fall, and that market sentiment remained in extreme fear.",
+   "ZEC moved in step, jumping to $708.66 on Kraken in the same hour before falling back to about $666 by 16:30 UK, below the $673 seen at the morning edition.",
+   "Separately, the US Senate confirmed Matthew Rowland and Nathan Anonick to the Commodity Futures Trading Commission and Kristin Johnson and Steven Levine to the Securities and Exchange Commission, The Block reported. Both agencies had been run only by Republican commissioners, and the new members are expected to work on crypto and tokenisation rules.",
+   "Attention now turns to the weekly candle close at midnight UK and to Monday's US spot ETF flows, due on Tuesday morning UK, ahead of a holiday-shortened week that ends with the quarterly options and futures expiry on Christmas morning."
   ]
  },
- "headline": "Bitcoin drifted about 1% lower overnight to near $46,640 after touching $46,118, with no clear trigger in thin Sunday trade. ZEC eased to about $673, and two small DeFi exploits were the only fresh news.",
- "spoken": "Cryptonaire Post, morning edition, Sunday the twentieth of December. A quiet night with a small drift lower. Bitcoin touched forty six thousand one hundred dollars around three in the morning UK time and is now about forty six thousand six hundred, roughly one percent below last night. There was no clear news behind the move. ZEC eased to about six hundred and seventy three dollars. Two audited DeFi protocols, Panoptic and EVAA, lost more than one and a half million dollars between them in separate hacks. Next up is bitcoin's weekly close at midnight UK tonight. Information only, not advice.",
+ "headline": "Bitcoin spiked to $47,445 then dropped to $45,900 within an hour in thin Sunday trade, ending near $46,420; ZEC did the same round trip to about $666. The US Senate confirmed new SEC and CFTC commissioners.",
+ "spoken": "Cryptonaire Post, afternoon edition. Bitcoin had a sharp swing in thin Sunday trade. It jumped to forty-seven thousand, four hundred dollars just after one in the afternoon UK time, then fell to forty-five thousand, nine hundred by two o'clock, and is now around forty-six thousand, four hundred. ZEC did the same, spiking to about seven hundred and eight dollars before slipping back to around six hundred and sixty-six. No clear news trigger was reported. In Washington, the Senate confirmed two new commissioners each at the SEC and the CFTC. Next, the weekly close at midnight UK time. Information only, not advice.",
  "stories": [
   {
    "section": "BTC",
-   "impact": "🟢",
+   "impact": "🟠",
    "confidence": "High",
    "date": "2026-12-20",
    "status": "Developing",
-   "title": "Bitcoin drifts about 1% lower overnight",
-   "why": "Bitcoin touched $46,118 on Kraken between 03:00 and 04:00 UK and was about $46,640 at 06:30 UK, down from about $47,180 at the evening edition and below Saturday's $47,445 high. It gives back part of Friday's short-squeeze gains in thin weekend trading, with no news driver found.",
+   "title": "Bitcoin whipsaws between $47,445 and $45,900 in an hour",
+   "why": "Bitcoin rose to $47,445 on Kraken just after 13:05 UK, matching Saturday's high, then fell to $45,900 at 14:00 UK, below this morning's $46,118 overnight low, and was about $46,420 at 16:30 UK. The new evidence is that Saturday's high again capped the move and the drop briefly broke the overnight low, in very thin weekend volume.",
+   "caveat": "Liquidation figures (about $28.1 million in the hour, mostly short positions) come from a single aggregator report and were not independently confirmed.",
    "note": {
     "horizon": "intraday",
-    "read": "A weekend drift in low volume rather than a reaction to news; weekend moves often fade or reverse once weekday trading and ETF flows return.",
-    "alt": "Short-squeeze buying has run its course and sellers are returning, which would show as a further leg down into the weekly close.",
-    "change": "A weekly close well below $46,000, or weak ETF flows on Monday, would point to the squeeze unwinding rather than noise."
+    "read": "A fast squeeze of short positions in thin trade that faded once it met sellers near Saturday's $47,445 high.",
+    "alt": "A single large order or stop-hunt on one venue that other exchanges copied, with no wider meaning.",
+    "change": "A weekly close above $47,445, or a fall below $45,900 on normal weekday volume, would say more than this weekend move."
    },
    "sources": [
     {
-     "name": "Kraken",
-     "url": "https://www.kraken.com/prices/bitcoin"
+     "name": "Kraken (BTC/USD market data)",
+     "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60"
+    },
+    {
+     "name": "Bitcoin Sistemi",
+     "url": "https://en.bitcoinsistemi.com/sharp-movements-in-bitcoin-on-sunday-first-a-sudden-rise-then-a-sharp-drop/"
     }
    ]
   },
@@ -51,54 +56,78 @@
    "impact": "🟢",
    "confidence": "High",
    "date": "2026-12-20",
-   "status": "No material change",
-   "title": "ZEC eases to about $673",
-   "why": "ZEC was about $673 on Kraken at 06:30 UK, down from about $682 at the evening edition and below its $680 daily open, moving with bitcoin. It stays inside Saturday's $655 to $690 range; no ZEC-specific news overnight.",
+   "status": "Developing",
+   "title": "ZEC spikes to $708 and falls back to about $666",
+   "why": "ZEC jumped from about $670 to $708.66 on Kraken in the 13:00 UK hour, above Saturday's $690 top, then slid back to about $666 by 16:30 UK, below the $673 at the morning edition. It moved in step with bitcoin; no ZEC-specific news was found.",
    "note": {
     "horizon": "intraday",
-    "read": "ZEC is tracking bitcoin's weekend drift rather than moving on its own news.",
-    "alt": "Some of Saturday's recovery was itself thin-volume and is simply unwinding.",
-    "change": "A break below $655, the bottom of Saturday's range, would mark a weaker turn."
+    "read": "ZEC is trading as a higher-beta follower of bitcoin this weekend, not on its own news.",
+    "alt": "Thin ZEC order books on Kraken may have exaggerated a small burst of buying.",
+    "change": "A move away from bitcoin's path, or ZEC-specific news such as a listing change, would change this read."
    },
    "sources": [
     {
-     "name": "Kraken",
-     "url": "https://www.kraken.com/prices/zcash"
+     "name": "Kraken (ZEC/USD market data)",
+     "url": "https://api.kraken.com/0/public/OHLC?pair=ZECUSD&interval=60"
     }
    ]
   },
   {
-   "section": "DeFi",
+   "section": "Policy",
    "impact": "🟢",
    "confidence": "Medium",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "status": "New",
-   "title": "Audited protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
-   "why": "Panoptic, an Ethereum options protocol, lost about $351,000 in USDC through a flash-loan attack and paused its V2 markets; EVAA, a TON lending protocol, lost about $1.21 million to a bug that let an attacker inflate a $90 deposit. Both had multiple audits, a reminder that audits do not rule out losses. Coming after Friday's $4.5 million Gala bridge hack, it was a busy week for small exploits but not market-moving.",
+   "title": "Senate confirms new SEC and CFTC commissioners",
+   "why": "The Senate confirmed Matthew Rowland and Nathan Anonick to the CFTC and Kristin Johnson and Steven Levine to the SEC, The Block reported, ending Republican-only leadership at both agencies. Both SEC picks signalled support for public comment on rules such as the proposed tokenisation \"innovation exemption\", which could slow fast-track crypto relief.",
+   "note": {
+    "horizon": "longer",
+    "read": "More voices and more process at the two US crypto regulators; slower but harder-to-reverse rules.",
+    "alt": "With three-person majorities unchanged, policy direction may barely change.",
+    "change": "Dissents or delays on the SEC innovation exemption or CFTC prediction-market rules early in 2027."
+   },
    "sources": [
     {
      "name": "The Block",
-     "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225"
+     "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179"
     }
    ]
   },
   {
    "section": "Protocol",
    "impact": "🟢",
-   "confidence": "Low",
-   "date": "2026-12-19",
+   "confidence": "High",
+   "date": "2026-12-20",
    "status": "New",
-   "title": "Forum post measures the block-space cost of Zcash post-quantum spends",
-   "why": "A Zcash forum post measured a one-input post-quantum transparent spend at about 7,992 bytes, against 245 bytes for a legacy transparent one, but found blocks running at about 0.5% of capacity, so there is no space pressure yet. A separate forum thread asks when an NU8-ready Android SDK will reach developers, a sign wallet support is still catching up.",
-   "caveat": "Community forum posts, not official Zcash announcements; figures are the author's own measurements.",
+   "title": "Bitcoin Core 32.2 and 31.4 maintenance releases published",
+   "why": "Bitcoin Core published final point releases 32.2 and 31.4 on GitHub this afternoon. These are maintenance updates to existing versions, not new features; node operators normally upgrade at their own pace.",
    "sources": [
     {
-     "name": "Zcash Community Forum",
-     "url": "https://forum.zcashcommunity.com/t/nu8-pq-transparent-spends-block-space-cost-measured-on-mainnet/60332"
+     "name": "Bitcoin Core (GitHub) 32.2",
+     "url": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2"
     },
     {
-     "name": "Zcash Community Forum",
-     "url": "https://forum.zcashcommunity.com/t/zonp-android-wallet-with-shielded-commerce-is-ready-but-needs-an-nu8-ready-android-sdk-any-eta-for-zcash-android-sdk-9-0-0-on-maven-central/60333"
+     "name": "Bitcoin Core (GitHub) 31.4",
+     "url": "https://github.com/bitcoin/bitcoin/releases/tag/v31.4"
+    }
+   ]
+  },
+  {
+   "section": "Beyond",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-20",
+   "status": "New",
+   "title": "Microsoft brings its post-quantum switch forward to 2027",
+   "why": "Microsoft moved its shift to hybrid post-quantum cryptography to the end of 2027 from 2029, Reuters reported, as cited by Cointelegraph, after the NSA's 2 December warning. It keeps quantum risk, which fed this month's crypto selling, in the headlines.",
+   "sources": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/technology/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-2026-12-18/"
     }
    ]
   },
@@ -106,10 +135,10 @@
    "section": "ETFs",
    "impact": "🟢",
    "confidence": "Medium",
-   "date": "2026-12-18",
+   "date": "2026-12-20",
    "status": "No material change",
    "title": "No new ETF data until Tuesday",
-   "why": "Friday's $12.6 million inflow, which ended a six-day outflow run, is still the latest figure, CoinDesk reported, citing SoSoValue. Monday's flows are due on Tuesday morning UK.",
+   "why": "Friday's $12.6 million inflow is still the latest figure, CoinDesk reported, citing SoSoValue. Monday's flows are due Tuesday morning UK.",
    "sources": [
     {
      "name": "CoinDesk",
@@ -119,15 +148,15 @@
   }
  ],
  "explained": {
-  "title": "Why weekend crypto moves are treated with caution",
+  "title": "Why weekend moves can be so sharp",
   "body": [
-   "Bitcoin trades every day, but at weekends the big US players, ETF desks and stock markets are closed, so fewer buyers and sellers are active. With thinner order books, a modest sell order can move the price further than it would on a weekday.",
-   "That is why traders often wait for Monday's volumes and ETF flows before reading much into a Saturday or Sunday move. The weekly candle close at midnight UTC on Sunday is still watched as a reference level on charts."
+   "Crypto trades every day, but at weekends many large traders, market makers and US ETF desks step back, so there are fewer buy and sell orders waiting at each price. A modest burst of buying can then push the price up quickly, forcing traders who bet on a fall to buy back, which pushes it higher still.",
+   "Once that burst is spent, the same thin order books let the price drop just as fast. That is why a weekend spike that reverses within an hour often tells you less than a similar move on a busy weekday."
   ]
  },
  "investigating": [
-  "Was there a specific seller behind the 03:00 UK dip to $46,118? Exchange liquidation data and Monday's reporting would show it.",
-  "Will Friday's ETF inflow be the start of a turn or a one-off? Monday's flows, published Tuesday morning UK, are the next evidence."
+  "What caused the 13:05 UK spike: exchange-level trade data or a credible report of a large order would answer it.",
+  "Whether Monday's US spot ETF flows, due Tuesday morning UK, extend Friday's small inflow or return to outflows."
  ],
  "corrections": [],
  "ahead": [
@@ -162,5 +191,5 @@
    "what": "Quarterly BTC options and futures expiry"
   }
  ],
- "id": "2026-12-20-0631"
+ "id": "2026-12-20-1631"
 }

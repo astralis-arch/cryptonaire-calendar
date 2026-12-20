@@ -1,0 +1,104 @@
+{
+  "generated": "2026-12-20T16:31:00Z",
+  "mood": "mixed",
+  "briefing": {
+    "developments": [
+      "Bitcoin jumped to $47,445 on Kraken just after 13:05 UK, then fell to $45,900 at 14:00 UK, a swing of about 3% in under an hour, and was about $46,420 at 16:30 UK.",
+      "ZEC followed the same path, spiking to $708.66 and then sliding back to about $666, below this morning's $673.",
+      "The US Senate confirmed two new SEC and two new CFTC commissioners, ending Republican-only leadership at both crypto regulators, The Block reported."
+    ],
+    "changed": "The quiet drift of this morning gave way to a sharp two-way whipsaw in thin Sunday trade, with no clear news trigger. The net change since the morning edition is small, about $220 lower for bitcoin and $7 lower for ZEC, but the swing shows how thin the market is ahead of the weekly close.",
+    "question": "Was the 13:00 to 14:00 UK whipsaw just thin weekend liquidity, or a sign that sellers are still waiting above $47,000?",
+    "watch": "Bitcoin's weekly candle close at midnight UK tonight, then Monday's US spot ETF flows, published Tuesday morning UK."
+  },
+  "lead": {
+    "headline": "Bitcoin whipsaws 3% in an hour in thin Sunday trade",
+    "standfirst": "Bitcoin spiked to $47,445 and then fell to $45,900 within an hour on Sunday afternoon, ending close to where it started. ZEC made the same round trip.",
+    "body": [
+      "Bitcoin swung sharply on Sunday afternoon, rising to $47,445 on Kraken shortly after 13:05 UK before dropping to $45,900 at 14:00 UK, according to Kraken exchange data. By 16:30 UK it was trading at about $46,420, around $220 below the level at the morning edition.",
+      "No clear news trigger was reported. Bitcoin Sistemi, citing aggregated derivatives data, reported that about $28.1 million of positions were liquidated in the hour of the spike, almost all of them bets on a fall, and that market sentiment remained in extreme fear.",
+      "ZEC moved in step, jumping to $708.66 on Kraken in the same hour before falling back to about $666 by 16:30 UK, below the $673 seen at the morning edition.",
+      "Separately, the US Senate confirmed Matthew Rowland and Nathan Anonick to the Commodity Futures Trading Commission and Kristin Johnson and Steven Levine to the Securities and Exchange Commission, The Block reported. Both agencies had been run only by Republican commissioners, and the new members are expected to work on crypto and tokenisation rules.",
+      "Attention now turns to the weekly candle close at midnight UK and to Monday's US spot ETF flows, due on Tuesday morning UK, ahead of a holiday-shortened week that ends with the quarterly options and futures expiry on Christmas morning."
+    ]
+  },
+  "headline": "Bitcoin spiked to $47,445 then dropped to $45,900 within an hour in thin Sunday trade, ending near $46,420; ZEC did the same round trip to about $666. The US Senate confirmed new SEC and CFTC commissioners.",
+  "spoken": "Cryptonaire Post, afternoon edition. Bitcoin had a sharp swing in thin Sunday trade. It jumped to forty-seven thousand, four hundred dollars just after one in the afternoon UK time, then fell to forty-five thousand, nine hundred by two o'clock, and is now around forty-six thousand, four hundred. ZEC did the same, spiking to about seven hundred and eight dollars before slipping back to around six hundred and sixty-six. No clear news trigger was reported. In Washington, the Senate confirmed two new commissioners each at the SEC and the CFTC. Next, the weekly close at midnight UK time. Information only, not advice.",
+  "stories": [
+    {
+      "section": "BTC", "impact": "🟠", "confidence": "High", "date": "2026-12-20", "status": "Developing",
+      "title": "Bitcoin whipsaws between $47,445 and $45,900 in an hour",
+      "why": "Bitcoin rose to $47,445 on Kraken just after 13:05 UK, matching Saturday's high, then fell to $45,900 at 14:00 UK, below this morning's $46,118 overnight low, and was about $46,420 at 16:30 UK. The new evidence is that Saturday's high again capped the move and the drop briefly broke the overnight low, in very thin weekend volume.",
+      "caveat": "Liquidation figures (about $28.1 million in the hour, mostly short positions) come from a single aggregator report and were not independently confirmed.",
+      "note": {"horizon": "intraday", "read": "A fast squeeze of short positions in thin trade that faded once it met sellers near Saturday's $47,445 high.", "alt": "A single large order or stop-hunt on one venue that other exchanges copied, with no wider meaning.", "change": "A weekly close above $47,445, or a fall below $45,900 on normal weekday volume, would say more than this weekend move."},
+      "sources": [
+        {"name": "Kraken (BTC/USD market data)", "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60"},
+        {"name": "Bitcoin Sistemi", "url": "https://en.bitcoinsistemi.com/sharp-movements-in-bitcoin-on-sunday-first-a-sudden-rise-then-a-sharp-drop/"}
+      ]
+    },
+    {
+      "section": "ZEC", "impact": "🟢", "confidence": "High", "date": "2026-12-20", "status": "Developing",
+      "title": "ZEC spikes to $708 and falls back to about $666",
+      "why": "ZEC jumped from about $670 to $708.66 on Kraken in the 13:00 UK hour, above Saturday's $690 top, then slid back to about $666 by 16:30 UK, below the $673 at the morning edition. It moved in step with bitcoin; no ZEC-specific news was found.",
+      "note": {"horizon": "intraday", "read": "ZEC is trading as a higher-beta follower of bitcoin this weekend, not on its own news.", "alt": "Thin ZEC order books on Kraken may have exaggerated a small burst of buying.", "change": "A move away from bitcoin's path, or ZEC-specific news such as a listing change, would change this read."},
+      "sources": [
+        {"name": "Kraken (ZEC/USD market data)", "url": "https://api.kraken.com/0/public/OHLC?pair=ZECUSD&interval=60"}
+      ]
+    },
+    {
+      "section": "Policy", "impact": "🟢", "confidence": "Medium", "date": "2026-12-20", "status": "New",
+      "title": "Senate confirms new SEC and CFTC commissioners",
+      "why": "The Senate confirmed Matthew Rowland and Nathan Anonick to the CFTC and Kristin Johnson and Steven Levine to the SEC, The Block reported, ending Republican-only leadership at both agencies. Both SEC picks signalled support for public comment on rules such as the proposed tokenisation \"innovation exemption\", which could slow fast-track crypto relief.",
+      "note": {"horizon": "longer", "read": "More voices and more process at the two US crypto regulators; slower but harder-to-reverse rules.", "alt": "With three-person majorities unchanged, policy direction may barely change.", "change": "Dissents or delays on the SEC innovation exemption or CFTC prediction-market rules early in 2027."},
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179"}
+      ]
+    },
+    {
+      "section": "Protocol", "impact": "🟢", "confidence": "High", "date": "2026-12-20", "status": "New",
+      "title": "Bitcoin Core 32.2 and 31.4 maintenance releases published",
+      "why": "Bitcoin Core published final point releases 32.2 and 31.4 on GitHub this afternoon. These are maintenance updates to existing versions, not new features; node operators normally upgrade at their own pace.",
+      "sources": [
+        {"name": "Bitcoin Core (GitHub) 32.2", "url": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2"},
+        {"name": "Bitcoin Core (GitHub) 31.4", "url": "https://github.com/bitcoin/bitcoin/releases/tag/v31.4"}
+      ]
+    },
+    {
+      "section": "Beyond", "impact": "🟢", "confidence": "Medium", "date": "2026-12-20", "status": "New",
+      "title": "Microsoft brings its post-quantum switch forward to 2027",
+      "why": "Microsoft moved its shift to hybrid post-quantum cryptography to the end of 2027 from 2029, Reuters reported, as cited by Cointelegraph, after the NSA's 2 December warning. It keeps quantum risk, which fed this month's crypto selling, in the headlines.",
+      "sources": [
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters"},
+        {"name": "Reuters", "url": "https://www.reuters.com/technology/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-2026-12-18/"}
+      ]
+    },
+    {
+      "section": "ETFs", "impact": "🟢", "confidence": "Medium", "date": "2026-12-20", "status": "No material change",
+      "title": "No new ETF data until Tuesday",
+      "why": "Friday's $12.6 million inflow is still the latest figure, CoinDesk reported, citing SoSoValue. Monday's flows are due Tuesday morning UK.",
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/"}
+      ]
+    }
+  ],
+  "explained": {
+    "title": "Why weekend moves can be so sharp",
+    "body": [
+      "Crypto trades every day, but at weekends many large traders, market makers and US ETF desks step back, so there are fewer buy and sell orders waiting at each price. A modest burst of buying can then push the price up quickly, forcing traders who bet on a fall to buy back, which pushes it higher still.",
+      "Once that burst is spent, the same thin order books let the price drop just as fast. That is why a weekend spike that reverses within an hour often tells you less than a similar move on a busy weekday."
+    ]
+  },
+  "investigating": [
+    "What caused the 13:05 UK spike: exchange-level trade data or a credible report of a large order would answer it.",
+    "Whether Monday's US spot ETF flows, due Tuesday morning UK, extend Friday's small inflow or return to outflows."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Mon 21 Dec 00:00 UK", "impact": "🟢", "what": "Bitcoin weekly candle close (Sunday midnight UTC)"},
+    {"when": "Tue 22 Dec morning UK", "impact": "🟢", "what": "US spot bitcoin ETF flows for Monday 21 December"},
+    {"when": "Wed 23 Dec 13:30 UK", "impact": "🟠", "what": "US Q3 GDP (third estimate) and November PCE inflation"},
+    {"when": "Thu 24 Dec", "impact": "🟢", "what": "Early closes in US and UK markets for Christmas Eve"},
+    {"when": "Fri 25 Dec", "impact": "🟢", "what": "US and UK markets closed for Christmas"},
+    {"when": "Fri 25 Dec 08:00 UK", "impact": "🔴", "what": "Quarterly BTC options and futures expiry"}
+  ]
+}
