@@ -9,10 +9,10 @@ NY, LDN, UTC = ZoneInfo("America/New_York"), ZoneInfo("Europe/London"), ZoneInfo
 E = []  # (tier, title, date 'YYYY-MM-DD', 'HH:MM' or None for all-day, tz, minutes, note)
 def add(tier, title, d, t=None, tz=LDN, mins=30, note=""): E.append((tier, title, d, t, tz, mins, note))
 
-# --- US Fed (federalreserve.gov, checked 13 Dec 2026). Decision 14:00 ET, presser 14:30 ET.
+# --- US Fed (federalreserve.gov, checked 20 Dec 2026). Decision 14:00 ET, presser 14:30 ET.
 # 2027 calendar revised Oct 2026: seven rate meetings (Nov replaces Dec) + an Oct strategy meeting with no rate vote.
 for d, sep in [("2026-12-09",1),("2027-01-27",0),("2027-03-17",1),("2027-04-28",0),("2027-06-09",1),
-               ("2027-07-28",0),("2027-09-15",1),("2027-11-17",1)]:
+               ("2027-07-28",0),("2027-09-15",1),("2027-11-17",1),("2028-01-26",0)]:
     add("🔴", "FOMC rate decision" + (" + projections" if sep else ""), d, "14:00", NY, 60,
         "Statement 14:00 ET, Chair press conference usually 14:30 ET." + (" Includes dot plot (SEP)." if sep else
         ""))
@@ -21,19 +21,19 @@ add("🟢", "FOMC strategy meeting (no rate vote)", "2027-10-27", None, NY, 0,
 # FOMC minutes: published 3 weeks after each meeting, 14:00 ET (expected, not on Fed page yet)
 for d in ["2026-11-18","2026-12-30","2027-02-17","2027-04-07","2027-05-19","2027-06-30","2027-08-18","2027-10-06","2027-12-08"]:
     add("🟢", "FOMC minutes", d, "14:00", NY, 15, "Expected date (3 weeks after meeting). Confirm on federalreserve.gov.")
-# --- US CPI (bls.gov, checked 6 Dec 2026), 08:30 ET
+# --- US CPI (bls.gov, checked 20 Dec 2026), 08:30 ET
 for d, m in [("2026-11-10","Oct"),("2026-12-10","Nov"),("2027-01-13","Dec"),("2027-02-11","Jan"),("2027-03-10","Feb"),
              ("2027-04-13","Mar"),("2027-05-12","Apr"),("2027-06-10","May"),("2027-07-14","Jun"),("2027-08-11","Jul"),
              ("2027-09-14","Aug"),("2027-10-14","Sep"),("2027-11-10","Oct"),("2027-12-10","Nov")]:
     add("🔴", f"US CPI ({m})", d, "08:30", NY, 30, "BLS inflation print. Big BTC volatility window.")
-# --- US jobs / NFP (bls.gov, checked 29 Nov 2026), 08:30 ET
+# --- US jobs / NFP (bls.gov, Jan 2027 checked 20 Dec 2026), 08:30 ET
 for d, m in [("2026-12-04","Nov"),("2027-01-08","Dec"),("2027-02-05","Jan"),("2027-03-05","Feb"),("2027-04-02","Mar"),
              ("2027-05-07","Apr"),("2027-06-04","May"),("2027-07-02","Jun"),("2027-08-06","Jul"),("2027-09-03","Aug"),
              ("2027-10-08","Sep"),("2027-11-05","Oct"),("2027-12-03","Nov")]:
     add("🟠", f"US jobs report ({m})", d, "08:30", NY, 30, "BLS Employment Situation (non-farm payrolls).")
-# --- Bank of England (bankofengland.co.uk), 12:00 UK
+# --- Bank of England (bankofengland.co.uk, 2027 + provisional 2028 checked 20 Dec 2026), 12:00 UK
 for d, mpr in [("2026-12-17",0),("2027-02-04",1),("2027-03-18",0),("2027-04-29",1),("2027-06-17",0),
-               ("2027-07-29",1),("2027-09-16",0),("2027-11-04",1),("2027-12-16",0)]:
+               ("2027-07-29",1),("2027-09-16",0),("2027-11-04",1),("2027-12-16",0),("2028-02-03",1)]:
     add("🟠", "BoE rate decision" + (" + MPR" if mpr else ""), d, "12:00", LDN, 30,
         "Moves GBP, so moves your BTC/GBP price." + (" Monetary Policy Report published." if mpr else ""))
 # --- UK CPI (ONS; Dec 2026 date checked on ons.gov.uk 6 Dec 2026), 07:00 UK
@@ -65,7 +65,7 @@ add("🟢", "FCA crypto authorisation window closes", "2027-02-28", None, note="
 add("🟠", "FCA crypto regime goes live", "2027-10-25", None, note="New UK rules for exchanges/custodians. Platforms without authorisation may restrict UK users.")
 # --- Crypto structural
 add("🟢", "BTC halving (estimate ~Apr 2028)", "2028-04-15", None, note="Block 1,050,000. Date is an estimate and will drift; v1 will track it from block height.")
-add("🟢", "ZEC NU8 live on testnet (mainnet date TBD)", "2026-12-11", None, note="NU8 activated on Zcash testnet at height 4,726,000 on 11 Dec 2026 (post-quantum addresses, Sapling deposit freeze). Mainnet height not yet announced. NU7 went live 5 Nov 2026.")
+add("🟢", "ZEC NU8 live on mainnet", "2026-12-17", None, note="NU8 activated on Zcash mainnet at block 3,685,000 on 17 Dec 2026 (ZIP 280): post-quantum addresses, new Sapling deposits disabled (existing funds can still move out), dev-fund share to a lockbox. Testnet went first on 11 Dec. NU7 went live 5 Nov 2026.")
 
 # --- Discovered events (added by the weekly scan; see ROUTINE.md). Unconfirmed ones show as ⚪.
 import json, pathlib as _pl

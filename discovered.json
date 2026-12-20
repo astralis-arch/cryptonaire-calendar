@@ -1,16 +1,5 @@
 [
   {
-    "title": "ZEC NU8 mainnet upgrade (expected, date TBD)",
-    "date": "2026-12-18",
-    "time": null,
-    "tz": "UTC",
-    "mins": 0,
-    "tier": "🟠",
-    "note": "NU8 went live on testnet 11 Dec. Zcash says mainnet activation is TBD; Valar Group told CoinDesk mainnet would follow 'next week', so this date is a placeholder for that week. Brings post-quantum (SPHINCS-based) addresses and freezes new Sapling deposits; exchanges may pause ZEC deposits around activation.",
-    "source": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
-    "confirmed": false
-  },
-  {
     "title": "New US Congress sworn in (CLARITY Act resets)",
     "date": "2027-01-03",
     "time": null,
