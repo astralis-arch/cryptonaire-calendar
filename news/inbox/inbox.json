@@ -1,5 +1,15 @@
 [
 {
+"id": "1ab733584cc568bb",
+"title": "Zonp (Android wallet with shielded commerce) is ready, but needs an NU8-ready Android SDK. Any ETA for zcash-android-sdk 9.0.0 on Maven Central?",
+"link": "https://forum.zcashcommunity.com/t/zonp-android-wallet-with-shielded-commerce-is-ready-but-needs-an-nu8-ready-android-sdk-any-eta-for-zcash-android-sdk-9-0-0-on-maven-central/60333",
+"published": "2026-12-20T00:11:01Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-20T00:37:16Z"
+},
+{
 "id": "ccd3bcf86a44ad14",
 "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
 "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
