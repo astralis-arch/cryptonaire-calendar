@@ -1,5 +1,35 @@
 [
 {
+"id": "b987dcdde57987f2",
+"title": "Grant Application - AuditAgent for Zcash ($18,000)",
+"link": "https://forum.zcashcommunity.com/t/grant-application-auditagent-for-zcash-18-000/60343",
+"published": "2026-12-20T15:31:30Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-20T15:37:12Z"
+},
+{
+"id": "0a17889ddcaa0cd8",
+"title": "v31.4: Bitcoin Core 31.4 final",
+"link": "https://github.com/bitcoin/bitcoin/releases/tag/v31.4",
+"published": "2026-12-20T15:29:16Z",
+"source": "Bitcoin Core releases",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-20T15:37:12Z"
+},
+{
+"id": "5f9b44b80ce3fde0",
+"title": "v32.2: Bitcoin Core 32.2 final",
+"link": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2",
+"published": "2026-12-20T15:20:12Z",
+"source": "Bitcoin Core releases",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-20T15:37:12Z"
+},
+{
 "id": "58f964aa056f970f",
 "title": "Zcash Community Media Infrastructure & Support | Zk Av Club 2027",
 "link": "https://forum.zcashcommunity.com/t/zcash-community-media-infrastructure-support-zk-av-club-2027/60342",
@@ -4448,46 +4478,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-13T17:07:08Z"
-},
-{
-"id": "1b0cdcf455f7b8c3",
-"title": "Keal: Formal verification of Rust in Lean 4",
-"link": "https://forum.zcashcommunity.com/t/keal-formal-verification-of-rust-in-lean-4/60117",
-"published": "2026-12-13T15:36:59Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-13T15:37:11Z"
-},
-{
-"id": "17c8d3950d522f28",
-"title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
-"link": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
-"published": "2026-12-13T15:31:17Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-13T15:37:11Z"
-},
-{
-"id": "d89039d3f6f511b2",
-"title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
-"link": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
-"published": "2026-12-13T15:29:42Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-13T15:37:11Z"
-},
-{
-"id": "9458fc752e200ccb",
-"title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
-"link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-"published": "2026-12-13T15:01:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-13T15:07:15Z"
 },
 {
 "id": "f54f184417e610dc",
