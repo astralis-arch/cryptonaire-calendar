@@ -1,5 +1,35 @@
 [
 {
+"id": "9333cb432e5c00e9",
+"title": "Grant Application - Zcash–Solana Interoperability and ZEC Trading Infrastructure",
+"link": "https://forum.zcashcommunity.com/t/grant-application-zcash-solana-interoperability-and-zec-trading-infrastructure/60351",
+"published": "2026-12-20T18:06:16Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-20T18:07:16Z"
+},
+{
+"id": "9145be1d879b02c3",
+"title": "Zuccession, an inheritance and recovery tool with no trusted parties",
+"link": "https://forum.zcashcommunity.com/t/zuccession-an-inheritance-and-recovery-tool-with-no-trusted-parties/60350",
+"published": "2026-12-20T17:57:53Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-20T18:07:16Z"
+},
+{
+"id": "da94221fe3eb900f",
+"title": "Zucchini Wallet on mobile — Android launch, release notes and feedback",
+"link": "https://forum.zcashcommunity.com/t/zucchini-wallet-on-mobile-android-launch-release-notes-and-feedback/60349",
+"published": "2026-12-20T17:55:00Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-20T18:07:16Z"
+},
+{
 "id": "b76851872cb67649",
 "title": "Vesper for Zcash: pre-signing payment guardrails and failure memory for Zcash agents and wallets",
 "link": "https://forum.zcashcommunity.com/t/vesper-for-zcash-pre-signing-payment-guardrails-and-failure-memory-for-zcash-agents-and-wallets/60348",
@@ -4458,16 +4488,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-13T19:37:08Z"
-},
-{
-"id": "fbc10acd9bb98fbc",
-"title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
-"link": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
-"published": "2026-12-13T17:56:09Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-13T18:07:15Z"
 },
 {
 "id": "f54f184417e610dc",
