@@ -1,0 +1,82 @@
+{
+  "generated": "2026-12-20T21:31:00Z",
+  "mood": "calm",
+  "briefing": {
+    "developments": [
+      "Bitcoin steadied after the afternoon whipsaw, trading between $46,290 and $46,950 on Kraken since 16:30 UK and standing near $46,620 at 21:30 UK, about 0.9% down on the day.",
+      "ZEC dipped to $660.81 around 18:00 UK, briefly reached $683.22 around 20:00 UK, and was about $671 at 21:30 UK, roughly 1.4% down on the day.",
+      "Bitcoin developers argued in public over two rival quantum-resistance proposals, Hashstone and Waystone, The Block reported; neither has a draft finished or an activation date."
+    ],
+    "changed": "Little has moved since the afternoon edition. Bitcoin is about $200 higher and ZEC about $5 higher, both inside the ranges set by the 13:00 to 14:00 UK whipsaw. US markets were shut for the weekend, so there was no US close to report.",
+    "question": "Does the weekly candle close near $46,600, inside Saturday's range, or does thin overnight trade test this afternoon's $45,900 low first?",
+    "watch": "Bitcoin's weekly candle close at midnight UK tonight, then Asia's Monday open and Monday's US spot ETF flows, published Tuesday morning UK."
+  },
+  "lead": {
+    "headline": "Bitcoin settles near $46,600 after Sunday whipsaw",
+    "standfirst": "A calm evening followed the sharp swing of early afternoon, leaving bitcoin slightly lower on the day ahead of the weekly close. Developers spent the evening arguing over how to protect the network from quantum computers.",
+    "body": [
+      "Bitcoin traded in a narrow band between $46,290 and $46,950 on Kraken from 16:30 UK to 21:30 UK, according to the exchange's hourly data, and stood near $46,620 at the time of writing. That left it about 0.9% below its midnight UTC opening price of $47,040.",
+      "The calm followed a sharp swing earlier in the day, when bitcoin climbed to $47,445 just after 13:05 UK and fell to $45,900 within the hour. No clear news trigger for that move has emerged.",
+      "ZEC moved in a similar range. It fell to $660.81 around 18:00 UK, rose to $683.22 around 20:00 UK and was about $671 at 21:30 UK, Kraken data showed, roughly 1.4% below its opening level.",
+      "Away from the price, Bitcoin developers clashed over two competing proposals to add quantum-resistant signatures, The Block reported. James O'Beirne's Hashstone would let holders keep signing with today's curve on a new address type, while Pieter Wuille, a co-author of the rival Waystone plan, warned that relying on that alone could create a systemic risk. Neither side has set an activation date.",
+      "US markets were closed for the weekend. The next scheduled data of note is US third-quarter GDP and November PCE inflation on Wednesday at 13:30 UK, ahead of Friday's quarterly bitcoin options and futures expiry at 08:00 UK."
+    ]
+  },
+  "headline": "A calm Sunday evening left bitcoin near $46,620 and ZEC near $671, both slightly down on the day after the afternoon whipsaw. Developers clashed over rival quantum-resistance plans, with nothing scheduled to activate.",
+  "spoken": "Cryptonaire Post, evening edition. A quiet Sunday evening. Bitcoin held between about forty-six thousand three hundred and forty-six thousand nine hundred dollars after this afternoon's sharp swing, and stood near forty-six thousand six hundred at half past nine, slightly down on the day. Zcash was about six hundred and seventy-one dollars, also slightly lower. Bitcoin developers argued over two rival plans to guard against quantum computers, but neither has a launch date. US markets were closed. Next, the weekly candle closes at midnight, then US growth and inflation data on Wednesday at half past one, and the quarterly options expiry on Friday at eight in the morning. Information only, not advice.",
+  "stories": [
+    {
+      "section": "BTC", "impact": "🟢", "confidence": "High", "date": "2026-12-20", "status": "Developing",
+      "title": "Bitcoin steadies near $46,600 after the afternoon whipsaw",
+      "why": "Since 16:30 UK bitcoin has held between $46,290 and $46,950 on Kraken and was about $46,620 at 21:30 UK, about $200 above the afternoon edition and 0.9% below the day's $47,040 open. The calm suggests the 13:00 to 14:00 UK swing was a one-off in thin trade rather than the start of a trend.",
+      "note": {"horizon": "intraday", "read": "Price is settling in the middle of the weekend range, so the weekly close looks set to land between Saturday's high and this afternoon's low.", "alt": "Thin Sunday-night liquidity can produce another sudden move like this afternoon's, especially around the midnight close or the Asia open.", "change": "A break below $45,900 or above $47,445 on volume overnight would mean the range has given way."},
+      "sources": [{"name": "Kraken (BTC/USD market data)", "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60"}]
+    },
+    {
+      "section": "ZEC", "impact": "🟢", "confidence": "High", "date": "2026-12-20", "status": "Developing",
+      "title": "ZEC drifts between $661 and $683, ends near $671",
+      "why": "ZEC dipped to $660.81 around 18:00 UK and touched $683.22 around 20:00 UK on Kraken, ending near $671 at 21:30 UK, about $5 above the afternoon edition and 1.4% below the day's $680 open. It is still well below the afternoon spike to $708.66.",
+      "note": {"horizon": "intraday", "read": "ZEC is tracking bitcoin's weekend chop with slightly wider swings, as usual; no ZEC-specific news drove the evening moves.", "alt": "The brief move to $683 could reflect small buyers returning after the afternoon sell-off rather than bitcoin's lead.", "change": "A move back above $700 without bitcoin following would point to ZEC-specific demand."},
+      "sources": [{"name": "Kraken (ZEC/USD market data)", "url": "https://api.kraken.com/0/public/OHLC?pair=ZECUSD&interval=60"}]
+    },
+    {
+      "section": "Protocol", "impact": "🟢", "confidence": "Medium", "date": "2026-12-20", "status": "New",
+      "title": "Developers clash over rival bitcoin quantum upgrades",
+      "why": "James O'Beirne's Hashstone and Pieter Wuille's Waystone both add a new address type with post-quantum signatures, but Hashstone keeps today's signature option on it; Wuille warned this could create a systemic risk and Matt Corallo called it snake oil, The Block reported. Neither has an activation date: Hashstone test software is due soon and Waystone drafts in January, so this is a long debate, not a near-term market event.",
+      "note": {"horizon": "longer", "read": "Quantum risk is becoming a live governance debate, which keeps the topic in headlines without any change to how bitcoin works today.", "alt": "A visible split among well-known developers could slow any upgrade and feed the worry that bitcoin cannot respond quickly to a quantum threat.", "change": "Draft BIPs merged, a test-network deployment, or a proposed activation date would make this more market-relevant."},
+      "sources": [{"name": "The Block", "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236"}]
+    },
+    {
+      "section": "ZEC", "impact": "🟢", "confidence": "Low", "date": "2026-12-20", "status": "New",
+      "title": "Zucchini shielded ZEC wallet launches on Android",
+      "why": "A community-built self-custody wallet, Zucchini 0.2.1, went live on Google Play for shielded ZEC, according to a post on the Zcash Community Forum; an iOS version has no date. It is a third-party project, not a Zcash Foundation or Electric Coin Company release.",
+      "sources": [{"name": "Zcash Community Forum", "url": "https://forum.zcashcommunity.com/t/zucchini-wallet-on-mobile-android-launch-release-notes-and-feedback/60349"}]
+    },
+    {
+      "section": "ETFs", "impact": "🟢", "confidence": "Medium", "date": "2026-12-20", "status": "No material change",
+      "title": "No new ETF data until Tuesday",
+      "why": "Nothing new: Friday's $12.6 million inflow is still the latest figure, CoinDesk reported, citing SoSoValue. Monday's flows are due Tuesday morning UK.",
+      "sources": [{"name": "CoinDesk", "url": "https://www.coindesk.com/"}]
+    }
+  ],
+  "explained": {
+    "title": "What a weekly candle close is",
+    "body": [
+      "Most crypto charts start each week at midnight UTC on Sunday night, which is midnight UK time in winter. The weekly candle close is simply the price at that moment, and it sets the open, high, low and close that weekly charts show.",
+      "Traders watch it because weekly levels filter out weekend noise like this afternoon's whipsaw. A close well above or below a recent range is read as more meaningful than an intraday spike, though in thin Sunday trade the closing price itself can be nudged by small orders."
+    ]
+  },
+  "investigating": [
+    "What caused the 13:05 UK spike and 14:00 UK drop: exchange-level trade data or a credible report of a large order would answer it.",
+    "Whether Monday's US spot ETF flows, due Tuesday morning UK, extend Friday's small inflow or return to outflows."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Mon 21 Dec 00:00 UK", "impact": "🟢", "what": "Bitcoin weekly candle close (Sunday midnight UTC)"},
+    {"when": "Tue 22 Dec morning UK", "impact": "🟢", "what": "US spot bitcoin ETF flows for Monday 21 December"},
+    {"when": "Wed 23 Dec 13:30 UK", "impact": "🟠", "what": "US Q3 GDP (third estimate) and November PCE inflation"},
+    {"when": "Thu 24 Dec", "impact": "🟢", "what": "Early closes in US and UK markets for Christmas Eve"},
+    {"when": "Fri 25 Dec", "impact": "🟢", "what": "US and UK markets closed for Christmas"},
+    {"when": "Fri 25 Dec 08:00 UK", "impact": "🔴", "what": "Quarterly BTC options and futures expiry"}
+  ]
+}
