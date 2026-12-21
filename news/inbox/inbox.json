@@ -1,5 +1,25 @@
 [
 {
+"id": "c84e409f827e2ad9",
+"title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+"link": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
+"published": "2026-12-21T05:34:26Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T05:37:28Z"
+},
+{
+"id": "c3a7477066d7ffe9",
+"title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+"link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+"published": "2026-12-21T05:16:41Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T05:37:28Z"
+},
+{
 "id": "7e3fe5ac64016f42",
 "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
 "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4528,16 +4548,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-14T06:37:09Z"
-},
-{
-"id": "facc2404da8af8c0",
-"title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
-"link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
-"published": "2026-12-14T05:16:13Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T05:37:17Z"
 },
 {
 "id": "f54f184417e610dc",
