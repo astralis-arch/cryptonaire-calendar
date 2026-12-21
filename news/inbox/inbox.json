@@ -1,5 +1,45 @@
 [
 {
+"id": "18e942346299dbd7",
+"title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
+"link": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
+"published": "2026-12-21T14:00:00Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T14:07:15Z"
+},
+{
+"id": "b7289c2a1d6cafcd",
+"title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+"link": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
+"published": "2026-12-21T13:59:30Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T14:07:15Z"
+},
+{
+"id": "80f21f926e18228d",
+"title": "Aptos community approves post-quantum signatures with 100% support",
+"link": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-21T13:51:00Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T14:07:15Z"
+},
+{
+"id": "b9e68d24cae94b50",
+"title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+"link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
+"published": "2026-12-21T13:35:36Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T14:07:15Z"
+},
+{
 "id": "6e9f4a22ee07e281",
 "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
 "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4500,16 +4540,6 @@
 "first_seen": "2026-12-14T14:37:10Z"
 },
 {
-"id": "c523962f7a3e2eb7",
-"title": "Crypto’s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says",
-"link": "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says",
-"published": "2026-12-14T14:00:00Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T14:07:11Z"
-},
-{
 "id": "6256d5536e711417",
 "title": "Cook, Continuous Improvement in Financial Stability Analysis",
 "link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
@@ -4718,6 +4748,16 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-12-16T14:13:04Z"
+},
+{
+"id": "7293d7f00be96f55",
+"title": "Bitcoin Optech Newsletter #433 Recap Podcast",
+"link": "https://bitcoinops.org/en/podcast/2026/12/01/",
+"published": "2026-12-01T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-21T14:07:15Z"
 },
 {
 "id": "2120f68b597f2294",
