@@ -1,5 +1,25 @@
 [
 {
+"id": "6e9f4a22ee07e281",
+"title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+"link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-21T13:28:07Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T13:37:14Z"
+},
+{
+"id": "7ffab38f70cb9d3b",
+"title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+"link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
+"published": "2026-12-21T13:27:48Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T13:37:14Z"
+},
+{
 "id": "4a1da3b3d7879b13",
 "title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
 "link": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
@@ -4490,76 +4510,6 @@
 "first_seen": "2026-12-14T14:07:11Z"
 },
 {
-"id": "1844bc8e9cfd3271",
-"title": "Strategy (MSTR) Buys 500 Bitcoin at $47,590, Spends $307M on STRC Buybacks",
-"link": "https://bitcoinmagazine.com/news/strategy-mstr-buys-500-bitcoin-at-47590",
-"published": "2026-12-14T13:31:21Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-14T13:37:10Z"
-},
-{
-"id": "461647970368b3bf",
-"title": "Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks",
-"link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-back-below-47000",
-"published": "2026-12-14T13:28:52Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-14T13:37:10Z"
-},
-{
-"id": "fb66744affea4202",
-"title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
-"link": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
-"published": "2026-12-14T13:28:36Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T13:37:10Z"
-},
-{
-"id": "5e681f700b7bcd25",
-"title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
-"link": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-14T13:22:54Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T13:37:10Z"
-},
-{
-"id": "67a160de10c5c093",
-"title": "‘Dots don’t panic’: Michael Saylor’s Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak",
-"link": "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132",
-"published": "2026-12-14T13:08:05Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T13:37:10Z"
-},
-{
-"id": "0789c6c9beee0202",
-"title": "Morning Minute: Washington Turns AI on the Hackers",
-"link": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers",
-"published": "2026-12-14T13:03:28Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T13:07:16Z"
-},
-{
-"id": "03eb03fc355ecba7",
-"title": "UK launches inquiry into stablecoins, digital pound and tokenization",
-"link": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-14T13:00:03Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T13:07:16Z"
-},
-{
 "id": "6256d5536e711417",
 "title": "Cook, Continuous Improvement in Financial Stability Analysis",
 "link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
@@ -4768,16 +4718,6 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-12-16T14:13:04Z"
-},
-{
-"id": "7293d7f00be96f55",
-"title": "Bitcoin Optech Newsletter #433 Recap Podcast",
-"link": "https://bitcoinops.org/en/podcast/2026/12/01/",
-"published": "2026-12-01T00:00:00Z",
-"source": "Bitcoin Optech",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-12-14T13:07:16Z"
 },
 {
 "id": "2120f68b597f2294",
