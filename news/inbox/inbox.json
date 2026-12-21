@@ -1,5 +1,25 @@
 [
 {
+"id": "d1802f86398d05fb",
+"title": "Zcash Ghana 2027",
+"link": "https://forum.zcashcommunity.com/t/zcash-ghana-2027/60384",
+"published": "2026-12-21T22:59:36Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-21T23:07:14Z"
+},
+{
+"id": "cc89711a5622da17",
+"title": "Grant Application - ZecLink POS Indonesia: shielded Zcash payment links for Indonesian small merchants ($21,000)",
+"link": "https://forum.zcashcommunity.com/t/grant-application-zeclink-pos-indonesia-shielded-zcash-payment-links-for-indonesian-small-merchants-21-000/60383",
+"published": "2026-12-21T22:47:45Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-21T23:07:14Z"
+},
+{
 "id": "480a51955e35eb07",
 "title": "Zcash Reserve Currency - Privacy in the Service of Freedom - Can the Social Layer Match the Protocol?",
 "link": "https://forum.zcashcommunity.com/t/zcash-reserve-currency-privacy-in-the-service-of-freedom-can-the-social-layer-match-the-protocol/60379",
@@ -4390,16 +4410,6 @@
 "first_seen": "2026-12-15T00:37:19Z"
 },
 {
-"id": "7724dc0831755491",
-"title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
-"link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
-"published": "2026-12-14T22:36:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T23:07:10Z"
-},
-{
 "id": "4194bfd6d2255133",
 "title": "Bloomberg Analyst Who Called Bitcoin’s 50% Crash: The Stock Market is Next",
 "link": "https://bitcoinmagazine.com/videos/bloomberg-analyst-who-called-bitcoins-50-crash-the-stock-market-is-next",
@@ -4408,26 +4418,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-14T23:37:10Z"
-},
-{
-"id": "d8f3bffbe322442e",
-"title": "Massachusetts top court upholds ban on Kalshi sports contracts",
-"link": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-14T22:29:25Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T23:07:10Z"
-},
-{
-"id": "913c67365b48ec44",
-"title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-"link": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-14T17:27:42Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T23:07:10Z"
 },
 {
 "id": "940cce167db0dbf2",
