@@ -1,5 +1,15 @@
 [
 {
+"id": "0937d29aa7057893",
+"title": "Top 10 Best-Performing Crypto Assets of 2026",
+"link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+"published": "2026-12-21T19:01:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T19:07:15Z"
+},
+{
 "id": "7aa48024bdfa544e",
 "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
 "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4408,16 +4418,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-14T19:37:13Z"
-},
-{
-"id": "85dd28e7c775e4b3",
-"title": "Grant Application - ZecPass: Private Sealed-Bid Auctions on Zcash",
-"link": "https://forum.zcashcommunity.com/t/grant-application-zecpass-private-sealed-bid-auctions-on-zcash/60159",
-"published": "2026-12-14T18:45:06Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-14T19:07:09Z"
 },
 {
 "id": "913c67365b48ec44",
