@@ -1,5 +1,45 @@
 [
 {
+"id": "4a1da3b3d7879b13",
+"title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
+"published": "2026-12-21T13:01:10Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T13:07:15Z"
+},
+{
+"id": "4e249b8bcd156c5f",
+"title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+"link": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-21T12:53:55Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T13:07:15Z"
+},
+{
+"id": "50a1e47bede27705",
+"title": "Ethereum plans to suspend security penalty over quantum attack concerns",
+"link": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+"published": "2026-12-21T12:49:28Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T13:07:15Z"
+},
+{
+"id": "20ec52b6a3728517",
+"title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+"link": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
+"published": "2026-12-21T12:48:18Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T13:07:15Z"
+},
+{
 "id": "f3ba88883291d336",
 "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
 "link": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4518,36 +4558,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-14T13:07:16Z"
-},
-{
-"id": "35fd25211b1af827",
-"title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
-"link": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
-"published": "2026-12-14T12:20:45Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T12:37:16Z"
-},
-{
-"id": "5d4c332fd731a743",
-"title": "The bond market is trying to tell us something. Risk assets may not like it",
-"link": "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
-"published": "2026-12-14T12:15:00Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T12:37:16Z"
-},
-{
-"id": "d8e5d98f157007e9",
-"title": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
-"link": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
-"published": "2026-12-14T12:14:44Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T12:37:16Z"
 },
 {
 "id": "6256d5536e711417",
