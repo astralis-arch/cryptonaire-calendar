@@ -1,5 +1,15 @@
 [
 {
+"id": "480a51955e35eb07",
+"title": "Zcash Reserve Currency - Privacy in the Service of Freedom - Can the Social Layer Match the Protocol?",
+"link": "https://forum.zcashcommunity.com/t/zcash-reserve-currency-privacy-in-the-service-of-freedom-can-the-social-layer-match-the-protocol/60379",
+"published": "2026-12-21T22:21:39Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-21T22:37:13Z"
+},
+{
 "id": "d9f54efee7308c5f",
 "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
 "link": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
@@ -28,6 +38,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-21T21:07:16Z"
+},
+{
+"id": "f47ea17bf74129b5",
+"title": "Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff",
+"link": "https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff",
+"published": "2026-12-21T21:00:24Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-21T22:37:13Z"
 },
 {
 "id": "d531088ef6edefd4",
@@ -138,6 +158,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-21T18:07:31Z"
+},
+{
+"id": "77b12558a8f28701",
+"title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+"link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-21T17:42:56Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T22:37:13Z"
 },
 {
 "id": "9084ae0c8c37e3b6",
@@ -4388,36 +4418,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-14T23:07:10Z"
-},
-{
-"id": "879ed062da583274",
-"title": "Sen. Lummis Warns Bitcoiners the Government Is ‘Going to Be Up to No Good’",
-"link": "https://bitcoinmagazine.com/news/sen-lummis-warns-bitcoiners-the-government",
-"published": "2026-12-14T22:15:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-14T22:37:10Z"
-},
-{
-"id": "1f668e9aff702a44",
-"title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-"link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
-"published": "2026-12-14T22:09:44Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T22:37:10Z"
-},
-{
-"id": "f93104d6b554b267",
-"title": "Bitcoin: Crashing Upward",
-"link": "https://bitcoinmagazine.com/videos/bitcoin-crashing-upward",
-"published": "2026-12-14T21:30:02Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-14T22:37:10Z"
 },
 {
 "id": "913c67365b48ec44",
