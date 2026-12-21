@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Cryptonaire Post</title>
+<meta name="description" content="Bitcoin slips under $45,000 as Wall Street looks for Santa rally">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Cryptonaire Post">
+<link rel="alternate" type="application/rss+xml" title="The Cryptonaire Post" href="https://astralis-arch.github.io/cryptonaire-calendar/news/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:wght@700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Archivo:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{--paper:#f4efe4;--ink:#1b1a17;--muted:#5e5a50;--rule:#1b1a17;--hair:#cfc6b4;--red:#a61e1e;--amber:#9a5b00;--green:#2b6b3c;--accent:#7a1414;
+--mast:"UnifrakturMaguntia","Old English Text MT",serif;--head:"Playfair Display",Georgia,serif;--body:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:"Archivo",system-ui,-apple-system,sans-serif;--num:"JetBrains Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#16150f;--ink:#ece6d8;--muted:#a59e8e;--rule:#ece6d8;--hair:#3b382f;--red:#ff7a6b;--amber:#f2b552;--green:#7fd197;--accent:#ff9b8b;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#16150f;--ink:#ece6d8;--muted:#a59e8e;--rule:#ece6d8;--hair:#3b382f;--red:#ff7a6b;--amber:#f2b552;--green:#7fd197;--accent:#ff9b8b;color-scheme:dark}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--body);padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{max-width:980px;margin:0 auto;padding:14px 16px 40px}
+h2,h4,.copy p:first-child::first-letter{font-variant-numeric:lining-nums}
+a{color:inherit;text-decoration-color:var(--hair);text-underline-offset:2px}
+.ears{display:flex;justify-content:space-between;gap:12px;font:11px/1.3 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.mast{text-align:center;margin:6px 0 4px}
+.mast h1{font:400 clamp(40px,11vw,84px)/1 var(--mast);margin:0;letter-spacing:.01em}
+.motto{font:italic 13px var(--body);color:var(--muted);margin-top:4px}
+.dateline{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;border-top:3px double var(--rule);border-bottom:1px solid var(--rule);padding:5px 0;margin-top:8px;font:12px var(--sans);text-transform:uppercase;letter-spacing:.06em}
+.mood{font-weight:700}.mood.risk-off{color:var(--red)}.mood.risk-on{color:var(--green)}.mood.mixed,.mood.calm{color:var(--amber)}
+.markets{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;border-bottom:1px solid var(--rule);padding:6px 0;font:13px var(--num)}
+.markets b{font-family:var(--sans);font-size:11px;letter-spacing:.08em;margin-right:6px}
+.up{color:var(--green)}.down{color:var(--red)}
+.front{display:grid;grid-template-columns:1fr;gap:0 28px;margin-top:16px}
+@media (min-width:820px){.front{grid-template-columns:2.1fr 1fr}.side{border-left:1px solid var(--hair);padding-left:24px}}
+.kicker{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.12em;color:var(--accent)}
+.lead h2{font:800 clamp(30px,7vw,46px)/1.08 var(--head);margin:6px 0 10px;letter-spacing:-.01em}
+.stand{font:italic 19px/1.45 var(--body);color:var(--muted);margin:0 0 10px}
+.byline{font:12px var(--sans);color:var(--muted);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:5px 0;margin-bottom:12px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center}
+.listen{font:600 12px var(--sans);text-transform:uppercase;letter-spacing:.06em;background:none;color:var(--ink);border:1px solid var(--ink);border-radius:2px;padding:4px 10px;cursor:pointer}
+.copy{hyphens:auto;-webkit-hyphens:auto}
+@media (min-width:620px){.copy{text-align:justify;column-count:2;column-gap:26px;column-rule:1px solid var(--hair)}}
+.copy p{margin:0 0 .8em}
+.copy p:first-child::first-letter{float:left;font:800 3.6em/.82 var(--head);padding:.06em .08em 0 0}
+.side h3,.also h3.sec{font:700 12px var(--sans);text-transform:uppercase;letter-spacing:.1em;border-top:3px solid var(--rule);padding-top:6px;margin:18px 0 8px}
+@media (min-width:820px){.side h3:first-child{margin-top:0}}
+.diary{list-style:none;margin:0;padding:0}
+.diary li{padding:7px 0;border-bottom:1px solid var(--hair);font-size:15px;line-height:1.35}
+.diary .when{display:block;font:500 12px var(--num);color:var(--muted)}
+.inbrief{font-size:15px;line-height:1.45;margin:0}
+.also{margin-top:22px}
+.cols{display:grid;grid-template-columns:1fr;gap:0 24px}
+@media (min-width:620px){.cols{grid-template-columns:1fr 1fr}}
+@media (min-width:900px){.cols{grid-template-columns:1fr 1fr 1fr}}
+.story{border-top:1px solid var(--rule);padding:10px 0 14px}
+.story h4{font:700 20px/1.2 var(--head);margin:4px 0 6px}
+.story p{margin:0 0 6px;font-size:15.5px}
+.meta{font:11px var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap}
+.imp{font-weight:700}.imp.r{color:var(--red)}.imp.a{color:var(--amber)}.imp.g{color:var(--green)}
+.conf.Low{color:var(--red);font-weight:700}
+.src{font:12px/1.4 var(--sans);color:var(--muted)}.caveat{font:italic 13px var(--body);color:var(--amber)}
+footer{margin-top:26px;border-top:3px double var(--rule);padding-top:8px;font:12.5px/1.5 var(--sans);color:var(--muted)}footer p{margin:6px 0}
+.routes{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--hair);padding:5px 0;font:12px var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.routes a{color:var(--ink);font-weight:700;text-decoration:none;margin-left:10px}.routes button{font:700 12px var(--sans);background:none;color:var(--ink);border:1px solid var(--hair);border-radius:2px;padding:2px 8px;margin-left:4px;cursor:pointer}
+.briefing{border:2px solid var(--rule);padding:12px 14px;margin-top:14px;display:grid;grid-template-columns:1fr;gap:6px 26px}
+@media (min-width:700px){.briefing{grid-template-columns:1.3fr 1fr}}
+.briefing h3{grid-column:1/-1;font:700 12px var(--sans);text-transform:uppercase;letter-spacing:.1em;margin:0;color:var(--accent)}
+.briefing ol{margin:0;padding-left:1.3em;font-size:16px;line-height:1.45}.briefing li{margin-bottom:5px}
+.briefing dl{margin:0;font-size:15px;line-height:1.4}.briefing dt{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-top:6px}.briefing dt:first-child{margin-top:0}.briefing dd{margin:1px 0 0}
+.status{font:700 10px var(--sans);text-transform:uppercase;letter-spacing:.08em;border:1px solid currentColor;padding:0 4px;border-radius:2px}
+.status.n{color:var(--accent)}.status.o{color:var(--red)}.status.d{color:var(--amber)}.status.q{color:var(--muted)}
+.note{border-left:3px solid var(--hair);padding:2px 0 2px 10px;margin:6px 0 8px;font-size:14px;line-height:1.4}
+.note b{font:700 10.5px var(--sans);text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-right:4px}.note p{margin:0 0 4px;font-size:14px}
+.explain p,.inv li{font-size:14.5px;line-height:1.45}.explain h4{font:700 17px/1.25 var(--head);margin:0 0 4px}.inv{margin:0;padding-left:1.1em}.inv li{margin-bottom:6px}
+.corr{font:13px var(--sans);border-top:1px solid var(--hair);padding-top:6px;color:var(--muted)}
+.arch{display:flex;flex-wrap:wrap;gap:4px 14px;font:12px var(--num)}
+</style></head><body><main>
+<div class="ears"><span>No. 43</span><span>BTC · ZEC · Markets</span></div>
+<header class="mast"><h1>The Cryptonaire Post</h1><div class="motto">All the market news that matters, three editions a day</div></header>
+<div class="dateline"><span>Monday 21 December 2026</span><span>Afternoon edition · 16:31 UK</span><span>Mood: <span class="mood risk-off">risk-off</span></span></div>
+<div class="markets"><span id="BTCUSDT"><b>BTC</b><span>…</span> <i></i></span><span id="ZECUSDT"><b>ZEC</b><span>…</span> <i></i></span><span style="color:var(--muted)">live US$</span></div>
+<nav class="routes"><span>Read:<a href="#briefing">1 min</a><a href="#lead">5 min</a><a href="#stories">Full edition</a></span><span>Text <button id="zout" type="button" aria-label="Smaller text">A−</button><button id="zin" type="button" aria-label="Larger text">A+</button></span></nav>
+<section class="briefing" id="briefing"><h3>The 60-second briefing</h3><ol><li>Bitcoin fell below $45,000 as the US session began, touching $44,569 on Kraken around 14:30 UK, its lowest since Friday, and was near $45,100 at 16:30 UK while US stock futures pointed higher.</li><li>Strategy bought 1,500 BTC last week at an average $45,551, tripling its previous weekly purchase and lifting its holdings to 855,000 BTC, according to an SEC filing reported by Cointelegraph.</li><li>Bitwise said Polymarket odds of a quantum-resistant bitcoin upgrade activating by the end of 2027 hit a record 60%, up from about one in three a week earlier, Bitcoin Magazine reported.</li></ol><dl><dt>What changed</dt><dd>Weaker again. The morning edition asked whether bitcoin would hold the overnight $45,162 low; it did not, slipping about $570 further at the US open before steadying near $45,100. ZEC fell harder, from about $655 to $623. Stocks and crypto continue to move in opposite directions.</dd><dt>Biggest open question</dt><dd>Can bitcoin hold above Friday&#x27;s $43,774 low through a thin Christmas week with $9.5 billion of options expiring on Christmas Day?</dd><dt>Next to watch</dt><dd>Monday&#x27;s US spot ETF flows on Tuesday morning UK, then US GDP and November PCE inflation on Wednesday at 13:30 UK.</dd></dl></section>
+<div class="front">
+<article class="lead" id="lead"><div class="kicker">The lead</div><h2>Bitcoin slips under $45,000 as Wall Street looks for Santa rally</h2><p class="stand">The world&#x27;s largest cryptocurrency broke below Sunday night&#x27;s low at the US open, even as stock futures rose and Strategy tripled its weekly purchase.</p>
+<div class="byline"><span>By the Cryptonaire desk (Claude) · 21 Dec 2026</span><button class="listen" id="listen" type="button">▶ Listen</button></div>
+<div class="copy"><p>Bitcoin fell below $45,000 on Monday afternoon, touching $44,569 on Kraken around 14:30 UK as US markets opened, before recovering to about $45,100 by 16:30 UK. That left it roughly 2.8% below the weekly close of $46,400.</p><p>The drop extended a slide that began on Sunday afternoon after a weekend high near $47,440, Bitcoin Magazine reported. Long bets were forced out along the way: OKX recorded about $14.4 million of long liquidations against $5.3 million of shorts from Sunday morning US time to Monday morning, the outlet said.</p><p>The weakness came as US stock futures rose at the start of a holiday-shortened week, with the S&amp;P 500 and Nasdaq 100 both up 1.5% on Friday, according to Cointelegraph. US spot bitcoin ETFs lost about $902 million last week, citing SoSoValue data, although Friday brought a small $12.6 million inflow that ended a six-day run of withdrawals.</p><p>Buyers were not absent. Strategy disclosed in an SEC filing that it bought 1,500 BTC at an average $45,551, raising its holdings to 855,000 BTC, Cointelegraph reported. CoinDesk noted bitcoin is now on course for its first-ever back-to-back annual loss, down nearly 50% from last December.</p><p>Traders now look to Wednesday&#x27;s US GDP and November PCE inflation data, with CME FedWatch pricing about an 83% chance of a Federal Reserve rate rise on 27 January, and to Friday&#x27;s quarterly options expiry.</p></div></article>
+<aside class="side"><h3>In brief</h3><p class="inbrief">Bitcoin dipped below $45,000 at the US open and ZEC fell to $623, even as stock futures rose. Strategy tripled its weekly buy to 1,500 BTC, and quantum-upgrade odds hit a record.</p>
+<h3>The week ahead</h3><ul class="diary"><li><span class="when">Tue 22 Dec morning UK</span>🟢 US spot bitcoin ETF flows for Monday 21 December</li><li><span class="when">Wed 23 Dec 13:30 UK</span>🟠 US Q3 GDP (third estimate) and November PCE inflation</li><li><span class="when">Thu 24 Dec</span>🟢 Early closes in US and UK markets for Christmas Eve</li><li><span class="when">Fri 25 Dec</span>🟢 US and UK markets closed for Christmas</li><li><span class="when">Fri 25 Dec 08:00 UK</span>🔴 Quarterly BTC options and futures expiry (about $9.5 billion on Deribit)</li></ul><h3>One thing explained</h3><div class="explain"><h4>Why a buyer&#x27;s average cost matters</h4><p>Strategy has paid an average of $75,340 for its bitcoin, well above today&#x27;s price near $45,000. That means its holdings are worth less than it paid, a paper loss of roughly 40%.</p><p>Markets watch this because large holders sitting on losses have less room to raise money cheaply, and their shares (MSTR is down 63% this year, CoinDesk said) can trade below the value of the coins they own. It does not force any selling on its own.</p></div><h3>What we are investigating</h3><ul class="inv"><li>Did Monday&#x27;s dip bring fresh ETF outflows? Tuesday morning&#x27;s SoSoValue and Farside figures for 21 December will show.</li><li>Why did ZEC fall twice as far as bitcoin today? Exchange flows or a Zcash-specific story would explain it; none found so far.</li><li>Bitcoin Core 30.6 was published on GitHub this afternoon; we could not open the release notes to check for security fixes and will check next edition.</li></ul></aside>
+</div>
+<p id="spoken" hidden>Cryptonaire Post, afternoon edition. Bitcoin slipped below forty-five thousand dollars as the US market opened, touching about forty-four thousand six hundred around half past two UK time, and was near forty-five thousand one hundred at half past four. Zcash fell harder, to about six hundred and twenty-three dollars. Stocks were heading the other way, with futures higher at the start of Christmas week. Strategy said it bought fifteen hundred bitcoin last week, triple its previous purchase. Bitwise said betting odds on a quantum-resistant bitcoin upgrade by the end of 2027 hit a record sixty percent. Next: ETF flows on Tuesday morning, then US inflation data on Wednesday at half past one. Information only, not advice.</p>
+<section class="also" id="stories"><h3 class="sec">Also in today's edition, ranked</h3><div class="cols"><article class="story"><div class="meta"><span class="kicker">Bitcoin Desk</span><span class="status d">Developing</span><span class="imp a">🟠 Worth knowing</span>
+<span class="conf High">High confidence</span><span>21 Dec</span></div>
+<h4>Bitcoin breaks below $45,000 at the US open</h4><p>The morning&#x27;s $45,162 low gave way: bitcoin hit $44,569 on Kraken around 14:30 UK and was near $45,100 at 16:30 UK, about 2.8% below the weekly close. Bitcoin Magazine put the move down to a faded weekend rally and forced selling of longs (about $14.4 million on OKX), and named Friday&#x27;s $43,774 low as the next level.</p><p class="caveat">Exchange lows differ slightly: Bitcoin Magazine&#x27;s index showed $44,824, Kraken printed $44,569.</p><div class="note"><p><b>Our read · swing</b>Thin holiday liquidity and steady ETF selling are letting small amounts of selling move price, while stocks rally without it.</p><p><b>Another explanation</b>This is ordinary chop inside the $43,800 to $47,400 range of the past week, with no new information behind it.</p><p><b>What would change this</b>A clean break of Friday&#x27;s $43,774 low, or a return of ETF inflows, would change the picture.</p></div><div class="src">Sources: <a href="https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-45000-weekend" rel="noopener">Bitcoin Magazine</a> · <a href="https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows" rel="noopener">Cointelegraph</a></div></article><article class="story"><div class="meta"><span class="kicker">ETFs and Institutions</span><span class="status n">New</span><span class="imp a">🟠 Worth knowing</span>
+<span class="conf High">High confidence</span><span>21 Dec</span></div>
+<h4>Strategy triples weekly buy to 1,500 BTC</h4><p>Strategy bought 1,500 BTC for $68.3 million at an average $45,551, taking holdings to 855,000 BTC at an average cost of $75,340, per an SEC filing. It raised $629.5 million from stock sales but put most into buying back preferred shares and cash; Strive added 40 BTC to reach 44,350.</p><div class="note"><p><b>Our read · longer</b>A small but steady corporate bid near current prices, though tiny next to last week&#x27;s $902 million of ETF outflows.</p><p><b>Another explanation</b>Holding back most of the money raised as cash suggests Strategy is shoring up its balance sheet rather than stepping up buying.</p><p><b>What would change this</b>Larger weekly purchases, or any sign of Strategy selling coins, would matter more.</p></div><div class="src">Sources: <a href="https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million" rel="noopener">Cointelegraph</a> · <a href="https://bitcoinmagazine.com/news/strive-asst-buys-40-bitcoin-for-million" rel="noopener">Bitcoin Magazine</a></div></article><article class="story"><div class="meta"><span class="kicker">Zcash Desk</span><span class="status d">Developing</span><span class="imp a">🟠 Worth knowing</span>
+<span class="conf High">High confidence</span><span>21 Dec</span></div>
+<h4>ZEC drops to $623, down 5% since the morning</h4><p>ZEC fell from about $655 at the morning edition to a low of $617.84 on Kraken and was near $623 at 16:30 UK, about 6.6% below Sunday&#x27;s open. No ZEC-specific news explains it; it fell roughly twice as far as bitcoin.</p><div class="src">Sources: <a href="https://www.kraken.com/prices/zcash" rel="noopener">Kraken</a></div></article><article class="story"><div class="meta"><span class="kicker">The Big Picture</span><span class="status n">New</span><span class="imp a">🟠 Worth knowing</span>
+<span class="conf Medium">Medium confidence</span><span>21 Dec</span></div>
+<h4>Stocks eye Santa rally as January Fed rise is priced in</h4><p>US stock futures rose on Monday after the S&amp;P 500 and Nasdaq 100 gained 1.5% on Friday, while CME FedWatch put the chance of a quarter-point Fed rise on 27 January at about 83%, Cointelegraph reported. Oil rose further on Middle East attacks, Yahoo Finance said, and Wednesday&#x27;s PCE data is expected to show core inflation edging up to 3.4%.</p><div class="src">Sources: <a href="https://finance.yahoo.com/markets/article/stock-market-today-dow-sp-500-nasdaq-edge-higher-to-kick-off-shortened-christmas-trading-week-090000428.html" rel="noopener">Yahoo Finance</a> · <a href="https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows" rel="noopener">Cointelegraph</a></div></article><article class="story"><div class="meta"><span class="kicker">Protocol and Development</span><span class="status d">Developing</span><span class="imp g">🟢 Background</span>
+<span class="conf Medium">Medium confidence</span><span>21 Dec</span></div>
+<h4>Quantum-upgrade odds hit a record 60% for 2027</h4><p>Bitwise said Polymarket odds of a quantum-resistant bitcoin upgrade activating by the end of 2027 reached 60%, from about a third a week ago, after the slimmer Hashstone proposal and a revised Waystone plan. It said progress should gradually remove the quantum risk premium weighing on bitcoin since November.</p><div class="src">Sources: <a href="https://bitcoinmagazine.com/news/bitwise-says-quantum-progress-lifts-odds" rel="noopener">Bitcoin Magazine</a></div></article><article class="story"><div class="meta"><span class="kicker">Policy</span><span class="status n">New</span><span class="imp g">🟢 Background</span>
+<span class="conf Medium">Medium confidence</span><span>21 Dec</span></div>
+<h4>Hong Kong orders crypto brokers to halt withdrawals without safeguards</h4><p>The SFC told licensed brokers to stop digital asset withdrawals unless they can prove controls that stop unauthorised transfers, after reviewing four incidents of client losses, Cointelegraph reported. A sign that regulators are tightening custody rules after a year of hacks.</p><div class="src">Sources: <a href="https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards" rel="noopener">Cointelegraph</a></div></article></div></section>
+<footer><p>Written and ranked by Claude from public sources. Confidence: <b>High</b> means a primary source or 2+ independent outlets agree, <b>Medium</b> means one reputable outlet, <b>Low</b> means unconfirmed. Prices in stories are as reported; the market strip is live from Binance.</p>
+<p><b>Information only, not financial advice or a buy/sell signal.</b></p>
+<p>Back issues:</p><div class="arch"><a href="../b/2026-12-21-1631.html">21 Dec 16:31</a><a href="../b/2026-12-21-0631.html">21 Dec 06:31</a><a href="../b/2026-12-20-2131.html">20 Dec 21:31</a><a href="../b/2026-12-20-1631.html">20 Dec 16:31</a><a href="../b/2026-12-20-0631.html">20 Dec 06:31</a><a href="../b/2026-12-19-2131.html">19 Dec 21:31</a><a href="../b/2026-12-19-1631.html">19 Dec 16:31</a><a href="../b/2026-12-19-0631.html">19 Dec 06:31</a><a href="../b/2026-12-18-2131.html">18 Dec 21:31</a><a href="../b/2026-12-18-1631.html">18 Dec 16:31</a><a href="../b/2026-12-18-0631.html">18 Dec 06:31</a><a href="../b/2026-12-17-2131.html">17 Dec 21:31</a><a href="../b/2026-12-17-1631.html">17 Dec 16:31</a><a href="../b/2026-12-17-0631.html">17 Dec 06:31</a><a href="../b/2026-12-16-2131.html">16 Dec 21:31</a><a href="../b/2026-12-16-1631.html">16 Dec 16:31</a><a href="../b/2026-12-16-0631.html">16 Dec 06:31</a><a href="../b/2026-12-15-2131.html">15 Dec 21:31</a><a href="../b/2026-12-15-1631.html">15 Dec 16:31</a><a href="../b/2026-12-15-0631.html">15 Dec 06:31</a><a href="../b/2026-12-14-2131.html">14 Dec 21:31</a><a href="../b/2026-12-14-1631.html">14 Dec 16:31</a><a href="../b/2026-12-14-0631.html">14 Dec 06:31</a><a href="../b/2026-12-13-2131.html">13 Dec 21:31</a><a href="../b/2026-12-13-1631.html">13 Dec 16:31</a><a href="../b/2026-12-13-0631.html">13 Dec 06:31</a><a href="../b/2026-12-12-2131.html">12 Dec 21:31</a><a href="../b/2026-12-12-1631.html">12 Dec 16:31</a><a href="../b/2026-12-12-0631.html">12 Dec 06:31</a><a href="../b/2026-12-11-2131.html">11 Dec 21:31</a><a href="../b/2026-12-11-1631.html">11 Dec 16:31</a><a href="../b/2026-12-11-0631.html">11 Dec 06:31</a><a href="../b/2026-12-10-2131.html">10 Dec 21:31</a><a href="../b/2026-12-10-1631.html">10 Dec 16:31</a><a href="../b/2026-12-10-0631.html">10 Dec 06:31</a><a href="../b/2026-12-09-2131.html">9 Dec 21:31</a><a href="../b/2026-12-09-1631.html">9 Dec 16:31</a><a href="../b/2026-12-09-0631.html">9 Dec 06:31</a><a href="../b/2026-12-08-2131.html">8 Dec 21:31</a><a href="../b/2026-12-08-1631.html">8 Dec 16:31</a><a href="../b/2026-12-08-0631.html">8 Dec 06:31</a><a href="../b/2026-12-07-2131.html">7 Dec 21:31</a><a href="../b/2026-12-07-1631.html">7 Dec 16:31</a><a href="../b/2026-12-07-0631.html">7 Dec 06:31</a><a href="../b/2026-12-06-2131.html">6 Dec 21:31</a></div>
+<p><a href="https://astralis-arch.github.io/cryptonaire-calendar/news/feed.xml">RSS feed</a> · <a href="https://astralis-arch.github.io/cryptonaire-calendar/news/brief.txt">Spoken text</a></p></footer>
+</main><script>
+const fmt=(n,d)=>n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+async function prices(){
+  try{
+    const r=await fetch('https://data-api.binance.vision/api/v3/ticker/24hr?symbols=%5B%22BTCUSDT%22,%22ZECUSDT%22%5D',{cache:'no-store'});
+    for(const t of await r.json()){
+      const el=document.getElementById(t.symbol);if(!el)continue;
+      const p=+t.lastPrice,c=+t.priceChangePercent;
+      el.querySelector('span').textContent='$'+fmt(p,p>=10000?0:2);
+      const i=el.querySelector('i');i.textContent=(c>=0?'▲ +':'▼ ')+c.toFixed(1)+'%';i.className=c>=0?'up':'down';
+    }
+  }catch(e){document.querySelectorAll('.markets i').forEach(i=>{i.textContent='offline';i.previousElementSibling.textContent='—'})}
+}
+prices();setInterval(prices,60000);
+const m=document.querySelector('main');let z=1;try{z=+localStorage.getItem('postZoom')||1}catch(e){}
+const zoom=d=>{z=Math.min(1.5,Math.max(.85,+(z+d).toFixed(2)));m.style.zoom=z;try{localStorage.setItem('postZoom',z)}catch(e){}};zoom(0);
+document.getElementById('zin')?.addEventListener('click',()=>zoom(.1));document.getElementById('zout')?.addEventListener('click',()=>zoom(-.1));
+const btn=document.getElementById('listen');
+btn&&btn.addEventListener('click',()=>{
+  const s=window.speechSynthesis;if(!s)return;
+  if(s.speaking){s.cancel();btn.textContent='▶ Listen';return}
+  const u=new SpeechSynthesisUtterance(document.getElementById('spoken').textContent);
+  const v=s.getVoices().find(v=>v.lang==='en-GB');if(v)u.voice=v;u.lang='en-GB';
+  u.onend=()=>btn.textContent='▶ Listen';btn.textContent='■ Stop';s.speak(u);
+});
+</script></body></html>

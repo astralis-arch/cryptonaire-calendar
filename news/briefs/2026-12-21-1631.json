@@ -1,0 +1,103 @@
+{
+  "generated": "2026-12-21T16:31:00Z",
+  "mood": "risk-off",
+  "briefing": {
+    "developments": [
+      "Bitcoin fell below $45,000 as the US session began, touching $44,569 on Kraken around 14:30 UK, its lowest since Friday, and was near $45,100 at 16:30 UK while US stock futures pointed higher.",
+      "Strategy bought 1,500 BTC last week at an average $45,551, tripling its previous weekly purchase and lifting its holdings to 855,000 BTC, according to an SEC filing reported by Cointelegraph.",
+      "Bitwise said Polymarket odds of a quantum-resistant bitcoin upgrade activating by the end of 2027 hit a record 60%, up from about one in three a week earlier, Bitcoin Magazine reported."
+    ],
+    "changed": "Weaker again. The morning edition asked whether bitcoin would hold the overnight $45,162 low; it did not, slipping about $570 further at the US open before steadying near $45,100. ZEC fell harder, from about $655 to $623. Stocks and crypto continue to move in opposite directions.",
+    "question": "Can bitcoin hold above Friday's $43,774 low through a thin Christmas week with $9.5 billion of options expiring on Christmas Day?",
+    "watch": "Monday's US spot ETF flows on Tuesday morning UK, then US GDP and November PCE inflation on Wednesday at 13:30 UK."
+  },
+  "lead": {
+    "headline": "Bitcoin slips under $45,000 as Wall Street looks for Santa rally",
+    "standfirst": "The world's largest cryptocurrency broke below Sunday night's low at the US open, even as stock futures rose and Strategy tripled its weekly purchase.",
+    "body": [
+      "Bitcoin fell below $45,000 on Monday afternoon, touching $44,569 on Kraken around 14:30 UK as US markets opened, before recovering to about $45,100 by 16:30 UK. That left it roughly 2.8% below the weekly close of $46,400.",
+      "The drop extended a slide that began on Sunday afternoon after a weekend high near $47,440, Bitcoin Magazine reported. Long bets were forced out along the way: OKX recorded about $14.4 million of long liquidations against $5.3 million of shorts from Sunday morning US time to Monday morning, the outlet said.",
+      "The weakness came as US stock futures rose at the start of a holiday-shortened week, with the S&P 500 and Nasdaq 100 both up 1.5% on Friday, according to Cointelegraph. US spot bitcoin ETFs lost about $902 million last week, citing SoSoValue data, although Friday brought a small $12.6 million inflow that ended a six-day run of withdrawals.",
+      "Buyers were not absent. Strategy disclosed in an SEC filing that it bought 1,500 BTC at an average $45,551, raising its holdings to 855,000 BTC, Cointelegraph reported. CoinDesk noted bitcoin is now on course for its first-ever back-to-back annual loss, down nearly 50% from last December.",
+      "Traders now look to Wednesday's US GDP and November PCE inflation data, with CME FedWatch pricing about an 83% chance of a Federal Reserve rate rise on 27 January, and to Friday's quarterly options expiry."
+    ]
+  },
+  "headline": "Bitcoin dipped below $45,000 at the US open and ZEC fell to $623, even as stock futures rose. Strategy tripled its weekly buy to 1,500 BTC, and quantum-upgrade odds hit a record.",
+  "spoken": "Cryptonaire Post, afternoon edition. Bitcoin slipped below forty-five thousand dollars as the US market opened, touching about forty-four thousand six hundred around half past two UK time, and was near forty-five thousand one hundred at half past four. Zcash fell harder, to about six hundred and twenty-three dollars. Stocks were heading the other way, with futures higher at the start of Christmas week. Strategy said it bought fifteen hundred bitcoin last week, triple its previous purchase. Bitwise said betting odds on a quantum-resistant bitcoin upgrade by the end of 2027 hit a record sixty percent. Next: ETF flows on Tuesday morning, then US inflation data on Wednesday at half past one. Information only, not advice.",
+  "stories": [
+    {
+      "section": "BTC", "impact": "🟠", "confidence": "High", "date": "2026-12-21", "status": "Developing",
+      "title": "Bitcoin breaks below $45,000 at the US open",
+      "why": "The morning's $45,162 low gave way: bitcoin hit $44,569 on Kraken around 14:30 UK and was near $45,100 at 16:30 UK, about 2.8% below the weekly close. Bitcoin Magazine put the move down to a faded weekend rally and forced selling of longs (about $14.4 million on OKX), and named Friday's $43,774 low as the next level.",
+      "caveat": "Exchange lows differ slightly: Bitcoin Magazine's index showed $44,824, Kraken printed $44,569.",
+      "note": {"horizon": "swing", "read": "Thin holiday liquidity and steady ETF selling are letting small amounts of selling move price, while stocks rally without it.", "alt": "This is ordinary chop inside the $43,800 to $47,400 range of the past week, with no new information behind it.", "change": "A clean break of Friday's $43,774 low, or a return of ETF inflows, would change the picture."},
+      "sources": [
+        {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-45000-weekend"},
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows"}
+      ]
+    },
+    {
+      "section": "ETFs", "impact": "🟠", "confidence": "High", "date": "2026-12-21", "status": "New",
+      "title": "Strategy triples weekly buy to 1,500 BTC",
+      "why": "Strategy bought 1,500 BTC for $68.3 million at an average $45,551, taking holdings to 855,000 BTC at an average cost of $75,340, per an SEC filing. It raised $629.5 million from stock sales but put most into buying back preferred shares and cash; Strive added 40 BTC to reach 44,350.",
+      "note": {"horizon": "longer", "read": "A small but steady corporate bid near current prices, though tiny next to last week's $902 million of ETF outflows.", "alt": "Holding back most of the money raised as cash suggests Strategy is shoring up its balance sheet rather than stepping up buying.", "change": "Larger weekly purchases, or any sign of Strategy selling coins, would matter more."},
+      "sources": [
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million"},
+        {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/news/strive-asst-buys-40-bitcoin-for-million"}
+      ]
+    },
+    {
+      "section": "ZEC", "impact": "🟠", "confidence": "High", "date": "2026-12-21", "status": "Developing",
+      "title": "ZEC drops to $623, down 5% since the morning",
+      "why": "ZEC fell from about $655 at the morning edition to a low of $617.84 on Kraken and was near $623 at 16:30 UK, about 6.6% below Sunday's open. No ZEC-specific news explains it; it fell roughly twice as far as bitcoin.",
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"}
+      ]
+    },
+    {
+      "section": "Macro", "impact": "🟠", "confidence": "Medium", "date": "2026-12-21", "status": "New",
+      "title": "Stocks eye Santa rally as January Fed rise is priced in",
+      "why": "US stock futures rose on Monday after the S&P 500 and Nasdaq 100 gained 1.5% on Friday, while CME FedWatch put the chance of a quarter-point Fed rise on 27 January at about 83%, Cointelegraph reported. Oil rose further on Middle East attacks, Yahoo Finance said, and Wednesday's PCE data is expected to show core inflation edging up to 3.4%.",
+      "sources": [
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/article/stock-market-today-dow-sp-500-nasdaq-edge-higher-to-kick-off-shortened-christmas-trading-week-090000428.html"},
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows"}
+      ]
+    },
+    {
+      "section": "Protocol", "impact": "🟢", "confidence": "Medium", "date": "2026-12-21", "status": "Developing",
+      "title": "Quantum-upgrade odds hit a record 60% for 2027",
+      "why": "Bitwise said Polymarket odds of a quantum-resistant bitcoin upgrade activating by the end of 2027 reached 60%, from about a third a week ago, after the slimmer Hashstone proposal and a revised Waystone plan. It said progress should gradually remove the quantum risk premium weighing on bitcoin since November.",
+      "sources": [
+        {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/news/bitwise-says-quantum-progress-lifts-odds"}
+      ]
+    },
+    {
+      "section": "Policy", "impact": "🟢", "confidence": "Medium", "date": "2026-12-21", "status": "New",
+      "title": "Hong Kong orders crypto brokers to halt withdrawals without safeguards",
+      "why": "The SFC told licensed brokers to stop digital asset withdrawals unless they can prove controls that stop unauthorised transfers, after reviewing four incidents of client losses, Cointelegraph reported. A sign that regulators are tightening custody rules after a year of hacks.",
+      "sources": [
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards"}
+      ]
+    }
+  ],
+  "explained": {
+    "title": "Why a buyer's average cost matters",
+    "body": [
+      "Strategy has paid an average of $75,340 for its bitcoin, well above today's price near $45,000. That means its holdings are worth less than it paid, a paper loss of roughly 40%.",
+      "Markets watch this because large holders sitting on losses have less room to raise money cheaply, and their shares (MSTR is down 63% this year, CoinDesk said) can trade below the value of the coins they own. It does not force any selling on its own."
+    ]
+  },
+  "investigating": [
+    "Did Monday's dip bring fresh ETF outflows? Tuesday morning's SoSoValue and Farside figures for 21 December will show.",
+    "Why did ZEC fall twice as far as bitcoin today? Exchange flows or a Zcash-specific story would explain it; none found so far.",
+    "Bitcoin Core 30.6 was published on GitHub this afternoon; we could not open the release notes to check for security fixes and will check next edition."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Tue 22 Dec morning UK", "impact": "🟢", "what": "US spot bitcoin ETF flows for Monday 21 December"},
+    {"when": "Wed 23 Dec 13:30 UK", "impact": "🟠", "what": "US Q3 GDP (third estimate) and November PCE inflation"},
+    {"when": "Thu 24 Dec", "impact": "🟢", "what": "Early closes in US and UK markets for Christmas Eve"},
+    {"when": "Fri 25 Dec", "impact": "🟢", "what": "US and UK markets closed for Christmas"},
+    {"when": "Fri 25 Dec 08:00 UK", "impact": "🔴", "what": "Quarterly BTC options and futures expiry (about $9.5 billion on Deribit)"}
+  ]
+}

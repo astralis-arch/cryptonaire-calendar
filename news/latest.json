@@ -1,48 +1,112 @@
 {
- "generated": "2026-12-21T06:31:00Z",
+ "generated": "2026-12-21T16:31:00Z",
  "mood": "risk-off",
  "briefing": {
   "developments": [
-   "Bitcoin closed the week near $46,400 at midnight UK, then slid to $45,162 on Kraken around 04:00 UK before recovering to about $45,975 by 06:30 UK, roughly 1.4% below last night's edition.",
-   "The amount of bitcoin sitting at addresses with exposed public keys fell by about 1.56 million BTC in a month to 5.61 million, the largest 30-day drop on record, CoinDesk reported citing Glassnode, as Binance and Upbit moved coins to fresh wallets.",
-   "The US Senate confirmed two SEC and two CFTC commissioners, including one Democrat at each agency, in a 50-47 package vote early on Sunday, CoinDesk reported."
+   "Bitcoin fell below $45,000 as the US session began, touching $44,569 on Kraken around 14:30 UK, its lowest since Friday, and was near $45,100 at 16:30 UK while US stock futures pointed higher.",
+   "Strategy bought 1,500 BTC last week at an average $45,551, tripling its previous weekly purchase and lifting its holdings to 855,000 BTC, according to an SEC filing reported by Cointelegraph.",
+   "Bitwise said Polymarket odds of a quantum-resistant bitcoin upgrade activating by the end of 2027 hit a record 60%, up from about one in three a week earlier, Bitcoin Magazine reported."
   ],
-  "changed": "The picture has turned a little weaker overnight. Bitcoin broke below Sunday afternoon's $45,900 low in thin Asia trade and ZEC fell to about $650, though both bounced from their lows. The quantum debate continued, with the focus moving from rival upgrade designs to how much bitcoin is actually exposed.",
-  "question": "Does bitcoin hold above the overnight $45,162 low as Europe and then the US open, or was the dip the start of a move back towards the early-December lows near $41,000?",
-  "watch": "The US open at 14:30 UK today, then Monday's US spot ETF flows on Tuesday morning UK."
+  "changed": "Weaker again. The morning edition asked whether bitcoin would hold the overnight $45,162 low; it did not, slipping about $570 further at the US open before steadying near $45,100. ZEC fell harder, from about $655 to $623. Stocks and crypto continue to move in opposite directions.",
+  "question": "Can bitcoin hold above Friday's $43,774 low through a thin Christmas week with $9.5 billion of options expiring on Christmas Day?",
+  "watch": "Monday's US spot ETF flows on Tuesday morning UK, then US GDP and November PCE inflation on Wednesday at 13:30 UK."
  },
  "lead": {
-  "headline": "Bitcoin dips to $45,160 in thin overnight trade",
-  "standfirst": "The world's biggest cryptocurrency closed the week near $46,400 and then slipped below Sunday's low during the Asian session, before recovering some ground. Data showed big exchanges have sharply cut the amount of bitcoin exposed to a future quantum attack.",
+  "headline": "Bitcoin slips under $45,000 as Wall Street looks for Santa rally",
+  "standfirst": "The world's largest cryptocurrency broke below Sunday night's low at the US open, even as stock futures rose and Strategy tripled its weekly purchase.",
   "body": [
-   "Bitcoin fell to $45,161.80 around 04:00 UK on Monday, according to Kraken's hourly data, below the $45,900 low set during Sunday afternoon's whipsaw. It recovered to about $45,975 by 06:30 UK, roughly 1.4% below the level at the time of Sunday evening's edition.",
-   "The weekly candle closed near $46,400 at midnight UK, Kraken data showed. No single news trigger for the overnight slide has emerged, and trade was thin ahead of the Christmas week.",
-   "ZEC followed bitcoin lower. It touched $650.19 shortly after 06:00 UK and was near $655 at 06:30 UK, about 2.4% below Sunday evening, according to Kraken.",
-   "Away from price, the amount of bitcoin held at addresses whose public keys are already visible on the blockchain fell by about 1.56 million BTC in a month to 5.61 million, CoinDesk reported, citing Glassnode. That was the largest 30-day drop on record, driven mainly by Binance and Upbit moving coins to new wallets. Strategy's Michael Saylor argued in an essay that any quantum-resistant upgrade should be optional, Cointelegraph reported.",
-   "In Washington, the Senate confirmed two new commissioners each to the SEC and the CFTC before adjourning until 2027, CoinDesk reported. The week's main scheduled data, US GDP and PCE inflation, arrives on Wednesday at 13:30 UK, ahead of Friday's quarterly bitcoin options expiry at 08:00 UK."
+   "Bitcoin fell below $45,000 on Monday afternoon, touching $44,569 on Kraken around 14:30 UK as US markets opened, before recovering to about $45,100 by 16:30 UK. That left it roughly 2.8% below the weekly close of $46,400.",
+   "The drop extended a slide that began on Sunday afternoon after a weekend high near $47,440, Bitcoin Magazine reported. Long bets were forced out along the way: OKX recorded about $14.4 million of long liquidations against $5.3 million of shorts from Sunday morning US time to Monday morning, the outlet said.",
+   "The weakness came as US stock futures rose at the start of a holiday-shortened week, with the S&P 500 and Nasdaq 100 both up 1.5% on Friday, according to Cointelegraph. US spot bitcoin ETFs lost about $902 million last week, citing SoSoValue data, although Friday brought a small $12.6 million inflow that ended a six-day run of withdrawals.",
+   "Buyers were not absent. Strategy disclosed in an SEC filing that it bought 1,500 BTC at an average $45,551, raising its holdings to 855,000 BTC, Cointelegraph reported. CoinDesk noted bitcoin is now on course for its first-ever back-to-back annual loss, down nearly 50% from last December.",
+   "Traders now look to Wednesday's US GDP and November PCE inflation data, with CME FedWatch pricing about an 83% chance of a Federal Reserve rate rise on 27 January, and to Friday's quarterly options expiry."
   ]
  },
- "headline": "Bitcoin slid to $45,162 overnight after a weekly close near $46,400 and was about $45,975 at 06:30 UK, with ZEC near $655. Exchanges have cut quantum-exposed bitcoin by 1.56 million BTC in a month, and the Senate filled four SEC and CFTC seats.",
- "spoken": "Cryptonaire Post, morning edition. Bitcoin closed the week near forty-six thousand four hundred dollars, then slipped to about forty-five thousand one hundred and sixty around four this morning, below Sunday's low, before recovering to around forty-six thousand. Zcash fell to about six hundred and fifty dollars. Data showed the amount of bitcoin exposed to a future quantum attack fell by one and a half million coins in a month, as big exchanges moved to new wallets. The US Senate confirmed four new commissioners at the SEC and CFTC. Next, the US open at half past two today, and US growth and inflation data on Wednesday at half past one. Information only, not advice.",
+ "headline": "Bitcoin dipped below $45,000 at the US open and ZEC fell to $623, even as stock futures rose. Strategy tripled its weekly buy to 1,500 BTC, and quantum-upgrade odds hit a record.",
+ "spoken": "Cryptonaire Post, afternoon edition. Bitcoin slipped below forty-five thousand dollars as the US market opened, touching about forty-four thousand six hundred around half past two UK time, and was near forty-five thousand one hundred at half past four. Zcash fell harder, to about six hundred and twenty-three dollars. Stocks were heading the other way, with futures higher at the start of Christmas week. Strategy said it bought fifteen hundred bitcoin last week, triple its previous purchase. Bitwise said betting odds on a quantum-resistant bitcoin upgrade by the end of 2027 hit a record sixty percent. Next: ETF flows on Tuesday morning, then US inflation data on Wednesday at half past one. Information only, not advice.",
  "stories": [
   {
    "section": "BTC",
    "impact": "🟠",
    "confidence": "High",
    "date": "2026-12-21",
-   "status": "Outlook changed",
-   "title": "Bitcoin breaks Sunday's low, dips to $45,162 overnight",
-   "why": "After a weekly close near $46,400 at midnight UK, bitcoin slid to $45,161.80 around 04:00 UK on Kraken, below Sunday afternoon's $45,900 low, and was about $45,975 at 06:30 UK. That ends the range that held through the weekend and puts it about 1.4% below Sunday evening's $46,620.",
+   "status": "Developing",
+   "title": "Bitcoin breaks below $45,000 at the US open",
+   "why": "The morning's $45,162 low gave way: bitcoin hit $44,569 on Kraken around 14:30 UK and was near $45,100 at 16:30 UK, about 2.8% below the weekly close. Bitcoin Magazine put the move down to a faded weekend rally and forced selling of longs (about $14.4 million on OKX), and named Friday's $43,774 low as the next level.",
+   "caveat": "Exchange lows differ slightly: Bitcoin Magazine's index showed $44,824, Kraken printed $44,569.",
    "note": {
     "horizon": "swing",
-    "read": "Breaking the weekend low in thin Asia trade tilts the short-term picture lower, though the quick bounce back towards $46,000 shows buyers stepped in.",
-    "alt": "Holiday-thin liquidity exaggerates small orders, so the dip may be noise that Europe and US trade reverses.",
-    "change": "A sustained move back above $46,950, Sunday evening's high, would undo the break; a fall below $45,162 would extend it."
+    "read": "Thin holiday liquidity and steady ETF selling are letting small amounts of selling move price, while stocks rally without it.",
+    "alt": "This is ordinary chop inside the $43,800 to $47,400 range of the past week, with no new information behind it.",
+    "change": "A clean break of Friday's $43,774 low, or a return of ETF inflows, would change the picture."
    },
    "sources": [
     {
-     "name": "Kraken (BTC/USD market data)",
-     "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60"
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-45000-weekend"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows"
+    }
+   ]
+  },
+  {
+   "section": "ETFs",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-21",
+   "status": "New",
+   "title": "Strategy triples weekly buy to 1,500 BTC",
+   "why": "Strategy bought 1,500 BTC for $68.3 million at an average $45,551, taking holdings to 855,000 BTC at an average cost of $75,340, per an SEC filing. It raised $629.5 million from stock sales but put most into buying back preferred shares and cash; Strive added 40 BTC to reach 44,350.",
+   "note": {
+    "horizon": "longer",
+    "read": "A small but steady corporate bid near current prices, though tiny next to last week's $902 million of ETF outflows.",
+    "alt": "Holding back most of the money raised as cash suggests Strategy is shoring up its balance sheet rather than stepping up buying.",
+    "change": "Larger weekly purchases, or any sign of Strategy selling coins, would matter more."
+   },
+   "sources": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million"
+    },
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/strive-asst-buys-40-bitcoin-for-million"
+    }
+   ]
+  },
+  {
+   "section": "ZEC",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-21",
+   "status": "Developing",
+   "title": "ZEC drops to $623, down 5% since the morning",
+   "why": "ZEC fell from about $655 at the morning edition to a low of $617.84 on Kraken and was near $623 at 16:30 UK, about 6.6% below Sunday's open. No ZEC-specific news explains it; it fell roughly twice as far as bitcoin.",
+   "sources": [
+    {
+     "name": "Kraken",
+     "url": "https://www.kraken.com/prices/zcash"
+    }
+   ]
+  },
+  {
+   "section": "Macro",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2026-12-21",
+   "status": "New",
+   "title": "Stocks eye Santa rally as January Fed rise is priced in",
+   "why": "US stock futures rose on Monday after the S&P 500 and Nasdaq 100 gained 1.5% on Friday, while CME FedWatch put the chance of a quarter-point Fed rise on 27 January at about 83%, Cointelegraph reported. Oil rose further on Middle East attacks, Yahoo Finance said, and Wednesday's PCE data is expected to show core inflation edging up to 3.4%.",
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/stock-market-today-dow-sp-500-nasdaq-edge-higher-to-kick-off-shortened-christmas-trading-week-090000428.html"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows"
     }
    ]
   },
@@ -52,19 +116,12 @@
    "confidence": "Medium",
    "date": "2026-12-21",
    "status": "Developing",
-   "title": "Quantum-exposed bitcoin falls by 1.56 million BTC in a month",
-   "why": "Bitcoin at addresses with visible public keys fell from about 7.17 million to 5.61 million BTC, 27.9% of supply, the largest 30-day drop on record, CoinDesk reported citing Glassnode. Binance moved about 506,400 BTC to new cold wallets and Upbit moved its holdings, cutting the pool a future quantum attacker could target; about 1.86 million BTC, including the earliest mined coins, remains exposed by design.",
-   "caveat": "Chainquery recorded 5.62 million BTC on the same day, close to Glassnode's figure. No quantum attack on bitcoin is possible today.",
-   "note": {
-    "horizon": "longer",
-    "read": "Large custodians acting quietly reduces the scale of the quantum worry that drove early-December's sell-off, without needing any protocol change.",
-    "alt": "Wallet reshuffles by exchanges are housekeeping, and the coins that matter most for the debate, the early and lost ones, have not moved.",
-    "change": "Movement of early-era coins, or a credible claim of quantum progress against elliptic-curve keys, would revive the concern."
-   },
+   "title": "Quantum-upgrade odds hit a record 60% for 2027",
+   "why": "Bitwise said Polymarket odds of a quantum-resistant bitcoin upgrade activating by the end of 2027 reached 60%, from about a third a week ago, after the slimmer Hashstone proposal and a revised Waystone plan. It said progress should gradually remove the quantum risk premium weighing on bitcoin since November.",
    "sources": [
     {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month"
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/bitwise-says-quantum-progress-lifts-odds"
     }
    ]
   },
@@ -72,95 +129,32 @@
    "section": "Policy",
    "impact": "🟢",
    "confidence": "Medium",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "status": "New",
-   "title": "Senate confirms new SEC and CFTC commissioners",
-   "why": "Kristin Johnson and Steven Levine were confirmed to the SEC and Nathan Anonick and Matthew Rowland to the CFTC, in a 103-nomination package passed 50-47 early on Sunday before the Senate adjourned until 2027, CoinDesk reported. The two agencies set US rules on crypto, tokenisation and perpetual futures; the commissioners still have to be sworn in.",
-   "note": {
-    "horizon": "longer",
-    "read": "Fuller commissions, including a Democrat at each, make US crypto rulemaking more balanced and possibly slower next year.",
-    "alt": "With the Senate gone until 2027, the immediate market effect is nil.",
-    "change": "Early statements from the new commissioners on crypto rules would make it relevant sooner."
-   },
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules"
-    }
-   ]
-  },
-  {
-   "section": "ZEC",
-   "impact": "🟢",
-   "confidence": "High",
-   "date": "2026-12-21",
-   "status": "Developing",
-   "title": "ZEC slips to $650 overnight",
-   "why": "ZEC fell from about $671 at Sunday evening's edition to $650.19 shortly after 06:00 UK on Kraken and was near $655 at 06:30 UK, about 2.4% lower. It tracked bitcoin's overnight slide; no ZEC-specific news emerged.",
-   "sources": [
-    {
-     "name": "Kraken (ZEC/USD market data)",
-     "url": "https://api.kraken.com/0/public/OHLC?pair=ZECUSD&interval=60"
-    }
-   ]
-  },
-  {
-   "section": "BTC",
-   "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-21",
-   "status": "Developing",
-   "title": "Saylor argues quantum upgrade should be optional",
-   "why": "Strategy chairman Michael Saylor said in an essay on X there is no case for forcing holders to move coins, opposing the BIP-361 plan to restrict unmigrated coins after five years, Cointelegraph reported. Separately, Adam Back tweeted that he thinks Satoshi will move his coins, CoinDesk reported; none of Satoshi's roughly 1.1 million BTC has moved.",
+   "title": "Hong Kong orders crypto brokers to halt withdrawals without safeguards",
+   "why": "The SFC told licensed brokers to stop digital asset withdrawals unless they can prove controls that stop unauthorised transfers, after reviewing four incidents of client losses, Cointelegraph reported. A sign that regulators are tightening custody rules after a year of hacks.",
    "sources": [
     {
      "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations"
-    }
-   ]
-  },
-  {
-   "section": "DeFi",
-   "impact": "🟢",
-   "confidence": "High",
-   "date": "2026-12-20",
-   "status": "New",
-   "title": "Dogecoin bridge drained of $5 million",
-   "why": "An attacker minted about two septillion unbacked DOGE tokens on the little-known doge.gay bridge's Ethereum and BNB Chain versions and took about $5 million, CoinDesk and The Block reported. Dogecoin's own blockchain was not compromised; it is another reminder that bridges are a weak point.",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge"
-    },
-    {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245"
+     "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards"
     }
    ]
   }
  ],
  "explained": {
-  "title": "Why exposed public keys matter for quantum risk",
+  "title": "Why a buyer's average cost matters",
   "body": [
-   "A bitcoin address normally hides its public key behind a hash until the coins are spent. Some older address types, and addresses that have been reused after spending, show the public key on the blockchain. A large enough quantum computer could in theory work backwards from a public key to the private key.",
-   "That is why moving coins to a fresh, unused address shrinks the exposed pool: the new public key stays hidden until the next spend. It is what Binance and Upbit did this month. Coins whose owners cannot or do not move them, including the earliest mined coins, stay exposed."
+   "Strategy has paid an average of $75,340 for its bitcoin, well above today's price near $45,000. That means its holdings are worth less than it paid, a paper loss of roughly 40%.",
+   "Markets watch this because large holders sitting on losses have less room to raise money cheaply, and their shares (MSTR is down 63% this year, CoinDesk said) can trade below the value of the coins they own. It does not force any selling on its own."
   ]
  },
  "investigating": [
-  "What drove the 04:00 UK slide to $45,162: exchange trade data or liquidation figures for the Asia session would answer it.",
-  "Whether Monday's US spot ETF flows, due Tuesday morning UK, extend Friday's $12.6 million inflow or turn back to outflows."
+  "Did Monday's dip bring fresh ETF outflows? Tuesday morning's SoSoValue and Farside figures for 21 December will show.",
+  "Why did ZEC fall twice as far as bitcoin today? Exchange flows or a Zcash-specific story would explain it; none found so far.",
+  "Bitcoin Core 30.6 was published on GitHub this afternoon; we could not open the release notes to check for security fixes and will check next edition."
  ],
  "corrections": [],
  "ahead": [
-  {
-   "when": "Mon 21 Dec 14:30 UK",
-   "impact": "🟢",
-   "what": "US market open, first session of Christmas week"
-  },
   {
    "when": "Tue 22 Dec morning UK",
    "impact": "🟢",
@@ -184,8 +178,8 @@
   {
    "when": "Fri 25 Dec 08:00 UK",
    "impact": "🔴",
-   "what": "Quarterly BTC options and futures expiry"
+   "what": "Quarterly BTC options and futures expiry (about $9.5 billion on Deribit)"
   }
  ],
- "id": "2026-12-21-0631"
+ "id": "2026-12-21-1631"
 }
