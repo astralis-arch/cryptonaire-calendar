@@ -1,43 +1,43 @@
 {
- "generated": "2026-12-20T21:31:00Z",
- "mood": "calm",
+ "generated": "2026-12-21T06:31:00Z",
+ "mood": "risk-off",
  "briefing": {
   "developments": [
-   "Bitcoin steadied after the afternoon whipsaw, trading between $46,290 and $46,950 on Kraken since 16:30 UK and standing near $46,620 at 21:30 UK, about 0.9% down on the day.",
-   "ZEC dipped to $660.81 around 18:00 UK, briefly reached $683.22 around 20:00 UK, and was about $671 at 21:30 UK, roughly 1.4% down on the day.",
-   "Bitcoin developers argued in public over two rival quantum-resistance proposals, Hashstone and Waystone, The Block reported; neither has a draft finished or an activation date."
+   "Bitcoin closed the week near $46,400 at midnight UK, then slid to $45,162 on Kraken around 04:00 UK before recovering to about $45,975 by 06:30 UK, roughly 1.4% below last night's edition.",
+   "The amount of bitcoin sitting at addresses with exposed public keys fell by about 1.56 million BTC in a month to 5.61 million, the largest 30-day drop on record, CoinDesk reported citing Glassnode, as Binance and Upbit moved coins to fresh wallets.",
+   "The US Senate confirmed two SEC and two CFTC commissioners, including one Democrat at each agency, in a 50-47 package vote early on Sunday, CoinDesk reported."
   ],
-  "changed": "Little has moved since the afternoon edition. Bitcoin is about $200 higher and ZEC about $5 higher, both inside the ranges set by the 13:00 to 14:00 UK whipsaw. US markets were shut for the weekend, so there was no US close to report.",
-  "question": "Does the weekly candle close near $46,600, inside Saturday's range, or does thin overnight trade test this afternoon's $45,900 low first?",
-  "watch": "Bitcoin's weekly candle close at midnight UK tonight, then Asia's Monday open and Monday's US spot ETF flows, published Tuesday morning UK."
+  "changed": "The picture has turned a little weaker overnight. Bitcoin broke below Sunday afternoon's $45,900 low in thin Asia trade and ZEC fell to about $650, though both bounced from their lows. The quantum debate continued, with the focus moving from rival upgrade designs to how much bitcoin is actually exposed.",
+  "question": "Does bitcoin hold above the overnight $45,162 low as Europe and then the US open, or was the dip the start of a move back towards the early-December lows near $41,000?",
+  "watch": "The US open at 14:30 UK today, then Monday's US spot ETF flows on Tuesday morning UK."
  },
  "lead": {
-  "headline": "Bitcoin settles near $46,600 after Sunday whipsaw",
-  "standfirst": "A calm evening followed the sharp swing of early afternoon, leaving bitcoin slightly lower on the day ahead of the weekly close. Developers spent the evening arguing over how to protect the network from quantum computers.",
+  "headline": "Bitcoin dips to $45,160 in thin overnight trade",
+  "standfirst": "The world's biggest cryptocurrency closed the week near $46,400 and then slipped below Sunday's low during the Asian session, before recovering some ground. Data showed big exchanges have sharply cut the amount of bitcoin exposed to a future quantum attack.",
   "body": [
-   "Bitcoin traded in a narrow band between $46,290 and $46,950 on Kraken from 16:30 UK to 21:30 UK, according to the exchange's hourly data, and stood near $46,620 at the time of writing. That left it about 0.9% below its midnight UTC opening price of $47,040.",
-   "The calm followed a sharp swing earlier in the day, when bitcoin climbed to $47,445 just after 13:05 UK and fell to $45,900 within the hour. No clear news trigger for that move has emerged.",
-   "ZEC moved in a similar range. It fell to $660.81 around 18:00 UK, rose to $683.22 around 20:00 UK and was about $671 at 21:30 UK, Kraken data showed, roughly 1.4% below its opening level.",
-   "Away from the price, Bitcoin developers clashed over two competing proposals to add quantum-resistant signatures, The Block reported. James O'Beirne's Hashstone would let holders keep signing with today's curve on a new address type, while Pieter Wuille, a co-author of the rival Waystone plan, warned that relying on that alone could create a systemic risk. Neither side has set an activation date.",
-   "US markets were closed for the weekend. The next scheduled data of note is US third-quarter GDP and November PCE inflation on Wednesday at 13:30 UK, ahead of Friday's quarterly bitcoin options and futures expiry at 08:00 UK."
+   "Bitcoin fell to $45,161.80 around 04:00 UK on Monday, according to Kraken's hourly data, below the $45,900 low set during Sunday afternoon's whipsaw. It recovered to about $45,975 by 06:30 UK, roughly 1.4% below the level at the time of Sunday evening's edition.",
+   "The weekly candle closed near $46,400 at midnight UK, Kraken data showed. No single news trigger for the overnight slide has emerged, and trade was thin ahead of the Christmas week.",
+   "ZEC followed bitcoin lower. It touched $650.19 shortly after 06:00 UK and was near $655 at 06:30 UK, about 2.4% below Sunday evening, according to Kraken.",
+   "Away from price, the amount of bitcoin held at addresses whose public keys are already visible on the blockchain fell by about 1.56 million BTC in a month to 5.61 million, CoinDesk reported, citing Glassnode. That was the largest 30-day drop on record, driven mainly by Binance and Upbit moving coins to new wallets. Strategy's Michael Saylor argued in an essay that any quantum-resistant upgrade should be optional, Cointelegraph reported.",
+   "In Washington, the Senate confirmed two new commissioners each to the SEC and the CFTC before adjourning until 2027, CoinDesk reported. The week's main scheduled data, US GDP and PCE inflation, arrives on Wednesday at 13:30 UK, ahead of Friday's quarterly bitcoin options expiry at 08:00 UK."
   ]
  },
- "headline": "A calm Sunday evening left bitcoin near $46,620 and ZEC near $671, both slightly down on the day after the afternoon whipsaw. Developers clashed over rival quantum-resistance plans, with nothing scheduled to activate.",
- "spoken": "Cryptonaire Post, evening edition. A quiet Sunday evening. Bitcoin held between about forty-six thousand three hundred and forty-six thousand nine hundred dollars after this afternoon's sharp swing, and stood near forty-six thousand six hundred at half past nine, slightly down on the day. Zcash was about six hundred and seventy-one dollars, also slightly lower. Bitcoin developers argued over two rival plans to guard against quantum computers, but neither has a launch date. US markets were closed. Next, the weekly candle closes at midnight, then US growth and inflation data on Wednesday at half past one, and the quarterly options expiry on Friday at eight in the morning. Information only, not advice.",
+ "headline": "Bitcoin slid to $45,162 overnight after a weekly close near $46,400 and was about $45,975 at 06:30 UK, with ZEC near $655. Exchanges have cut quantum-exposed bitcoin by 1.56 million BTC in a month, and the Senate filled four SEC and CFTC seats.",
+ "spoken": "Cryptonaire Post, morning edition. Bitcoin closed the week near forty-six thousand four hundred dollars, then slipped to about forty-five thousand one hundred and sixty around four this morning, below Sunday's low, before recovering to around forty-six thousand. Zcash fell to about six hundred and fifty dollars. Data showed the amount of bitcoin exposed to a future quantum attack fell by one and a half million coins in a month, as big exchanges moved to new wallets. The US Senate confirmed four new commissioners at the SEC and CFTC. Next, the US open at half past two today, and US growth and inflation data on Wednesday at half past one. Information only, not advice.",
  "stories": [
   {
    "section": "BTC",
-   "impact": "🟢",
+   "impact": "🟠",
    "confidence": "High",
-   "date": "2026-12-20",
-   "status": "Developing",
-   "title": "Bitcoin steadies near $46,600 after the afternoon whipsaw",
-   "why": "Since 16:30 UK bitcoin has held between $46,290 and $46,950 on Kraken and was about $46,620 at 21:30 UK, about $200 above the afternoon edition and 0.9% below the day's $47,040 open. The calm suggests the 13:00 to 14:00 UK swing was a one-off in thin trade rather than the start of a trend.",
+   "date": "2026-12-21",
+   "status": "Outlook changed",
+   "title": "Bitcoin breaks Sunday's low, dips to $45,162 overnight",
+   "why": "After a weekly close near $46,400 at midnight UK, bitcoin slid to $45,161.80 around 04:00 UK on Kraken, below Sunday afternoon's $45,900 low, and was about $45,975 at 06:30 UK. That ends the range that held through the weekend and puts it about 1.4% below Sunday evening's $46,620.",
    "note": {
-    "horizon": "intraday",
-    "read": "Price is settling in the middle of the weekend range, so the weekly close looks set to land between Saturday's high and this afternoon's low.",
-    "alt": "Thin Sunday-night liquidity can produce another sudden move like this afternoon's, especially around the midnight close or the Asia open.",
-    "change": "A break below $45,900 or above $47,445 on volume overnight would mean the range has given way."
+    "horizon": "swing",
+    "read": "Breaking the weekend low in thin Asia trade tilts the short-term picture lower, though the quick bounce back towards $46,000 shows buyers stepped in.",
+    "alt": "Holiday-thin liquidity exaggerates small orders, so the dip may be noise that Europe and US trade reverses.",
+    "change": "A sustained move back above $46,950, Sunday evening's high, would undo the break; a fall below $45,162 would extend it."
    },
    "sources": [
     {
@@ -47,19 +47,56 @@
    ]
   },
   {
+   "section": "Protocol",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-21",
+   "status": "Developing",
+   "title": "Quantum-exposed bitcoin falls by 1.56 million BTC in a month",
+   "why": "Bitcoin at addresses with visible public keys fell from about 7.17 million to 5.61 million BTC, 27.9% of supply, the largest 30-day drop on record, CoinDesk reported citing Glassnode. Binance moved about 506,400 BTC to new cold wallets and Upbit moved its holdings, cutting the pool a future quantum attacker could target; about 1.86 million BTC, including the earliest mined coins, remains exposed by design.",
+   "caveat": "Chainquery recorded 5.62 million BTC on the same day, close to Glassnode's figure. No quantum attack on bitcoin is possible today.",
+   "note": {
+    "horizon": "longer",
+    "read": "Large custodians acting quietly reduces the scale of the quantum worry that drove early-December's sell-off, without needing any protocol change.",
+    "alt": "Wallet reshuffles by exchanges are housekeeping, and the coins that matter most for the debate, the early and lost ones, have not moved.",
+    "change": "Movement of early-era coins, or a credible claim of quantum progress against elliptic-curve keys, would revive the concern."
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month"
+    }
+   ]
+  },
+  {
+   "section": "Policy",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-20",
+   "status": "New",
+   "title": "Senate confirms new SEC and CFTC commissioners",
+   "why": "Kristin Johnson and Steven Levine were confirmed to the SEC and Nathan Anonick and Matthew Rowland to the CFTC, in a 103-nomination package passed 50-47 early on Sunday before the Senate adjourned until 2027, CoinDesk reported. The two agencies set US rules on crypto, tokenisation and perpetual futures; the commissioners still have to be sworn in.",
+   "note": {
+    "horizon": "longer",
+    "read": "Fuller commissions, including a Democrat at each, make US crypto rulemaking more balanced and possibly slower next year.",
+    "alt": "With the Senate gone until 2027, the immediate market effect is nil.",
+    "change": "Early statements from the new commissioners on crypto rules would make it relevant sooner."
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules"
+    }
+   ]
+  },
+  {
    "section": "ZEC",
    "impact": "🟢",
    "confidence": "High",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "status": "Developing",
-   "title": "ZEC drifts between $661 and $683, ends near $671",
-   "why": "ZEC dipped to $660.81 around 18:00 UK and touched $683.22 around 20:00 UK on Kraken, ending near $671 at 21:30 UK, about $5 above the afternoon edition and 1.4% below the day's $680 open. It is still well below the afternoon spike to $708.66.",
-   "note": {
-    "horizon": "intraday",
-    "read": "ZEC is tracking bitcoin's weekend chop with slightly wider swings, as usual; no ZEC-specific news drove the evening moves.",
-    "alt": "The brief move to $683 could reflect small buyers returning after the afternoon sell-off rather than bitcoin's lead.",
-    "change": "A move back above $700 without bitcoin following would point to ZEC-specific demand."
-   },
+   "title": "ZEC slips to $650 overnight",
+   "why": "ZEC fell from about $671 at Sunday evening's edition to $650.19 shortly after 06:00 UK on Kraken and was near $655 at 06:30 UK, about 2.4% lower. It tracked bitcoin's overnight slide; no ZEC-specific news emerged.",
    "sources": [
     {
      "name": "Kraken (ZEC/USD market data)",
@@ -68,74 +105,61 @@
    ]
   },
   {
-   "section": "Protocol",
+   "section": "BTC",
    "impact": "🟢",
    "confidence": "Medium",
-   "date": "2026-12-20",
-   "status": "New",
-   "title": "Developers clash over rival bitcoin quantum upgrades",
-   "why": "James O'Beirne's Hashstone and Pieter Wuille's Waystone both add a new address type with post-quantum signatures, but Hashstone keeps today's signature option on it; Wuille warned this could create a systemic risk and Matt Corallo called it snake oil, The Block reported. Neither has an activation date: Hashstone test software is due soon and Waystone drafts in January, so this is a long debate, not a near-term market event.",
-   "note": {
-    "horizon": "longer",
-    "read": "Quantum risk is becoming a live governance debate, which keeps the topic in headlines without any change to how bitcoin works today.",
-    "alt": "A visible split among well-known developers could slow any upgrade and feed the worry that bitcoin cannot respond quickly to a quantum threat.",
-    "change": "Draft BIPs merged, a test-network deployment, or a proposed activation date would make this more market-relevant."
-   },
+   "date": "2026-12-21",
+   "status": "Developing",
+   "title": "Saylor argues quantum upgrade should be optional",
+   "why": "Strategy chairman Michael Saylor said in an essay on X there is no case for forcing holders to move coins, opposing the BIP-361 plan to restrict unmigrated coins after five years, Cointelegraph reported. Separately, Adam Back tweeted that he thinks Satoshi will move his coins, CoinDesk reported; none of Satoshi's roughly 1.1 million BTC has moved.",
    "sources": [
     {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236"
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations"
     }
    ]
   },
   {
-   "section": "ZEC",
+   "section": "DeFi",
    "impact": "🟢",
-   "confidence": "Low",
+   "confidence": "High",
    "date": "2026-12-20",
    "status": "New",
-   "title": "Zucchini shielded ZEC wallet launches on Android",
-   "why": "A community-built self-custody wallet, Zucchini 0.2.1, went live on Google Play for shielded ZEC, according to a post on the Zcash Community Forum; an iOS version has no date. It is a third-party project, not a Zcash Foundation or Electric Coin Company release.",
-   "sources": [
-    {
-     "name": "Zcash Community Forum",
-     "url": "https://forum.zcashcommunity.com/t/zucchini-wallet-on-mobile-android-launch-release-notes-and-feedback/60349"
-    }
-   ]
-  },
-  {
-   "section": "ETFs",
-   "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-20",
-   "status": "No material change",
-   "title": "No new ETF data until Tuesday",
-   "why": "Nothing new: Friday's $12.6 million inflow is still the latest figure, CoinDesk reported, citing SoSoValue. Monday's flows are due Tuesday morning UK.",
+   "title": "Dogecoin bridge drained of $5 million",
+   "why": "An attacker minted about two septillion unbacked DOGE tokens on the little-known doge.gay bridge's Ethereum and BNB Chain versions and took about $5 million, CoinDesk and The Block reported. Dogecoin's own blockchain was not compromised; it is another reminder that bridges are a weak point.",
    "sources": [
     {
      "name": "CoinDesk",
-     "url": "https://www.coindesk.com/"
+     "url": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245"
     }
    ]
   }
  ],
  "explained": {
-  "title": "What a weekly candle close is",
+  "title": "Why exposed public keys matter for quantum risk",
   "body": [
-   "Most crypto charts start each week at midnight UTC on Sunday night, which is midnight UK time in winter. The weekly candle close is simply the price at that moment, and it sets the open, high, low and close that weekly charts show.",
-   "Traders watch it because weekly levels filter out weekend noise like this afternoon's whipsaw. A close well above or below a recent range is read as more meaningful than an intraday spike, though in thin Sunday trade the closing price itself can be nudged by small orders."
+   "A bitcoin address normally hides its public key behind a hash until the coins are spent. Some older address types, and addresses that have been reused after spending, show the public key on the blockchain. A large enough quantum computer could in theory work backwards from a public key to the private key.",
+   "That is why moving coins to a fresh, unused address shrinks the exposed pool: the new public key stays hidden until the next spend. It is what Binance and Upbit did this month. Coins whose owners cannot or do not move them, including the earliest mined coins, stay exposed."
   ]
  },
  "investigating": [
-  "What caused the 13:05 UK spike and 14:00 UK drop: exchange-level trade data or a credible report of a large order would answer it.",
-  "Whether Monday's US spot ETF flows, due Tuesday morning UK, extend Friday's small inflow or return to outflows."
+  "What drove the 04:00 UK slide to $45,162: exchange trade data or liquidation figures for the Asia session would answer it.",
+  "Whether Monday's US spot ETF flows, due Tuesday morning UK, extend Friday's $12.6 million inflow or turn back to outflows."
  ],
  "corrections": [],
  "ahead": [
   {
-   "when": "Mon 21 Dec 00:00 UK",
+   "when": "Mon 21 Dec 14:30 UK",
    "impact": "🟢",
-   "what": "Bitcoin weekly candle close (Sunday midnight UTC)"
+   "what": "US market open, first session of Christmas week"
   },
   {
    "when": "Tue 22 Dec morning UK",
@@ -163,5 +187,5 @@
    "what": "Quarterly BTC options and futures expiry"
   }
  ],
- "id": "2026-12-20-2131"
+ "id": "2026-12-21-0631"
 }
