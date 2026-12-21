@@ -1,5 +1,45 @@
 [
 {
+"id": "9084ae0c8c37e3b6",
+"title": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
+"link": "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339",
+"published": "2026-12-21T17:05:02Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T17:07:14Z"
+},
+{
+"id": "81f5db7b33014014",
+"title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
+"link": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
+"published": "2026-12-21T17:01:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T17:07:14Z"
+},
+{
+"id": "a00a0cf4b8537bef",
+"title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
+"link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-21T16:48:15Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T17:07:14Z"
+},
+{
+"id": "ce4fc4163a2567e3",
+"title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
+"link": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+"published": "2026-12-21T16:45:59Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T17:07:14Z"
+},
+{
 "id": "3d1e5653d60dde92",
 "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
 "link": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
@@ -4448,76 +4488,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-14T17:37:10Z"
-},
-{
-"id": "e916cfc05b4c5010",
-"title": "Fed’s Kashkari says crypto has ‘no actual use case’ while touting AI",
-"link": "https://www.theblock.co/news/regulation/2026-12-14-minneapolis-fed-neel-kashkari-no-use-case-crypto-ai-bubble-455323",
-"published": "2026-12-14T17:01:39Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T17:07:10Z"
-},
-{
-"id": "f9212dc9a66cac77",
-"title": "The Global Issue:",
-"link": "https://bitcoinmagazine.com/print/the-global-issue",
-"published": "2026-12-14T16:56:20Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-14T17:07:10Z"
-},
-{
-"id": "2ba31efd39bdeadf",
-"title": "Bitget Unveils Post-Quantum Roadmap to Move Cold-Storage Bitcoin by Year-End",
-"link": "https://bitcoinmagazine.com/news/bitget-unveils-post-quantum-roadmap",
-"published": "2026-12-14T16:55:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-14T17:07:10Z"
-},
-{
-"id": "d7b2dbfda5812fe3",
-"title": "Massachusetts' top court re-opens door for state to halt Kalshi sports betting",
-"link": "https://www.coindesk.com/policy/2026/12/14/massachusetts-top-court-re-opens-door-for-state-to-halt-kalshi-sports-betting",
-"published": "2026-12-14T16:45:07Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T17:07:10Z"
-},
-{
-"id": "85569ef642f5b8ef",
-"title": "In the age of AI, cryptography cannot stand still",
-"link": "https://www.coindesk.com/opinion/2026/12/14/in-the-age-of-ai-cryptography-cannot-stand-still",
-"published": "2026-12-14T16:33:08Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T16:37:15Z"
-},
-{
-"id": "373d3d426fcde656",
-"title": "Fed Officials Call for More Rate Hikes as Kashkari Says Crypto Has ‘No Actual Use Case’",
-"link": "https://bitcoinmagazine.com/news/fed-officials-call-for-more-rate-hikes",
-"published": "2026-12-14T16:30:52Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-14T16:37:15Z"
-},
-{
-"id": "50842283374feb5d",
-"title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
-"link": "https://decrypt.co/385053/bitcoin-whale-moves-186-million-six-years-dormant-wallets",
-"published": "2026-12-14T16:23:12Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T16:37:15Z"
 },
 {
 "id": "940cce167db0dbf2",
