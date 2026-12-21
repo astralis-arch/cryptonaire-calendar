@@ -1,5 +1,15 @@
 [
 {
+"id": "bbfe957d9614415c",
+"title": "South Korea’s Kakao Pay partners with Coinbase on won stablecoin push",
+"link": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
+"published": "2026-12-21T06:59:40Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T07:07:12Z"
+},
+{
 "id": "27c65f4666b9df33",
 "title": "[RFC] Dual-mode air-gapped QR hardware signer: Shielded FROST 2-of-3 + NU8 Post-Quantum Bonsai (STM32U585 + TROPIC01 / OPTIGA Trust M)",
 "link": "https://forum.zcashcommunity.com/t/rfc-dual-mode-air-gapped-qr-hardware-signer-shielded-frost-2-of-3-nu8-post-quantum-bonsai-stm32u585-tropic01-optiga-trust-m/60365",
