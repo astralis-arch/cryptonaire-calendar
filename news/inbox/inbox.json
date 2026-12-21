@@ -60,6 +60,16 @@
 "first_seen": "2026-12-21T20:37:14Z"
 },
 {
+"id": "5e3012dfd521fa07",
+"title": "David Zell: Anthropic’s Dangerous Power Games Risk the World",
+"link": "https://bitcoinmagazine.com/videos/david-zell-anthropics-dangerous-power-games-risk-the-world",
+"published": "2026-12-21T20:18:06Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-21T21:37:26Z"
+},
+{
 "id": "c55d2f8dbe818953",
 "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
 "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4410,26 +4420,6 @@
 "first_seen": "2026-12-14T22:37:10Z"
 },
 {
-"id": "f74d169ee5e9ea4a",
-"title": "US disrupts Akira ransomware network following $3M USDT seizure",
-"link": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-14T21:27:06Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T21:37:10Z"
-},
-{
-"id": "9c53a8fe2972b945",
-"title": "Peter Schiff Debates Bitcoin’s Post-Quantum Future",
-"link": "https://bitcoinmagazine.com/videos/peter-schiff-debates-bitcoins-post-quantum-future",
-"published": "2026-12-14T20:50:38Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-14T21:37:10Z"
-},
-{
 "id": "913c67365b48ec44",
 "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
 "link": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4938,6 +4928,26 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-12-15T04:37:13Z"
+},
+{
+"id": "21d2dfd3cfaf6988",
+"title": "Warsh, Opening Remarks",
+"link": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",
+"published": "2026-11-16T17:00:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-21T21:37:26Z"
+},
+{
+"id": "52ffae40888153ea",
+"title": "Barr, Some Potential Financial Stability Implications of Artificial Intelligence",
+"link": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
+"published": "2026-11-16T10:00:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-21T21:37:26Z"
 },
 {
 "id": "9ea03567012702e4",
