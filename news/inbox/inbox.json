@@ -1,5 +1,15 @@
 [
 {
+"id": "0f5abd261e9070f2",
+"title": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
+"link": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
+"published": "2026-12-21T20:33:31Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T20:37:14Z"
+},
+{
 "id": "c55d2f8dbe818953",
 "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
 "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4378,26 +4388,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-14T21:07:11Z"
-},
-{
-"id": "9cc551377b3dce94",
-"title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers",
-"link": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
-"published": "2026-12-14T20:32:08Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T20:37:12Z"
-},
-{
-"id": "6c702d41cc09cdd4",
-"title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
-"link": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-14T20:08:57Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T20:37:12Z"
 },
 {
 "id": "913c67365b48ec44",
