@@ -1,5 +1,55 @@
 [
 {
+"id": "09767d9d9174a809",
+"title": "AI models cast doubt on agentic payments gaining traction in 2027",
+"link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-21T21:00:29Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T21:07:16Z"
+},
+{
+"id": "d531088ef6edefd4",
+"title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+"published": "2026-12-21T21:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-21T21:07:16Z"
+},
+{
+"id": "9852961121879cd2",
+"title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
+"link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
+"published": "2026-12-21T20:52:58Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T21:07:16Z"
+},
+{
+"id": "9a5e39a0dbfa1da7",
+"title": "JPMorgan extends blockchain deposit services to Japanese lenders",
+"link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-21T20:38:35Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T21:07:16Z"
+},
+{
+"id": "9cf85d8d36e1c863",
+"title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
+"link": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
+"published": "2026-12-21T20:34:32Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T21:07:16Z"
+},
+{
 "id": "0f5abd261e9070f2",
 "title": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
 "link": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
@@ -4380,16 +4430,6 @@
 "first_seen": "2026-12-14T21:37:10Z"
 },
 {
-"id": "cf3ffaadf3751816",
-"title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
-"link": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
-"published": "2026-12-14T20:36:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T21:07:11Z"
-},
-{
 "id": "913c67365b48ec44",
 "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
 "link": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4898,26 +4938,6 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-12-15T04:37:13Z"
-},
-{
-"id": "21d2dfd3cfaf6988",
-"title": "Warsh, Opening Remarks",
-"link": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",
-"published": "2026-11-16T17:00:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-14T21:07:11Z"
-},
-{
-"id": "52ffae40888153ea",
-"title": "Barr, Some Potential Financial Stability Implications of Artificial Intelligence",
-"link": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
-"published": "2026-11-16T10:00:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-14T21:07:11Z"
 },
 {
 "id": "9ea03567012702e4",
