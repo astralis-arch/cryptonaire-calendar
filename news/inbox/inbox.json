@@ -1,5 +1,15 @@
 [
 {
+"id": "276bd01a30c5e6b9",
+"title": "Adam Back tweet about Satoshi moving his bitcoin sparks Sunday speculations",
+"link": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+"published": "2026-12-21T00:22:02Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-21T00:37:29Z"
+},
+{
 "id": "0b0dc3d0e73c02a0",
 "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
 "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
@@ -4538,16 +4548,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-14T02:37:09Z"
-},
-{
-"id": "da12c284c6d7d142",
-"title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-"link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-14T00:02:43Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-14T00:37:16Z"
 },
 {
 "id": "f54f184417e610dc",
