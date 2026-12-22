@@ -1,5 +1,25 @@
 [
 {
+"id": "c8fb0ed6f6c42a42",
+"title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
+"link": "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
+"published": "2026-12-22T22:30:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-22T22:37:15Z"
+},
+{
+"id": "89c112be39eca4c4",
+"title": "Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses",
+"link": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000",
+"published": "2026-12-22T22:11:15Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-22T22:37:15Z"
+},
+{
 "id": "55607f93652eb8fe",
 "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
 "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
@@ -38,6 +58,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-22T21:37:14Z"
+},
+{
+"id": "e37ceabb110c947a",
+"title": "Lyn Alden & Nic Carter Debate the Future of Satoshi’s Coins, Bitcoin’s Post-Quantum Roadmap",
+"link": "https://bitcoinmagazine.com/videos/lyn-alden-nic-carter-debate-the-future-of-satoshis-coins-bitcoins-post-quantum-roadmap",
+"published": "2026-12-22T21:11:02Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-22T22:37:15Z"
 },
 {
 "id": "b00ed8c1e43da3a3",
