@@ -1,5 +1,25 @@
 [
 {
+"id": "1d3e698edf45010f",
+"title": "Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022",
+"link": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-45000-heads",
+"published": "2026-12-22T14:32:59Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-22T14:37:13Z"
+},
+{
+"id": "4bf351c09fd6e25c",
+"title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+"link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-22T14:04:58Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-22T14:37:13Z"
+},
+{
 "id": "9366d9a31717eaac",
 "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
 "link": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
