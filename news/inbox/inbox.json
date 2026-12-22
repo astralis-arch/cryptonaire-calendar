@@ -1,5 +1,15 @@
 [
 {
+"id": "3c5d45cd01a8e025",
+"title": "Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’",
+"link": "https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin",
+"published": "2026-12-22T00:45:45Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-22T01:07:17Z"
+},
+{
 "id": "d9f25cf0c0734220",
 "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
 "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4370,16 +4380,6 @@
 "first_seen": "2026-12-15T01:37:10Z"
 },
 {
-"id": "5a7ea890375e4784",
-"title": "Grant Application - Testing post-quantum note encryption for Zcash NU9",
-"link": "https://forum.zcashcommunity.com/t/grant-application-testing-post-quantum-note-encryption-for-zcash-nu9/60165",
-"published": "2026-12-15T01:06:27Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-15T01:07:09Z"
-},
-{
 "id": "4f9501a8a8963031",
 "title": "Bitcoin Optech Newsletter #435 Recap Podcast",
 "link": "https://bitcoinops.org/en/podcast/2026/12/15/",
@@ -4388,16 +4388,6 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-16T02:37:39Z"
-},
-{
-"id": "9bc297114a7b4a8f",
-"title": "Dr. Komal Sri-Kumar: Fed “Pretending” Inflation is Fixed, Sees Large Correction for AI Stocks",
-"link": "https://bitcoinmagazine.com/videos/dr-komal-sri-kumar-fed-pretending-inflation-is-fixed-sees-large-correction-for-ai-stocks",
-"published": "2026-12-14T23:00:12Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-15T00:37:19Z"
 },
 {
 "id": "940cce167db0dbf2",
