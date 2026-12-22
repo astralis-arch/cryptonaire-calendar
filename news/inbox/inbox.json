@@ -1,5 +1,15 @@
 [
 {
+"id": "d9f25cf0c0734220",
+"title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+"link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-22T00:25:54Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-22T00:37:12Z"
+},
+{
 "id": "50810a679249d8d8",
 "title": "Bangladesh banks begin restoring online services after cyberattack fears",
 "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -8,6 +18,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-22T00:07:25Z"
+},
+{
+"id": "d3d13976fe8e6a79",
+"title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
+"link": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2",
+"published": "2026-12-21T23:46:24Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-22T00:37:12Z"
 },
 {
 "id": "b9f3e5a20457ceac",
