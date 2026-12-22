@@ -1,5 +1,15 @@
 [
 {
+"id": "50810a679249d8d8",
+"title": "Bangladesh banks begin restoring online services after cyberattack fears",
+"link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-21T23:56:36Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-22T00:07:25Z"
+},
+{
 "id": "b9f3e5a20457ceac",
 "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
 "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4358,36 +4368,6 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-16T02:37:39Z"
-},
-{
-"id": "44c7c0e15fada898",
-"title": "NYC Council threatens Polymarket with subpoena at heated prediction market hearing",
-"link": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
-"published": "2026-12-14T23:59:32Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-15T00:07:11Z"
-},
-{
-"id": "faab9771e1b6a3e8",
-"title": "Introducing a Visual Zcash Block Explorer on Tor (Beta)",
-"link": "https://forum.zcashcommunity.com/t/introducing-a-visual-zcash-block-explorer-on-tor-beta/60164",
-"published": "2026-12-14T23:58:51Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-15T00:07:11Z"
-},
-{
-"id": "ebc8335df670f0b9",
-"title": "Trezor says more data leaked from Skladon, affecting 114K customers",
-"link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-14T23:39:02Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-15T00:07:11Z"
 },
 {
 "id": "9bc297114a7b4a8f",
