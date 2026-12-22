@@ -1,0 +1,101 @@
+{
+  "generated": "2026-12-22T06:31:00Z",
+  "mood": "risk-off",
+  "briefing": {
+    "developments": [
+      "Bitcoin bounced to $45,854 on Kraken in Asian trading, CoinDesk had it near $45,500, but it slipped back to about $44,840 by 06:30 UK, little changed overnight.",
+      "ZEC set a fresh low of $597.28 on Kraken and was near $602 at 06:30 UK, below the $611.67 low reported in the evening edition; CoinDesk named it the biggest loser among major tokens.",
+      "Asian chip stocks fell about 3% after the US Congress passed tougher curbs on China's access to AI chips, CoinDesk reported, and the dollar edged higher."
+    ],
+    "changed": "Quiet overnight for bitcoin: an Asian bounce faded and it is back where the evening edition left it. ZEC kept falling. Friday's $43,774 bitcoin low is still intact.",
+    "question": "Is ZEC's slide since Monday, now below $600 intraday, a purely market move, or is there a ZEC-specific cause not yet reported?",
+    "watch": "Monday's US spot ETF flows, due this morning UK, then US GDP and November PCE inflation on Wednesday at 13:30 UK."
+  },
+  "lead": {
+    "headline": "Bitcoin's Asian bounce fades as ZEC slips below $600",
+    "standfirst": "Bitcoin briefly climbed back towards $46,000 overnight but gave the gains up by the UK morning, while ZEC set a new low and Asian chipmakers fell on fresh US curbs.",
+    "body": [
+      "Bitcoin traded near $44,840 on Kraken at 06:30 UK on Tuesday, almost unchanged from Monday night, after an overnight rise to $45,854 faded. CoinDesk reported it had held just above $45,500 early in the Asian session.",
+      "ZEC fared worse. It fell to $597.28 on Kraken, below Monday's low, and was near $602 at 06:30 UK. CoinDesk described it as the biggest loser among major tokens, down about 7% over 24 hours. No ZEC-specific news explaining the move was found.",
+      "The mood in Asia was cautious. An MSCI gauge of Asian semiconductor shares fell 3%, with Samsung Electronics, SK Hynix and TSMC each down more than 2%, after the US Congress passed tougher limits on China's access to AI chips, CoinDesk reported. The dollar edged higher.",
+      "Analysts quoted by CoinDesk pointed to weak demand. Jeff Ko of ViaBTC said USDT supply was at its lowest since September 2025, and LMAX Group's Joel Kruger warned that thin holiday liquidity could exaggerate moves either way. US spot bitcoin ETFs saw about $902 million of net outflows last week.",
+      "Strategy said it bought another 1,500 bitcoin for $68.3 million, taking its holdings to 855,000, The Block reported. Attention now turns to US GDP and PCE inflation data on Wednesday and about $9.9 billion of bitcoin options expiring on Christmas Day."
+    ]
+  },
+  "headline": "Bitcoin's overnight bounce faded and it sits near $44,840, unchanged since last night, while ZEC slipped to a new low below $600. Asian chip stocks fell on new US curbs on China.",
+  "spoken": "Cryptonaire Post, morning edition. A quiet night for bitcoin. It bounced to about forty-five thousand eight hundred dollars in Asian trading but gave that up, and was near forty-four thousand eight hundred at half past six. Zcash kept falling, touching a new low of about five hundred and ninety-seven dollars, with no specific news found. Asian chip stocks fell three percent after the US Congress tightened limits on China's access to AI chips. Strategy bought another fifteen hundred bitcoin. Next up: Monday's ETF flows this morning, then US growth and inflation data on Wednesday at half past one. Information only, not advice.",
+  "stories": [
+    {
+      "section": "BTC", "impact": "🟠", "confidence": "High", "date": "2026-12-22", "status": "Developing",
+      "title": "Bitcoin's Asian bounce to $45,854 fades back to about $44,840",
+      "why": "Bitcoin rose overnight to $45,854 on Kraken and CoinDesk reported it holding above $45,500 in Asia, but it was back near $44,840 at 06:30 UK, roughly where the evening edition left it. FxPro's Alex Kuptsikevich told CoinDesk it was the third lower local high since 9 December; Friday's $43,774 low still holds.",
+      "caveat": "Price snapshots differ by venue and time; Kraken figures checked at 06:30 UK.",
+      "note": {"horizon": "swing", "read": "Rallies keep stalling at lower highs while ETF demand is weak and holiday liquidity is thin, so the market is drifting rather than trending.", "alt": "Thin holiday trading can make the drift look weaker than underlying demand; a quick reclaim of $46,000 to $47,000 would undo that reading.", "change": "A break below $43,774, or a close back above last week's near-$47,000 high."},
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"},
+        {"name": "Kraken (market data)", "url": "https://www.kraken.com/prices/bitcoin"}
+      ]
+    },
+    {
+      "section": "ZEC", "impact": "🟠", "confidence": "High", "date": "2026-12-22", "status": "Developing",
+      "title": "ZEC sets a new low of $597.28, biggest loser among major tokens",
+      "why": "ZEC fell from about $617 at the evening edition to $597.28 on Kraken overnight and was near $602 at 06:30 UK, below Monday's $611.67 low. CoinDesk called it the biggest decliner among major tokens, down about 7% over 24 hours. Still no ZEC-specific news found to explain it.",
+      "note": {"horizon": "swing", "read": "ZEC is falling faster than bitcoin, consistent with a higher-beta coin in a risk-off holiday market.", "alt": "A ZEC-specific cause, such as a large holder selling or exchange news, may not yet be reported.", "change": "Any confirmed ZEC-specific news, or ZEC steadying while bitcoin keeps falling."},
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"},
+        {"name": "Kraken (market data)", "url": "https://www.kraken.com/prices/zcash"}
+      ]
+    },
+    {
+      "section": "Macro", "impact": "🟠", "confidence": "Medium", "date": "2026-12-22", "status": "New",
+      "title": "Asian chip stocks fall 3% on tougher US curbs on China",
+      "why": "An MSCI gauge of Asian semiconductor shares fell 3%, with Samsung, SK Hynix and TSMC each down more than 2%, after the US Congress passed tougher restrictions on China's access to AI chips, CoinDesk reported. The dollar edged higher. A tech sell-off can spill into crypto, which has tracked risk appetite.",
+      "note": {"horizon": "intraday", "read": "A fresh weight on tech sentiment ahead of the US open, adding to Monday's 5% yields and higher oil.", "alt": "The rotation may stay inside chips, with US indices, which rose four days running, shrugging it off.", "change": "Nasdaq direction at the 14:30 UK US open."},
+      "sources": [{"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"}]
+    },
+    {
+      "section": "ETFs", "impact": "🟢", "confidence": "Medium", "date": "2026-12-22", "status": "Developing",
+      "title": "Spot bitcoin ETFs lost about $902 million last week; Strategy keeps buying",
+      "why": "US spot bitcoin ETFs saw about $902 million of net outflows last week, CoinDesk reported. Strategy bought 1,500 bitcoin for $68.3 million, taking it to 855,000, and Strive added 40, The Block reported. Monday's ETF figures were not yet published at 06:30 UK.",
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"},
+        {"name": "The Block", "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446"}
+      ]
+    },
+    {
+      "section": "BTC", "impact": "🟢", "confidence": "Medium", "date": "2026-12-22", "status": "New",
+      "title": "Casa warns of phishing after customer data breach; keys not affected",
+      "why": "Bitcoin custody firm Casa said an unauthorised party accessed its subscription system on 13 December, exposing emails, subscription details and some names, Cointelegraph reported. Its CEO said keys and balances were not exposed but warned users to expect phishing attempts.",
+      "sources": [{"name": "Cointelegraph", "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach"}]
+    },
+    {
+      "section": "Protocol", "impact": "🟢", "confidence": "Medium", "date": "2026-12-22", "status": "Developing",
+      "title": "Saylor urges making Bitcoin's quantum upgrade optional",
+      "why": "Michael Saylor urged developers to make post-quantum signatures optional rather than mandatory, arguing cracking a key would take an impractically long time, The Block reported. It adds a heavyweight voice to the slow-down camp in Bitcoin's quantum debate, after BitGo's migration roadmap on Monday.",
+      "sources": [{"name": "The Block", "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446"}]
+    },
+    {
+      "section": "Beyond", "impact": "🟢", "confidence": "Medium", "date": "2026-12-22", "status": "New",
+      "title": "Court orders Galaxy Digital to pay BitGo $100 million over scrapped merger",
+      "why": "Delaware's Court of Chancery ruled Galaxy wrongfully ended its $1.2 billion deal to buy BitGo in 2022 and must pay $100 million plus interest, Cointelegraph reported. The parties have 20 business days to submit orders.",
+      "sources": [{"name": "Cointelegraph", "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger"}]
+    }
+  ],
+  "explained": {
+    "title": "Lower highs",
+    "body": ["A 'lower high' is when each rally in a falling market peaks below the one before. Analysts quoted today said bitcoin has made three since 9 December. It describes the shape of recent trading, not what comes next: a single rise above the last peak breaks the pattern."]
+  },
+  "investigating": [
+    "Why is ZEC falling faster than bitcoin? Evidence: ZEC exchange flows, any listing or venue news, or large-holder moves reported by a reputable outlet.",
+    "The Zcash Foundation feed surfaced a Zebra 7.1.0 security release and an NU7.1 community poll overnight, but both pages carry dates that look older than today. We are checking when they were actually published before reporting them.",
+    "Did US spot ETFs see outflows again on Monday? Evidence: Farside or issuer figures due this morning UK."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Tue 22 Dec morning UK", "impact": "🟢", "what": "US spot bitcoin ETF flows for Monday 21 December"},
+    {"when": "Wed 23 Dec 13:30 UK", "impact": "🟠", "what": "US Q3 GDP (third estimate) and November PCE inflation"},
+    {"when": "Thu 24 Dec", "impact": "🟢", "what": "Early closes in US and UK markets for Christmas Eve"},
+    {"when": "Fri 25 Dec", "impact": "🟢", "what": "US and UK markets closed for Christmas"},
+    {"when": "Fri 25 Dec 08:00 UK", "impact": "🔴", "what": "Quarterly BTC options and futures expiry (about $9.9 billion, CoinDesk)"}
+  ]
+}
