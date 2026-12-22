@@ -1,0 +1,98 @@
+{
+  "generated": "2026-12-22T21:31:00Z",
+  "mood": "risk-on",
+  "briefing": {
+    "developments": [
+      "ZEC jumped about 27% from $596 to near $757 on Kraken between 19:00 and 21:30 UK, after Anthropic published research notes on post-quantum cryptography for Zcash and Bitcoin.",
+      "Bitcoin rose about 6% in the evening, from about $45,390 at 20:00 UK to near $47,900 at 21:30 UK, its highest level since the weekend, even though the Nasdaq closed 1.1% lower.",
+      "A group of Zcash teams including the Zcash Foundation proposed pausing all Sapling transactions from 12 January as a quantum precaution, with polls running from 23 December to 5 January."
+    ],
+    "changed": "The picture has flipped since the afternoon. Both coins were drifting near their lows at 16:30 UK; tonight bitcoin is up about $2,600 and ZEC has erased a week of losses, driven by crypto-specific news rather than stocks, which fell.",
+    "question": "Is this a short squeeze in thin holiday trading that fades overnight, or the start of a real recovery?",
+    "watch": "US Q3 GDP and November PCE inflation, Wednesday 23 December at 13:30 UK."
+  },
+  "lead": {
+    "headline": "Zcash soars and bitcoin jumps as quantum research lands",
+    "standfirst": "ZEC rose more than a quarter in two and a half hours and bitcoin climbed about 6% on Tuesday evening, as crypto broke away from a falling Nasdaq.",
+    "body": [
+      "ZEC traded near $757 on Kraken at 21:30 UK on Tuesday, up from about $596 at 19:00, after setting a low of $587.35 earlier in the evening. Bitcoin rose from about $45,390 at 20:00 UK to near $47,900, according to Kraken data.",
+      "The moves followed the publication of 222 cryptography research notes by Anthropic on GitHub, Bitcoin Magazine reported, with the first commit timed at 18:49 UK. One note explored post-quantum designs for Zcash and called its cryptography perhaps the most sophisticated ever deployed, BeInCrypto reported; another reviewed a proposed quantum-resistant upgrade to Bitcoin. The notes were technical explorations, not security audits.",
+      "Separately, the Zcash Foundation and other Zcash teams proposed a precautionary soft fork to pause all Sapling transactions from 12 January until a quantum recovery mechanism is ready, citing improving attacks on the curves Sapling uses. Sapling holds under 1.5% of ZEC supply, the proposal said, and Orchard funds are unaffected.",
+      "The rally came despite weak stocks. The Nasdaq closed 1.08% lower and the S&P 500 0.45% lower, Invezz reported, as chip shares fell on new US curbs on AI chip sales to China.",
+      "Traders now turn to US GDP and PCE inflation data at 13:30 UK on Wednesday, and a large bitcoin options expiry on Christmas Day."
+    ]
+  },
+  "headline": "ZEC surged about 27% to near $757 and bitcoin jumped 6% to near $47,900 this evening after Anthropic published post-quantum research on Zcash and Bitcoin. Stocks fell, and Zcash teams proposed pausing Sapling transactions from 12 January.",
+  "spoken": "Cryptonaire Post, evening edition. A sharp turn tonight. Zcash jumped more than a quarter, from about five hundred and ninety-six dollars at seven o'clock to around seven hundred and fifty-seven by half past nine. Bitcoin climbed about six percent to near forty-seven thousand nine hundred dollars. The moves followed research notes from Anthropic on quantum-safe cryptography for Zcash and Bitcoin. Zcash teams also proposed pausing old Sapling transactions from the twelfth of January as a precaution. US stocks fell, with the Nasdaq down about one percent. Next: US growth and inflation data tomorrow at half past one. Information only, not advice.",
+  "stories": [
+    {
+      "section": "ZEC", "impact": "🔴", "confidence": "High", "date": "2026-12-22", "status": "Outlook changed",
+      "title": "ZEC surges about 27% to near $757 in two and a half hours",
+      "why": "ZEC rose from about $596 at 19:00 UK to near $757 at 21:30 UK on Kraken, with a high of $769.99, after setting a fresh low of $587.35 at 18:00. That reverses the week-long slide reported in the afternoon edition. BeInCrypto linked the move to Anthropic's post-quantum Zcash research note, published shortly before.",
+      "caveat": "Prices from Kraken hourly data; the cause is as reported by crypto outlets, not confirmed by flow data.",
+      "note": {"horizon": "intraday", "read": "A news-driven spike from oversold levels in thin holiday trading; much of it is likely short covering.", "alt": "The research note could draw lasting attention to Zcash's quantum roadmap, giving the move more staying power than a typical spike.", "change": "Holding above $700 through Wednesday's US session would suggest more than a squeeze; a fall back below $650 would point to a fade."},
+      "sources": [
+        {"name": "BeInCrypto", "url": "https://beincrypto.com/zcash-anthropic-cryptography-zec-rally/"},
+        {"name": "Blockonomi", "url": "https://blockonomi.com/zcash-zec-price-rebounds-toward-700-amid-anthropic-research-report/"},
+        {"name": "Kraken (market data)", "url": "https://www.kraken.com/prices/zcash"}
+      ]
+    },
+    {
+      "section": "BTC", "impact": "🔴", "confidence": "High", "date": "2026-12-22", "status": "Outlook changed",
+      "title": "Bitcoin jumps about 6% to near $47,900 as stocks fall",
+      "why": "Bitcoin climbed from about $45,390 at 20:00 UK to near $47,900 at 21:30 UK on Kraken, up from a 24-hour open of about $45,000 and well clear of Monday's $44,425 low. It rose while the Nasdaq fell, extending the decoupling noted this afternoon. Bitcoin Magazine reported Polymarket odds of a quantum-resistant Bitcoin upgrade by end-2027 hit a record 60%, according to Bitwise.",
+      "caveat": "Kraken prices at 21:30 UK; liquidation totals for the move were not yet confirmed by a reputable outlet.",
+      "note": {"horizon": "intraday", "read": "With open interest high, as Glassnode said earlier, a sharp move up likely forced shorts to buy back, adding fuel.", "alt": "Holiday liquidity is thin, so a large move on modest buying can reverse just as quickly overnight.", "change": "A hold above $47,000 after Wednesday's PCE data; a slide back under $45,000 would undo the move."},
+      "sources": [
+        {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes"},
+        {"name": "Kraken (market data)", "url": "https://www.kraken.com/prices/bitcoin"}
+      ]
+    },
+    {
+      "section": "ZEC", "impact": "🟠", "confidence": "High", "date": "2026-12-22", "status": "New",
+      "title": "Zcash teams propose pausing Sapling transactions from 12 January",
+      "why": "A proposal co-signed by the Zcash Foundation, Shielded Labs, Zcash Labs and others would pause all Sapling transactions by soft fork from 12 January until post-quantum 'Quantum Recovery' is live, citing improving attacks on Sapling's curves. Sapling holds under 1.5% of ZEC supply and Orchard is unaffected. Non-binding coinholder and ZCAP polls run 23 December to 5 January.",
+      "caveat": "Proposal only; Electric Coin Company is not listed as a co-signer and it needs community and miner agreement.",
+      "note": {"horizon": "swing", "read": "A precaution, not a sign of an active attack: the authors say current attacks need trillions of dollars of computing.", "alt": "Freezing any funds, even temporarily, could unsettle exchanges and holders who still use Sapling addresses.", "change": "Poll results on 5 January, or any statement from exchanges on Sapling deposits and withdrawals."},
+      "sources": [{"name": "Zcash Community Forum", "url": "https://forum.zcashcommunity.com/t/proposal-to-disable-sapling-withdrawals-on-jan-12th-until-quantum-recovery-goes-live/60414"}]
+    },
+    {
+      "section": "Markets", "impact": "🟠", "confidence": "Medium", "date": "2026-12-22", "status": "Developing",
+      "title": "Nasdaq closes 1.1% lower on chip curbs, ending four-day run",
+      "why": "The Nasdaq Composite closed down 1.08% at 24,737.66 and the S&P 500 down 0.45%, while the Dow was flat, Invezz reported. The VanEck Semiconductor ETF fell 4% after the House passed limits on AI chip sales to China. Crypto rose regardless, the opposite of its usual link to tech.",
+      "sources": [
+        {"name": "Invezz", "url": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/"},
+        {"name": "Quartz", "url": "https://qz.com/nasdaq-chip-stocks-china-export-bill-122226"}
+      ]
+    },
+    {
+      "section": "Markets", "impact": "🟢", "confidence": "Medium", "date": "2026-12-22", "status": "New",
+      "title": "KBW halves Coinbase price target over 'cryptographic uncertainty'",
+      "why": "Keefe, Bruyette & Woods cut Coinbase to market perform and its price target to $104 from $221, Bitcoin Magazine reported, citing the risk that AI could speed up attacks on bitcoin's cryptography. It shows quantum and cryptography risk is now part of Wall Street's view of crypto stocks.",
+      "sources": [{"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/news/kbw-downgrades-coinbase-coin-on"}]
+    },
+    {
+      "section": "ETFs", "impact": "🟢", "confidence": "High", "date": "2026-12-21", "status": "No material change",
+      "title": "December spot bitcoin ETF outflows near $1.9 billion",
+      "why": "No new flow data since the afternoon. Monday's $216.7 million outflow took December's total to about $1.9 billion, Cointelegraph reported citing SoSoValue. Tuesday's figures arrive overnight and will show whether funds bought into the evening rally.",
+      "sources": [{"name": "Cointelegraph", "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data"}]
+    }
+  ],
+  "explained": {
+    "title": "Sapling and Orchard",
+    "body": ["Zcash has two main 'shielded pools', private areas where balances and payments are hidden. Sapling, launched in 2018, relies on a type of elliptic curve that researchers worry future attacks, including from quantum computers, could weaken. Orchard, launched in 2022, uses a newer design. Pausing Sapling would freeze the small amount of ZEC still held there until a recovery path is ready; coins in Orchard or transparent addresses would not be affected."]
+  },
+  "investigating": [
+    "How much of tonight's rally was forced short covering? Evidence: CoinGlass liquidation totals and the change in open interest, reported by a reputable outlet.",
+    "Did US spot bitcoin ETFs buy on Tuesday? Evidence: SoSoValue flow data overnight.",
+    "Will exchanges respond to the Sapling pause proposal? Evidence: statements from exchanges or Electric Coin Company, and the poll results on 5 January."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Wed 23 Dec 13:30 UK", "impact": "🟠", "what": "US Q3 GDP (third estimate) and November PCE inflation"},
+    {"when": "Wed 23 Dec", "impact": "🟢", "what": "Zcash Sapling pause polls open (run to 5 January)"},
+    {"when": "Thu 24 Dec", "impact": "🟢", "what": "Early closes in US and UK markets for Christmas Eve"},
+    {"when": "Fri 25 Dec", "impact": "🟢", "what": "US and UK markets closed for Christmas"},
+    {"when": "Fri 25 Dec 08:00 UK", "impact": "🔴", "what": "Quarterly BTC options and futures expiry (about $9.5 to $9.9 billion)"}
+  ]
+}
