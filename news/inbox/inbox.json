@@ -1,5 +1,15 @@
 [
 {
+"id": "d1f5042e6de0bae9",
+"title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+"link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+"published": "2026-12-22T04:45:00Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-22T05:07:32Z"
+},
+{
 "id": "451a5187447d58b8",
 "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
 "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4370,16 +4380,6 @@
 "first_seen": "2026-12-15T05:37:17Z"
 },
 {
-"id": "b13a564114742237",
-"title": "Bitcoin slips below $45,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
-"link": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
-"published": "2026-12-15T04:42:43Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-15T05:07:09Z"
-},
-{
 "id": "4f9501a8a8963031",
 "title": "Bitcoin Optech Newsletter #435 Recap Podcast",
 "link": "https://bitcoinops.org/en/podcast/2026/12/15/",
@@ -4868,6 +4868,26 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-16T14:13:04Z"
+},
+{
+"id": "790d27d634733615",
+"title": "Zebra 7.1.0: Security Fixes for Sync and Memory Exhaustion",
+"link": "https://zfnd.org/zebra-7-1-0-security-fixes-for-sync-and-memory-exhaustion/",
+"published": "2026-11-16T21:34:42Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-22T05:07:32Z"
+},
+{
+"id": "723341c0cff8ca32",
+"title": "ZCAP Poll Now Open: NU7.1",
+"link": "https://zfnd.org/zcap-poll-now-open-nu7-1/",
+"published": "2026-11-16T20:41:27Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-22T05:07:32Z"
 },
 {
 "id": "21d2dfd3cfaf6988",
