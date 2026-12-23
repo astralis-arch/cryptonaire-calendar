@@ -1,5 +1,45 @@
 [
 {
+"id": "4362eb5e4208e3af",
+"title": "Zcash Community Activation Kit",
+"link": "https://forum.zcashcommunity.com/t/zcash-community-activation-kit/60482",
+"published": "2026-12-23T18:01:55Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-23T18:07:31Z"
+},
+{
+"id": "61525b8551d30956",
+"title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+"link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-23T17:40:18Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-23T18:07:31Z"
+},
+{
+"id": "6dab0c7f37680e5e",
+"title": "FROST on Zcash: Stop New Deployments and Move Funds Out of FROST Multisigs",
+"link": "https://zfnd.org/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs/",
+"published": "2026-12-23T17:40:00Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-23T18:07:31Z"
+},
+{
+"id": "631906a5a24bf386",
+"title": "FROST on Zcash: Stop New Deployments and Move Funds Out of FROST Multisigs",
+"link": "https://forum.zcashcommunity.com/t/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs/60479",
+"published": "2026-12-23T17:39:17Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-23T18:07:31Z"
+},
+{
 "id": "52c2994112619d2b",
 "title": "Bitcoin’s Attention Vacuum",
 "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
