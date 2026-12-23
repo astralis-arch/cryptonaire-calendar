@@ -1,5 +1,15 @@
 [
 {
+"id": "d85435d8cb4c8b19",
+"title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+"published": "2026-12-23T14:55:49Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
 "id": "9a48867c9b578ed0",
 "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
 "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
@@ -438,6 +448,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-23T06:07:14Z"
+},
+{
+"id": "b431ea497743c593",
+"title": "Here’s what happened in crypto today",
+"link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-23T05:57:22Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-23T15:07:13Z"
 },
 {
 "id": "ee250015fa0812f1",
@@ -4240,6 +4260,16 @@
 "first_seen": "2026-12-16T22:19:54Z"
 },
 {
+"id": "bdb8f2e26fb2bec3",
+"title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+"link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+"published": "2026-12-16T14:00:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
 "id": "c54255e12bb485d3",
 "title": "Zebra 8.0.0 is out: NU8 activates on Mainnet at block 3,685,000",
 "link": "https://zfnd.org/zebra-8-0-0-is-out-nu8-activates-on-mainnet-at-block-3-685-000/",
@@ -4450,6 +4480,26 @@
 "first_seen": "2026-12-17T02:46:34Z"
 },
 {
+"id": "eb73433af6acc707",
+"title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+"link": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+"published": "2026-12-08T14:06:33Z",
+"source": "SEC (press)",
+"desk": "Policy",
+"kind": "official",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "815ec0cda3f360f6",
+"title": "Bitcoin Optech Newsletter #434 Recap Podcast",
+"link": "https://bitcoinops.org/en/podcast/2026/12/08/",
+"published": "2026-12-08T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
 "id": "28e507c0eb59bdbd",
 "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
 "link": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
@@ -4488,6 +4538,46 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-12-18T00:28:21Z"
+},
+{
+"id": "cbcaa1ffd1177ac5",
+"title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+"published": "2026-12-01T21:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "258b2c8bb8bf3aef",
+"title": "Zebra 7.2.0: New Block Template Delivery and Three Security Fixes",
+"link": "https://zfnd.org/zebra-7-2-0-new-block-template-delivery-and-three-security-fixes/",
+"published": "2026-12-01T20:42:41Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "420aa6aa1ec3e672",
+"title": "Zinder: one index for every wallet, explorer, and operator",
+"link": "https://zfnd.org/zinder-one-index-for-every-wallet-explorer-and-operator/",
+"published": "2026-12-01T16:54:57Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "088e9f84d27f09ff",
+"title": "ZCAP Polling Results: NU7.1",
+"link": "https://zfnd.org/zcap-polling-results-nu7-1/",
+"published": "2026-12-01T16:03:12Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-23T15:07:13Z"
 },
 {
 "id": "7293d7f00be96f55",
@@ -4560,6 +4650,26 @@
 "first_seen": "2026-12-16T22:19:54Z"
 },
 {
+"id": "04af64fc022b2902",
+"title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+"published": "2026-11-24T19:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "e76ddea322a59b2d",
+"title": "Bitcoin Optech Newsletter #432 Recap Podcast",
+"link": "https://bitcoinops.org/en/podcast/2026/11/24/",
+"published": "2026-11-24T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
 "id": "137217fbade893d4",
 "title": "Federal Reserve announces College Fed Challenge winners",
 "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
@@ -4608,6 +4718,26 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-12-18T16:07:13Z"
+},
+{
+"id": "c768e98272503ad2",
+"title": "Bitcoin Core 30.5",
+"link": "https://github.com/bitcoin/bitcoin/releases/tag/v30.5",
+"published": "2026-11-20T11:30:35Z",
+"source": "Bitcoin Core releases",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "bf577beb388c7700",
+"title": "Bitcoin Core 31.3",
+"link": "https://github.com/bitcoin/bitcoin/releases/tag/v31.3",
+"published": "2026-11-20T11:29:43Z",
+"source": "Bitcoin Core releases",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-23T15:07:13Z"
 },
 {
 "id": "e3ce744aff580e24",
@@ -4698,6 +4828,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-17T02:46:34Z"
+},
+{
+"id": "64aad33a1b6b741d",
+"title": "Waller, Considerations at the Intersection of Payments and Tokenized Markets",
+"link": "https://www.federalreserve.gov/newsevents/speech/waller20261117a.htm",
+"published": "2026-11-17T14:10:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-23T15:07:13Z"
 },
 {
 "id": "790d27d634733615",
@@ -4818,5 +4958,235 @@
 "desk": "UK",
 "kind": "official",
 "first_seen": "2026-12-18T00:28:21Z"
+},
+{
+"id": "c7fc98affff21c9e",
+"title": "Zebra Ándale: The Fastest Zebra Yet",
+"link": "https://zfnd.org/zebra-andale-the-fastest-zebra-yet/",
+"published": "2026-10-31T03:40:49Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "a1cdf8a2697a773d",
+"title": "Bank of England sets out approach to tokenised collateral in central clearing",
+"link": "https://www.bankofengland.co.uk/news/2026/october/bank-of-england-sets-out-approach-to-tokenised-collateral-in-central-clearing",
+"published": "2026-10-29T10:00:00Z",
+"source": "Bank of England",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "efa8155055567f4f",
+"title": "Bitcoin Core 31.2",
+"link": "https://github.com/bitcoin/bitcoin/releases/tag/v31.2",
+"published": "2026-10-28T14:24:55Z",
+"source": "Bitcoin Core releases",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "9c37685d9fd6231a",
+"title": "Bitcoin Core 32.1",
+"link": "https://github.com/bitcoin/bitcoin/releases/tag/v32.1",
+"published": "2026-10-28T14:23:53Z",
+"source": "Bitcoin Core releases",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "366b13df0e7197dc",
+"title": "Remit for the Monetary Policy Committee - October 2026",
+"link": "https://www.bankofengland.co.uk/letter/2026/mpc-remit-2026",
+"published": "2026-10-28T14:16:49Z",
+"source": "Bank of England",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "9bc5452fd88d8b78",
+"title": "Zebra 7.0.0 Release",
+"link": "https://zfnd.org/zebra-7-0-0-release/",
+"published": "2026-10-22T16:21:28Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "d259578751a6318e",
+"title": "Zcash Foundation Names David Campbell Executive Director",
+"link": "https://zfnd.org/zcash-foundation-names-david-campbell-executive-director/",
+"published": "2026-10-20T15:49:49Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "8744c31ab7fd8c59",
+"title": "Zcash Foundation Welcomes a New Technical Program Manager",
+"link": "https://zfnd.org/zcash-foundation-welcomes-a-new-technical-program-manager/",
+"published": "2026-10-07T13:10:58Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "535d95d3a09acd7d",
+"title": "Zebra 7.0.0-rc.0: NU7 Arrives on Testnet",
+"link": "https://zfnd.org/zebra-7-0-0-rc-0-nu7-arrives-on-testnet/",
+"published": "2026-10-02T17:10:27Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "22ded81bd152aa88",
+"title": "Financial Policy Committee Record – September 2026",
+"link": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/september-2026",
+"published": "2026-09-30T09:30:00Z",
+"source": "Bank of England",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "79b985ea75d1015f",
+"title": "Zebra 6.4.2 Release",
+"link": "https://zfnd.org/zebra-6-4-2-release/",
+"published": "2026-09-25T20:05:44Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "d2c44973e88d9cd9",
+"title": "Minutes of the Market Participants Group meeting – 24 September 2026",
+"link": "https://www.bankofengland.co.uk/minutes/2026/september/market-participants-group-meeting-25-september-2026",
+"published": "2026-09-25T06:30:00Z",
+"source": "Bank of England",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "069d1fa0c8beb700",
+"title": "Zebra 6.4.0 and 6.4.1: Security Fixes, Light Client Serving, and NU7 Preparation",
+"link": "https://zfnd.org/zebra-6-4-0-and-6-4-1-release/",
+"published": "2026-09-24T10:51:26Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "19e830a680f5dee9",
+"title": "v6.20.0",
+"link": "https://github.com/zcash/zcash/releases/tag/v6.20.0",
+"published": "2026-06-03T21:24:57Z",
+"source": "zcashd releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "a7551e7877177b06",
+"title": "v6.12.5",
+"link": "https://github.com/zcash/zcash/releases/tag/v6.12.5",
+"published": "2026-06-02T06:32:56Z",
+"source": "zcashd releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "b6a3303384f46d00",
+"title": "v6.12.3",
+"link": "https://github.com/zcash/zcash/releases/tag/v6.12.3",
+"published": "2026-05-08T00:36:04Z",
+"source": "zcashd releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "a01397612fa24947",
+"title": "v6.12.2",
+"link": "https://github.com/zcash/zcash/releases/tag/v6.12.2",
+"published": "2026-05-06T19:16:32Z",
+"source": "zcashd releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "11b4cbfdba1c7368",
+"title": "v6.12.1",
+"link": "https://github.com/zcash/zcash/releases/tag/v6.12.1",
+"published": "2026-04-17T20:49:04Z",
+"source": "zcashd releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "e480b3306cac434d",
+"title": "v6.12.0",
+"link": "https://github.com/zcash/zcash/releases/tag/v6.12.0",
+"published": "2026-03-31T19:11:49Z",
+"source": "zcashd releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "b336b3fee9c26c35",
+"title": "v6.11.0",
+"link": "https://github.com/zcash/zcash/releases/tag/v6.11.0",
+"published": "2026-01-10T19:00:49Z",
+"source": "zcashd releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "f7d1f53ad05723fa",
+"title": "v6.10.0",
+"link": "https://github.com/zcash/zcash/releases/tag/v6.10.0",
+"published": "2025-10-04T03:44:38Z",
+"source": "zcashd releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "592929feb5dd92eb",
+"title": "v6.3.0",
+"link": "https://github.com/zcash/zcash/releases/tag/v6.3.0",
+"published": "2025-07-31T23:02:39Z",
+"source": "zcashd releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "b10448cc1ee75648",
+"title": "v6.3.0-rc1",
+"link": "https://github.com/zcash/zcash/releases/tag/v6.3.0-rc1",
+"published": "2025-07-31T00:06:47Z",
+"source": "zcashd releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-23T15:07:13Z"
 }
 ]
