@@ -1,5 +1,25 @@
 [
 {
+"id": "06b8c398a142e55f",
+"title": "PSA: Use 2FA 🔒 for your forum account",
+"link": "https://forum.zcashcommunity.com/t/psa-use-2fa-for-your-forum-account/60467",
+"published": "2026-12-23T13:35:43Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-23T13:37:15Z"
+},
+{
+"id": "4f743fc3ef83b564",
+"title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+"link": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+"published": "2026-12-23T13:16:26Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-23T13:37:15Z"
+},
+{
 "id": "ff1d79e06e6356c5",
 "title": "Live updates: Bitcoin trading near $47,000 ahead of key inflation data",
 "link": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
