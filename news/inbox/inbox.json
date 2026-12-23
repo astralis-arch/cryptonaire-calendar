@@ -4090,6 +4090,116 @@
 "first_seen": "2026-12-16T14:13:04Z"
 },
 {
+"id": "c54255e12bb485d3",
+"title": "Zebra 8.0.0 is out: NU8 activates on Mainnet at block 3,685,000",
+"link": "https://zfnd.org/zebra-8-0-0-is-out-nu8-activates-on-mainnet-at-block-3-685-000/",
+"published": "2026-12-15T13:22:00Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-23T03:37:14Z"
+},
+{
+"id": "60a3f24e7ce0630e",
+"title": "Bowman, Introductory Remarks",
+"link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+"published": "2026-12-15T12:00:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-23T03:37:14Z"
+},
+{
+"id": "6501fac43ea8d5f2",
+"title": "zebra-utils-v11.1.2",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-utils-v11.1.2",
+"published": "2026-12-15T11:01:31Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-23T03:37:14Z"
+},
+{
+"id": "ffa5f1e035dae879",
+"title": "zebra-state-v22.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-state-v22.0.0",
+"published": "2026-12-15T11:01:30Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-23T03:37:14Z"
+},
+{
+"id": "4092d27d4ddf7ac3",
+"title": "zebra-script-v20.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-script-v20.0.0",
+"published": "2026-12-15T11:01:28Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-23T03:37:14Z"
+},
+{
+"id": "d165914abc9f4455",
+"title": "zebra-rpc-v25.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-rpc-v25.0.0",
+"published": "2026-12-15T11:01:26Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-23T03:37:14Z"
+},
+{
+"id": "43135fdbff0ff27c",
+"title": "zebra-node-services-v19.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-node-services-v19.0.0",
+"published": "2026-12-15T11:01:24Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-23T03:37:14Z"
+},
+{
+"id": "97e9e1113087fb66",
+"title": "zebra-network-v21.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-network-v21.0.0",
+"published": "2026-12-15T11:01:23Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-23T03:37:14Z"
+},
+{
+"id": "c38acec2bbad0482",
+"title": "zebra-consensus-v24.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-consensus-v24.0.0",
+"published": "2026-12-15T11:01:21Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-23T03:37:14Z"
+},
+{
+"id": "152088d729730c83",
+"title": "zebra-chain-v20.0.0",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-chain-v20.0.0",
+"published": "2026-12-15T11:01:19Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-23T03:37:14Z"
+},
+{
+"id": "4f9501a8a8963031",
+"title": "Bitcoin Optech Newsletter #435 Recap Podcast",
+"link": "https://bitcoinops.org/en/podcast/2026/12/15/",
+"published": "2026-12-15T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-23T03:37:14Z"
+},
+{
 "id": "940cce167db0dbf2",
 "title": "Grant Application - XZprv (withdrawn): a Python-first self-custody wallet for native Monero",
 "link": "https://forum.zcashcommunity.com/t/grant-application-xzprv-withdrawn-a-python-first-self-custody-wallet-for-native-monero/60148",
