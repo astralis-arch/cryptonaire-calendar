@@ -1,57 +1,52 @@
 {
- "generated": "2026-12-22T21:31:00Z",
- "mood": "risk-on",
+ "generated": "2026-12-23T06:32:00Z",
+ "mood": "mixed",
  "briefing": {
   "developments": [
-   "ZEC jumped about 27% from $596 to near $757 on Kraken between 19:00 and 21:30 UK, after Anthropic published research notes on post-quantum cryptography for Zcash and Bitcoin.",
-   "Bitcoin rose about 6% in the evening, from about $45,390 at 20:00 UK to near $47,900 at 21:30 UK, its highest level since the weekend, even though the Nasdaq closed 1.1% lower.",
-   "A group of Zcash teams including the Zcash Foundation proposed pausing all Sapling transactions from 12 January as a quantum precaution, with polls running from 23 December to 5 January."
+   "ZEC kept climbing after last night's edition to a peak of about $843 on Kraken around 22:00 UK, then slid back to about $708 by 06:30 UK, roughly 16% below the high.",
+   "Bitcoin briefly touched about $49,500 on Kraken late on Tuesday evening and has eased back to about $47,040, still well above Tuesday afternoon's levels.",
+   "CoinDesk reported that ZEC's rally came with a 16% rise in futures open interest, meaning new leveraged bets, while bitcoin's open interest fell, pointing to spot buying and short covering."
   ],
-  "changed": "The picture has flipped since the afternoon. Both coins were drifting near their lows at 16:30 UK; tonight bitcoin is up about $2,600 and ZEC has erased a week of losses, driven by crypto-specific news rather than stocks, which fell.",
-  "question": "Is this a short squeeze in thin holiday trading that fades overnight, or the start of a real recovery?",
-  "watch": "US Q3 GDP and November PCE inflation, Wednesday 23 December at 13:30 UK."
+  "changed": "Last night was a straight surge; overnight both coins overshot and gave some back. Bitcoin is down about 2% since 21:30 UK and ZEC about 6%, but both remain far above where they stood at Tuesday's afternoon edition.",
+  "question": "Does ZEC's leverage-fuelled rally unwind further in thin holiday trading, while bitcoin's less leveraged gain holds?",
+  "watch": "US Q3 GDP (third estimate), November PCE inflation and weekly jobless claims, today at 13:30 UK."
  },
  "lead": {
-  "headline": "Zcash soars and bitcoin jumps as quantum research lands",
-  "standfirst": "ZEC rose more than a quarter in two and a half hours and bitcoin climbed about 6% on Tuesday evening, as crypto broke away from a falling Nasdaq.",
+  "headline": "Zcash gives back overnight gains as leverage questions surface",
+  "standfirst": "ZEC and bitcoin both hit fresh highs late on Tuesday after Anthropic's cryptography notes, then retreated in quiet Asian trading. Derivatives data suggest the two rallies were built differently.",
   "body": [
-   "ZEC traded near $757 on Kraken at 21:30 UK on Tuesday, up from about $596 at 19:00, after setting a low of $587.35 earlier in the evening. Bitcoin rose from about $45,390 at 20:00 UK to near $47,900, according to Kraken data.",
-   "The moves followed the publication of 222 cryptography research notes by Anthropic on GitHub, Bitcoin Magazine reported, with the first commit timed at 18:49 UK. One note explored post-quantum designs for Zcash and called its cryptography perhaps the most sophisticated ever deployed, BeInCrypto reported; another reviewed a proposed quantum-resistant upgrade to Bitcoin. The notes were technical explorations, not security audits.",
-   "Separately, the Zcash Foundation and other Zcash teams proposed a precautionary soft fork to pause all Sapling transactions from 12 January until a quantum recovery mechanism is ready, citing improving attacks on the curves Sapling uses. Sapling holds under 1.5% of ZEC supply, the proposal said, and Orchard funds are unaffected.",
-   "The rally came despite weak stocks. The Nasdaq closed 1.08% lower and the S&P 500 0.45% lower, Invezz reported, as chip shares fell on new US curbs on AI chip sales to China.",
-   "Traders now turn to US GDP and PCE inflation data at 13:30 UK on Wednesday, and a large bitcoin options expiry on Christmas Day."
+   "Zcash rose to about $843 on Kraken around 22:00 UK on Tuesday, extending a surge that began after Anthropic published research notes on post-quantum cryptography, before falling back to about $708 by 06:30 UK on Wednesday, according to Kraken prices.",
+   "Bitcoin followed a similar path, briefly reaching about $49,500 late on Tuesday evening before easing to about $47,040. That still left it roughly 4% higher over 24 hours, Kraken data showed.",
+   "CoinDesk reported that the two moves had different foundations. ZEC's rise came with a 16% jump in futures open interest, and its open interest now equals about 15% of its market value, second only to HYPE among large tokens. Bitcoin's open interest fell more than 1% to 773,000 BTC, according to Coinglass figures cited by CoinDesk, suggesting spot buying and short covering rather than new leverage.",
+   "CoinDesk said that left ZEC more exposed to sharp swings and forced selling if prices reversed. It also noted that Anthropic's notes were preliminary working ideas, not formal findings or endorsements.",
+   "Separately, non-binding polls on a proposal to pause Zcash Sapling transactions from 12 January open today and run to 5 January, according to the Zcash community forum. US Q3 GDP and November PCE inflation are due at 13:30 UK."
   ]
  },
- "headline": "ZEC surged about 27% to near $757 and bitcoin jumped 6% to near $47,900 this evening after Anthropic published post-quantum research on Zcash and Bitcoin. Stocks fell, and Zcash teams proposed pausing Sapling transactions from 12 January.",
- "spoken": "Cryptonaire Post, evening edition. A sharp turn tonight. Zcash jumped more than a quarter, from about five hundred and ninety-six dollars at seven o'clock to around seven hundred and fifty-seven by half past nine. Bitcoin climbed about six percent to near forty-seven thousand nine hundred dollars. The moves followed research notes from Anthropic on quantum-safe cryptography for Zcash and Bitcoin. Zcash teams also proposed pausing old Sapling transactions from the twelfth of January as a precaution. US stocks fell, with the Nasdaq down about one percent. Next: US growth and inflation data tomorrow at half past one. Information only, not advice.",
+ "headline": "ZEC and bitcoin hit new highs late on Tuesday then gave some back overnight, with ZEC down to about $708 and bitcoin about $47,040. ZEC's rally was built on fresh leverage, bitcoin's mostly was not.",
+ "spoken": "Cryptonaire Post, morning edition. Zcash peaked near eight hundred and forty three dollars around ten last night, then slid back to about seven hundred and eight, around sixteen percent off the high. Bitcoin briefly touched about forty nine thousand five hundred and has eased to about forty seven thousand. CoinDesk says ZEC's rally came with a big jump in leveraged bets, while bitcoin's came mostly from spot buying, which can make ZEC swing harder. Polls on pausing Zcash Sapling transactions open today. US growth and inflation data land at half past one this afternoon. Information only, not advice.",
  "stories": [
   {
    "section": "ZEC",
    "impact": "🔴",
    "confidence": "High",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "status": "Outlook changed",
-   "title": "ZEC surges about 27% to near $757 in two and a half hours",
-   "why": "ZEC rose from about $596 at 19:00 UK to near $757 at 21:30 UK on Kraken, with a high of $769.99, after setting a fresh low of $587.35 at 18:00. That reverses the week-long slide reported in the afternoon edition. BeInCrypto linked the move to Anthropic's post-quantum Zcash research note, published shortly before.",
-   "caveat": "Prices from Kraken hourly data; the cause is as reported by crypto outlets, not confirmed by flow data.",
+   "title": "ZEC peaks near $843, then slides back to about $708",
+   "why": "New since last night: ZEC added another 10% to a Kraken high of about $843 around 22:00 UK, then fell steadily through Asian hours to about $708, still above Tuesday's $596 start. CoinDesk reported futures open interest rose 16% during the rally and now equals about 15% of ZEC's market value.",
    "note": {
     "horizon": "intraday",
-    "read": "A news-driven spike from oversold levels in thin holiday trading; much of it is likely short covering.",
-    "alt": "The research note could draw lasting attention to Zcash's quantum roadmap, giving the move more staying power than a typical spike.",
-    "change": "Holding above $700 through Wednesday's US session would suggest more than a squeeze; a fall back below $650 would point to a fade."
+    "read": "A rally carried by fresh leveraged longs in thin holiday liquidity tends to swing both ways, and the overnight fade fits that.",
+    "alt": "It may simply be early buyers taking profit after a 40% move, with longer-term demand from the cryptography story intact.",
+    "change": "Open interest falling while price holds above $700 would suggest leverage clearing without a deeper unwind."
    },
    "sources": [
     {
-     "name": "BeInCrypto",
-     "url": "https://beincrypto.com/zcash-anthropic-cryptography-zec-rally/"
+     "name": "Kraken",
+     "url": "https://www.kraken.com/prices"
     },
     {
-     "name": "Blockonomi",
-     "url": "https://blockonomi.com/zcash-zec-price-rebounds-toward-700-amid-anthropic-research-report/"
-    },
-    {
-     "name": "Kraken (market data)",
-     "url": "https://www.kraken.com/prices/zcash"
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story"
     }
    ]
   },
@@ -59,25 +54,28 @@
    "section": "BTC",
    "impact": "🔴",
    "confidence": "High",
-   "date": "2026-12-22",
-   "status": "Outlook changed",
-   "title": "Bitcoin jumps about 6% to near $47,900 as stocks fall",
-   "why": "Bitcoin climbed from about $45,390 at 20:00 UK to near $47,900 at 21:30 UK on Kraken, up from a 24-hour open of about $45,000 and well clear of Monday's $44,425 low. It rose while the Nasdaq fell, extending the decoupling noted this afternoon. Bitcoin Magazine reported Polymarket odds of a quantum-resistant Bitcoin upgrade by end-2027 hit a record 60%, according to Bitwise.",
-   "caveat": "Kraken prices at 21:30 UK; liquidation totals for the move were not yet confirmed by a reputable outlet.",
+   "date": "2026-12-23",
+   "status": "Developing",
+   "title": "Bitcoin touches about $49,500, eases to $47,040",
+   "why": "Bitcoin briefly reached about $49,500 on Kraken late on Tuesday, then eased about 5% from the high. CoinDesk reported its futures open interest fell more than 1% to 773,000 BTC (over $36 billion) during the bounce, pointing to spot buying and short covering rather than new leverage.",
    "note": {
-    "horizon": "intraday",
-    "read": "With open interest high, as Glassnode said earlier, a sharp move up likely forced shorts to buy back, adding fuel.",
-    "alt": "Holiday liquidity is thin, so a large move on modest buying can reverse just as quickly overnight.",
-    "change": "A hold above $47,000 after Wednesday's PCE data; a slide back under $45,000 would undo the move."
+    "horizon": "swing",
+    "read": "A bounce without added leverage is usually sturdier than one built on it, which may explain why bitcoin has held more of its gain than ZEC.",
+    "alt": "Short covering can run out quickly once bearish positions are closed, leaving no fresh buyers behind it.",
+    "change": "A drop back below about $45,400, Tuesday evening's starting point, would undo the move."
    },
    "sources": [
     {
-     "name": "Bitcoin Magazine",
-     "url": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes"
+     "name": "Kraken",
+     "url": "https://www.kraken.com/prices"
     },
     {
-     "name": "Kraken (market data)",
-     "url": "https://www.kraken.com/prices/bitcoin"
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades"
     }
    ]
   },
@@ -85,17 +83,10 @@
    "section": "ZEC",
    "impact": "🟠",
    "confidence": "High",
-   "date": "2026-12-22",
-   "status": "New",
-   "title": "Zcash teams propose pausing Sapling transactions from 12 January",
-   "why": "A proposal co-signed by the Zcash Foundation, Shielded Labs, Zcash Labs and others would pause all Sapling transactions by soft fork from 12 January until post-quantum 'Quantum Recovery' is live, citing improving attacks on Sapling's curves. Sapling holds under 1.5% of ZEC supply and Orchard is unaffected. Non-binding coinholder and ZCAP polls run 23 December to 5 January.",
-   "caveat": "Proposal only; Electric Coin Company is not listed as a co-signer and it needs community and miner agreement.",
-   "note": {
-    "horizon": "swing",
-    "read": "A precaution, not a sign of an active attack: the authors say current attacks need trillions of dollars of computing.",
-    "alt": "Freezing any funds, even temporarily, could unsettle exchanges and holders who still use Sapling addresses.",
-    "change": "Poll results on 5 January, or any statement from exchanges on Sapling deposits and withdrawals."
-   },
+   "date": "2026-12-23",
+   "status": "Developing",
+   "title": "Sapling pause polls open today, with early dissent",
+   "why": "Coinholder and ZCAP polls on pausing Sapling transactions from 12 January run from today to 5 January. Sapling holds under 1.5% of ZEC supply; Orchard is not affected. Developer daira objected that wording on a later recovery route was added late and never agreed, so the final plan may still change.",
    "sources": [
     {
      "name": "Zcash Community Forum",
@@ -104,21 +95,47 @@
    ]
   },
   {
-   "section": "Markets",
+   "section": "Policy",
    "impact": "🟠",
    "confidence": "Medium",
-   "date": "2026-12-22",
-   "status": "Developing",
-   "title": "Nasdaq closes 1.1% lower on chip curbs, ending four-day run",
-   "why": "The Nasdaq Composite closed down 1.08% at 24,737.66 and the S&P 500 down 0.45%, while the Dow was flat, Invezz reported. The VanEck Semiconductor ETF fell 4% after the House passed limits on AI chip sales to China. Crypto rose regardless, the opposite of its usual link to tech.",
+   "date": "2026-12-23",
+   "status": "New",
+   "title": "US lawmakers urge banks and crypto firms to go post-quantum now",
+   "why": "A bipartisan group led by House Financial Services chair French Hill wrote to 48 financial organisations, including four crypto groups, calling the move to post-quantum cryptography a 'no-fail mission'. It adds political weight to the quantum theme behind this week's ZEC and BTC moves.",
    "sources": [
     {
-     "name": "Invezz",
-     "url": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/"
-    },
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission"
+    }
+   ]
+  },
+  {
+   "section": "ETFs",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-22",
+   "status": "New",
+   "title": "Circle commits $300 million to derivatives platform Variational",
+   "why": "Circle is investing $100 million in Variational's Series B, and Variational's Omni platform will move to Circle's Arc chain with over $200 million in USDC, The Block reported. A sign of stablecoin issuers pushing into trading.",
+   "sources": [
     {
-     "name": "Quartz",
-     "url": "https://qz.com/nasdaq-chip-stocks-china-export-bill-122226"
+     "name": "The Block",
+     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621"
+    }
+   ]
+  },
+  {
+   "section": "Beyond",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-23",
+   "status": "New",
+   "title": "Ethereum approves quantum-safe plan that favours big stakers",
+   "why": "Ethereum developers approved 'PQ Orbit', moving to hash-based signatures, CoinDesk reported. Critics note up to 6,144 of about 613,000 validators, chosen by stake, would decide finality. Shows other chains racing to answer the same quantum question.",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers"
     }
    ]
   },
@@ -128,53 +145,39 @@
    "confidence": "Medium",
    "date": "2026-12-22",
    "status": "New",
-   "title": "KBW halves Coinbase price target over 'cryptographic uncertainty'",
-   "why": "Keefe, Bruyette & Woods cut Coinbase to market perform and its price target to $104 from $221, Bitcoin Magazine reported, citing the risk that AI could speed up attacks on bitcoin's cryptography. It shows quantum and cryptography risk is now part of Wall Street's view of crypto stocks.",
-   "sources": [
-    {
-     "name": "Bitcoin Magazine",
-     "url": "https://bitcoinmagazine.com/news/kbw-downgrades-coinbase-coin-on"
-    }
-   ]
-  },
-  {
-   "section": "ETFs",
-   "impact": "🟢",
-   "confidence": "High",
-   "date": "2026-12-21",
-   "status": "No material change",
-   "title": "December spot bitcoin ETF outflows near $1.9 billion",
-   "why": "No new flow data since the afternoon. Monday's $216.7 million outflow took December's total to about $1.9 billion, Cointelegraph reported citing SoSoValue. Tuesday's figures arrive overnight and will show whether funds bought into the evening rally.",
+   "title": "Turkish exchange Paribu halts withdrawals after hot wallet incident",
+   "why": "Paribu suspended lira and crypto deposits and withdrawals after what its CEO called a small-scale incident affecting a limited amount of hot wallet funds. No loss figure given; a reminder of exchange risk.",
    "sources": [
     {
      "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data"
+     "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident"
     }
    ]
   }
  ],
  "explained": {
-  "title": "Sapling and Orchard",
+  "title": "Open interest to market value",
   "body": [
-   "Zcash has two main 'shielded pools', private areas where balances and payments are hidden. Sapling, launched in 2018, relies on a type of elliptic curve that researchers worry future attacks, including from quantum computers, could weaken. Orchard, launched in 2022, uses a newer design. Pausing Sapling would freeze the small amount of ZEC still held there until a recovery path is ready; coins in Orchard or transparent addresses would not be affected."
+   "Open interest is the total value of futures contracts still open. Comparing it with a coin's market value shows how much of the trading is borrowed bets rather than coins changing hands.",
+   "Bitcoin's ratio is just under 4%; ZEC's is about 15%, according to CoinDesk. A high ratio means a price drop can trigger forced selling of leveraged positions, which tends to make moves sharper in both directions."
   ]
  },
  "investigating": [
-  "How much of tonight's rally was forced short covering? Evidence: CoinGlass liquidation totals and the change in open interest, reported by a reputable outlet.",
-  "Did US spot bitcoin ETFs buy on Tuesday? Evidence: SoSoValue flow data overnight.",
-  "Will exchanges respond to the Sapling pause proposal? Evidence: statements from exchanges or Electric Coin Company, and the poll results on 5 January."
+  "Is ZEC's leverage clearing? Falling open interest with a steady price would say yes; a sudden spike in long liquidations would say it is unwinding the hard way.",
+  "How did US spot bitcoin ETFs trade on Monday and Tuesday? Issuer flow data, usually published the next day, would show whether institutions joined the bounce.",
+  "Will the Sapling pause plan change before 12 January? Revised wording on the forum or early poll results would answer it."
  ],
  "corrections": [],
  "ahead": [
   {
    "when": "Wed 23 Dec 13:30 UK",
    "impact": "🟠",
-   "what": "US Q3 GDP (third estimate) and November PCE inflation"
+   "what": "US Q3 GDP (third estimate), November PCE inflation and weekly jobless claims"
   },
   {
-   "when": "Wed 23 Dec",
+   "when": "Wed 23 Dec to Tue 5 Jan",
    "impact": "🟢",
-   "what": "Zcash Sapling pause polls open (run to 5 January)"
+   "what": "Zcash Sapling pause polls (coinholder and ZCAP)"
   },
   {
    "when": "Thu 24 Dec",
@@ -182,15 +185,25 @@
    "what": "Early closes in US and UK markets for Christmas Eve"
   },
   {
+   "when": "Fri 25 Dec 08:00 UK",
+   "impact": "🔴",
+   "what": "Quarterly BTC options and futures expiry (about $9.5 to $9.9 billion)"
+  },
+  {
    "when": "Fri 25 Dec",
    "impact": "🟢",
    "what": "US and UK markets closed for Christmas"
   },
   {
-   "when": "Fri 25 Dec 08:00 UK",
-   "impact": "🔴",
-   "what": "Quarterly BTC options and futures expiry (about $9.5 to $9.9 billion)"
+   "when": "Mon 28 Dec",
+   "impact": "🟢",
+   "what": "UK markets closed (Boxing Day substitute)"
+  },
+  {
+   "when": "Wed 30 Dec 19:00 UK",
+   "impact": "🟢",
+   "what": "FOMC minutes (December meeting)"
   }
  ],
- "id": "2026-12-22-2131"
+ "id": "2026-12-23-0632"
 }
