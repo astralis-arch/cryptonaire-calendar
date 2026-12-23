@@ -1,109 +1,120 @@
 {
- "generated": "2026-12-23T16:32:00Z",
+ "generated": "2026-12-23T21:32:00Z",
  "mood": "mixed",
  "briefing": {
   "developments": [
-   "US November PCE inflation came in at 3.8% a year, a touch above the 3.7% forecast, with core at 3.4% as expected; Q3 growth was confirmed at a strong 4.3%.",
-   "CoinDesk reported markets now price about an 85% chance of a Fed rate rise in late January, up from 63% a month ago, with the US 10-year yield near 5.02%.",
-   "Bitcoin slipped from about $47,200 before the data to a low near $46,075 on Kraken around 15:00 UK, and was back at about $46,800 by 16:30; ZEC dipped to about $682 and recovered to about $704."
+   "The Zcash Foundation told anyone holding ZEC in a FROST shielded multisig to move funds out now, saying quantum-related advances mean the planned recovery route cannot work for FROST; ordinary single-key holders are not asked to act.",
+   "Bitcoin traded quietly between about $46,590 and $47,310 through the US session and stood near $46,900 after the 21:00 UK close, about 2% down on the day on Kraken.",
+   "US spot bitcoin ETFs saw another $77.4 million of outflows, taking December outflows to about $2 billion, according to SoSoValue data cited by Cointelegraph."
   ],
-  "changed": "This morning the story was ZEC's leverage and the quantum rally fading. This afternoon macro took over: sticky inflation and rising Fed hike odds pushed both coins to the day's lows, though neither broke Tuesday evening's starting levels.",
-  "question": "With the Fed now expected to raise rates in January, can bitcoin hold above the heavy $45,000 put wall into Friday's quarterly expiry?",
-  "watch": "Quarterly BTC options expiry on Deribit, Friday 25 December at 08:00 UK, with US and UK markets shut for Christmas."
+  "changed": "The afternoon was about hot inflation and Fed hike odds. The evening adds no new macro shock: bitcoin held its post-data range and ZEC recovered from $704 to about $717, while the news shifted to Zcash's quantum-safety housekeeping.",
+  "question": "Will Zcash's quantum warnings, now covering FROST and the Sapling pool, weigh on ZEC once thin holiday trading ends?",
+  "watch": "Quarterly BTC options expiry on Deribit, Friday 25 December at 08:00 UK, with US and UK markets shut."
  },
  "lead": {
-  "headline": "Sticky US inflation lifts Fed hike bets, bitcoin slips to day low",
-  "standfirst": "November PCE inflation ran slightly hotter than forecast and markets moved further towards a January rate rise. Bitcoin briefly fell to about $46,075 before steadying.",
+  "headline": "Zcash Foundation tells FROST multisig users to move funds out",
+  "standfirst": "The Foundation said quantum-related advances mean its recovery plan cannot protect FROST wallets, as bitcoin ended the US session near $46,900.",
   "body": [
-   "US consumer prices rose 3.8% in the year to November on the PCE measure, the Federal Reserve's preferred gauge, slightly above the 3.7% economists expected, according to figures released at 13:30 UK. Core PCE, which strips out food and energy, rose 3.4%, in line with forecasts but up from 3.3% in October.",
-   "A third estimate confirmed US growth at an annualised 4.3% in the third quarter, unchanged from the previous reading, while weekly jobless claims were steady, Seeking Alpha reported.",
-   "CoinDesk said bond yields and the dollar moved higher after the release and that markets now put the odds of a Fed rate rise in late January at about 85%, up from 63% a month earlier. The US 10-year Treasury yield stood near 5.02%, according to Seeking Alpha.",
-   "Bitcoin, which traded around $47,200 before the data, fell to a low of about $46,075 on Kraken around 15:00 UK after Wall Street opened, before recovering to about $46,800 by 16:30. ZEC followed, dipping to about $682 from about $730 at lunchtime, Kraken data showed.",
-   "Attention now turns to Friday's quarterly options expiry. CoinDesk reported about $9.3 billion of bitcoin options expire on Deribit, with traders holding heavy protective puts at $45,000, $40,000 and $35,000."
+   "The Zcash Foundation on Wednesday told holders of ZEC in FROST multisig wallets to move their funds out now and urged wallet makers to stop creating new FROST groups.",
+   "In a post published at about 17:40 UK, the Foundation said FROST relies on elliptic curves that could be exposed by recent cryptographic discoveries flagged by the US National Security Agency on 2 December, and that the planned quantum recovery mechanism \"does not work at all for FROST, and cannot be made to work.\" It did not report any attack or lost funds.",
+   "Few users are affected. The Foundation said FROST shipped mostly in test software, naming wallets such as Zkool, Zafe and Konclave, and that anyone who never set up a FROST multisig need not act. Affected users can move to a single-key Ironwood account or a post-quantum transparent multisig.",
+   "The notice follows Tuesday's proposal by ten organisations to pause withdrawals from Zcash's older Sapling pool on 12 January. Advisory polls on that plan opened on Wednesday and close on 5 January.",
+   "Markets were calmer. Bitcoin stood near $46,900 on Kraken after the US close, about 2% lower on the day, and ZEC was near $717, about 8% lower. US spot bitcoin ETFs recorded $77.4 million of outflows, Cointelegraph reported, citing SoSoValue.",
+   "Attention now turns to Friday's quarterly options expiry on Deribit at 08:00 UK."
   ]
  },
- "headline": "US inflation ran a touch hot and markets now see an 85% chance of a January Fed rate rise. Bitcoin dipped to about $46,075 and ZEC to $682 before both steadied.",
- "spoken": "Cryptonaire Post, afternoon edition. US inflation on the Fed's favourite measure came in at three point eight percent, a little hotter than expected, and markets now see roughly an eighty five percent chance of a rate rise in late January. Bitcoin slipped to about forty six thousand and seventy five dollars after Wall Street opened, and is back near forty six thousand eight hundred. ZEC dipped to about six hundred and eighty two and is now around seven hundred and four. Next up is Friday's big quarterly options expiry at eight in the morning, Christmas Day. Information only, not advice.",
+ "headline": "The Zcash Foundation told FROST multisig users to move funds out over quantum risk; ordinary holders need not act. Bitcoin held near $46,900 into the US close as ETF outflows continued.",
+ "spoken": "Cryptonaire Post, evening edition. The Zcash Foundation has told anyone holding Zcash in a FROST multisig wallet to move their funds out now, citing quantum-related risks; ordinary single-key holders are not asked to do anything, and no attack has been reported. Bitcoin was quiet after the afternoon's inflation data and sits near forty six thousand nine hundred dollars after the Wall Street close, down about two percent on the day. ZEC is around seven hundred and seventeen. Bitcoin funds saw another seventy seven million dollars of outflows. Next up is Friday's quarterly options expiry at eight in the morning, Christmas Day. Information only, not advice.",
  "stories": [
-  {
-   "section": "Macro",
-   "impact": "🔴",
-   "confidence": "High",
-   "date": "2026-12-23",
-   "status": "New",
-   "title": "PCE inflation 3.8%, slightly hot; January Fed hike odds near 85%",
-   "why": "Headline PCE rose 3.8% a year against a 3.7% forecast; core was 3.4% as expected, up from 3.3%. CoinDesk reported odds of a late-January Fed hike at about 85%, up from 63% a month ago, with yields and the dollar higher. Q3 GDP was confirmed at 4.3% and the 10-year yield sat near 5.02%.",
-   "caveat": "The 85% hike probability is from CoinDesk's live coverage and was not independently confirmed here.",
-   "note": {
-    "horizon": "swing",
-    "read": "Higher rates and a 5% 10-year yield make cash and bonds more attractive, which tends to weigh on bitcoin; today's data nudged that pressure up rather than changed it.",
-    "alt": "The miss was only 0.1 point and the monthly figures were in line, so the market may already have priced much of this.",
-    "change": "Fed speakers pushing back on a January hike, or yields falling back below 5%, would ease the pressure."
-   },
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
-    },
-    {
-     "name": "Seeking Alpha via TradingView",
-     "url": "https://www.tradingview.com/news/seekingalpha:bb7c8b1b9094b:0-stock-market-mixed-as-investors-assess-key-economic-data/"
-    }
-   ]
-  },
-  {
-   "section": "BTC",
-   "impact": "🔴",
-   "confidence": "High",
-   "date": "2026-12-23",
-   "status": "Developing",
-   "title": "Bitcoin dips to about $46,075 after the data, steadies near $46,800",
-   "why": "New since the morning edition: bitcoin held around $47,200 until the 13:30 UK data, then fell to about $46,075 on Kraken around 15:00 UK before recovering to about $46,800. It remains above Tuesday evening's $45,400 starting point but about 5% below Tuesday night's $49,500 high.",
-   "note": {
-    "horizon": "intraday",
-    "read": "The dip lined up with the inflation data and the US open, suggesting macro rather than crypto-specific selling.",
-    "alt": "Thin pre-Christmas liquidity can exaggerate small flows, so the move may say little about direction.",
-    "change": "A close below about $45,400 would undo this week's quantum-news rally."
-   },
-   "sources": [
-    {
-     "name": "Kraken",
-     "url": "https://www.kraken.com/prices"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
-    }
-   ]
-  },
-  {
-   "section": "BTC",
-   "impact": "🟠",
-   "confidence": "Medium",
-   "date": "2026-12-23",
-   "status": "Developing",
-   "title": "Friday expiry: traders hold puts at $45,000, $40,000 and $35,000",
-   "why": "CoinDesk reported $10.6 billion of BTC and ETH options expire on Deribit on 25 December, $9.26 billion of it bitcoin, 44% of open interest. Calls outnumber puts about 123,000 to 73,000, but heavy protective puts sit just below the market at $45,000. Max pain is $60,000.",
-   "caveat": "This morning's $9.5 to $9.9 billion figure included all venues; today's $9.26 billion is Deribit only.",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears"
-    }
-   ]
-  },
   {
    "section": "ZEC",
    "impact": "🟠",
    "confidence": "High",
    "date": "2026-12-23",
-   "status": "Developing",
-   "title": "ZEC chops between $682 and $736, now about $704",
-   "why": "ZEC held near $710 through the morning, briefly rose to about $736 around lunchtime, then fell to about $682 after the US data before recovering to about $704 on Kraken. It is roughly flat since the morning edition and about 16% below Tuesday night's $843 peak.",
+   "status": "New",
+   "title": "Zcash Foundation: move funds out of FROST multisigs now",
+   "why": "The Foundation said the planned quantum recovery route 'cannot be made to work' for FROST shielded multisigs, so holders should move to a single-key Ironwood account or a post-quantum transparent multisig. It reported no attack, said only a few mostly test wallets shipped FROST, and that single-key holders need not act. Shielded multisig is likely not back until well into 2027.",
+   "note": {
+    "horizon": "swing",
+    "read": "Directly affected funds look small, but a second quantum-safety warning in two days keeps a cloud over Zcash's shielded pools and could weigh on sentiment.",
+    "alt": "The market may read it as careful, early housekeeping that lowers tail risk, especially as the NU9 upgrade targeted for January aims to make shielded pools quantum recoverable.",
+    "change": "Public details of the cryptographic discoveries, or any talk of pausing Orchard or Ironwood rather than just Sapling, would raise the stakes sharply."
+   },
    "sources": [
     {
-     "name": "Kraken",
-     "url": "https://www.kraken.com/prices"
+     "name": "Zcash Foundation",
+     "url": "https://zfnd.org/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs/"
+    },
+    {
+     "name": "Zcash Community Forum",
+     "url": "https://forum.zcashcommunity.com/t/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs/60479"
+    }
+   ]
+  },
+  {
+   "section": "BTC",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-23",
+   "status": "Developing",
+   "title": "Bitcoin holds its post-data range, near $46,900 at the US close",
+   "why": "Since the afternoon edition bitcoin moved between about $46,590 and $47,310 on Kraken and stood near $46,910 after 21:00 UK, about 2% below the day's open of $47,960. It stayed above the post-PCE low of $46,075. CoinGlass data cited by Cointelegraph showed over $611 million of liquidations in 24 hours, about 64% of them shorts.",
+   "caveat": "Cointelegraph described bitcoin as up nearly 5% over 24 hours using a different start point; Kraken's daily open shows a small fall.",
+   "note": {
+    "horizon": "intraday",
+    "read": "A quiet evening after a hot inflation print suggests the market has absorbed the higher Fed hike odds for now; holiday liquidity is thin.",
+    "alt": "Thin Christmas trading can hide pressure that returns once options expire and volumes recover.",
+    "change": "A break below $46,075 before Friday's expiry, or back above Tuesday's $49,000-plus high, would change the picture."
+   },
+   "sources": [
+    {
+     "name": "Kraken (market data)",
+     "url": "https://www.kraken.com/prices/bitcoin"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises"
+    }
+   ]
+  },
+  {
+   "section": "ETFs",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2026-12-23",
+   "status": "New",
+   "title": "Spot bitcoin ETFs lose another $77.4 million; December outflows near $2 billion",
+   "why": "Cointelegraph, citing SoSoValue, reported $77.4 million of net outflows from US spot bitcoin ETFs, bringing December's total to about $2 billion. That answers this morning's open question: institutions did not join the quantum-news bounce.",
+   "caveat": "Cointelegraph labelled the outflow as Wednesday's; ETF flow data is usually for the previous trading day, so it may cover Tuesday. Not confirmed with issuers.",
+   "note": {
+    "horizon": "swing",
+    "read": "Steady outflows during a bounce point to rallies being driven by short covering rather than fresh institutional buying.",
+    "alt": "Year-end tax and rebalancing flows often distort December ETF figures.",
+    "change": "A run of inflow days in early January would suggest institutional demand is returning."
+   },
+   "sources": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises"
+    }
+   ]
+  },
+  {
+   "section": "ZEC",
+   "impact": "🟢",
+   "confidence": "High",
+   "date": "2026-12-23",
+   "status": "Developing",
+   "title": "ZEC recovers to about $717; Sapling pause polls now open",
+   "why": "ZEC rose from about $704 at the afternoon edition to a high near $735 before settling around $717 on Kraken, still about 8% down on the day. Advisory polls on pausing Sapling withdrawals from 12 January opened on Wednesday and close at 23:59 UTC on 5 January; Sapling holds under 1.5% of circulating ZEC, the Foundation said.",
+   "sources": [
+    {
+     "name": "Zcash Foundation",
+     "url": "https://zfnd.org/the-sapling-pause-poll/"
+    },
+    {
+     "name": "Kraken (market data)",
+     "url": "https://www.kraken.com/prices/zcash"
     }
    ]
   },
@@ -113,12 +124,13 @@
    "confidence": "Medium",
    "date": "2026-12-23",
    "status": "Developing",
-   "title": "Paribu puts hot wallet theft at $13.6 million, withdrawals resuming",
-   "why": "The Turkish exchange said $13.6 million left its hot wallets in 39 transactions over 12 minutes before its systems stopped them, and pledged to cover losses in full. About $9.9 million remains unmoved on Ethereum; withdrawals restarted on Wednesday, beginning with bitcoin.",
+   "title": "Wall Street shrugs off hot PCE; 10-year yield at 5.03%, oil down",
+   "why": "In late trading the S&P 500 was up 0.6% and the Nasdaq 0.8%, led by tech, the AP reported. The 10-year Treasury yield edged up to 5.03% and Brent crude fell 3.5% to about $88. Stocks did not take the inflation data badly, which helped bitcoin steady.",
+   "caveat": "Figures are from about 20:10 UK, shortly before the close.",
    "sources": [
     {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals"
+     "name": "AP via BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week/"
     }
    ]
   },
@@ -128,42 +140,42 @@
    "confidence": "Medium",
    "date": "2026-12-23",
    "status": "New",
-   "title": "China drafts wider mining ban covering rig making and repairs",
-   "why": "China's NDRC published a draft that would treat producing, selling, storing and repairing mining machines, plus running pools and mining software, as mining. Comments close 21 January. China still holds about 11.7% of bitcoin's hashrate, per Hashrate Index estimates cited by Cointelegraph.",
+   "title": "US bank regulator may ease stablecoin issuers' cash buffer rule",
+   "why": "The OCC said it will consider changing its rule that stablecoin issuers hold liquid assets equal to 12 months of expenses, after industry said it could make some models unviable. The GENIUS Act takes effect on 18 January 2027; no timeline for changes was given.",
    "sources": [
     {
      "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban"
+     "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout"
     }
    ]
   },
   {
-   "section": "Protocol",
+   "section": "Beyond",
    "impact": "🟢",
    "confidence": "Medium",
    "date": "2026-12-23",
-   "status": "Developing",
-   "title": "Claude's review flags gaps in bitcoin's quantum backup plan",
-   "why": "CoinDesk detailed the review behind this week's rally: wallets could skip the quantum-safe backup unnoticed, block verification could slow from about 3 to 33 seconds without safeguards, and blocks would fit just over 300 payments using the backup signatures. It suggests the fix is years of work, not a quick upgrade.",
+   "status": "New",
+   "title": "Ukraine signs crypto law: 23% tax on profits from July 2027",
+   "why": "President Zelenskyy signed a law regulating Ukraine's crypto market, taxing individuals' net crypto profits at a combined 23% with crypto-to-crypto swaps exempt. Main provisions take effect on 1 July 2027.",
    "sources": [
     {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers"
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law"
     }
    ]
   }
  ],
  "explained": {
-  "title": "PCE versus CPI",
+  "title": "What is a FROST multisig?",
   "body": [
-   "CPI and PCE both measure US price rises, but the Fed prefers PCE because it covers a wider basket and adjusts as people switch to cheaper goods. PCE usually runs a little below CPI.",
-   "Core PCE leaves out food and energy, which swing a lot, so the Fed watches it most closely. At 3.4%, it is well above the Fed's 2% target, which is why markets are now pricing a rate rise rather than a cut."
+   "FROST is a way for several people to share control of one wallet: say any two of three keyholders must agree to spend. Unlike older multisig, the result looks like an ordinary single signature, so on Zcash it can keep the funds fully shielded and private.",
+   "The catch is that it relies on elliptic-curve maths that a future quantum computer, or new attacks, could break. Zcash's planned quantum recovery works for normal wallets but not for FROST, which is why the Foundation asked the few FROST users to move their funds."
   ]
  },
  "investigating": [
-  "How did US spot bitcoin ETFs trade on Monday and Tuesday? Issuer flow data had not been confirmed by this edition; it would show whether institutions joined the quantum-news bounce.",
-  "Is ZEC's leverage clearing? Open interest falling while price holds near $700 would say yes.",
-  "Inbox note: several Zcash Foundation, Bitcoin Core and Fed items reappeared at 15:07 UK as a feed re-read; they are older news and were not treated as new."
+  "Will the cryptographic discoveries the NSA referred to on 2 December be made public? Their details would show whether Zcash's newer Orchard and Ironwood pools face any real risk.",
+  "Is ZEC's leverage clearing? Falling open interest while price holds near $700 would say yes.",
+  "How heavy were December's ETF outflows by issuer? Issuer flow pages, once confirmed, would show whether selling is broad or concentrated."
  ],
  "corrections": [],
  "ahead": [
@@ -193,10 +205,10 @@
    "what": "FOMC minutes (December meeting)"
   },
   {
-   "when": "Wed 23 Dec to Tue 5 Jan",
+   "when": "Wed 23 Dec to Tue 5 Jan 23:59 UK",
    "impact": "🟢",
-   "what": "Zcash Sapling pause polls (coinholder and ZCAP)"
+   "what": "Zcash Sapling pause polls (coinholder and ZCAP) open"
   }
  ],
- "id": "2026-12-23-1632"
+ "id": "2026-12-23-2132"
 }
