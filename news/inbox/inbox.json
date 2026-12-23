@@ -1,5 +1,45 @@
 [
 {
+"id": "52c2994112619d2b",
+"title": "Bitcoin’s Attention Vacuum",
+"link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+"published": "2026-12-23T17:27:00Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-23T17:37:14Z"
+},
+{
+"id": "a655467516ff5ac1",
+"title": "Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets",
+"link": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
+"published": "2026-12-23T17:15:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-23T17:37:14Z"
+},
+{
+"id": "57c2f64fc5c17459",
+"title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+"link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-23T17:14:51Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-23T17:37:14Z"
+},
+{
+"id": "f6da30f02274edb0",
+"title": "The Zcash Community Activation Kit",
+"link": "https://forum.zcashcommunity.com/t/the-zcash-community-activation-kit/60478",
+"published": "2026-12-23T17:14:33Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-23T17:37:14Z"
+},
+{
 "id": "09e2f44417653dba",
 "title": "The Sapling pause poll: where we are, what is at stake, and what each choice stands for",
 "link": "https://forum.zcashcommunity.com/t/the-sapling-pause-poll-where-we-are-what-is-at-stake-and-what-each-choice-stands-for/60477",
@@ -8,6 +48,16 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-23T17:07:14Z"
+},
+{
+"id": "c2964dc8c959bbaa",
+"title": "The Sapling pause poll: where we are, what is at stake, and what each choice stands for",
+"link": "https://zfnd.org/the-sapling-pause-poll/",
+"published": "2026-12-23T17:05:00Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-23T17:37:14Z"
 },
 {
 "id": "7c6757878358d89c",
