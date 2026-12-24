@@ -1,0 +1,94 @@
+{
+  "generated": "2026-12-24T06:32:00Z",
+  "mood": "calm",
+  "briefing": {
+    "developments": [
+      "Bitcoin climbed in early Asian-to-European trade, from about $47,100 at 05:00 UK to a high of $47,915 on Kraken, and stood near $47,780 at 06:30, about 2% above last night's close.",
+      "US spot bitcoin ETFs took in a net $19.8 million on 23 December, ending two days of outflows, with BlackRock's IBIT adding $58.7 million, according to SoSoValue data reported by TokenPost.",
+      "A developer analysis reported by CoinDesk found a proposed quantum-safe signature scheme, SHRINCS, could cost about $1.40 per coin spent, more than 1% of any balance under about $140."
+    ],
+    "changed": "Last night bitcoin was stuck near $46,900 and ETF money was still leaving. Overnight was quiet until a pre-dawn push towards $47,900, and yesterday's ETF figure turned to a small inflow. ZEC dipped to $700 then recovered to about $724. No macro news broke.",
+    "question": "Does the small ETF inflow mark a pause in December's roughly $2 billion of selling, or just a holiday lull before Friday's options expiry?",
+    "watch": "Quarterly BTC options expiry on Deribit, Friday 25 December at 08:00 UK, with US and UK markets shut."
+  },
+  "lead": {
+    "headline": "Bitcoin edges towards $48,000 as ETF outflows pause",
+    "standfirst": "Bitcoin rose about 2% in thin pre-Christmas trade overnight after US spot bitcoin funds recorded their first net inflow in three sessions.",
+    "body": [
+      "Bitcoin traded near $47,780 at 06:30 UK on Thursday, according to Kraken prices, up from about $46,900 after Wednesday's US close. Most of the move came in a single push after 05:00 UK that took it to an overnight high of $47,915.",
+      "US spot bitcoin exchange-traded funds took in a net $19.8 million on 23 December, according to SoSoValue data reported by TokenPost. BlackRock's IBIT drew $58.7 million while Grayscale's GBTC lost $39.2 million. The inflow followed outflows of $77.4 million on 22 December and left December outflows at about $1.98 billion, Investing.com reported.",
+      "Attention among developers stayed on quantum security. CoinDesk reported an analysis on the Delving Bitcoin forum estimating that one proposed post-quantum signature scheme, SHRINCS, would cost about $1.40 to spend each coin under its assumptions, more than 1% of any balance below about $140. The scheme is still research.",
+      "Zcash's ZEC slipped to $700 overnight on Kraken before recovering to about $724, a little above Wednesday night's level.",
+      "Traders now look to Friday's quarterly options expiry at 08:00 UK, when roughly $9.7 billion of bitcoin options on Deribit are due to settle, according to CryptoTicker, while US and UK markets are closed. London closes early at 12:30 UK today and New York at 18:00 UK."
+    ]
+  },
+  "headline": "Bitcoin rose about 2% overnight to near $47,800 as US spot ETFs posted a small $19.8 million inflow. Quiet holiday trade otherwise, with Friday's 08:00 UK options expiry next.",
+  "spoken": "Cryptonaire Post, morning edition, Christmas Eve. Bitcoin rose about two percent overnight and is near forty seven thousand eight hundred dollars, after a push just after five a.m. UK time. US spot bitcoin funds took in about twenty million dollars on Wednesday, their first inflow in three sessions, though December outflows still total around two billion. Zcash dipped to seven hundred dollars overnight and is back near seven hundred and twenty four. A developer study says one proposed quantum-safe signature could make spending small bitcoin balances costly. London closes early at half past twelve, New York at six p.m. Next, the big quarterly options expiry, tomorrow at eight a.m. UK time. Information only, not advice.",
+  "stories": [
+    {
+      "section": "BTC", "impact": "🟠", "confidence": "High", "date": "2026-12-24", "status": "Developing",
+      "title": "Bitcoin pushes towards $48,000 before dawn",
+      "why": "Bitcoin sat between about $46,860 and $47,230 for most of the night, then rose after 05:00 UK to an overnight high of $47,915 on Kraken and stood near $47,780 at 06:30, about 2% above last night's close. That puts it back in the upper half of this week's range ahead of Friday's options expiry.",
+      "caveat": "Investing.com cited CoinGlass data showing about $340 million of bearish positions liquidated within four hours; it is unclear which window that covers, so treat it as unconfirmed.",
+      "note": {"horizon": "intraday", "read": "A short squeeze in thin holiday liquidity looks the likeliest driver: no fresh news lined up with the move.", "alt": "Positioning ahead of Friday's expiry, with traders pulling price towards strikes where many options sit.", "change": "A fall back below $47,000 before the US open would suggest the move was noise rather than a change of tone."},
+      "sources": [
+        {"name": "Kraken (price data)", "url": "https://www.kraken.com/prices/bitcoin"},
+        {"name": "Investing.com", "url": "https://ph.investing.com/news/cryptocurrency-news/bitcoin-holds-near-47600-as-quantumsecurity-push-expands-to-banks-2768386"}
+      ]
+    },
+    {
+      "section": "ETFs", "impact": "🟠", "confidence": "High", "date": "2026-12-24", "status": "Outlook changed",
+      "title": "Spot bitcoin ETFs post a $19.8 million inflow, ending two days of outflows",
+      "why": "SoSoValue data showed net inflows of $19.8 million on 23 December: IBIT +$58.7 million, Grayscale's mini trust +$5.2 million and FBTC +$5.1 million, against GBTC −$39.2 million. December outflows stand near $1.98 billion over 11 of 17 sessions. Last night's edition reported the 22 December outflow; this is the next day's figure and it turned positive.",
+      "note": {"horizon": "swing", "read": "Selling pressure from US funds eased, but one small inflow does not reverse a month of outflows.", "alt": "Holiday-thinned volumes can make daily flows look calmer than underlying demand.", "change": "Two or three more inflow days after Christmas would point to a genuine pause; a return to $100 million-plus outflows would not."},
+      "sources": [
+        {"name": "TokenPost", "url": "https://www.tokenpost.com/news/investing/81715"},
+        {"name": "Farside Investors", "url": "https://farside.co.uk/btc/"}
+      ]
+    },
+    {
+      "section": "Protocol", "impact": "🟢", "confidence": "Medium", "date": "2026-12-24", "status": "New",
+      "title": "Quantum-safe signatures could make spending small bitcoin balances costly",
+      "why": "An analysis on the Delving Bitcoin forum, reported by CoinDesk, estimated that spending one coin with the proposed SHRINCS signature scheme would cost about $1.40 under its assumptions: 7% of a $20 balance, and more than 1% of anything below about $140, which it said covers at least 75% of unspent outputs. It adds a cost angle to the quantum debate that this week's editions have covered.",
+      "caveat": "The figures rest on the author's assumptions about fees, and SHRINCS is research, not a scheduled upgrade.",
+      "note": {"horizon": "longer", "read": "Quantum defence carries a real cost for small holders, which may slow agreement on any upgrade.", "alt": "Lighter variants and fee changes could shrink the cost well before any upgrade ships.", "change": "A concrete BIP with a smaller signature, or a developer consensus on a timetable."},
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/de/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees"},
+        {"name": "PANews", "url": "https://panews.io/articles/01a2a6ad-f92a-74c0-99ae-5a10a2da596c"}
+      ]
+    },
+    {
+      "section": "BTC", "impact": "🔴", "confidence": "Medium", "date": "2026-12-24", "status": "No material change",
+      "title": "Quarterly options expiry tomorrow at 08:00 UK",
+      "why": "About 209,900 BTC of options, roughly $9.7 billion, are due to settle on Deribit at 08:00 UK on Christmas Day, with a put/call ratio of 0.73, according to CryptoTicker. Nothing new overnight; it remains the next big scheduled event while US and UK markets are shut.",
+      "caveat": "Estimates differ: last night's edition cited about $9.3 billion and Investing.com says about $12 billion, likely counting different venues or prices.",
+      "sources": [
+        {"name": "CryptoTicker", "url": "https://cryptoticker.io/en/bitcoin-price-christmas-options-expiry-46000/"},
+        {"name": "Investing.com", "url": "https://ph.investing.com/news/cryptocurrency-news/bitcoin-holds-near-47600-as-quantumsecurity-push-expands-to-banks-2768386"}
+      ]
+    },
+    {
+      "section": "ZEC", "impact": "🟢", "confidence": "High", "date": "2026-12-24", "status": "No material change",
+      "title": "ZEC dips to $700 overnight, back near $724",
+      "why": "ZEC drifted from about $716 at last night's edition to a low of $700 in the early hours on Kraken, then recovered with bitcoin to about $724. No new Zcash news overnight; last night's FROST multisig warning and the Sapling pause polls, open until 5 January, still stand.",
+      "sources": [
+        {"name": "Kraken (price data)", "url": "https://www.kraken.com/prices/zcash"}
+      ]
+    }
+  ],
+  "investigating": [
+    "Whether the pre-dawn jump was a short squeeze: CoinGlass liquidation data for 05:00 to 06:30 UK would answer it.",
+    "Whether ETF inflows hold through the holiday week: Farside and SoSoValue daily flows for 24 and 28 December.",
+    "The Decrypt feed failed one fetch overnight (name resolution); other feeds were fine, so no gap is expected."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Thu 24 Dec 12:30 UK", "impact": "🟢", "what": "London Stock Exchange early close for Christmas Eve"},
+    {"when": "Thu 24 Dec 18:00 UK", "impact": "🟢", "what": "US stock markets early close for Christmas Eve"},
+    {"when": "Fri 25 Dec 08:00 UK", "impact": "🔴", "what": "Quarterly BTC options and futures expiry (about $9.7 billion of BTC options on Deribit)"},
+    {"when": "Fri 25 Dec", "impact": "🟢", "what": "US and UK markets closed for Christmas"},
+    {"when": "Mon 28 Dec", "impact": "🟢", "what": "UK markets closed (Boxing Day substitute)"},
+    {"when": "Wed 30 Dec 19:00 UK", "impact": "🟢", "what": "FOMC minutes (December meeting)"},
+    {"when": "Until Tue 5 Jan 23:59 UK", "impact": "🟢", "what": "Zcash Sapling pause polls (coinholder and ZCAP) open"}
+  ]
+}
