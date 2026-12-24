@@ -1,5 +1,25 @@
 [
 {
+"id": "f804221565fcd9dc",
+"title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+"link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+"published": "2026-12-24T17:01:02Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-24T17:07:15Z"
+},
+{
+"id": "fa0cb48570f5046a",
+"title": "One Token Is a Third of Tokenized Commodities",
+"link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+"published": "2026-12-24T17:00:00Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-24T17:07:15Z"
+},
+{
 "id": "b2ad6af2d9758843",
 "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
 "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3858,6 +3878,76 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-17T20:45:13Z"
+},
+{
+"id": "657db3d308b5e142",
+"title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+"published": "2026-12-17T16:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-24T17:07:15Z"
+},
+{
+"id": "8bfcff3c68583960",
+"title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+"published": "2026-12-17T16:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-24T17:07:15Z"
+},
+{
+"id": "92426dad69cdc30e",
+"title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+"link": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+"published": "2026-12-17T15:00:00Z",
+"source": "Bank of England",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-24T17:07:15Z"
+},
+{
+"id": "9c5d63b510e6af10",
+"title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+"link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+"published": "2026-12-17T12:00:00Z",
+"source": "Bank of England",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-24T17:07:15Z"
+},
+{
+"id": "9f1bd03f87dfba06",
+"title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+"link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+"published": "2026-12-17T12:00:00Z",
+"source": "Bank of England",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-24T17:07:15Z"
+},
+{
+"id": "78158eefa30ebdad",
+"title": "Monetary Policy Committee dates for 2028",
+"link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+"published": "2026-12-17T12:00:00Z",
+"source": "Bank of England",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-24T17:07:15Z"
+},
+{
+"id": "13a089fef56593f3",
+"title": "NU8 is live: post-quantum signatures arrive on Zcash Mainnet",
+"link": "https://zfnd.org/nu8-is-live-post-quantum-signatures-arrive-on-zcash-mainnet/",
+"published": "2026-12-17T08:00:00Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-24T17:07:15Z"
 },
 {
 "id": "cfbf1b07928c0ef9",
