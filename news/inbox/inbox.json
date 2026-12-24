@@ -1,5 +1,15 @@
 [
 {
+"id": "06ec0655c29294eb",
+"title": "Miner Sentiment Poll: Pausing Sapling Withdrawals",
+"link": "https://forum.zcashcommunity.com/t/miner-sentiment-poll-pausing-sapling-withdrawals/60513",
+"published": "2026-12-24T21:03:53Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-24T21:07:14Z"
+},
+{
 "id": "1ce50044b2865bd5",
 "title": "The year in data: 5 charts that show how crypto changed in 2026",
 "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
@@ -3660,26 +3670,6 @@
 "first_seen": "2026-12-18T00:28:21Z"
 },
 {
-"id": "9741c381a7298e40",
-"title": "Litigation funding: access to justice does not justify breaking the law",
-"link": "https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law",
-"published": null,
-"source": "FCA",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "9415886a231dd1bc",
-"title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-"link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
-"published": "2026-12-17T20:44:33Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
 "id": "7aa69bb80874803c",
 "title": "Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027",
 "link": "https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027",
@@ -3690,26 +3680,6 @@
 "first_seen": "2026-12-18T00:28:21Z"
 },
 {
-"id": "b4314e635f408fe8",
-"title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-"published": "2026-12-17T20:30:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "a2bfbe9fae636991",
-"title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
-"link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
-"published": "2026-12-17T20:22:00Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
 "id": "8cfd868d29899d27",
 "title": "Zcash Community Grants Committee Election Results – December 2026",
 "link": "https://zfnd.org/zcash-community-grants-committee-election-results--december-2026/",
@@ -3718,226 +3688,6 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-12-18T00:28:21Z"
-},
-{
-"id": "cea747ae1815b741",
-"title": "NU8 and Bonsai: a ZEC holder's migration guide",
-"link": "https://forum.zcashcommunity.com/t/nu8-and-bonsai-a-zec-holders-migration-guide/60273",
-"published": "2026-12-17T20:12:08Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "4ff29bfe564f990e",
-"title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-"link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
-"published": "2026-12-17T20:05:41Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "86c9e8807b9e4ba2",
-"title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-"link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-17T20:05:06Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "c94e2475079cd81c",
-"title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%",
-"link": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000",
-"published": "2026-12-17T19:19:08Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "c9f449275ab43760",
-"title": "Q4 2026 Coinholder-Directed Retroactive Grant Program (CDRGP) Voting Now Open!",
-"link": "https://forum.zcashcommunity.com/t/q4-2026-coinholder-directed-retroactive-grant-program-cdrgp-voting-now-open/60272",
-"published": "2026-12-17T19:16:36Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "e377927409eb6edb",
-"title": "Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds",
-"link": "https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-btc-block",
-"published": "2026-12-17T19:09:08Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "81b06376f747e437",
-"title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
-"link": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
-"published": "2026-12-17T19:08:48Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "389d7b67b2353c41",
-"title": "Zcash India 2027",
-"link": "https://forum.zcashcommunity.com/t/zcash-india-2027/60271",
-"published": "2026-12-17T19:01:35Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "d30e9a03605bcbca",
-"title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
-"link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
-"published": "2026-12-17T18:46:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "d35b084b46963e76",
-"title": "Russia, Brazil move to close gaps in crypto regulation",
-"link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-17T18:45:33Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "f7f5cbfab87e7dcf",
-"title": "Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva",
-"link": "https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva",
-"published": "2026-12-17T18:35:29Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "4aac5b37b4cabb7e",
-"title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
-"link": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
-"published": "2026-12-17T18:05:02Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "1f0af53859252867",
-"title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-"link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
-"published": "2026-12-17T18:01:58Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "e0668172bda6801a",
-"title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
-"link": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
-"published": "2026-12-17T18:00:00Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "d3182fd4d41cc662",
-"title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-"link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-17T17:35:38Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "acedad4b9e392f38",
-"title": "Crypto lobby resets Washington strategy as Democrats take Congress",
-"link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-17T17:12:06Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "b13f29f03ffed192",
-"title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
-"link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
-"published": "2026-12-17T17:06:05Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "517aaad79e5fc442",
-"title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
-"link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
-"published": "2026-12-17T17:00:00Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "9bc955db7da47424",
-"title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
-"link": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
-"published": "2026-12-17T16:55:02Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "bbe79c7fc14f856b",
-"title": "European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin",
-"link": "https://bitcoinmagazine.com/news/ecb-raises-rates-and-bank-of-england",
-"published": "2026-12-17T16:55:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "6e02cb43bb4a7737",
-"title": "Zebra Nu8.0 Pros and Problems (Mining issues)",
-"link": "https://forum.zcashcommunity.com/t/zebra-nu8-0-pros-and-problems-mining-issues/60268",
-"published": "2026-12-17T16:50:32Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "d4b3cc583055a309",
-"title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-"link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
-"published": "2026-12-17T16:26:58Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-17T20:45:13Z"
 },
 {
 "id": "657db3d308b5e142",
@@ -4370,16 +4120,6 @@
 "first_seen": "2026-12-18T16:07:13Z"
 },
 {
-"id": "e6520a247e2b33f9",
-"title": "Financial Policy Committee Record – November 2026",
-"link": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-"published": "2026-11-26T10:30:00Z",
-"source": "Bank of England",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-12-17T20:45:13Z"
-},
-{
 "id": "7486b0f51365d676",
 "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
 "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
@@ -4568,16 +4308,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-18T00:28:21Z"
-},
-{
-"id": "2d9adea4acffddf4",
-"title": "Minutes of the Market Participants Group meeting – 18 November 2026",
-"link": "https://www.bankofengland.co.uk/minutes/2026/november/market-participants-group-meeting-18-november-2026",
-"published": "2026-11-19T07:30:00Z",
-"source": "Bank of England",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-12-17T20:45:13Z"
 },
 {
 "id": "dbea10a75a84833c",
