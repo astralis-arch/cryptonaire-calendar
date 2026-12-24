@@ -1,5 +1,15 @@
 [
 {
+"id": "2f18908acd4545f5",
+"title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+"link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-24T02:53:07Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-24T03:07:14Z"
+},
+{
 "id": "f1c119b4257312e8",
 "title": "Grant Application - Zcash Shielded Starter Kit for Indonesia",
 "link": "https://forum.zcashcommunity.com/t/grant-application-zcash-shielded-starter-kit-for-indonesia/60500",
@@ -4100,76 +4110,6 @@
 "first_seen": "2026-12-17T09:39:42Z"
 },
 {
-"id": "9e005fc24418b42e",
-"title": "Engineering Behind Ironwood and Beyond",
-"link": "https://forum.zcashcommunity.com/t/engineering-behind-ironwood-and-beyond/60255",
-"published": "2026-12-17T01:52:30Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-17T02:46:34Z"
-},
-{
-"id": "c04020a82f89c81a",
-"title": "SEC staff says certain DeFi lending activities don’t require registration",
-"link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-17T00:44:15Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-17T02:46:34Z"
-},
-{
-"id": "2595e7b9889c9b66",
-"title": "Grant Application - Amanah Shielded: Privacy-Preserving Community Trust Funds with Zcash ($7,800)",
-"link": "https://forum.zcashcommunity.com/t/grant-application-amanah-shielded-privacy-preserving-community-trust-funds-with-zcash-7-800/60254",
-"published": "2026-12-17T00:23:45Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-17T02:46:34Z"
-},
-{
-"id": "a363cf264a2930dc",
-"title": "Robinhood joins crypto firms seeking US national bank charters",
-"link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-16T23:54:23Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-17T02:46:34Z"
-},
-{
-"id": "53edc431cfff3c80",
-"title": "Grant Application - Zcash Indonesia Pilot: Bahasa Indonesia ZecHub Pages + Short Explainer Videos",
-"link": "https://forum.zcashcommunity.com/t/grant-application-zcash-indonesia-pilot-bahasa-indonesia-zechub-pages-short-explainer-videos/60249",
-"published": "2026-12-16T23:34:39Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-17T02:46:34Z"
-},
-{
-"id": "5501f3df50c0a44c",
-"title": "SEC clarifies certain lending pools fall outside securities registration requirements",
-"link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
-"published": "2026-12-16T22:35:09Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-17T02:46:34Z"
-},
-{
-"id": "fc7695b230850d00",
-"title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
-"link": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
-"published": "2026-12-16T21:30:12Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-17T02:46:34Z"
-},
-{
 "id": "cfbf1b07928c0ef9",
 "title": "Zebra 8.0.1",
 "link": "https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1",
@@ -4390,26 +4330,6 @@
 "first_seen": "2026-12-18T00:28:21Z"
 },
 {
-"id": "7d236629684d16d9",
-"title": "Federal Reserve issues FOMC statement",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-"published": "2026-12-09T19:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-17T02:46:34Z"
-},
-{
-"id": "df5e436ca74d4a86",
-"title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-"published": "2026-12-09T19:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-17T02:46:34Z"
-},
-{
 "id": "eb73433af6acc707",
 "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
 "link": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
@@ -4538,36 +4458,6 @@
 "desk": "UK",
 "kind": "official",
 "first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "f0784a636c3b35c0",
-"title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-"published": "2026-11-25T20:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-17T02:46:34Z"
-},
-{
-"id": "7486b0f51365d676",
-"title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-"published": "2026-11-25T20:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-17T02:46:34Z"
-},
-{
-"id": "d7ab0029cc21de16",
-"title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
-"link": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
-"published": "2026-11-25T14:10:24Z",
-"source": "SEC (press)",
-"desk": "Policy",
-"kind": "official",
-"first_seen": "2026-12-17T02:46:34Z"
 },
 {
 "id": "c7e293a85e523b2a",
@@ -4738,26 +4628,6 @@
 "desk": "UK",
 "kind": "official",
 "first_seen": "2026-12-17T20:45:13Z"
-},
-{
-"id": "dbea10a75a84833c",
-"title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-"published": "2026-11-18T19:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-17T02:46:34Z"
-},
-{
-"id": "8a3dc2d04dd62c08",
-"title": "Barr, Investing in America’s Underserved Communities",
-"link": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
-"published": "2026-11-18T18:35:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-17T02:46:34Z"
 },
 {
 "id": "64aad33a1b6b741d",
