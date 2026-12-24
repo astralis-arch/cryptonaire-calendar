@@ -1,5 +1,15 @@
 [
 {
+"id": "9741c381a7298e40",
+"title": "Litigation funding: access to justice does not justify breaking the law",
+"link": "https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law",
+"published": null,
+"source": "FCA",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-24T21:29:04Z"
+},
+{
 "id": "06ec0655c29294eb",
 "title": "Miner Sentiment Poll: Pausing Sapling Withdrawals",
 "link": "https://forum.zcashcommunity.com/t/miner-sentiment-poll-pausing-sapling-withdrawals/60513",
@@ -3680,6 +3690,16 @@
 "first_seen": "2026-12-18T00:28:21Z"
 },
 {
+"id": "b4314e635f408fe8",
+"title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+"published": "2026-12-17T20:30:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-24T21:29:04Z"
+},
+{
 "id": "8cfd868d29899d27",
 "title": "Zcash Community Grants Committee Election Results – December 2026",
 "link": "https://zfnd.org/zcash-community-grants-committee-election-results--december-2026/",
@@ -4120,6 +4140,16 @@
 "first_seen": "2026-12-18T16:07:13Z"
 },
 {
+"id": "e6520a247e2b33f9",
+"title": "Financial Policy Committee Record – November 2026",
+"link": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
+"published": "2026-11-26T10:30:00Z",
+"source": "Bank of England",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-24T21:29:04Z"
+},
+{
 "id": "7486b0f51365d676",
 "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
 "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
@@ -4308,6 +4338,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-18T00:28:21Z"
+},
+{
+"id": "2d9adea4acffddf4",
+"title": "Minutes of the Market Participants Group meeting – 18 November 2026",
+"link": "https://www.bankofengland.co.uk/minutes/2026/november/market-participants-group-meeting-18-november-2026",
+"published": "2026-11-19T07:30:00Z",
+"source": "Bank of England",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-24T21:29:04Z"
 },
 {
 "id": "dbea10a75a84833c",
