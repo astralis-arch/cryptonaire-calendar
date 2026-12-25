@@ -1,5 +1,15 @@
 [
 {
+"id": "1ae0f10615a2a95c",
+"title": "The SEC is breaking down the barriers between Wall Street and crypto",
+"link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+"published": "2026-12-25T13:00:00Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-25T13:07:17Z"
+},
+{
 "id": "ecbf456917074544",
 "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
 "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
@@ -3478,6 +3488,36 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-18T14:37:35Z"
+},
+{
+"id": "4cf266a36a417c3a",
+"title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+"link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+"published": "2026-12-18T11:40:30Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-25T13:07:17Z"
+},
+{
+"id": "60fcd7f64405f6ee",
+"title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+"link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
+"published": "2026-12-18T10:31:02Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-25T13:07:17Z"
+},
+{
+"id": "a947d1f9076ae9d8",
+"title": "Bitcoin Optech Newsletter #436: 2026 Year-in-Review Special",
+"link": "https://bitcoinops.org/en/newsletters/2026/12/18/",
+"published": "2026-12-18T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-25T13:07:17Z"
 },
 {
 "id": "0eef05ff37579c99",
