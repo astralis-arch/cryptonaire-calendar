@@ -3540,76 +3540,6 @@
 "first_seen": "2026-12-18T12:32:32Z"
 },
 {
-"id": "c6ea23553a025385",
-"title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
-"link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
-"published": "2026-12-18T05:40:00Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T05:52:24Z"
-},
-{
-"id": "85f498ab727f5ef6",
-"title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-"link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-"published": "2026-12-18T05:30:56Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T05:52:24Z"
-},
-{
-"id": "3da5a2017817a512",
-"title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
-"link": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
-"published": "2026-12-18T04:44:13Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T05:52:24Z"
-},
-{
-"id": "35a582af38715bfd",
-"title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-"link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-18T04:43:46Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T05:52:24Z"
-},
-{
-"id": "d7ac8242c80c9d48",
-"title": "Grant Application: Aster ZEC Deposits, Withdrawals and Collateral Integration",
-"link": "https://forum.zcashcommunity.com/t/grant-application-aster-zec-deposits-withdrawals-and-collateral-integration/60277",
-"published": "2026-12-18T04:42:17Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-18T05:52:24Z"
-},
-{
-"id": "b2810f69d8913199",
-"title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
-"link": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
-"published": "2026-12-18T02:36:49Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T05:52:24Z"
-},
-{
-"id": "a176a89ca1f12fcb",
-"title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-"link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-18T01:45:14Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T05:52:24Z"
-},
-{
 "id": "a947d1f9076ae9d8",
 "title": "Bitcoin Optech Newsletter #436: 2026 Year-in-Review Special",
 "link": "https://bitcoinops.org/en/newsletters/2026/12/18/",
@@ -4378,46 +4308,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-19T02:07:15Z"
-},
-{
-"id": "82ba770a292c7512",
-"title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
-"published": "2026-11-12T18:30:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-18T05:52:24Z"
-},
-{
-"id": "b8182560b02548a6",
-"title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-"published": "2026-11-12T17:45:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-18T05:52:24Z"
-},
-{
-"id": "6baae670e70b3489",
-"title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
-"published": "2026-11-12T16:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-18T05:52:24Z"
-},
-{
-"id": "c726a8b2b0e3c236",
-"title": "Barr, American Inequality and the Future of AI",
-"link": "https://www.federalreserve.gov/newsevents/speech/barr20261112a.htm",
-"published": "2026-11-12T15:00:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-18T05:52:24Z"
 },
 {
 "id": "2b7b524d13f1a180",
