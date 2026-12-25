@@ -3440,24 +3440,34 @@
 "first_seen": "2026-12-18T16:07:13Z"
 },
 {
-"id": "3b285c1d93bae5a2",
-"title": "VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation",
-"link": "https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying",
-"published": "2026-12-18T14:49:21Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-18T15:07:13Z"
-},
-{
-"id": "d09aa3507b145619",
-"title": "Bitget secures Dubai license for spot and margin crypto trading",
-"link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-18T14:35:31Z",
-"source": "Cointelegraph",
+"id": "0fe753c7b8203e43",
+"title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+"link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+"published": "2026-12-18T13:18:36Z",
+"source": "Decrypt",
 "desk": null,
 "kind": "news",
-"first_seen": "2026-12-18T15:07:13Z"
+"first_seen": "2026-12-25T15:37:24Z"
+},
+{
+"id": "719e087891e268cf",
+"title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
+"link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
+"published": "2026-12-18T13:07:43Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-25T15:37:24Z"
+},
+{
+"id": "b5248c7b5e9f1128",
+"title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
+"link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
+"published": "2026-12-18T12:55:58Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-25T15:37:24Z"
 },
 {
 "id": "4cf266a36a417c3a",
@@ -3760,16 +3770,6 @@
 "first_seen": "2026-12-18T16:07:13Z"
 },
 {
-"id": "37f096acc0080907",
-"title": "Bitcoin Optech Newsletter #435",
-"link": "https://bitcoinops.org/en/newsletters/2026/12/11/",
-"published": "2026-12-11T00:00:00Z",
-"source": "Bitcoin Optech",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-12-18T15:07:13Z"
-},
-{
 "id": "20c417314d0e93bf",
 "title": "v32.2rc1: Bitcoin Core 32.2 release candidate 1",
 "link": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2rc1",
@@ -3868,16 +3868,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-18T22:37:14Z"
-},
-{
-"id": "7d4f77f99c89df88",
-"title": "Bitcoin Optech Newsletter #434",
-"link": "https://bitcoinops.org/en/newsletters/2026/12/04/",
-"published": "2026-12-04T00:00:00Z",
-"source": "Bitcoin Optech",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-12-18T15:07:13Z"
 },
 {
 "id": "3b802bfa09d202d5",
