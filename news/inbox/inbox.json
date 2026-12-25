@@ -1,5 +1,15 @@
 [
 {
+"id": "d6105dce4bdd9339",
+"title": "Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce",
+"link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+"published": "2026-12-25T06:12:21Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-25T06:37:12Z"
+},
+{
 "id": "f410a077914ffd94",
 "title": "Grant application: Shielded Payment Audit Toolkit and lightwalletd Health Monitor ($12,000)",
 "link": "https://forum.zcashcommunity.com/t/grant-application-shielded-payment-audit-toolkit-and-lightwalletd-health-monitor-12-000/60514",
@@ -4308,6 +4318,36 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-19T02:07:15Z"
+},
+{
+"id": "82ba770a292c7512",
+"title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+"published": "2026-11-12T18:30:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-25T06:37:12Z"
+},
+{
+"id": "b8182560b02548a6",
+"title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+"published": "2026-11-12T17:45:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-25T06:37:12Z"
+},
+{
+"id": "c726a8b2b0e3c236",
+"title": "Barr, American Inequality and the Future of AI",
+"link": "https://www.federalreserve.gov/newsevents/speech/barr20261112a.htm",
+"published": "2026-11-12T15:00:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-25T06:37:12Z"
 },
 {
 "id": "2b7b524d13f1a180",
