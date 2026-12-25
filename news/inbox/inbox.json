@@ -3400,24 +3400,14 @@
 "first_seen": "2026-12-18T19:07:14Z"
 },
 {
-"id": "8730673310f1cfe0",
-"title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
-"link": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
-"published": "2026-12-18T18:06:12Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T18:07:33Z"
-},
-{
-"id": "81545e9c95af3846",
-"title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-"link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
-"published": "2026-12-18T17:52:03Z",
+"id": "b3010038e9e54d7b",
+"title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+"link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+"published": "2026-12-18T17:08:44Z",
 "source": "Decrypt",
 "desk": null,
 "kind": "news",
-"first_seen": "2026-12-18T18:07:33Z"
+"first_seen": "2026-12-25T18:37:15Z"
 },
 {
 "id": "d5d572e570280556",
@@ -4038,6 +4028,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-18T19:37:11Z"
+},
+{
+"id": "62496b2db1339ced",
+"title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+"published": "2026-11-20T15:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-25T18:37:15Z"
 },
 {
 "id": "b31d9867d890f456",
