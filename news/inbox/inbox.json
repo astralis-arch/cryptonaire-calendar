@@ -1,5 +1,15 @@
 [
 {
+"id": "ecbf456917074544",
+"title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+"link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+"published": "2026-12-25T12:30:00Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-25T12:37:26Z"
+},
+{
 "id": "2cd05db704e01ed2",
 "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
 "link": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
@@ -3468,156 +3478,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-18T14:37:35Z"
-},
-{
-"id": "e91f0aebeeeac455",
-"title": "Bitcoin’s year in summary: More pain, less gain",
-"link": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
-"published": "2026-12-18T12:22:40Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T12:32:32Z"
-},
-{
-"id": "137f7927bd91dbd7",
-"title": "Zcash Offline Testnet Wallet Generator (feedback request)",
-"link": "https://forum.zcashcommunity.com/t/zcash-offline-testnet-wallet-generator-feedback-request/60281",
-"published": "2026-12-18T12:04:30Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-18T12:32:32Z"
-},
-{
-"id": "918a0ab31aa07ebb",
-"title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-"link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-18T12:00:07Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T12:32:32Z"
-},
-{
-"id": "4cf266a36a417c3a",
-"title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-"link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-"published": "2026-12-18T11:40:30Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T12:32:32Z"
-},
-{
-"id": "20ae2c8cb6bc5f5f",
-"title": "Japan’s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation",
-"link": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
-"published": "2026-12-18T11:17:06Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T12:32:32Z"
-},
-{
-"id": "01f24b0c24d4c240",
-"title": "OKX credits regulated derivatives for its European volume surge",
-"link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-18T11:03:17Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T12:32:32Z"
-},
-{
-"id": "46b4e0862c4e38ba",
-"title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
-"link": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
-"published": "2026-12-18T10:42:08Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T12:32:32Z"
-},
-{
-"id": "14f9353e756f6c2a",
-"title": "Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday’s gains",
-"link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
-"published": "2026-12-18T10:37:46Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T12:32:32Z"
-},
-{
-"id": "60fcd7f64405f6ee",
-"title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
-"link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
-"published": "2026-12-18T10:31:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T12:32:32Z"
-},
-{
-"id": "68a2fcf339e867d1",
-"title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-"link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-18T09:54:19Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T12:32:32Z"
-},
-{
-"id": "5fa540d5fd6339ee",
-"title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
-"link": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
-"published": "2026-12-18T09:19:56Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T12:32:32Z"
-},
-{
-"id": "3f38fe7156b9e4fe",
-"title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-"link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
-"published": "2026-12-18T07:52:10Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T12:32:32Z"
-},
-{
-"id": "7c85bfac8a8555b6",
-"title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-"link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-18T07:24:15Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T12:32:32Z"
-},
-{
-"id": "f8922f5f4439a907",
-"title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
-"link": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
-"published": "2026-12-18T06:12:39Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T12:32:32Z"
-},
-{
-"id": "a947d1f9076ae9d8",
-"title": "Bitcoin Optech Newsletter #436: 2026 Year-in-Review Special",
-"link": "https://bitcoinops.org/en/newsletters/2026/12/18/",
-"published": "2026-12-18T00:00:00Z",
-"source": "Bitcoin Optech",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-12-18T12:32:32Z"
 },
 {
 "id": "0eef05ff37579c99",
