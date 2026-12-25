@@ -1,5 +1,15 @@
 [
 {
+"id": "9ed6dc468b94b3ed",
+"title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+"link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-25T16:04:58Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-25T16:29:42Z"
+},
+{
 "id": "88156349021bcbc2",
 "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
 "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
@@ -3430,26 +3440,6 @@
 "first_seen": "2026-12-18T16:37:39Z"
 },
 {
-"id": "d5d572e570280556",
-"title": "Bowman, Opening Remarks",
-"link": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
-"published": "2026-12-18T16:00:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-18T16:07:13Z"
-},
-{
-"id": "0a6fa8c480f5c0c7",
-"title": "Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal",
-"link": "https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy",
-"published": "2026-12-18T15:45:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-18T16:07:13Z"
-},
-{
 "id": "0fe753c7b8203e43",
 "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
 "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
@@ -3770,16 +3760,6 @@
 "first_seen": "2026-12-18T16:37:39Z"
 },
 {
-"id": "ea20ffdfae20adfc",
-"title": "NU8 update",
-"link": "https://zfnd.org/nu8-update/",
-"published": "2026-12-11T13:33:00Z",
-"source": "Zcash Foundation",
-"desk": "ZEC",
-"kind": "official",
-"first_seen": "2026-12-18T16:07:13Z"
-},
-{
 "id": "37f096acc0080907",
 "title": "Bitcoin Optech Newsletter #435",
 "link": "https://bitcoinops.org/en/newsletters/2026/12/11/",
@@ -3960,16 +3940,6 @@
 "first_seen": "2026-12-21T14:07:15Z"
 },
 {
-"id": "2120f68b597f2294",
-"title": "Bitcoin Optech Newsletter #433",
-"link": "https://bitcoinops.org/en/newsletters/2026/11/27/",
-"published": "2026-11-27T00:00:00Z",
-"source": "Bitcoin Optech",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-12-18T16:07:13Z"
-},
-{
 "id": "e6520a247e2b33f9",
 "title": "Financial Policy Committee Record – November 2026",
 "link": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
@@ -4070,26 +4040,6 @@
 "first_seen": "2026-12-18T17:52:48Z"
 },
 {
-"id": "b31d9867d890f456",
-"title": "Waller, Opening Remarks",
-"link": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
-"published": "2026-11-20T13:25:00Z",
-"source": "Federal Reserve (speeches)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-18T16:07:13Z"
-},
-{
-"id": "cf7a4b242930c0a0",
-"title": "Zcon7 Recap",
-"link": "https://zfnd.org/zcon7-recap/",
-"published": "2026-11-20T12:46:49Z",
-"source": "Zcash Foundation",
-"desk": "ZEC",
-"kind": "official",
-"first_seen": "2026-12-18T16:07:13Z"
-},
-{
 "id": "c768e98272503ad2",
 "title": "Bitcoin Core 30.5",
 "link": "https://github.com/bitcoin/bitcoin/releases/tag/v30.5",
@@ -4108,16 +4058,6 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-23T15:07:13Z"
-},
-{
-"id": "e3ce744aff580e24",
-"title": "Bitcoin Optech Newsletter #432",
-"link": "https://bitcoinops.org/en/newsletters/2026/11/20/",
-"published": "2026-11-20T00:00:00Z",
-"source": "Bitcoin Optech",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-12-18T16:07:13Z"
 },
 {
 "id": "241d9c35f2a8e1cf",
