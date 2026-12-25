@@ -1,5 +1,25 @@
 [
 {
+"id": "f31efce845a2b39e",
+"title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+"published": "2026-12-25T15:01:03Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-25T15:07:13Z"
+},
+{
+"id": "8fd9af3fef4be9fb",
+"title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+"link": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+"published": "2026-12-25T15:00:00Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-25T15:07:13Z"
+},
+{
 "id": "51ff8c4107c245ef",
 "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
 "link": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
@@ -3438,96 +3458,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-18T15:07:13Z"
-},
-{
-"id": "e5ca8c48a9863519",
-"title": "Zunker Cosign: an authenticated cosigner channel for post-quantum (Bonsai) multisig",
-"link": "https://forum.zcashcommunity.com/t/zunker-cosign-an-authenticated-cosigner-channel-for-post-quantum-bonsai-multisig/60287",
-"published": "2026-12-18T14:31:33Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-18T14:37:35Z"
-},
-{
-"id": "0456e27218a1280d",
-"title": "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
-"link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron",
-"published": "2026-12-18T14:03:57Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-18T14:37:35Z"
-},
-{
-"id": "7afde620551d0ec5",
-"title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
-"link": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
-"published": "2026-12-18T14:00:00Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T14:37:35Z"
-},
-{
-"id": "4a0e3bff85c207d3",
-"title": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
-"link": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
-"published": "2026-12-18T14:00:00Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T14:37:35Z"
-},
-{
-"id": "bd9e722d0710a1be",
-"title": "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
-"link": "https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish",
-"published": "2026-12-18T13:54:50Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-18T14:37:35Z"
-},
-{
-"id": "e6b4a6d22cf48c8a",
-"title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-"link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-18T13:51:47Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T14:37:35Z"
-},
-{
-"id": "0fe753c7b8203e43",
-"title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-"link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
-"published": "2026-12-18T13:18:36Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T14:37:35Z"
-},
-{
-"id": "719e087891e268cf",
-"title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
-"link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
-"published": "2026-12-18T13:07:43Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T14:37:35Z"
-},
-{
-"id": "b5248c7b5e9f1128",
-"title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-"link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
-"published": "2026-12-18T12:55:58Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-18T14:37:35Z"
 },
 {
 "id": "4cf266a36a417c3a",
