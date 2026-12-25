@@ -1,52 +1,49 @@
 {
- "generated": "2026-12-24T21:32:00Z",
+ "generated": "2026-12-25T06:32:00Z",
  "mood": "mixed",
  "briefing": {
   "developments": [
-   "Bitcoin slipped back from its 16:00 UK high of $49,919 once New York closed early at 18:00 UK, and stood near $48,450 at 21:30, about 2.6% below the afternoon edition but still about 3% up on the day, according to Kraken prices.",
-   "ZEC touched $798 on Kraken around 17:00 UK, then eased to about $755, still up about 6% on the day.",
-   "The Zcash Foundation opened a miner poll on the proposed Sapling pause, with voting in mined blocks from about midnight UTC on 28 December to 5 January."
+   "Bitcoin recovered overnight from the post-close dip to about $49,760 at 06:30 UK, up about 2.7% on the evening edition and within $160 of yesterday's $49,919 high, according to Kraken prices.",
+   "ZEC jumped about 6% within an hour around 22:00 UK, reached $824 on Kraken near 03:00 and stood near $813, about 7.5% above the evening edition.",
+   "The quarterly options expiry, about $9.8 billion of bitcoin options on Deribit, settles at 08:00 UK, with the max pain level far above spot at $64,000."
   ],
-  "changed": "This afternoon bitcoin was pressing on $50,000 in a risk-on holiday rally. Since the early US close it has given back about half of the day's gain, so the tone is now mixed rather than risk-on, with the options expiry still ahead.",
-  "question": "Does bitcoin stabilise around $48,000 after tomorrow's 08:00 UK expiry, or keep fading the Christmas Eve rally in thin trade?",
-  "watch": "Quarterly BTC options expiry on Deribit, Friday 25 December at 08:00 UK."
+  "changed": "Last night bitcoin had given back half of Christmas Eve's gain and the tone had cooled. Overnight, in thin holiday trade, it climbed back almost to the high and ZEC set a new high above $800, so the picture leans firmer, though no news explained the moves.",
+  "question": "Does the 08:00 UK expiry release bitcoin for another go at $50,000, or does pinning pressure fade once the contracts settle?",
+  "watch": "Quarterly BTC options expiry on Deribit, today at 08:00 UK."
  },
  "lead": {
-  "headline": "Bitcoin falls short of $50,000 as holiday rally fades",
-  "standfirst": "Bitcoin slipped back after New York's early close on Christmas Eve, giving up about half of a rally that took it within $81 of $50,000.",
+  "headline": "Bitcoin climbs back towards $50,000 in quiet Christmas trade",
+  "standfirst": "Bitcoin recovered almost all of Thursday evening's slide overnight, and ZEC rose above $800, before a $9.8 billion options expiry at 08:00 UK.",
   "body": [
-   "Bitcoin traded near $48,450 at 21:30 UK on Thursday, according to Kraken prices, down about 2.6% from 16:30 UK and roughly $1,470 below its day high of $49,919, set around 16:00.",
-   "The turn came shortly after US stock markets closed early at 18:00 UK. Bitcoin fell from about $49,580 to $48,424 in that hour and touched $48,172 at about 20:00. CoinDesk's live coverage, which ended at 21:00 UK, headlined that bitcoin had failed to reach $50,000 after its earlier push.",
-   "Even after the pullback, bitcoin was about 3% higher on the day, from a Kraken opening price of $47,005 at midnight UTC. Zcash's ZEC followed a similar path, touching $798 around 17:00 UK before easing to about $755, still about 6% up on the day.",
-   "Fund demand going into the holiday was modest. US spot bitcoin ETFs took in a net $19.8 million on Wednesday, led by BlackRock's IBIT, according to figures reported by Tokenpost and others. Thursday's flows are due over the holiday.",
-   "Attention now turns to Friday's quarterly options expiry on Deribit at 08:00 UK. QCP Capital estimated that about $10 billion of bitcoin options, roughly 44% of open contracts by value, are due to settle while US and UK markets are shut, crypto.news reported."
+   "Bitcoin traded near $49,760 at 06:30 UK on Christmas morning, according to Kraken prices, up about 2.7% from $48,450 at the time of the evening edition and just below Thursday's high of $49,919.",
+   "Most of the recovery came in a single hour from 22:00 UK, when bitcoin rose from about $48,570 to a high of $49,461. It then edged higher through the Asian session, touching $49,809 shortly after 05:00 UK. No single news story accounted for the move, which came with US and UK markets shut and trading volumes thin.",
+   "ZEC moved more sharply. It rose from about $765 to a high of $820 in the same 22:00 hour, then reached $824 near 03:00 UK and stood near $813 at 06:30, about 7.5% above the evening edition. Cryptonews.net, citing Binance data, put the 24-hour gain at about 15% and noted that the Crypto Fear and Greed Index remained at 15, in extreme fear.",
+   "The next test comes at 08:00 UK, when quarterly bitcoin options settle on Deribit. Deribit data reported by Blockchainreporter showed about 205,700 bitcoin of open interest for the expiry, worth about $9.8 billion, with the level at which option buyers lose most set at $64,000, well above spot.",
+   "Zcash miners begin voting on the proposed Sapling pause from midnight UTC on Monday 28 December. US markets reopen on Monday; UK markets stay closed until Tuesday."
   ]
  },
- "headline": "Bitcoin faded from just under $50,000 after New York's early close and sits near $48,450, still about 3% up on the day. Tomorrow's 08:00 UK options expiry is next.",
- "spoken": "Cryptonaire Post, evening edition, Christmas Eve. Bitcoin fell back after US markets closed early at six p.m. UK time, and is near forty eight thousand four hundred and fifty dollars, down about two and a half percent since this afternoon but still about three percent up on the day. It peaked just under fifty thousand at about four p.m. Zcash touched seven hundred and ninety eight dollars, then eased to about seven hundred and fifty five. A miner poll on pausing Sapling opens on the twenty eighth. Next, the quarterly options expiry, tomorrow at eight a.m. UK time. Information only, not advice.",
+ "headline": "Bitcoin recovered overnight to about $49,760, close to Thursday's high, and ZEC jumped to a new high of $824 in thin holiday trade. About $9.8 billion of bitcoin options settle at 08:00 UK.",
+ "spoken": "Cryptonaire Post, morning edition, Christmas Day. Bitcoin climbed back overnight to about forty-nine thousand, seven hundred and sixty dollars, up nearly three percent since last night and close to yesterday's high. Zcash jumped harder, touching eight hundred and twenty-four dollars before settling near eight hundred and thirteen, about seven and a half percent up since last night. No news explained either move, and trading is thin with markets closed. Next up, about nine point eight billion dollars of bitcoin options settle at eight this morning, UK time. Information only, not advice.",
  "stories": [
   {
    "section": "BTC",
    "impact": "🔴",
    "confidence": "High",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "status": "Outlook changed",
-   "title": "Bitcoin fades to about $48,450 after the early US close",
-   "why": "After peaking at $49,919 on Kraken around 16:00 UK, bitcoin held near $49,600 until New York shut at 18:00 UK, then fell to $48,424 within the hour and $48,172 by 20:00. At 21:30 it was near $48,450, about 2.6% below the afternoon edition but about 3% above the day's open of $47,005. The afternoon read of a squeeze in thin trade fits the reversal: price failed to break $50,000 and gave back about half the day's gain.",
+   "title": "Bitcoin recovers to about $49,760 overnight",
+   "why": "Bitcoin rose from about $48,450 at the evening edition to $49,760 at 06:30 UK, with a high of $49,809 just after 05:00, according to Kraken prices. That undoes most of last night's slide after the early US close and puts it within $160 of Thursday's $49,919 high.",
+   "caveat": "Holiday volumes are thin, so moves can overshoot in both directions.",
    "note": {
     "horizon": "intraday",
-    "read": "The rally ran out of buyers once US traders left for the holiday, which is typical of a squeeze-led move in thin markets.",
-    "alt": "Traders trimming risk ahead of tomorrow's large expiry rather than a rejection of higher prices.",
-    "change": "A move back above $49,500 after the expiry would point to real demand; a fall below $47,000 would erase the Christmas Eve rally."
+    "read": "The overnight bid suggests last night's drop was mostly thin-market selling after New York closed rather than a change of direction.",
+    "alt": "Traders may be positioning ahead of the 08:00 expiry, and the move could reverse once contracts settle.",
+    "change": "A fall back below about $48,400 after the expiry would suggest the rebound was positioning rather than demand."
    },
    "sources": [
     {
      "name": "Kraken (price data)",
      "url": "https://www.kraken.com/prices/bitcoin"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"
     }
    ]
   },
@@ -54,15 +51,21 @@
    "section": "BTC",
    "impact": "🔴",
    "confidence": "Medium",
-   "date": "2026-12-24",
-   "status": "No material change",
-   "title": "Quarterly options expiry at 08:00 UK tomorrow",
-   "why": "About $10 billion of bitcoin options, roughly 44% of Deribit's open contracts by value, settle at 08:00 UK on Christmas Day, according to QCP Capital estimates reported by crypto.news. Nothing new since the afternoon, except that price has moved back from $50,000 towards the middle of the recent range.",
-   "caveat": "Size estimates vary between about $9.3 billion and $12 billion depending on source and price used.",
+   "date": "2026-12-25",
+   "status": "Developing",
+   "title": "$9.8 billion options expiry settles at 08:00 UK",
+   "why": "Deribit data reported by Blockchainreporter showed about 205,700 BTC of open interest for today's quarterly expiry, about $9.8 billion, with max pain at $64,000 and a heavy block of puts above spot. With price now near $49,800 rather than $48,450, more of those puts would finish in the money than calls.",
+   "caveat": "Estimates differ: QCP Capital put the expiry near $10 billion and some outlets quote over $12 billion across venues. The Deribit figures date from 13 December.",
+   "note": {
+    "horizon": "intraday",
+    "read": "Hedging around large strikes can damp price before settlement and release it afterwards, so the hours after 08:00 often move more.",
+    "alt": "With max pain so far above spot, it may have little pull at all, and the expiry could pass quietly.",
+    "change": "A sharp move in either direction within an hour or two of settlement would show the hedging had been holding price."
+   },
    "sources": [
     {
-     "name": "crypto.news",
-     "url": "https://crypto.news/bitcoin-weekly-price-50000-rally-christmas-expiry/"
+     "name": "Cryptonews.net (Blockchainreporter, Deribit data)",
+     "url": "https://cryptonews.net/news/bitcoin/33895387/"
     },
     {
      "name": "Deribit",
@@ -74,31 +77,35 @@
    "section": "ZEC",
    "impact": "🟠",
    "confidence": "High",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "status": "Developing",
-   "title": "ZEC touches $798, then eases to about $755",
-   "why": "ZEC extended its afternoon rise to a high of $798 on Kraken around 17:00 UK, then fell with bitcoin to a low of $741 near 20:00 and stood near $755 at 21:30. That is about 2% below the afternoon edition but about 6% above the day's open of $712.",
+   "title": "ZEC jumps to a new high of $824",
+   "why": "ZEC rose from about $765 to $820 in the 22:00 UK hour, reached $824 on Kraken near 03:00 and stood near $813 at 06:30, about 7.5% above the evening edition. Cryptonews.net put the 24-hour gain near 15%, on Binance volume about 1.05 times its 30-day average, with no specific news cited.",
    "note": {
-    "horizon": "intraday",
-    "read": "ZEC is still moving with bitcoin, with roughly double the swings in both directions.",
-    "alt": "Some of the strength may reflect steady ETF demand reported today by The Block rather than just bitcoin's lead.",
-    "change": "A ZEC move that splits from bitcoin around the Sapling poll dates would suggest Zcash-specific news is taking over."
+    "horizon": "swing",
+    "read": "The move fits the steady interest in ZEC this month, including inflows to Grayscale's Zcash fund reported yesterday.",
+    "alt": "A thin holiday order book can let a modest wave of buying lift price far, which can reverse just as quickly.",
+    "change": "A drop back under the $798 high of Thursday afternoon would suggest the overnight jump did not hold."
    },
    "sources": [
     {
      "name": "Kraken (price data)",
      "url": "https://www.kraken.com/prices/zcash"
+    },
+    {
+     "name": "Cryptonews.net",
+     "url": "https://cryptonews.net/news/analytics/33946642/"
     }
    ]
   },
   {
    "section": "ZEC",
-   "impact": "🟠",
+   "impact": "🟢",
    "confidence": "High",
-   "date": "2026-12-24",
-   "status": "Developing",
-   "title": "Miner poll on the Sapling pause opens on 28 December",
-   "why": "The Zcash Foundation launched an on-chain miner sentiment poll alongside the ZCAP vote. Miners put a ballot in each block mined between blocks 3,722,500 and 3,753,600, from about 00:00 UTC on 28 December to about 23:55 UTC on 5 January. The options are: pause Sapling on 12 January, pause only if a threat looks imminent, or set no policy. It matters because the pause needs miners to adopt a fork.",
+   "date": "2026-12-25",
+   "status": "No material change",
+   "title": "Sapling pause miner poll opens Monday",
+   "why": "No change overnight: miners begin voting on the proposed Sapling pause from about 00:00 UTC on 28 December, alongside the coinholder and ZCAP polls, which run to 5 January.",
    "sources": [
     {
      "name": "Zcash Community Forum (Zcash Foundation)",
@@ -107,54 +114,39 @@
    ]
   },
   {
-   "section": "ETFs",
+   "section": "Beyond",
    "impact": "🟢",
    "confidence": "Medium",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "status": "New",
-   "title": "Grayscale's Zcash ETF has drawn about $200 million since August",
-   "why": "The Block reported that ZCSH, the only US-listed spot Zcash fund, has taken in about $200 million of net inflows since launching on 25 August, averaging about $51 million a month, faster per fund than XRP, Solana or Hyperliquid products. Bloomberg Intelligence's James Seyffart said Zcash stands out relative to its market size.",
+   "title": "Singapore and Hong Kong lead Asia's tokenisation push",
+   "why": "The Block reported that Singapore's central bank issued S$100 million of tokenised bills settled in wholesale central bank digital money in November, and Hong Kong launched a digital platform for debt securities. Background for the institutional case for blockchains, not a near-term price driver.",
    "sources": [
     {
      "name": "The Block",
-     "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117"
-    }
-   ]
-  },
-  {
-   "section": "Macro",
-   "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-24",
-   "status": "New",
-   "title": "Trump says he will sign a bill limiting AI chip sales to China",
-   "why": "President Trump said he would sign an export controls bill restricting AI chip sales to China and would not veto it, CoinDesk reported, a day after the trade truce was extended. China has threatened countermeasures if it becomes law, a possible new source of US-China tension in January.",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"
+     "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761"
     }
    ]
   }
  ],
  "explained": {
-  "title": "Why holiday markets swing both ways",
+  "title": "What max pain means",
   "body": [
-   "When most traders are away, fewer buy and sell orders sit near the current price. A modest wave of buying can then lift the price quickly, and once it stops, there are few buyers left to hold it up.",
-   "That is why a sharp holiday rally can reverse within hours, as on Christmas Eve. Moves in thin trade say less about longer-term demand than moves on a normal day."
+   "Max pain is the price at which the most options would expire worthless, so option buyers collectively lose the most and sellers keep the most premium. Some traders believe price drifts towards it before expiry as dealers hedge.",
+   "The evidence for that pull is weak, especially when max pain sits far from spot, as it does today at $64,000 against a price near $49,800. It is better read as a map of where open contracts cluster than as a forecast."
   ]
  },
  "investigating": [
-  "How much of the day's rise and fall was forced liquidations: CoinGlass hourly liquidation data for 14:00 to 20:00 UK would answer it.",
-  "Whether US spot ETFs bought into the rally: Farside and SoSoValue flows for 24 December, due over the holiday.",
-  "Early miner support for the Sapling pause: the tally at miner-poll.zfnd.org once voting opens on 28 December."
+  "What drove ZEC's 22:00 UK jump: exchange order-book and liquidation data for that hour would show whether it was short covering or spot buying.",
+  "Whether US spot ETFs bought into Christmas Eve's rally: Farside and SoSoValue flows for 24 December, due over the holiday.",
+  "A feed glitch overnight re-listed about a dozen older items (some from November) in The Wire around 01:00 UTC; they were checked and left out as old news."
  ],
  "corrections": [],
  "ahead": [
   {
    "when": "Fri 25 Dec 08:00 UK",
    "impact": "🔴",
-   "what": "Quarterly BTC options and futures expiry (about $10 billion of BTC options on Deribit)"
+   "what": "Quarterly BTC options and futures expiry (about $9.8 billion of BTC options on Deribit)"
   },
   {
    "when": "Fri 25 Dec",
@@ -164,7 +156,7 @@
   {
    "when": "Mon 28 Dec",
    "impact": "🟢",
-   "what": "UK markets closed (Boxing Day substitute)"
+   "what": "UK markets closed (Boxing Day substitute); US markets open"
   },
   {
    "when": "Mon 28 Dec 00:00 UK",
@@ -177,10 +169,15 @@
    "what": "FOMC minutes (December meeting)"
   },
   {
+   "when": "Fri 1 Jan",
+   "impact": "🟢",
+   "what": "US and UK markets closed for New Year's Day"
+  },
+  {
    "when": "Until Tue 5 Jan 23:59 UK",
    "impact": "🟢",
    "what": "Zcash Sapling pause polls (coinholder, ZCAP and miners) open"
   }
  ],
- "id": "2026-12-24-2132"
+ "id": "2026-12-25-0632"
 }
