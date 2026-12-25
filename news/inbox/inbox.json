@@ -1,5 +1,15 @@
 [
 {
+"id": "51ff8c4107c245ef",
+"title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+"link": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+"published": "2026-12-25T14:24:30Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-25T14:37:28Z"
+},
+{
 "id": "f6d267c7dd09bab6",
 "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
 "link": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
@@ -8,6 +18,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-25T14:07:14Z"
+},
+{
+"id": "b94098efbe6d7998",
+"title": "Bitcoin: The Fed Stole Christmas",
+"link": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+"published": "2026-12-25T14:00:05Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-25T14:37:28Z"
 },
 {
 "id": "67097f57a6b9a897",
