@@ -1,5 +1,15 @@
 [
 {
+"id": "699f780c12092dd5",
+"title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+"link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+"published": "2026-12-25T17:00:00Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-25T17:07:15Z"
+},
+{
 "id": "9ed6dc468b94b3ed",
 "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
 "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3430,16 +3440,6 @@
 "first_seen": "2026-12-18T17:07:15Z"
 },
 {
-"id": "88ff9f4a6975e1b0",
-"title": "Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire",
-"link": "https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone",
-"published": "2026-12-18T16:30:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-18T16:37:39Z"
-},
-{
 "id": "d5d572e570280556",
 "title": "Bowman, Opening Remarks",
 "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
@@ -3758,16 +3758,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-18T20:07:15Z"
-},
-{
-"id": "d0d0930caf4f908a",
-"title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-"published": "2026-12-11T16:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-18T16:37:39Z"
 },
 {
 "id": "ea20ffdfae20adfc",
