@@ -3240,16 +3240,6 @@
 "first_seen": "2026-12-19T00:07:17Z"
 },
 {
-"id": "55b50ae25c610994",
-"title": "Grant Application - FROST Formal Models for Zcash ($15,000)",
-"link": "https://forum.zcashcommunity.com/t/grant-application-frost-formal-models-for-zcash-15-000/60306",
-"published": "2026-12-18T22:48:57Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-18T23:07:15Z"
-},
-{
 "id": "8137b0a719088cf4",
 "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
 "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
@@ -3728,6 +3718,16 @@
 "desk": "UK",
 "kind": "official",
 "first_seen": "2026-12-21T09:37:12Z"
+},
+{
+"id": "5c685d9e5389a86e",
+"title": "Federal Reserve Board announces approval of application by First Bancorp",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+"published": "2026-12-04T21:30:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-25T23:07:32Z"
 },
 {
 "id": "7d4f77f99c89df88",
