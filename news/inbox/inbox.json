@@ -3360,16 +3360,6 @@
 "first_seen": "2026-12-18T21:07:11Z"
 },
 {
-"id": "b1ebd8aecb9c488e",
-"title": "Grant Application - Zebra and Zakura Consensus Agreement: Differential Testing of Transaction Parsing and Validation",
-"link": "https://forum.zcashcommunity.com/t/grant-application-zebra-and-zakura-consensus-agreement-differential-testing-of-transaction-parsing-and-validation/60294",
-"published": "2026-12-18T20:12:08Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-18T20:37:13Z"
-},
-{
 "id": "70a2b735fb423966",
 "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
 "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
@@ -3378,16 +3368,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-25T20:07:17Z"
-},
-{
-"id": "316ad67384ddfafc",
-"title": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades",
-"link": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
-"published": "2026-12-18T19:16:12Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-18T20:37:13Z"
 },
 {
 "id": "81545e9c95af3846",
@@ -3718,6 +3698,16 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-23T03:37:14Z"
+},
+{
+"id": "6256d5536e711417",
+"title": "Cook, Continuous Improvement in Financial Stability Analysis",
+"link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+"published": "2026-12-11T19:15:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-25T20:37:14Z"
 },
 {
 "id": "d0d0930caf4f908a",
