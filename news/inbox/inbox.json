@@ -1,5 +1,15 @@
 [
 {
+"id": "2cd05db704e01ed2",
+"title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+"link": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+"published": "2026-12-25T11:30:00Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-25T11:37:14Z"
+},
+{
 "id": "977c7ab55e6bc227",
 "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
 "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -38,6 +48,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-25T07:07:23Z"
+},
+{
+"id": "88542cc52a850283",
+"title": "Unofficial Proposal Idea: Balancing Zcash Bug Bounty Tiers & Attack-Chain Incentives",
+"link": "https://forum.zcashcommunity.com/t/unofficial-proposal-idea-balancing-zcash-bug-bounty-tiers-attack-chain-incentives/60515",
+"published": "2026-12-25T06:25:17Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-25T11:37:14Z"
 },
 {
 "id": "d6105dce4bdd9339",
