@@ -1,0 +1,86 @@
+{
+  "generated": "2026-12-26T21:31:00Z",
+  "mood": "calm",
+  "briefing": {
+    "developments": [
+      "The Block's on-chain analysis put Coinbase's Christmas Day exploit at about $86 million, more than the company's $61.7 million operating income last quarter; Coinbase still declined to confirm a figure.",
+      "The Wall Street Journal reported that North Korean hackers breached computers of at least five Binance staff, two of them executives, over almost a year; Binance said no client assets were put at risk.",
+      "Bitcoin drifted to about $49,100 on Kraken at 21:30 UK, slightly below the afternoon edition, with ZEC near $798 after a late dip."
+    ],
+    "changed": "Prices barely moved, but the Coinbase story firmed up: there is now an on-chain estimate of about $86 million in place of the earlier 'more than $80 million'. A second security story, about Binance, adds to the theme of exchange break-ins, though neither has hit prices so far.",
+    "question": "Will Coinbase confirm the loss figure, and will its shares react when US markets reopen on Monday?",
+    "watch": "US markets reopen on Monday 28 December at 14:30 UK; the first spot Bitcoin ETF flows since Christmas Eve follow that evening."
+  },
+  "lead": {
+    "headline": "Coinbase Christmas hack put at $86 million by on-chain analysis",
+    "standfirst": "The Block traced about $86 million leaving Coinbase through a deposit bug on Christmas morning, more than the exchange's operating income last quarter. Bitcoin barely reacted on a quiet Boxing Day evening.",
+    "body": [
+      "Attackers took about $86 million from Coinbase on Christmas Day, according to an on-chain analysis published by The Block on Saturday evening. It found 43 wallets withdrew about $81.4 million in USDC and $5 million in Coinbase's wrapped bitcoin, cbBTC.",
+      "Coinbase's chief security officer, Jeff Lunglhofer, has said attackers exploited a deposit-processing bug to take corporate cash, that the bug has been patched and that customer funds were not affected. The company declined to confirm the amount, The Block reported.",
+      "The sum exceeds the $61.7 million operating income Coinbase reported last quarter. With stock markets shut, a perpetual contract tracking Coinbase shares on Hyperliquid fell about 5% after the hack was confirmed, The Block said. Most of the stolen funds were swapped into ether and DAI and have not moved since.",
+      "Separately, The Block, citing the Wall Street Journal, reported that North Korean hackers had compromised computers belonging to at least five Binance employees over nearly a year. Binance said the intrusions were dealt with at the time and found no evidence that institutional client assets were put at risk.",
+      "Neither story moved Bitcoin much. It traded at about $49,100 on Kraken at 21:30 UK, a little below the afternoon edition, after a brief rise to about $49,690 at 18:00. The next test comes when US markets reopen on Monday at 14:30 UK."
+    ]
+  },
+  "headline": "A quiet evening on prices, with Bitcoin near $49,100 and ZEC near $798. The Coinbase Christmas hack now has an on-chain estimate of about $86 million, and a WSJ report details North Korean break-ins at Binance.",
+  "spoken": "Cryptonaire Post, evening edition, Boxing Day. Prices were quiet. Bitcoin is near forty-nine thousand one hundred dollars, a touch lower than this afternoon, and Zcash is near seven hundred and ninety-eight dollars after a late dip. The main news is security. An on-chain analysis by The Block puts Coinbase's Christmas Day hack at about eighty-six million dollars, more than its operating income last quarter. Coinbase says customer funds are safe but has not confirmed the figure. The Wall Street Journal also reports North Korean hackers broke into Binance staff computers over the past year. Next to watch: US markets reopen on Monday at half past two UK time, with ETF flows that evening. Information only, not advice.",
+  "stories": [
+    {
+      "section": "Markets", "impact": "🟠", "confidence": "Medium", "date": "2026-12-26", "status": "Outlook changed",
+      "title": "Coinbase hack put at about $86 million by on-chain data",
+      "why": "New since this afternoon: The Block traced 43 wallets withdrawing about $81.4 million in USDC and $5 million in cbBTC, roughly $86 million, more than Coinbase's $61.7 million operating income last quarter. Coinbase says customer funds are unaffected but declined to confirm the amount; a Hyperliquid contract on its shares fell about 5%.",
+      "caveat": "The figure is The Block's own analysis; Coinbase has not confirmed it. Earlier reports said more than $80 million.",
+      "note": {"horizon": "swing", "read": "A company-level loss, not a customer one, so the main test is Coinbase's share price on Monday rather than Bitcoin itself.", "alt": "With stolen funds largely parked and the bug patched, the story may fade quickly once US trading resumes.", "change": "A confirmed larger figure, any sign customer balances were touched, or regulatory action."},
+      "sources": [{"name": "The Block", "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"}]
+    },
+    {
+      "section": "Markets", "impact": "🟢", "confidence": "Medium", "date": "2026-12-26", "status": "New",
+      "title": "WSJ: North Korean hackers breached Binance staff computers",
+      "why": "The Wall Street Journal, as reported by The Block, found North Korean hackers compromised at least five Binance employees' machines over nearly a year, one holding keys to its institutional custody platform. Binance said there was no evidence client assets were at risk; the WSJ found no link to the separate $6.3 billion theft on 29 October.",
+      "note": {"horizon": "longer", "read": "Adds to the pattern of state-backed attacks on exchanges, a background risk rather than a new market shock.", "alt": "The intrusions are old and contained, so they may have no market effect at all.", "change": "Evidence that client funds or keys were actually used, or a regulator response."},
+      "sources": [{"name": "The Block (citing WSJ)", "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856"}]
+    },
+    {
+      "section": "BTC", "impact": "🟢", "confidence": "High", "date": "2026-12-26", "status": "No material change",
+      "title": "Bitcoin holds near $49,100 in thin trade",
+      "why": "Bitcoin rose briefly to about $49,690 at 18:00 UK on Kraken, then slipped to about $49,100 by 21:30, roughly 0.4% below the afternoon edition. The 24-hour range was about $48,630 to $51,340.",
+      "sources": [{"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"}]
+    },
+    {
+      "section": "ZEC", "impact": "🟢", "confidence": "High", "date": "2026-12-26", "status": "No material change",
+      "title": "ZEC dips back below $800 late in the evening",
+      "why": "ZEC touched about $813 at 18:00 UK on Kraken, then fell to about $798 in the last hour, roughly level with the afternoon edition. No Zcash-specific news.",
+      "sources": [{"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"}]
+    },
+    {
+      "section": "BTC", "impact": "🟢", "confidence": "Medium", "date": "2026-12-26", "status": "New",
+      "title": "'Santa rally' mostly a myth, CoinDesk review finds",
+      "why": "Over 11 years Bitcoin's Christmas window averaged a 6.4% gain but the median was just 0.2%, driven by big runs in 2016 and 2020. CoinDesk also cited Kaiko data showing order-book depth within 1% of price down 29% this month, and Bitcoin needs about 19% to regain November's close near $59,540.",
+      "sources": [{"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"}]
+    },
+    {
+      "section": "ETFs", "impact": "🟢", "confidence": "Medium", "date": "2026-12-26", "status": "No material change",
+      "title": "ETF flows paused until Monday",
+      "why": "The latest figure is still the $281.7 million inflow on Christmas Eve; CoinDesk notes the funds are still about $1.7 billion down for December. Next data on Monday evening UK time.",
+      "sources": [{"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"}]
+    }
+  ],
+  "explained": {
+    "title": "Order-book depth",
+    "body": ["Depth is how much Bitcoin is waiting to be bought or sold close to the current price, here within 1%. When depth falls, as Kaiko data says it has by 29% this month, a single large order can move the price further than usual. That is why thin holiday markets can swing sharply on little news."]
+  },
+  "investigating": [
+    "Will Coinbase confirm the size of the exploit? A company statement or filing would settle it.",
+    "Did the reported freeze of about 604,000 USDC via Bybit happen? Confirmation from Bybit would answer it."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Mon 28 Dec", "impact": "🟢", "what": "UK markets closed (Boxing Day substitute); US markets open"},
+    {"when": "Mon 28 Dec 00:00 UK", "impact": "🟢", "what": "Zcash miner poll on the Sapling pause opens"},
+    {"when": "Mon 28 Dec 14:30 UK", "impact": "🟠", "what": "US markets reopen; first Coinbase share trading since the hack"},
+    {"when": "Mon 28 Dec evening UK", "impact": "🟢", "what": "First US spot Bitcoin ETF flows since Christmas Eve"},
+    {"when": "Wed 30 Dec 19:00 UK", "impact": "🟢", "what": "FOMC minutes (December meeting)"},
+    {"when": "Fri 1 Jan", "impact": "🟢", "what": "US and UK markets closed for New Year's Day"},
+    {"when": "Until Tue 5 Jan 23:59 UK", "impact": "🟢", "what": "Zcash Sapling pause polls (coinholder, ZCAP and miners) open"}
+  ]
+}
