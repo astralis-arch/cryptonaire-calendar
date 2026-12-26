@@ -1,52 +1,86 @@
 {
- "generated": "2026-12-25T21:32:00Z",
+ "generated": "2026-12-26T06:31:00Z",
  "mood": "calm",
  "briefing": {
   "developments": [
-   "Bitcoin traded in a tight band of roughly $49,100 to $49,850 on Kraken through Christmas evening and stood near $49,705 at 21:30 UK, about 0.5% above the afternoon edition and about 1% up on the day.",
-   "ZEC recovered to about $810, roughly 2% above the afternoon edition but still below Friday's high of about $827.",
-   "There was no further statement from Coinbase on the deposit-processing exploit after its confirmation earlier today; the estimate of more than $80 million comes from CoinDesk, not Coinbase."
+   "Bitcoin slid from just under $50,000 to a low of about $48,709 on Kraken between 02:00 and 05:00 UK and stood near $48,900 at 06:30, about 1.6% below last night's edition, with no clear news trigger found.",
+   "A brief Kraken spike to $51,340 at about 22:00 UK on Christmas night faded within the hour; trading volume overnight was thin.",
+   "ZEC eased about 2% to roughly $795, after touching about $837 late on Christmas night."
   ],
-  "changed": "Little moved this evening. Bitcoin held just under $50,000 after giving back the morning break above it, ZEC firmed slightly, and no new market-moving news broke on Christmas evening. With US markets shut until Monday, holiday trading stayed thin.",
-  "question": "Will Coinbase put a figure on the exploit and confirm whether the tracked $80 million of withdrawals is the same incident?",
+  "changed": "Slightly weaker than last night. Bitcoin gave up the $49,000 to $50,000 band it held on Christmas Day, but the move was small and came in holiday-thin trading. No new market-moving news broke overnight, and Coinbase has still not put a figure on its exploit. This edition also corrects last night's line on Zcash NU8, which is already live on mainnet.",
+  "question": "Is the overnight slip below $49,000 just thin holiday trading, or the start of a retest of the lower end of December's range?",
   "watch": "US markets reopen on Monday 28 December at 14:30 UK, with the first ETF flow figures since Christmas Eve due that evening."
  },
  "lead": {
-  "headline": "Bitcoin holds just under $50,000 on a quiet Christmas night",
-  "standfirst": "Bitcoin spent Christmas evening in a narrow range below $50,000 after a brief morning break above it, with no new market-moving news and US markets closed until Monday.",
+  "headline": "Bitcoin slips back below $49,000 in thin Boxing Day trade",
+  "standfirst": "The world's largest cryptocurrency lost about 1.6% overnight, giving up the ground it held on Christmas Day, with no clear catalyst and US markets shut until Monday.",
   "body": [
-   "Bitcoin was trading at about $49,705 on Kraken at 21:30 UK on Christmas Day, roughly 0.5% above its level at the afternoon edition and about 1% higher on the day, according to Kraken price data.",
-   "Since 16:30 UK it moved within a band of roughly $49,100 to $49,850, a fraction of the swing seen earlier in the day, when it rose to $50,937 after the 08:00 UK Deribit options expiry before slipping back, as Cointelegraph reported.",
-   "ZEC firmed to about $810 on Kraken, around 2% above the afternoon edition, though still below the high of about $827 it set on Friday morning.",
-   "Coinbase, which earlier confirmed that a bug in its deposit processing was exploited for what it called a small amount of corporate cash, had made no further statement by the evening. CoinDesk estimated the loss at more than $80 million; Coinbase has said customer funds were not affected and the bug is patched.",
-   "US spot bitcoin ETFs took in $281.7 million on Christmas Eve, according to Farside Investors. With US markets closed until Monday 28 December, the next flow figures are not due until Monday evening UK time."
+   "Bitcoin fell to about $48,709 on Kraken in the early hours of Boxing Day, according to the exchange's hourly price data, and traded near $48,900 at 06:30 UK. That was about 1.6% below the $49,705 recorded at the time of Friday evening's edition.",
+   "Most of the decline came between 02:00 and 04:00 UK, when the price dropped from around $50,000. Earlier, at about 22:00 UK on Christmas night, Kraken briefly printed $51,340 before the price fell back below $50,000 within the hour, a sign of how thin holiday order books have become.",
+   "No specific news trigger for the overnight move could be found. Coinbase had not added to its Christmas Day confirmation that a deposit-processing bug was exploited for corporate cash, with customer funds unaffected; the estimate of more than $80 million remains CoinDesk's, not the company's.",
+   "ZEC followed Bitcoin lower, easing about 2% to roughly $795 on Kraken after reaching about $837 late on Christmas night.",
+   "US markets are closed until Monday 28 December, so the next US spot Bitcoin ETF flow figures, which showed a $281.7 million inflow on Christmas Eve according to Farside Investors, will not arrive until Monday evening UK time. The December Federal Reserve minutes follow on Wednesday at 19:00 UK."
   ]
  },
- "headline": "A quiet Christmas evening: bitcoin held near $49,700 in a tight range and ZEC firmed to about $810. No new word from Coinbase on its exploit; US markets reopen Monday.",
- "spoken": "Cryptonaire Post, evening edition, Christmas Day. A quiet evening. Bitcoin is near forty-nine thousand seven hundred dollars, up about half a percent since this afternoon and holding in a narrow range just under fifty thousand. Zcash firmed to about eight hundred and ten dollars. Coinbase has said nothing more about the exploit it confirmed earlier, which CoinDesk put at over eighty million dollars of company money, not customer funds. US markets stay shut until Monday, when they reopen at half past two UK time. Information only, not advice.",
+ "headline": "Bitcoin slipped about 1.6% overnight to just under $49,000 in thin holiday trading, with no clear trigger. ZEC eased about 2% and no new market-moving news broke while the UK slept.",
+ "spoken": "Cryptonaire Post, morning edition, Boxing Day. A quiet but slightly weaker night. Bitcoin slipped from just under fifty thousand dollars to about forty-eight thousand nine hundred, down roughly one and a half percent since last night, in thin holiday trading with no clear news behind it. Zcash eased about two percent to around seven hundred and ninety-five dollars. Coinbase has still not put a figure on its Christmas Day exploit. One correction: Zcash's NU8 upgrade went live on mainnet on the seventeenth of December, not still pending as we said last night. US markets reopen on Monday at half past two in the afternoon UK time. Information only, not advice.",
  "stories": [
   {
    "section": "BTC",
    "impact": "🟠",
    "confidence": "High",
-   "date": "2026-12-25",
-   "status": "No material change",
-   "title": "Bitcoin holds just under $50,000 in thin trading",
-   "why": "Bitcoin moved between about $49,100 and $49,850 on Kraken after 16:30 UK and stood near $49,705 at 21:30, about 0.5% above the afternoon edition and about 1% up on the day. Nothing new since the afternoon: the morning break to $50,937 has not been retaken.",
+   "date": "2026-12-26",
+   "status": "Developing",
+   "title": "Bitcoin slips below $49,000 overnight",
+   "why": "Bitcoin fell from around $50,000 at 02:00 UK to a low of about $48,709 on Kraken by 04:00, and stood near $48,900 at 06:30, about 1.6% below last night's edition. It gives back the $49,000 to $50,000 band held on Christmas Day; no news trigger was found.",
+   "caveat": "Prices are from Kraken's public hourly data; other venues may differ slightly.",
    "note": {
     "horizon": "intraday",
-    "read": "A narrow holiday range after a failed break above $50,000 looks like a market waiting for US desks to return rather than taking a view.",
-    "alt": "Thin liquidity can mask positioning; a sharp move on low volume over the weekend is possible in either direction.",
-    "change": "A sustained move back above $51,000, the level Glassnode flagged, or a drop below the $48,400 low of the past day."
+    "read": "A small drift lower in very thin holiday liquidity, not yet a change of trend; the move is within December's recent range.",
+    "alt": "Some holders may be selling into the end of the year after failing to hold above $50,000 on Christmas Day.",
+    "change": "A sustained move well below $48,000 once US desks return on Monday, or a large ETF outflow on Monday evening, would make this look like more than holiday noise."
    },
    "sources": [
     {
-     "name": "Kraken (price data)",
+     "name": "Kraken",
      "url": "https://www.kraken.com/prices/bitcoin"
-    },
+    }
+   ]
+  },
+  {
+   "section": "BTC",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-25",
+   "status": "New",
+   "title": "Brief Kraken spike to $51,340 on Christmas night",
+   "why": "At about 22:00 UK, Kraken briefly printed $51,340 before the price fell back below $50,000 within the hour; the hourly candle closed near $49,911. It shows how thin order books are over the holiday.",
+   "caveat": "Seen in Kraken's own hourly data; not confirmed on other venues, so it may have been a single-exchange wick.",
+   "note": {
+    "horizon": "intraday",
+    "read": "A liquidity blip rather than real demand: the price did not hold any of the gain.",
+    "alt": "A short squeeze or a large market buy order on one venue.",
+    "change": "If other exchanges showed the same high, it would point to a brief real squeeze."
+   },
+   "sources": [
     {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds"
+     "name": "Kraken",
+     "url": "https://www.kraken.com/prices/bitcoin"
+    }
+   ]
+  },
+  {
+   "section": "ZEC",
+   "impact": "🟢",
+   "confidence": "High",
+   "date": "2026-12-26",
+   "status": "Developing",
+   "title": "ZEC eases about 2% to roughly $795",
+   "why": "ZEC touched about $837 on Kraken late on Christmas night, then fell with Bitcoin in the early hours to about $795 at 06:30 UK, roughly 2% below last night's edition and back near Friday afternoon's level.",
+   "sources": [
+    {
+     "name": "Kraken",
+     "url": "https://www.kraken.com/prices/zcash"
     }
    ]
   },
@@ -56,38 +90,32 @@
    "confidence": "High",
    "date": "2026-12-25",
    "status": "No material change",
-   "title": "Coinbase exploit: no new detail by the evening",
-   "why": "Coinbase has not added to its confirmation that a deposit-processing bug was exploited for corporate cash, with customer funds unaffected. The more-than-$80 million figure is CoinDesk's estimate, not Coinbase's.",
-   "caveat": "A separate Coinbase story re-circulating today, its split with ID-check provider AU10TIX after a data breach, dates from 18 December and is not linked to this exploit.",
-   "note": {
-    "horizon": "swing",
-    "read": "Price has shrugged it off so far, consistent with the loss being corporate cash rather than customer funds.",
-    "alt": "A post-mortem showing a larger loss or customer exposure could still weigh on sentiment when US markets reopen.",
-    "change": "A Coinbase post-mortem with a confirmed figure, or any sign that customer accounts were touched."
-   },
+   "title": "Coinbase exploit: still no figure from the company",
+   "why": "Nothing new overnight. Coinbase has confirmed a deposit-processing bug was exploited for corporate cash, with customer funds unaffected, but has not given an amount; the more-than-$80 million figure is CoinDesk's estimate.",
    "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
-    },
     {
      "name": "Cointelegraph",
      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
     }
    ]
   },
   {
-   "section": "ZEC",
+   "section": "DeFi",
    "impact": "🟢",
-   "confidence": "High",
+   "confidence": "Medium",
    "date": "2026-12-25",
-   "status": "Developing",
-   "title": "ZEC firms to about $810",
-   "why": "ZEC rose from about $794 at the afternoon edition to about $810 on Kraken at 21:30 UK, roughly 2% higher, recovering part of the afternoon dip but still below Friday's high of about $827.",
+   "status": "New",
+   "title": "Lido operator Launchnodes exits validators after a breach",
+   "why": "Launchnodes, a node operator for Lido, has begun exiting all its Ethereum validators after a security breach, Cointelegraph reported. Analytics firm BlockPinned estimated about 1,164 validators holding some 185,305 ETH (about $289 million) stopped working, with migration expected to take about 20 days. It adds to a run of holiday security incidents but is not a direct BTC or ZEC risk.",
+   "caveat": "Lido has not confirmed BlockPinned's validator and ETH figures.",
    "sources": [
     {
-     "name": "Kraken (price data)",
-     "url": "https://www.kraken.com/prices/zcash"
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
     }
    ]
   },
@@ -95,10 +123,10 @@
    "section": "ETFs",
    "impact": "🟢",
    "confidence": "High",
-   "date": "2026-12-25",
+   "date": "2026-12-24",
    "status": "No material change",
    "title": "ETF flows paused until Monday",
-   "why": "The latest figure is still the $281.7 million inflow on Christmas Eve, per Farside Investors. US markets are closed until Monday 28 December, so the next flow data arrives Monday evening UK time.",
+   "why": "The latest figure is still the $281.7 million inflow on Christmas Eve, per Farside Investors. US markets are shut until Monday 28 December, so the next flow data arrives Monday evening UK time.",
    "sources": [
     {
      "name": "Farside Investors",
@@ -107,27 +135,28 @@
    ]
   },
   {
-   "section": "Protocol",
+   "section": "Beyond",
    "impact": "🟢",
-   "confidence": "High",
-   "date": "2026-12-25",
-   "status": "No material change",
-   "title": "Zcash NU8 still has no mainnet date",
-   "why": "The Zcash Foundation's latest NU8 update, dated 11 December, says the upgrade is live on testnet but its mainnet activation height is not yet set. NU8 would close Sapling to new deposits and add post-quantum transparent addresses; the Sapling pause polls run until 5 January.",
+   "confidence": "Medium",
+   "date": "2026-12-26",
+   "status": "New",
+   "title": "Japan's TEPCO sold off its Bitcoin mining start-up",
+   "why": "TEPCO Power Grid, the grid arm of Japan's biggest power company, sold Agile Energy X, the mining start-up it set up in 2022, to a company owned by its head, CoinDesk reported. The price was not disclosed. Background on utilities stepping back from mining.",
    "sources": [
     {
-     "name": "Zcash Foundation",
-     "url": "https://zfnd.org/nu8-update/"
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life"
     }
    ]
   }
  ],
  "investigating": [
-  "Whether Coinbase confirms the size of the exploit and links it to the tracked $80 million of withdrawals: a Coinbase post-mortem would answer it.",
-  "Whether ETF buying continued after Christmas Eve: Farside flows for Monday 28 December.",
-  "The Wire this evening re-listed older items (Federal Reserve speeches from November and early December, a Zcash Foundation post from 11 December, an 18 December whale story); they were checked and treated as old news."
+  "What drove the overnight slip below $49,000? Exchange liquidation data or a confirmed news trigger would answer it; none was found by 06:30 UK.",
+  "How much did the Coinbase exploit cost? A figure from Coinbase itself, or in a filing, would settle the gap with CoinDesk's estimate of more than $80 million."
  ],
- "corrections": [],
+ "corrections": [
+  "The evening edition of 25 December (and editions of 18 to 20 December) said Zcash NU8 had no mainnet activation date. That was wrong: NU8 activated on mainnet on 17 December at block 3,685,000, as Cointelegraph and Crypto Briefing reported and as our 17 December editions said. The Zcash Foundation page cited was an older 11 December update. Sources: https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade and https://cryptobriefing.com/zcash-network-upgrade-nu8-today/"
+ ],
  "ahead": [
   {
    "when": "Mon 28 Dec",
@@ -145,6 +174,11 @@
    "what": "US markets reopen after Christmas"
   },
   {
+   "when": "Mon 28 Dec evening UK",
+   "impact": "🟢",
+   "what": "First US spot Bitcoin ETF flows since Christmas Eve"
+  },
+  {
    "when": "Wed 30 Dec 19:00 UK",
    "impact": "🟢",
    "what": "FOMC minutes (December meeting)"
@@ -160,5 +194,5 @@
    "what": "Zcash Sapling pause polls (coinholder, ZCAP and miners) open"
   }
  ],
- "id": "2026-12-25-2132"
+ "id": "2026-12-26-0631"
 }
