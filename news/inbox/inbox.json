@@ -1,5 +1,15 @@
 [
 {
+"id": "58b0bc072e70caab",
+"title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+"link": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+"published": "2026-12-26T21:23:08Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-26T21:37:13Z"
+},
+{
 "id": "a5a638c276e083b0",
 "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
 "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
@@ -3128,26 +3138,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-19T22:07:24Z"
-},
-{
-"id": "95f11c386b5fa76d",
-"title": "Zcash Global en Español 2027",
-"link": "https://forum.zcashcommunity.com/t/zcash-global-en-espanol-2027/60331",
-"published": "2026-12-19T21:10:05Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-19T21:11:48Z"
-},
-{
-"id": "1489353948b23080",
-"title": "Draft ZIP: Recipient Payability (when a valid address can't be paid from your funds)",
-"link": "https://forum.zcashcommunity.com/t/draft-zip-recipient-payability-when-a-valid-address-cant-be-paid-from-your-funds/60330",
-"published": "2026-12-19T20:38:48Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-19T21:07:15Z"
 },
 {
 "id": "7559e333d6f3412b",
