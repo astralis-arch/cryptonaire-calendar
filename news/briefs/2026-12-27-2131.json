@@ -1,0 +1,86 @@
+{
+  "generated": "2026-12-27T21:31:00Z",
+  "mood": "calm",
+  "briefing": {
+    "developments": [
+      "Bitcoin pushed to about $50,355 on Kraken in the early evening, then fell back below $50,000 around 20:00 UK and stood near $49,640 at 21:30 UK, a little below this afternoon's edition.",
+      "The Block reported that US spot Bitcoin ETFs took in a net $7.4 million over the four-day Christmas week, the first Christmas-week inflow since they launched in January 2024, while the Grayscale Zcash fund led all crypto ETF categories with $20.5 million.",
+      "Bitcoin mining difficulty fell 5.94% on Sunday, leaving 2026 on track to be the first year on record that difficulty ends lower than it began."
+    ],
+    "changed": "Bitcoin briefly held above $50,000 for about three hours this evening but has given it back, so the price picture is much as it was this afternoon. New are two pieces of context from The Block: the ETF weekly tally and a further fall in mining difficulty. ZEC spiked to $835 and also faded back near $805.",
+    "question": "Do returning CME and US traders confirm the $50,000 level, or was this evening's push a thin-market move that has already reversed?",
+    "watch": "CME Bitcoin futures reopen tonight at 23:00 UK; US markets reopen on Monday 28 December at 14:30 UK, with the first post-Christmas ETF flows that evening."
+  },
+  "lead": {
+    "headline": "Bitcoin tops $50,000 again but slips back by nightfall",
+    "standfirst": "Bitcoin traded above $50,000 for much of the early evening before falling back to about $49,640. Weekly data showed the first Christmas-week ETF inflow on record, and mining difficulty fell again.",
+    "body": [
+      "Bitcoin rose to about $50,355 on Kraken shortly after 17:00 UK, its highest level of the holiday period, and held above $50,000 until about 20:00 UK, according to Kraken data. It then fell to about $49,430 before steadying near $49,640 at 21:30 UK, slightly below the level at this afternoon's edition.",
+      "US spot Bitcoin ETFs took in a net $7.4 million across the shortened Christmas week, The Block reported, citing SoSoValue data. It was the first net inflow in a Christmas week since the funds launched; the same week saw outflows of $387.5 million in 2024 and $782 million in 2025. The funds remain about $7.5 billion down for the year.",
+      "Grayscale's Zcash fund, ZCSH, drew $20.5 million over the week, the most of the 15 crypto ETF categories SoSoValue tracks, lifting its net assets to about $451 million, The Block said. ZEC briefly reached $835 on Kraken this evening before easing to about $805.",
+      "Separately, Bitcoin mining difficulty fell 5.94% early on Sunday to 126.67 trillion, The Block reported, citing Mempool data. Difficulty is about 14.6% lower than at the start of 2026, which would make this the first year on record it has fallen, as weak prices and record-low mining revenue push some miners to switch off machines.",
+      "CME Bitcoin futures reopen at 23:00 UK tonight and US markets on Monday at 14:30 UK, the first full test of the holiday move."
+    ]
+  },
+  "headline": "Bitcoin spent three hours above $50,000 this evening but has slipped back to about $49,640; ZEC spiked to $835 and faded to $805. The Christmas week brought the first ever holiday-week ETF inflow, and mining difficulty fell again.",
+  "spoken": "Cryptonaire Post, evening edition, Sunday the twenty-seventh of December. Bitcoin climbed to about fifty thousand three hundred and fifty dollars early this evening and stayed above fifty thousand for about three hours, before slipping back to around forty-nine thousand six hundred and forty. Zcash briefly hit eight hundred and thirty-five dollars and has eased to about eight hundred and five. Weekly data showed US Bitcoin funds took in a small net inflow over Christmas, the first ever for that week, and the Zcash fund led all crypto funds. Mining difficulty also fell again. Next to watch: Bitcoin futures reopen at eleven tonight, and US markets on Monday at half past two UK time. Information only, not advice.",
+  "stories": [
+    {
+      "section": "BTC", "impact": "🟢", "confidence": "High", "date": "2026-12-27", "status": "Developing",
+      "title": "Bitcoin holds above $50,000 for three hours, then slips back",
+      "why": "Bitcoin reached about $50,355 on Kraken shortly after 17:00 UK, above this afternoon's $50,160 high, and stayed above $50,000 until about 20:00 UK before dropping to about $49,430. It stood near $49,640 at 21:30 UK, down about 0.4% since the afternoon edition.",
+      "note": {"horizon": "intraday", "read": "A second attempt at $50,000 that lasted longer than this morning's but still failed to hold, in thin weekend trading.", "alt": "Positioning ahead of the CME reopen at 23:00 UK may explain both the push and the pullback, with no change in underlying demand.", "change": "A sustained move above $50,355 once CME and US traders return, or a drop back below $48,900, the bottom of the weekend range."},
+      "sources": [{"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"}]
+    },
+    {
+      "section": "ETFs", "impact": "🟠", "confidence": "Medium", "date": "2026-12-27", "status": "New",
+      "title": "Bitcoin ETFs log first ever Christmas-week inflow",
+      "why": "The Block, citing SoSoValue, reported a net $7.4 million into US spot Bitcoin ETFs over the four trading days, after $902.3 million out the week before; Christmas Eve's $281.7 million inflow outweighed Monday and Tuesday's outflows. Funds are still about $7.54 billion down for 2026, on track for their first net-outflow year.",
+      "caveat": "The Christmas Eve figure was already reported; the new element is the weekly total and the year-on-year comparison.",
+      "note": {"horizon": "swing", "read": "Selling pressure from the funds paused over Christmas rather than reversed; one strong day did the work.", "alt": "Holiday weeks are thin and may say little about January demand.", "change": "Monday's first post-Christmas flows, due Monday evening UK, either extending inflows or returning to outflows."},
+      "sources": [{"name": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874"}]
+    },
+    {
+      "section": "ZEC", "impact": "🟠", "confidence": "Medium", "date": "2026-12-27", "status": "Developing",
+      "title": "Zcash fund leads all crypto ETFs; ZEC spikes to $835 then fades",
+      "why": "Grayscale's ZCSH took in $20.5 million over the week, all on Wednesday, the most of 15 crypto ETF categories and the fourth time it has led, The Block reported; net assets rose about 20% to $451.2 million. ZEC hit $835 on Kraken around 18:00 UK, then fell to about $805 by 21:30 UK, close to this afternoon's level.",
+      "note": {"horizon": "swing", "read": "Steady fund demand continues after last week's quantum-research rally, but the evening spike did not stick.", "alt": "The spike may simply have tracked Bitcoin's push above $50,000 and its reversal.", "change": "Further ZCSH inflows when US markets reopen, or ZEC dropping below this week's $794 low."},
+      "sources": [{"name": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874"}, {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"}]
+    },
+    {
+      "section": "BTC", "impact": "🟢", "confidence": "Medium", "date": "2026-12-27", "status": "New",
+      "title": "Mining difficulty falls 5.9%; 2026 set for first down year",
+      "why": "Difficulty fell 5.94% to 126.67 trillion at block 981,792, The Block reported, citing Mempool, about 14.6% below the start of the year. It cited record-low mining revenue, miners switching machines off, an estimated 17,021 BTC of miner selling from 1 to 22 December, and a shift to AI hosting. Next adjustment around 10 January.",
+      "caveat": "The miner selling estimate is reported by The Block without a named primary data source in our summary.",
+      "sources": [{"name": "The Block", "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880"}]
+    },
+    {
+      "section": "Markets", "impact": "🟢", "confidence": "Medium", "date": "2026-12-27", "status": "No material change",
+      "title": "Still no Coinbase figure on the Christmas hack",
+      "why": "No update from Coinbase this evening; The Block's on-chain estimate of about $86 million stands. Coinbase shares trade on Monday from 14:30 UK for the first time since the exploit.",
+      "sources": [{"name": "The Block", "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"}]
+    }
+  ],
+  "explained": {
+    "title": "Mining difficulty",
+    "body": [
+      "Bitcoin adjusts how hard it is to mine a block about every two weeks, aiming for one block every ten minutes. When miners switch machines off, blocks slow down and the network lowers difficulty, so the remaining miners earn a little more bitcoin for the same work.",
+      "A falling difficulty is a sign of miner stress rather than a direct price signal. It matters for holders mainly because stressed miners tend to sell more of the coins they mine."
+    ]
+  },
+  "investigating": [
+    "Was this evening's push to $50,355 linked to positioning before the CME reopen? Tonight's CME open and any futures gap would show it.",
+    "Will the ETF buying seen on Christmas Eve return? Monday's flow data, due Monday evening UK, will tell us."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Sun 27 Dec 23:00 UK", "impact": "🟢", "what": "CME Bitcoin futures reopen for the week"},
+    {"when": "Mon 28 Dec", "impact": "🟢", "what": "UK markets closed (Boxing Day substitute); US markets open"},
+    {"when": "Mon 28 Dec 00:00 UK", "impact": "🟢", "what": "Zcash miner poll on the Sapling pause opens"},
+    {"when": "Mon 28 Dec 14:30 UK", "impact": "🟠", "what": "US markets reopen; first Coinbase share trading since the hack"},
+    {"when": "Mon 28 Dec evening UK", "impact": "🟢", "what": "First US spot Bitcoin ETF flows since Christmas Eve"},
+    {"when": "Wed 30 Dec 19:00 UK", "impact": "🟢", "what": "FOMC minutes (December meeting)"},
+    {"when": "Fri 1 Jan", "impact": "🟢", "what": "US and UK markets closed for New Year's Day"},
+    {"when": "Sun 3 Jan", "impact": "🟢", "what": "New US Congress sworn in (CLARITY Act resets)"}
+  ]
+}
