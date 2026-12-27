@@ -1,0 +1,71 @@
+{
+  "generated": "2026-12-27T06:31:00Z",
+  "mood": "calm",
+  "briefing": {
+    "developments": [
+      "Bitcoin spent the night in a narrow band of about $49,150 to $49,300 on Kraken and stood near $49,240 at 06:30 UK, a touch above last night's close.",
+      "ZEC edged back above $800 overnight to about $806 on Kraken, after dipping to about $798 late on Boxing Day.",
+      "The UAE fund linked to Sheikh Tahnoon gave up its 49% stakes in the Trump family's World Liberty Financial and its proposed bank, according to the WSJ and CNBC, as reported by The Block."
+    ],
+    "changed": "Very little. Prices barely moved overnight and there was no update from Coinbase on the size of its Christmas Day loss. The only fresh story is a US political one around World Liberty Financial, which has no direct link to BTC or ZEC.",
+    "question": "Will Coinbase confirm its loss before US markets reopen on Monday, and how will its shares trade?",
+    "watch": "CME Bitcoin futures reopen tonight, Sunday, at 23:00 UK; US markets reopen on Monday 28 December at 14:30 UK."
+  },
+  "lead": {
+    "headline": "Bitcoin flat overnight as holiday lull runs into Sunday",
+    "standfirst": "Bitcoin traded in a band of less than $150 through the night and sat near $49,240 at dawn. No new detail emerged on the Coinbase Christmas Day hack.",
+    "body": [
+      "Bitcoin was little changed overnight, trading at about $49,240 on Kraken at 06:30 UK, up slightly from about $49,100 at the time of last night's edition. Hourly prices stayed between roughly $49,150 and $49,300 from midnight to dawn, according to Kraken data.",
+      "ZEC recovered to about $806, back above the $800 mark it lost late on Boxing Day, Kraken data showed. There was no Zcash-specific news overnight.",
+      "Coinbase has not updated its account of the Christmas Day exploit. The Block's on-chain analysis put the loss at about $86 million, while the company has described the amount taken as small and said customer funds were not affected.",
+      "The only fresh market-adjacent story came from Washington. A UAE investment vehicle tied to Sheikh Tahnoon bin Zayed gave up its 49% stakes in World Liberty Financial, the Trump family's crypto venture, and in the parent of its proposed trust bank, The Block reported, citing the Wall Street Journal and CNBC. The Journal said the World Liberty stake was donated to a charitable trust.",
+      "Trading is expected to stay thin until CME Bitcoin futures reopen at 23:00 UK on Sunday and US stock markets reopen on Monday at 14:30 UK."
+    ]
+  },
+  "headline": "A flat night: Bitcoin near $49,240 and ZEC back above $800 at about $806. No update on the Coinbase hack; a UAE fund gave up its stake in the Trump family's World Liberty Financial.",
+  "spoken": "Cryptonaire Post, morning edition, Sunday the twenty-seventh of December. A quiet night. Bitcoin is near forty-nine thousand two hundred and forty dollars, almost unchanged since last night, and Zcash is back above eight hundred dollars at about eight hundred and six. There is no new detail on the Coinbase Christmas Day hack. The only fresh story: a United Arab Emirates fund has given up its forty-nine per cent stake in the Trump family's World Liberty Financial, according to the Wall Street Journal. Next to watch: Bitcoin futures reopen tonight at eleven, and US markets on Monday at half past two UK time. Information only, not advice.",
+  "stories": [
+    {
+      "section": "BTC", "impact": "🟢", "confidence": "High", "date": "2026-12-27", "status": "No material change",
+      "title": "Bitcoin holds a tight band near $49,240",
+      "why": "Hourly closes on Kraken stayed between about $49,150 and $49,300 overnight, ending near $49,240 at 06:30 UK, about 0.3% above last night's edition. The 24-hour range is about $48,630 to $49,690.",
+      "note": {"horizon": "intraday", "read": "Holiday trading with thin order books; the overnight calm says little about direction.", "alt": "Thin books can also produce a sudden move on little news, so calm is not the same as stable.", "change": "A break outside the $48,600 to $49,700 range, or a sharp move when CME futures reopen tonight."},
+      "sources": [{"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"}]
+    },
+    {
+      "section": "Markets", "impact": "🟠", "confidence": "Medium", "date": "2026-12-27", "status": "No material change",
+      "title": "No update on Coinbase Christmas hack",
+      "why": "Nothing new overnight. Coinbase has called the amount small and says customer funds are safe; The Block's on-chain analysis puts it at about $86 million, more than last quarter's $61.7 million operating income. The first real test is Coinbase's share price on Monday.",
+      "caveat": "The $86 million figure is The Block's own analysis; Coinbase has not confirmed an amount.",
+      "note": {"horizon": "swing", "read": "A company-level loss rather than a customer one, so any market effect is more likely in Coinbase shares than in Bitcoin.", "alt": "With the bug patched and funds parked, the story may simply fade once US trading resumes.", "change": "A confirmed larger figure, evidence customer balances were touched, or regulatory action."},
+      "sources": [{"name": "Benzinga", "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64442211/coinbase-calls-christmas-day-hack-small-as-blockchain-trackers-flag-more-than-86-million-in-withdrawals"}, {"name": "The Block", "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"}]
+    },
+    {
+      "section": "ZEC", "impact": "🟢", "confidence": "High", "date": "2026-12-27", "status": "No material change",
+      "title": "ZEC back above $800",
+      "why": "ZEC rose to about $806 on Kraken by 06:30 UK from about $798 last night; its 24-hour range is about $794 to $816. No Zcash-specific news; the Sapling pause polls continue, with the miner poll opening on Monday.",
+      "sources": [{"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"}]
+    },
+    {
+      "section": "Policy", "impact": "🟢", "confidence": "Medium", "date": "2026-12-26", "status": "New",
+      "title": "UAE fund gives up stakes in Trump-backed World Liberty Financial",
+      "why": "Aryam Investment 1, tied to UAE security adviser Sheikh Tahnoon, gave up its 49% stakes in World Liberty Financial and the parent of its proposed trust bank, which won preliminary OCC approval in August; the WSJ said the WLF stake went to a charity. It is a US political story with no direct effect on BTC or ZEC.",
+      "sources": [{"name": "The Block (citing WSJ, CNBC)", "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863"}]
+    }
+  ],
+  "investigating": [
+    "Will Coinbase confirm the size of the exploit? A company statement or filing would settle it.",
+    "Does Bitcoin move when CME futures reopen at 23:00 UK tonight? The overnight price and any CME gap will show it."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Sun 27 Dec 23:00 UK", "impact": "🟢", "what": "CME Bitcoin futures reopen for the week"},
+    {"when": "Mon 28 Dec", "impact": "🟢", "what": "UK markets closed (Boxing Day substitute); US markets open"},
+    {"when": "Mon 28 Dec 00:00 UK", "impact": "🟢", "what": "Zcash miner poll on the Sapling pause opens"},
+    {"when": "Mon 28 Dec 14:30 UK", "impact": "🟠", "what": "US markets reopen; first Coinbase share trading since the hack"},
+    {"when": "Mon 28 Dec evening UK", "impact": "🟢", "what": "First US spot Bitcoin ETF flows since Christmas Eve"},
+    {"when": "Wed 30 Dec 19:00 UK", "impact": "🟢", "what": "FOMC minutes (December meeting)"},
+    {"when": "Fri 1 Jan", "impact": "🟢", "what": "US and UK markets closed for New Year's Day"},
+    {"when": "Until Tue 5 Jan 23:59 UK", "impact": "🟢", "what": "Zcash Sapling pause polls (coinholder, ZCAP and miners) open"}
+  ]
+}
