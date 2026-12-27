@@ -22,6 +22,28 @@
     "confirmed": true
   },
   {
+    "title": "Bank of Japan rate decision + Outlook Report",
+    "date": "2027-01-22",
+    "time": null,
+    "tz": "Europe/London",
+    "mins": 0,
+    "tier": "🟠",
+    "note": "BoJ meets 21-22 Jan; decision usually lands around the Tokyo lunch break (roughly 03:00-04:00 UK). Yen moves and carry-trade unwinds have hit BTC before (Aug 2024). Outlook Report published same day.",
+    "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+    "confirmed": true
+  },
+  {
+    "title": "Bank of Japan rate decision",
+    "date": "2027-03-18",
+    "time": null,
+    "tz": "Europe/London",
+    "mins": 0,
+    "tier": "🟠",
+    "note": "BoJ meets 17-18 Mar; decision usually around the Tokyo lunch break (early hours UK). Yen and carry-trade watch.",
+    "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+    "confirmed": true
+  },
+  {
     "title": "US government funding deadline (shutdown risk)",
     "date": "2027-03-19",
     "time": null,

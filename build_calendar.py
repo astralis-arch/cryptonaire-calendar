@@ -9,7 +9,7 @@ NY, LDN, UTC = ZoneInfo("America/New_York"), ZoneInfo("Europe/London"), ZoneInfo
 E = []  # (tier, title, date 'YYYY-MM-DD', 'HH:MM' or None for all-day, tz, minutes, note)
 def add(tier, title, d, t=None, tz=LDN, mins=30, note=""): E.append((tier, title, d, t, tz, mins, note))
 
-# --- US Fed (federalreserve.gov, checked 20 Dec 2026). Decision 14:00 ET, presser 14:30 ET.
+# --- US Fed (federalreserve.gov, checked 27 Dec 2026). Decision 14:00 ET, presser 14:30 ET.
 # 2027 calendar revised Oct 2026: seven rate meetings (Nov replaces Dec) + an Oct strategy meeting with no rate vote.
 for d, sep in [("2026-12-09",1),("2027-01-27",0),("2027-03-17",1),("2027-04-28",0),("2027-06-09",1),
                ("2027-07-28",0),("2027-09-15",1),("2027-11-17",1),("2028-01-26",0)]:
@@ -21,7 +21,7 @@ add("🟢", "FOMC strategy meeting (no rate vote)", "2027-10-27", None, NY, 0,
 # FOMC minutes: published 3 weeks after each meeting, 14:00 ET (expected, not on Fed page yet)
 for d in ["2026-11-18","2026-12-30","2027-02-17","2027-04-07","2027-05-19","2027-06-30","2027-08-18","2027-10-06","2027-12-08"]:
     add("🟢", "FOMC minutes", d, "14:00", NY, 15, "Expected date (3 weeks after meeting). Confirm on federalreserve.gov.")
-# --- US CPI (bls.gov, checked 20 Dec 2026), 08:30 ET
+# --- US CPI (bls.gov, Jan 2027 rechecked 27 Dec 2026), 08:30 ET
 for d, m in [("2026-11-10","Oct"),("2026-12-10","Nov"),("2027-01-13","Dec"),("2027-02-11","Jan"),("2027-03-10","Feb"),
              ("2027-04-13","Mar"),("2027-05-12","Apr"),("2027-06-10","May"),("2027-07-14","Jun"),("2027-08-11","Jul"),
              ("2027-09-14","Aug"),("2027-10-14","Sep"),("2027-11-10","Oct"),("2027-12-10","Nov")]:
@@ -46,7 +46,7 @@ def last_friday(y, m):
     d = dt.date(y, m+1, 1) - dt.timedelta(days=1) if m < 12 else dt.date(y, 12, 31)
     while d.weekday() != 4: d -= dt.timedelta(days=1)
     return d
-for y, m in [(2026,11),(2026,12)] + [(2027,i) for i in range(1,13)]:
+for y, m in [(2026,11),(2026,12)] + [(2027,i) for i in range(1,13)] + [(2028,1)]:
     q = m in (3,6,9,12)
     d = last_friday(y, m).isoformat()
     note = "Deribit options expire 08:00 UTC; CME BTC futures settle 16:00 London. Price often pinned/whippy around expiry."
