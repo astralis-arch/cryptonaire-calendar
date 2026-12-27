@@ -1,5 +1,15 @@
 [
 {
+"id": "7d6759f269e3c192",
+"title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+"link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+"published": "2026-12-27T18:59:19Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-27T19:07:15Z"
+},
+{
 "id": "92c30cc686e58464",
 "title": "The Year in Gaming 2026: AI Changes the Game",
 "link": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
@@ -2978,16 +2988,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-20T19:37:26Z"
-},
-{
-"id": "9c7d805fce73e576",
-"title": "Grant Application - Sivan: Developer API for Customer-Authorized ZEC Utility Payments",
-"link": "https://forum.zcashcommunity.com/t/grant-application-sivan-developer-api-for-customer-authorized-zec-utility-payments/60354",
-"published": "2026-12-20T18:52:01Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-20T19:07:11Z"
 },
 {
 "id": "25931ca7181c14cc",
