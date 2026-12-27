@@ -1,0 +1,65 @@
+{
+  "generated": "2026-12-27T16:31:00Z",
+  "mood": "calm",
+  "briefing": {
+    "developments": [
+      "Bitcoin rose about 1.2% through the day and briefly topped $50,000, reaching about $50,160 on Kraken late morning, before settling near $49,850 at 16:30 UK.",
+      "ZEC held just above $800 at about $809 on Kraken, inside a $794 to $818 range for the day.",
+      "There was still no update from Coinbase on the size of its Christmas Day loss."
+    ],
+    "changed": "Only the price has moved. Bitcoin climbed from about $49,240 this morning and touched $50,000 for the first time in this holiday stretch, but no news story explains it and weekend volume is thin. No new Coinbase or Zcash news.",
+    "question": "Does the move back to $50,000 survive the return of CME futures tonight and US markets tomorrow, or was it a thin-market drift?",
+    "watch": "CME Bitcoin futures reopen tonight, Sunday, at 23:00 UK; US markets reopen on Monday 28 December at 14:30 UK."
+  },
+  "lead": {
+    "headline": "Bitcoin brushes $50,000 on a quiet holiday Sunday",
+    "standfirst": "Bitcoin climbed about 1% during the day and briefly traded above $50,000 before easing back. No news drove the move, and Coinbase has still not sized its Christmas Day loss.",
+    "body": [
+      "Bitcoin rose to a high of about $50,160 on Kraken in late morning UK trading, its first move above $50,000 since before Christmas, according to Kraken data. It stood near $49,850 at 16:30 UK, up about 1.2% from about $49,240 at the time of this morning's edition.",
+      "The day's range ran from about $48,910 to $50,160, Kraken data showed, and prices dipped to about $49,250 in early afternoon before recovering. No single news story accounted for the move, which came with US and UK markets closed for the weekend.",
+      "ZEC traded between about $794 and $818 and stood near $809 at 16:30 UK, little changed from the morning. There was no Zcash-specific news.",
+      "Coinbase has not updated its account of the Christmas Day exploit. The company has called the amount taken small and said customer funds were not affected, while The Block's on-chain analysis put the loss at about $86 million.",
+      "The first fuller tests come when CME Bitcoin futures reopen at 23:00 UK tonight and US stock markets reopen on Monday at 14:30 UK, when Coinbase shares trade for the first time since the hack."
+    ]
+  },
+  "headline": "A quiet Sunday: Bitcoin briefly topped $50,000 and sits near $49,850, ZEC steady near $809. No news behind the move and no update on the Coinbase hack.",
+  "spoken": "Cryptonaire Post, afternoon edition, Sunday the twenty-seventh of December. A quiet day with one move. Bitcoin climbed about one per cent and briefly went above fifty thousand dollars late this morning, and now sits near forty-nine thousand eight hundred and fifty. No news story explains it, and weekend trading is thin. Zcash is steady near eight hundred and nine dollars. Coinbase has still not said how much it lost in the Christmas Day hack. Next to watch: Bitcoin futures reopen tonight at eleven, and US markets on Monday at half past two UK time. Information only, not advice.",
+  "stories": [
+    {
+      "section": "BTC", "impact": "🟢", "confidence": "High", "date": "2026-12-27", "status": "Developing",
+      "title": "Bitcoin briefly tops $50,000, then eases",
+      "why": "Bitcoin reached about $50,160 on Kraken in late morning UK, above the $48,600 to $49,700 range flagged this morning, and stood near $49,850 at 16:30 UK, up about 1.2% since the morning edition. Its 24-hour range is about $48,910 to $50,160.",
+      "note": {"horizon": "intraday", "read": "A modest drift higher in a thin holiday market; it broke the morning's range but has not held above $50,000.", "alt": "Thin weekend books exaggerate small flows, so the move may reverse once CME and US traders return.", "change": "Holding above $50,000 after CME reopens tonight, or a slide back below $49,000."},
+      "sources": [{"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"}]
+    },
+    {
+      "section": "Markets", "impact": "🟠", "confidence": "Medium", "date": "2026-12-27", "status": "No material change",
+      "title": "Still no figure from Coinbase on Christmas hack",
+      "why": "Nothing new today. Coinbase has said a small amount of corporate funds was taken through a now-patched bug and customer funds were safe; The Block's on-chain analysis puts it at about $86 million. Coinbase shares trade on Monday for the first time since.",
+      "caveat": "The $86 million figure is The Block's own analysis; Coinbase has not confirmed an amount.",
+      "note": {"horizon": "swing", "read": "A company-level loss, so any effect is more likely in Coinbase shares than in Bitcoin.", "alt": "The story may fade quickly once US trading resumes if no larger figure emerges.", "change": "A confirmed larger figure, evidence customer balances were touched, or regulatory action."},
+      "sources": [{"name": "The Block", "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"}, {"name": "ForkLog", "url": "https://forklog.com/en/coinbase-confirms-theft-of-corporate-funds/"}]
+    },
+    {
+      "section": "ZEC", "impact": "🟢", "confidence": "High", "date": "2026-12-27", "status": "No material change",
+      "title": "ZEC steady near $809",
+      "why": "ZEC traded between about $794 and $818 on Kraken today and stood near $809 at 16:30 UK, little changed from about $806 this morning. No Zcash news; the Sapling pause polls continue, with the miner poll opening on Monday.",
+      "sources": [{"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"}]
+    }
+  ],
+  "investigating": [
+    "Was the brief move above $50,000 driven by any identifiable flow? Exchange volume data and tomorrow's first post-Christmas ETF flows would show it.",
+    "Will Coinbase confirm the size of the exploit? A company statement or filing would settle it."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Sun 27 Dec 23:00 UK", "impact": "🟢", "what": "CME Bitcoin futures reopen for the week"},
+    {"when": "Mon 28 Dec", "impact": "🟢", "what": "UK markets closed (Boxing Day substitute); US markets open"},
+    {"when": "Mon 28 Dec 00:00 UK", "impact": "🟢", "what": "Zcash miner poll on the Sapling pause opens"},
+    {"when": "Mon 28 Dec 14:30 UK", "impact": "🟠", "what": "US markets reopen; first Coinbase share trading since the hack"},
+    {"when": "Mon 28 Dec evening UK", "impact": "🟢", "what": "First US spot Bitcoin ETF flows since Christmas Eve"},
+    {"when": "Wed 30 Dec 19:00 UK", "impact": "🟢", "what": "FOMC minutes (December meeting)"},
+    {"when": "Fri 1 Jan", "impact": "🟢", "what": "US and UK markets closed for New Year's Day"},
+    {"when": "Until Tue 5 Jan 23:59 UK", "impact": "🟢", "what": "Zcash Sapling pause polls (coinholder, ZCAP and miners) open"}
+  ]
+}
