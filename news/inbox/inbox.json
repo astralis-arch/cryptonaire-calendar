@@ -1,5 +1,25 @@
 [
 {
+"id": "8fc7572fa1a106b2",
+"title": "Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Move Above $50,000",
+"link": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike",
+"published": "2026-12-28T14:26:30Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-28T14:37:14Z"
+},
+{
+"id": "5b8c64f303dcb86d",
+"title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+"link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-28T14:17:03Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-28T14:37:14Z"
+},
+{
 "id": "fa02c8234c544936",
 "title": "Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock",
 "link": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases",
@@ -2880,74 +2900,14 @@
 "first_seen": "2026-12-21T15:07:16Z"
 },
 {
-"id": "e256e2b8f009a3b5",
-"title": "Bitcoin Price Falls Below $45,000 as Weekend Rally Fades",
-"link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-45000-weekend",
-"published": "2026-12-21T14:33:30Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-21T14:37:13Z"
-},
-{
-"id": "96307cd383c24b43",
-"title": "Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase",
-"link": "https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551",
-"published": "2026-12-21T14:29:54Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-21T14:37:13Z"
-},
-{
-"id": "705c6bfd0c58bf7c",
-"title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-"link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
-"published": "2026-12-21T14:28:41Z",
+"id": "7ffab38f70cb9d3b",
+"title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+"link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
+"published": "2026-12-21T13:27:48Z",
 "source": "Decrypt",
 "desk": null,
 "kind": "news",
-"first_seen": "2026-12-21T14:37:13Z"
-},
-{
-"id": "18e942346299dbd7",
-"title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
-"link": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
-"published": "2026-12-21T14:00:00Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-21T14:07:15Z"
-},
-{
-"id": "b7289c2a1d6cafcd",
-"title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
-"link": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
-"published": "2026-12-21T13:59:30Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-21T14:07:15Z"
-},
-{
-"id": "80f21f926e18228d",
-"title": "Aptos community approves post-quantum signatures with 100% support",
-"link": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-21T13:51:00Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-21T14:07:15Z"
-},
-{
-"id": "b9e68d24cae94b50",
-"title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-"link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
-"published": "2026-12-21T13:35:36Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-21T14:07:15Z"
+"first_seen": "2026-12-28T14:37:14Z"
 },
 {
 "id": "20ec52b6a3728517",
@@ -3568,16 +3528,6 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-12-23T15:07:13Z"
-},
-{
-"id": "7293d7f00be96f55",
-"title": "Bitcoin Optech Newsletter #433 Recap Podcast",
-"link": "https://bitcoinops.org/en/podcast/2026/12/01/",
-"published": "2026-12-01T00:00:00Z",
-"source": "Bitcoin Optech",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-12-21T14:07:15Z"
 },
 {
 "id": "2120f68b597f2294",
