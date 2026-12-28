@@ -1,5 +1,15 @@
 [
 {
+"id": "0766c2e98e6bdaf5",
+"title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+"link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-28T21:14:45Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-28T21:37:13Z"
+},
+{
 "id": "d4db1516c4e8cdd5",
 "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
 "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -2868,6 +2878,16 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-21T22:37:13Z"
+},
+{
+"id": "d531088ef6edefd4",
+"title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+"published": "2026-12-21T21:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-28T21:37:13Z"
 },
 {
 "id": "5e3012dfd521fa07",
