@@ -1,5 +1,15 @@
 [
 {
+"id": "1e0476e5e2e0ac2c",
+"title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
+"link": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-28T13:02:24Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-28T13:37:13Z"
+},
+{
 "id": "93ad0124e502662d",
 "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
 "link": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -2928,46 +2938,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-21T13:37:14Z"
-},
-{
-"id": "4a1da3b3d7879b13",
-"title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
-"link": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
-"published": "2026-12-21T13:01:10Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-21T13:07:15Z"
-},
-{
-"id": "4e249b8bcd156c5f",
-"title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
-"link": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-21T12:53:55Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-21T13:07:15Z"
-},
-{
-"id": "50a1e47bede27705",
-"title": "Ethereum plans to suspend security penalty over quantum attack concerns",
-"link": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
-"published": "2026-12-21T12:49:28Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-21T13:07:15Z"
-},
-{
-"id": "20ec52b6a3728517",
-"title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
-"link": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
-"published": "2026-12-21T12:48:18Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-21T13:07:15Z"
 },
 {
 "id": "ebb5be877a628cbf",
