@@ -2950,26 +2950,6 @@
 "first_seen": "2026-12-21T10:07:15Z"
 },
 {
-"id": "218265fdce66ecfc",
-"title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-"link": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
-"published": null,
-"source": "FCA",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-12-21T09:37:12Z"
-},
-{
-"id": "fde2e6433fe87ba7",
-"title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
-"link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
-"published": "2026-12-21T09:18:10Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-21T09:37:12Z"
-},
-{
 "id": "0a17889ddcaa0cd8",
 "title": "v31.4: Bitcoin Core 31.4 final",
 "link": "https://github.com/bitcoin/bitcoin/releases/tag/v31.4",
@@ -3478,16 +3458,6 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-23T15:07:13Z"
-},
-{
-"id": "28e507c0eb59bdbd",
-"title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-"link": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
-"published": "2026-12-07T08:30:00Z",
-"source": "Bank of England",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-12-21T09:37:12Z"
 },
 {
 "id": "5c685d9e5389a86e",
