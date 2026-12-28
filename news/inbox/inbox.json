@@ -1,5 +1,15 @@
 [
 {
+"id": "d4db1516c4e8cdd5",
+"title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+"link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-28T20:56:12Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-28T21:07:23Z"
+},
+{
 "id": "dbaad3d93792c447",
 "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
 "link": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
@@ -2850,16 +2860,6 @@
 "first_seen": "2026-12-21T22:07:15Z"
 },
 {
-"id": "09767d9d9174a809",
-"title": "AI models cast doubt on agentic payments gaining traction in 2027",
-"link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-21T21:00:29Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-21T21:07:16Z"
-},
-{
 "id": "f47ea17bf74129b5",
 "title": "Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff",
 "link": "https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff",
@@ -2868,46 +2868,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-21T22:37:13Z"
-},
-{
-"id": "d531088ef6edefd4",
-"title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-"published": "2026-12-21T21:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-21T21:07:16Z"
-},
-{
-"id": "9852961121879cd2",
-"title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
-"link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
-"published": "2026-12-21T20:52:58Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-21T21:07:16Z"
-},
-{
-"id": "9a5e39a0dbfa1da7",
-"title": "JPMorgan extends blockchain deposit services to Japanese lenders",
-"link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-21T20:38:35Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-21T21:07:16Z"
-},
-{
-"id": "9cf85d8d36e1c863",
-"title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
-"link": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
-"published": "2026-12-21T20:34:32Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-21T21:07:16Z"
 },
 {
 "id": "5e3012dfd521fa07",
