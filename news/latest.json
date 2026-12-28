@@ -1,45 +1,53 @@
 {
- "generated": "2026-12-27T21:31:00Z",
- "mood": "calm",
+ "generated": "2026-12-28T06:31:00Z",
+ "mood": "risk-off",
  "briefing": {
   "developments": [
-   "Bitcoin pushed to about $50,355 on Kraken in the early evening, then fell back below $50,000 around 20:00 UK and stood near $49,640 at 21:30 UK, a little below this afternoon's edition.",
-   "The Block reported that US spot Bitcoin ETFs took in a net $7.4 million over the four-day Christmas week, the first Christmas-week inflow since they launched in January 2024, while the Grayscale Zcash fund led all crypto ETF categories with $20.5 million.",
-   "Bitcoin mining difficulty fell 5.94% on Sunday, leaving 2026 on track to be the first year on record that difficulty ends lower than it began."
+   "Bitcoin fell overnight from about $49,640 at last night's edition to about $48,340 on Kraken at 06:30 UK, after touching $48,175, as Asian tech stocks sold off.",
+   "CoinDesk reported that President Trump will let a bill tightening China's access to advanced AI chips take effect without signing it, knocking Asian chip stocks, Nasdaq 100 futures and crypto.",
+   "Zcash wallet engineers at ZODL proposed ending support for Lightwalletd, a server many light wallets use, when the NU9 upgrade activates."
   ],
-  "changed": "Bitcoin briefly held above $50,000 for about three hours this evening but has given it back, so the price picture is much as it was this afternoon. New are two pieces of context from The Block: the ETF weekly tally and a further fall in mining difficulty. ZEC spiked to $835 and also faded back near $805.",
-  "question": "Do returning CME and US traders confirm the $50,000 level, or was this evening's push a thin-market move that has already reversed?",
-  "watch": "CME Bitcoin futures reopen tonight at 23:00 UK; US markets reopen on Monday 28 December at 14:30 UK, with the first post-Christmas ETF flows that evening."
+  "changed": "Last night's picture was calm with Bitcoin hovering just under $50,000. It has since lost about 2.6% in thin holiday trade, now with a clear outside trigger: the China chip-curb bill hitting Asian tech. The mood has turned mildly risk-off. ZEC slipped about 3% to near $781.",
+  "question": "Does the chip-curb sell-off carry into the US open, or does it stay an Asia-only move in thin holiday markets?",
+  "watch": "US markets open at 14:30 UK today (UK markets are shut for the bank holiday), with the first US spot Bitcoin ETF flows since Christmas Eve due this evening."
  },
  "lead": {
-  "headline": "Bitcoin tops $50,000 again but slips back by nightfall",
-  "standfirst": "Bitcoin traded above $50,000 for much of the early evening before falling back to about $49,640. Weekly data showed the first Christmas-week ETF inflow on record, and mining difficulty fell again.",
+  "headline": "Bitcoin slides towards $48,000 as chip curbs rattle Asia",
+  "standfirst": "Bitcoin lost its Christmas gains overnight, falling about 2.6% after President Trump cleared the way for tighter US limits on AI chip sales to China.",
   "body": [
-   "Bitcoin rose to about $50,355 on Kraken shortly after 17:00 UK, its highest level of the holiday period, and held above $50,000 until about 20:00 UK, according to Kraken data. It then fell to about $49,430 before steadying near $49,640 at 21:30 UK, slightly below the level at this afternoon's edition.",
-   "US spot Bitcoin ETFs took in a net $7.4 million across the shortened Christmas week, The Block reported, citing SoSoValue data. It was the first net inflow in a Christmas week since the funds launched; the same week saw outflows of $387.5 million in 2024 and $782 million in 2025. The funds remain about $7.5 billion down for the year.",
-   "Grayscale's Zcash fund, ZCSH, drew $20.5 million over the week, the most of the 15 crypto ETF categories SoSoValue tracks, lifting its net assets to about $451 million, The Block said. ZEC briefly reached $835 on Kraken this evening before easing to about $805.",
-   "Separately, Bitcoin mining difficulty fell 5.94% early on Sunday to 126.67 trillion, The Block reported, citing Mempool data. Difficulty is about 14.6% lower than at the start of 2026, which would make this the first year on record it has fallen, as weak prices and record-low mining revenue push some miners to switch off machines.",
-   "CME Bitcoin futures reopen at 23:00 UK tonight and US markets on Monday at 14:30 UK, the first full test of the holiday move."
+   "Bitcoin fell to about $48,340 on Kraken by 06:30 UK on Monday, down from about $49,640 at the time of last night's edition, after touching a low of $48,175 in the early hours.",
+   "The slide followed a sell-off in Asian technology shares. CoinDesk reported that Mr Trump said he would let a bill tightening China's access to advanced AI chips take effect without his signature, calling it \"hostile and insulting\" to China. Samsung, SK Hynix and TSMC led the declines; South Korea's Kospi fell about 1% and Nasdaq 100 futures were down about 0.6%, while US Treasuries rose.",
+   "Ether, Solana, BNB and Zcash each lost between 1% and 2%, CoinDesk reported, with XRP the weakest major at about 78 cents. Kraken showed ZEC near $781, about 3% below last night's level.",
+   "Cointelegraph noted that Bitcoin was about 4% below its Christmas Day high of $50,681 on Coinbase and had slipped under its realised price, the average cost at which coins last moved, of about $49,490. Its analysis of Coinbase data found Bitcoin fell between Christmas and New Year's Eve in seven of the past ten years.",
+   "UK markets are closed today for the Boxing Day bank holiday. US markets open at 14:30 UK, when Coinbase shares trade for the first time since its Christmas Day exploit, and the first US spot Bitcoin ETF flows since Christmas Eve are due this evening."
   ]
  },
- "headline": "Bitcoin spent three hours above $50,000 this evening but has slipped back to about $49,640; ZEC spiked to $835 and faded to $805. The Christmas week brought the first ever holiday-week ETF inflow, and mining difficulty fell again.",
- "spoken": "Cryptonaire Post, evening edition, Sunday the twenty-seventh of December. Bitcoin climbed to about fifty thousand three hundred and fifty dollars early this evening and stayed above fifty thousand for about three hours, before slipping back to around forty-nine thousand six hundred and forty. Zcash briefly hit eight hundred and thirty-five dollars and has eased to about eight hundred and five. Weekly data showed US Bitcoin funds took in a small net inflow over Christmas, the first ever for that week, and the Zcash fund led all crypto funds. Mining difficulty also fell again. Next to watch: Bitcoin futures reopen at eleven tonight, and US markets on Monday at half past two UK time. Information only, not advice.",
+ "headline": "Bitcoin slid about 2.6% overnight to near $48,340 as a US bill curbing AI chip sales to China hit Asian tech stocks. ZEC eased to about $781 while Zcash engineers proposed retiring the Lightwalletd server at the NU9 upgrade.",
+ "spoken": "Cryptonaire Post, morning edition, Monday the twenty-eighth of December. Bitcoin fell overnight to about forty-eight thousand three hundred dollars, down roughly two and a half percent since last night, after President Trump cleared the way for tighter limits on AI chip sales to China and Asian tech stocks sold off. Zcash slipped about three percent to around seven hundred and eighty dollars. Zcash wallet engineers have proposed ending support for the Lightwalletd server when the next upgrade goes live. UK markets are closed today; US markets open at half past two, with the first Bitcoin fund flows since Christmas Eve due this evening. Information only, not advice.",
  "stories": [
   {
    "section": "BTC",
-   "impact": "🟢",
+   "impact": "🟠",
    "confidence": "High",
-   "date": "2026-12-27",
-   "status": "Developing",
-   "title": "Bitcoin holds above $50,000 for three hours, then slips back",
-   "why": "Bitcoin reached about $50,355 on Kraken shortly after 17:00 UK, above this afternoon's $50,160 high, and stayed above $50,000 until about 20:00 UK before dropping to about $49,430. It stood near $49,640 at 21:30 UK, down about 0.4% since the afternoon edition.",
+   "date": "2026-12-28",
+   "status": "Outlook changed",
+   "title": "Bitcoin drops about 2.6% overnight to near $48,340",
+   "why": "Kraken showed Bitcoin at about $48,340 at 06:30 UK, down from about $49,640 at last night's edition, with an overnight low of $48,175. CoinDesk and Cointelegraph both put the move at about $48,500 in the Asian morning, taking back most of the Christmas push above $50,000.",
    "note": {
     "horizon": "intraday",
-    "read": "A second attempt at $50,000 that lasted longer than this morning's but still failed to hold, in thin weekend trading.",
-    "alt": "Positioning ahead of the CME reopen at 23:00 UK may explain both the push and the pullback, with no change in underlying demand.",
-    "change": "A sustained move above $50,355 once CME and US traders return, or a drop back below $48,900, the bottom of the weekend range."
+    "read": "A thin holiday market reacting to an outside risk-off cue from Asian tech, rather than crypto-specific selling.",
+    "alt": "Holiday seasonality: Cointelegraph found Bitcoin fell between Christmas and New Year's Eve in seven of the last ten years, so the chip news may just be the excuse.",
+    "change": "A quick recovery above $50,000 once US traders return, or strong ETF inflows tonight, would weaken the risk-off reading."
    },
    "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam"
+    },
     {
      "name": "Kraken",
      "url": "https://www.kraken.com/prices/bitcoin"
@@ -47,65 +55,62 @@
    ]
   },
   {
-   "section": "ETFs",
+   "section": "Macro",
    "impact": "🟠",
    "confidence": "Medium",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "status": "New",
-   "title": "Bitcoin ETFs log first ever Christmas-week inflow",
-   "why": "The Block, citing SoSoValue, reported a net $7.4 million into US spot Bitcoin ETFs over the four trading days, after $902.3 million out the week before; Christmas Eve's $281.7 million inflow outweighed Monday and Tuesday's outflows. Funds are still about $7.54 billion down for 2026, on track for their first net-outflow year.",
-   "caveat": "The Christmas Eve figure was already reported; the new element is the weekly total and the year-on-year comparison.",
+   "title": "Trump lets China chip-curb bill pass; Asian tech and US futures fall",
+   "why": "CoinDesk reported Mr Trump will let the bill, which tightens China's access to advanced AI chips and adds end-use checks, take effect without signing it. The MSCI Asia-Pacific index fell 0.5%, the Kospi about 1%, S&P 500 futures 0.3% and Nasdaq 100 futures 0.6%, while Treasuries rose.",
+   "caveat": "Before Christmas, Al Jazeera reported Mr Trump was set to sign the bill and that Beijing had threatened retaliation; CoinDesk now reports he will let it pass unsigned. The effect is the same, but watch for China's response.",
    "note": {
     "horizon": "swing",
-    "read": "Selling pressure from the funds paused over Christmas rather than reversed; one strong day did the work.",
-    "alt": "Holiday weeks are thin and may say little about January demand.",
-    "change": "Monday's first post-Christmas flows, due Monday evening UK, either extending inflows or returning to outflows."
+    "read": "Crypto is still trading with US tech, so a chip-led Nasdaq slide is the main channel to Bitcoin this week.",
+    "alt": "The bill was widely expected after it passed Congress, so the dip may be mostly holiday thin-market noise.",
+    "change": "A firm Chinese retaliation announcement, or the Nasdaq shrugging it off at 14:30 UK."
    },
    "sources": [
     {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874"
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/amp/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
     }
    ]
   },
   {
    "section": "ZEC",
    "impact": "🟠",
-   "confidence": "Medium",
-   "date": "2026-12-27",
+   "confidence": "High",
+   "date": "2026-12-28",
    "status": "Developing",
-   "title": "Zcash fund leads all crypto ETFs; ZEC spikes to $835 then fades",
-   "why": "Grayscale's ZCSH took in $20.5 million over the week, all on Wednesday, the most of 15 crypto ETF categories and the fourth time it has led, The Block reported; net assets rose about 20% to $451.2 million. ZEC hit $835 on Kraken around 18:00 UK, then fell to about $805 by 21:30 UK, close to this afternoon's level.",
-   "note": {
-    "horizon": "swing",
-    "read": "Steady fund demand continues after last week's quantum-research rally, but the evening spike did not stick.",
-    "alt": "The spike may simply have tracked Bitcoin's push above $50,000 and its reversal.",
-    "change": "Further ZCSH inflows when US markets reopen, or ZEC dropping below this week's $794 low."
-   },
+   "title": "ZEC eases to about $781; Sapling pause vote closes 5 January",
+   "why": "Kraken showed ZEC near $781 at 06:30 UK, down about 3% from last night and off Sunday's $835 spike, in line with the 1% to 2% falls CoinDesk reported across major coins. Holder and advisory-panel polls on pausing Sapling withdrawals from 12 January close at 23:59 UTC on 5 January, Forklog reported; Sapling holds under 1.5% of ZEC.",
    "sources": [
-    {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874"
-    },
     {
      "name": "Kraken",
      "url": "https://www.kraken.com/prices/zcash"
+    },
+    {
+     "name": "Forklog",
+     "url": "https://forklog.com/hub/en/crypto/zcash-holders-vote-on-whether-to-pause-sapling-withdrawals/"
     }
    ]
   },
   {
-   "section": "BTC",
+   "section": "Protocol",
    "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-27",
+   "confidence": "High",
+   "date": "2026-12-28",
    "status": "New",
-   "title": "Mining difficulty falls 5.9%; 2026 set for first down year",
-   "why": "Difficulty fell 5.94% to 126.67 trillion at block 981,792, The Block reported, citing Mempool, about 14.6% below the start of the year. It cited record-low mining revenue, miners switching machines off, an estimated 17,021 BTC of miner selling from 1 to 22 December, and a shift to AI hosting. Next adjustment around 10 January.",
-   "caveat": "The miner selling estimate is reported by The Block without a named primary data source in our summary.",
+   "title": "Zcash engineers propose ending Lightwalletd support at NU9",
+   "why": "ZODL's core and wallet engineers proposed on the Zcash forum that Lightwalletd, a server many light wallets connect to, reach end of support when NU9 activates; ZODL has already moved to the Zcash Foundation's Zinder indexer. It would keep maintaining Lightwalletd through the proposed mid-January Sapling soft fork, and other groups may take it over.",
    "sources": [
     {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880"
+     "name": "Zcash Community Forum",
+     "url": "https://forum.zcashcommunity.com/t/proposal-lightwalletd-end-of-support-on-nu9/60576"
     }
    ]
   },
@@ -113,50 +118,45 @@
    "section": "Markets",
    "impact": "🟢",
    "confidence": "Medium",
-   "date": "2026-12-27",
-   "status": "No material change",
-   "title": "Still no Coinbase figure on the Christmas hack",
-   "why": "No update from Coinbase this evening; The Block's on-chain estimate of about $86 million stands. Coinbase shares trade on Monday from 14:30 UK for the first time since the exploit.",
+   "date": "2026-12-28",
+   "status": "Developing",
+   "title": "Christmas hacks hit a record; still no Coinbase loss figure",
+   "why": "Cointelegraph counted at least 13 projects hit from 24 to 26 December, with more than $8 million lost; DefiLlama logged 10 incidents, against an average of under one in past Christmas windows. Coinbase has still not given a figure for its own exploit; The Block's on-chain estimate of about $86 million stands.",
    "sources": [
     {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
     }
    ]
   }
  ],
  "explained": {
-  "title": "Mining difficulty",
+  "title": "Realised price",
   "body": [
-   "Bitcoin adjusts how hard it is to mine a block about every two weeks, aiming for one block every ten minutes. When miners switch machines off, blocks slow down and the network lowers difficulty, so the remaining miners earn a little more bitcoin for the same work.",
-   "A falling difficulty is a sign of miner stress rather than a direct price signal. It matters for holders mainly because stressed miners tend to sell more of the coins they mine."
+   "Realised price is the average price at which every bitcoin last moved on-chain, a rough measure of what holders as a group paid. Cointelegraph put it near $49,490 this morning, just above the market price.",
+   "When the market trades below it, the average holder is sitting on a paper loss, which some analysts watch as a sign of stress. It is a description of positioning, not a forecast."
   ]
  },
  "investigating": [
-  "Was this evening's push to $50,355 linked to positioning before the CME reopen? Tonight's CME open and any futures gap would show it.",
-  "Will the ETF buying seen on Christmas Eve return? Monday's flow data, due Monday evening UK, will tell us."
+  "Does the chip-curb sell-off spread to the Nasdaq at 14:30 UK? The cash open and Nasdaq 100 close will tell us.",
+  "Were Christmas-week ETF inflows a turn or a blip? Tonight's first post-holiday flow figures from Farside or SoSoValue will answer it.",
+  "How much did Coinbase actually lose? A company statement or filing would replace the on-chain estimate."
  ],
  "corrections": [],
  "ahead": [
-  {
-   "when": "Sun 27 Dec 23:00 UK",
-   "impact": "🟢",
-   "what": "CME Bitcoin futures reopen for the week"
-  },
   {
    "when": "Mon 28 Dec",
    "impact": "🟢",
    "what": "UK markets closed (Boxing Day substitute); US markets open"
   },
   {
-   "when": "Mon 28 Dec 00:00 UK",
-   "impact": "🟢",
-   "what": "Zcash miner poll on the Sapling pause opens"
-  },
-  {
    "when": "Mon 28 Dec 14:30 UK",
    "impact": "🟠",
-   "what": "US markets reopen; first Coinbase share trading since the hack"
+   "what": "US markets open; first Coinbase share trading since the hack"
   },
   {
    "when": "Mon 28 Dec evening UK",
@@ -177,7 +177,12 @@
    "when": "Sun 3 Jan",
    "impact": "🟢",
    "what": "New US Congress sworn in (CLARITY Act resets)"
+  },
+  {
+   "when": "Tue 5 Jan 23:59 UK",
+   "impact": "🟢",
+   "what": "Zcash Sapling withdrawal pause polls close"
   }
  ],
- "id": "2026-12-27-2131"
+ "id": "2026-12-28-0631"
 }
