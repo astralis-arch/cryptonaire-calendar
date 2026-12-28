@@ -1,5 +1,15 @@
 [
 {
+"id": "5ce1b933703c58af",
+"title": "Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record",
+"link": "https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to",
+"published": "2026-12-28T17:36:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-28T17:37:15Z"
+},
+{
 "id": "9acafdd757bd30e7",
 "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
 "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
@@ -2898,6 +2908,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-21T22:37:13Z"
+},
+{
+"id": "81f5db7b33014014",
+"title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
+"link": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
+"published": "2026-12-21T17:01:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-28T17:37:15Z"
 },
 {
 "id": "26063e2e448f884a",
