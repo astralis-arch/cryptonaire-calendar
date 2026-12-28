@@ -1,5 +1,25 @@
 [
 {
+"id": "eb11d42e3f458320",
+"title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
+"link": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit",
+"published": "2026-12-28T16:03:41Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-28T16:07:16Z"
+},
+{
+"id": "151aa34b8b8759f7",
+"title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
+"link": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+"published": "2026-12-28T15:58:28Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-28T16:07:16Z"
+},
+{
 "id": "0d99840ce44120f0",
 "title": "Grant Application - Shielded ZEC in Fluid wallet (Unified Address, in-browser Orchard proving, memos)",
 "link": "https://forum.zcashcommunity.com/t/grant-application-shielded-zec-in-fluid-wallet-unified-address-in-browser-orchard-proving-memos/60589",
@@ -2880,24 +2900,14 @@
 "first_seen": "2026-12-21T16:37:13Z"
 },
 {
-"id": "3663a1923b5d7c59",
-"title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
-"link": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
-"published": "2026-12-21T15:57:35Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-21T16:07:14Z"
-},
-{
-"id": "30e2538b76819586",
-"title": "Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60%",
-"link": "https://bitcoinmagazine.com/news/bitwise-says-quantum-progress-lifts-odds",
-"published": "2026-12-21T15:45:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-21T16:07:14Z"
+"id": "26063e2e448f884a",
+"title": "v30.6: Bitcoin Core 30.6 final",
+"link": "https://github.com/bitcoin/bitcoin/releases/tag/v30.6",
+"published": "2026-12-21T15:04:32Z",
+"source": "Bitcoin Core releases",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-28T16:07:16Z"
 },
 {
 "id": "705c6bfd0c58bf7c",
