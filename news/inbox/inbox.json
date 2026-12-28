@@ -1,5 +1,15 @@
 [
 {
+"id": "0d99840ce44120f0",
+"title": "Grant Application - Shielded ZEC in Fluid wallet (Unified Address, in-browser Orchard proving, memos)",
+"link": "https://forum.zcashcommunity.com/t/grant-application-shielded-zec-in-fluid-wallet-unified-address-in-browser-orchard-proving-memos/60589",
+"published": "2026-12-28T15:11:59Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-28T15:37:16Z"
+},
+{
 "id": "8c1f0aab87e61c30",
 "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
 "link": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
@@ -2888,36 +2898,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-21T16:07:14Z"
-},
-{
-"id": "26063e2e448f884a",
-"title": "v30.6: Bitcoin Core 30.6 final",
-"link": "https://github.com/bitcoin/bitcoin/releases/tag/v30.6",
-"published": "2026-12-21T15:04:32Z",
-"source": "Bitcoin Core releases",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-12-21T15:07:16Z"
-},
-{
-"id": "273e58f1eb451acb",
-"title": "Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC",
-"link": "https://bitcoinmagazine.com/news/strive-asst-buys-40-bitcoin-for-million",
-"published": "2026-12-21T14:55:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-21T15:07:16Z"
-},
-{
-"id": "58b89f72e3cf9730",
-"title": "Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
-"link": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
-"published": "2026-12-21T14:40:32Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-21T15:07:16Z"
 },
 {
 "id": "705c6bfd0c58bf7c",
