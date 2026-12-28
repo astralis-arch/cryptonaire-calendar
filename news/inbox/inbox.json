@@ -20,6 +20,16 @@
 "first_seen": "2026-12-28T17:37:15Z"
 },
 {
+"id": "9fe20767263b9af3",
+"title": "Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin",
+"link": "https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin",
+"published": "2026-12-28T17:30:23Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-28T18:37:15Z"
+},
+{
 "id": "9acafdd757bd30e7",
 "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
 "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
@@ -2888,26 +2898,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-21T18:37:24Z"
-},
-{
-"id": "25042932180cfaa1",
-"title": "BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin",
-"link": "https://bitcoinmagazine.com/news/bitgo-btgo-publishes-post-quantum-roadmap",
-"published": "2026-12-21T17:51:41Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-21T18:07:31Z"
-},
-{
-"id": "03544b8ed7c9ba06",
-"title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-"link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-21T17:42:56Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-21T18:07:31Z"
 },
 {
 "id": "77b12558a8f28701",
