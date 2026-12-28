@@ -1,5 +1,15 @@
 [
 {
+"id": "218265fdce66ecfc",
+"title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+"link": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
+"published": null,
+"source": "FCA",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-28T09:41:58Z"
+},
+{
 "id": "cd2ca042dfddf9b4",
 "title": "Grant Application - zcash-linkcheck: finds payment details and code broken by network upgrades ($7,200)",
 "link": "https://forum.zcashcommunity.com/t/grant-application-zcash-linkcheck-finds-payment-details-and-code-broken-by-network-upgrades-7-200/60581",
@@ -3458,6 +3468,16 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "28e507c0eb59bdbd",
+"title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+"link": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+"published": "2026-12-07T08:30:00Z",
+"source": "Bank of England",
+"desk": "UK",
+"kind": "official",
+"first_seen": "2026-12-28T09:41:58Z"
 },
 {
 "id": "5c685d9e5389a86e",
