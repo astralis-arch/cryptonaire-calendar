@@ -1,5 +1,15 @@
 [
 {
+"id": "586e6b05ca49a43e",
+"title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+"link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+"published": "2026-12-28T22:12:01Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-28T22:37:12Z"
+},
+{
 "id": "0766c2e98e6bdaf5",
 "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
 "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -2850,26 +2860,6 @@
 "first_seen": "2026-12-21T23:37:15Z"
 },
 {
-"id": "d9f54efee7308c5f",
-"title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
-"link": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
-"published": "2026-12-21T21:46:39Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-21T22:07:15Z"
-},
-{
-"id": "4222c7213e8ddb32",
-"title": "US Congress passes bill to ban prediction market bets on war, death",
-"link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-21T21:40:33Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-21T22:07:15Z"
-},
-{
 "id": "f47ea17bf74129b5",
 "title": "Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff",
 "link": "https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff",
@@ -3858,6 +3848,26 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-12-22T05:07:32Z"
+},
+{
+"id": "21d2dfd3cfaf6988",
+"title": "Warsh, Opening Remarks",
+"link": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",
+"published": "2026-11-16T17:00:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-28T22:37:12Z"
+},
+{
+"id": "52ffae40888153ea",
+"title": "Barr, Some Potential Financial Stability Implications of Artificial Intelligence",
+"link": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
+"published": "2026-11-16T10:00:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-28T22:37:12Z"
 },
 {
 "id": "9ea03567012702e4",
