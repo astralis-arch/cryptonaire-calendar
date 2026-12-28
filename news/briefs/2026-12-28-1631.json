@@ -1,0 +1,167 @@
+{
+  "generated": "2026-12-28T16:31:00Z",
+  "mood": "risk-off",
+  "briefing": {
+    "developments": [
+      "A US military strike on a naval shipyard in Havana, announced by President Trump early on Monday, pushed Bitcoin to a low of about $47,650 before it steadied near $48,370 on Kraken by 16:30 UK.",
+      "US stocks opened lower, with the Nasdaq down about 0.75% and chipmakers leading the falls, as the China chip-curb bill heads to becoming law and China weighs retaliation.",
+      "Strategy bought no bitcoin last week and instead spent $243 million buying back its STRC preferred shares, while Mt. Gox wallets moved 34,358 BTC to new addresses."
+    ],
+    "changed": "This morning the slide had one trigger, the China chip curbs. A second shock, the US strike on Cuba, has since landed, but Bitcoin has absorbed it: it is about where it was at 06:30 UK, near $48,370, after a dip to $47,650. ZEC edged up about 1% to near $788. The mood stays mildly risk-off rather than worsening.",
+    "question": "Do US spot Bitcoin ETFs, reporting for the first time since Christmas Eve, show buyers stepping in on the dip or more outflows?",
+    "watch": "US spot Bitcoin ETF flows for today, due from about 23:00 UK tonight, then FOMC minutes on Wednesday at 19:00 UK."
+  },
+  "lead": {
+    "headline": "Bitcoin holds near $48,400 after US strike on Cuba",
+    "standfirst": "A US military strike on Havana knocked Bitcoin to its lowest since before Christmas, but the coin steadied as US markets opened lower on Monday.",
+    "body": [
+      "Bitcoin traded at about $48,370 on Kraken at 16:30 UK on Monday, little changed from this morning's edition, after falling to a low of about $47,650 shortly before 08:00 UK.",
+      "The drop came after President Trump announced on Truth Social that US forces had carried out a \"precision strike\" against Cuba, destroying a military facility and naval shipyard in the Port of Havana that he said built attack drones, CoinDesk reported. Bitcoin and gold both fell on the news; Bitcoin Magazine put Monday's low about 6% below the Christmas Day peak of $50,681.",
+      "US stocks opened lower. Yahoo Finance showed the Nasdaq down about 0.75% and the S&P 500 down about 0.5% in morning trading, with Nvidia, Micron and other chipmakers leading the declines after Mr Trump said he would let a bill tightening AI chip sales to China become law without his signature. Yahoo Finance reported China was weighing stricter rare earth curbs in response.",
+      "Bitcoin-linked shares followed. Coinbase, which confirmed on Monday that a deposit bug had let attackers take what it called \"a small amount\" of corporate cash on Christmas Day, was down about 4% in early trading, Bitcoin Magazine reported. Strategy, the largest corporate holder, said it bought no bitcoin last week, The Block reported.",
+      "Attention now turns to US spot Bitcoin ETF flows, the first since Christmas Eve, due late tonight, and to minutes of the Federal Reserve's December meeting on Wednesday."
+    ]
+  },
+  "headline": "A US strike on Cuba knocked Bitcoin to about $47,650 before it steadied near $48,370, flat on the morning, as US tech stocks opened lower. Strategy paused its buying and Mt. Gox moved $1.66 billion of bitcoin to new wallets.",
+  "spoken": "Cryptonaire Post, afternoon edition, Monday the twenty-eighth of December. A US military strike on a shipyard in Havana knocked Bitcoin to about forty-seven thousand six hundred dollars this morning, but it has steadied near forty-eight thousand four hundred, roughly where it stood at breakfast. US stocks opened lower, led by chipmakers. Strategy bought no bitcoin last week, and old Mt. Gox wallets moved about one point seven billion dollars of coins to new addresses, with no sign yet of a sale. Zcash is up about one percent at around seven hundred and ninety dollars. Bitcoin fund flows are due late tonight. Information only, not advice.",
+  "stories": [
+    {
+      "section": "Macro",
+      "impact": "🔴",
+      "confidence": "High",
+      "date": "2026-12-28",
+      "status": "New",
+      "title": "US strikes naval shipyard in Havana; Bitcoin and gold fall",
+      "why": "President Trump said US forces destroyed a military facility and naval shipyard in the Port of Havana used to build attack drones, and warned of a \"much more powerful\" attack if Cuba responds, CoinDesk reported. Bitcoin fell to about $47,720 and gold about 1% to $3,594 in the hour after, CoinDesk said; Bitcoin Magazine put the low at $47,646.",
+      "note": {
+        "horizon": "intraday",
+        "read": "A geopolitical shock that hit in thin holiday trade but has not, so far, turned into a rout: Bitcoin recovered most of the dip within hours.",
+        "alt": "Gold also fell, which points to general de-risking and holiday liquidity rather than a specific fear of escalation.",
+        "change": "Any Cuban or allied response, or a second US strike as Mr Trump threatened, would reopen the downside."
+      },
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop"},
+        {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike"}
+      ]
+    },
+    {
+      "section": "BTC",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-12-28",
+      "status": "Developing",
+      "title": "Bitcoin dips to $47,650, then steadies near $48,370",
+      "why": "Kraken shows Bitcoin at about $48,370 at 16:30 UK, flat on this morning's $48,340, after a low of about $47,650 just before 08:00 UK and a bounce to about $48,930 around 13:30 UK. Bitcoin Magazine noted it is about 45% down for the year, on track for a second annual loss.",
+      "note": {
+        "horizon": "swing",
+        "read": "Two outside shocks in one day failed to break the $47,600 area, which suggests sellers are thin rather than buyers strong.",
+        "alt": "Volume is holiday-light, so the steadiness may say little until full liquidity returns in January.",
+        "change": "A close below $47,600, or tonight's ETF figures showing heavy outflows."
+      },
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"},
+        {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike"}
+      ]
+    },
+    {
+      "section": "Markets",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-12-28",
+      "status": "Developing",
+      "title": "US stocks open lower, chipmakers lead; China weighs rare earth curbs",
+      "why": "Yahoo Finance showed the Nasdaq down about 0.75%, the S&P 500 about 0.5% and the Dow about 0.3%, with Nvidia down about 2% and Micron about 3%; Quartz put the Philadelphia chip index down 1.3%. The chip-curb bill is expected to become law on 2 January, and China is reportedly weighing tighter rare earth export rules in response.",
+      "caveat": "Index levels are from Yahoo Finance's live page without an exact timestamp.",
+      "sources": [
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"},
+        {"name": "Quartz", "url": "https://qz.com/stocks-slip-trump-china-chip-curbs-cuba-strike-122826"}
+      ]
+    },
+    {
+      "section": "ETFs",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-12-28",
+      "status": "New",
+      "title": "Strategy skips bitcoin buying, spends $243m on STRC buyback",
+      "why": "Strategy raised about $300 million from new shares from 21 to 27 December but bought no bitcoin, instead buying back $242.6 million of its STRC preferred stock, The Block reported; holdings stay at 855,000 BTC at an average cost of $75,340. Strive added 94 BTC at $48,344, taking it to 44,444 BTC. The largest steady corporate buyer pausing removes one source of demand.",
+      "sources": [
+        {"name": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923"},
+        {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase"}
+      ]
+    },
+    {
+      "section": "Whales",
+      "impact": "🟠",
+      "confidence": "High",
+      "date": "2026-12-28",
+      "status": "New",
+      "title": "Mt. Gox wallets move 34,358 BTC to new addresses",
+      "why": "Wallets linked to the defunct exchange moved 34,358 BTC, about $1.66 billion, in two transactions to fresh, unlabelled addresses, CoinDesk reported citing Arkham, the first big transfer since June. There is no sign yet of exchange deposits; past moves have sometimes preceded creditor payouts and sometimes been internal shuffles.",
+      "caveat": "A wallet move is not a sale. Watch for coins arriving at Kraken or Bitstamp, the repayment exchanges used before.",
+      "sources": [
+        {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity"},
+        {"name": "The Block", "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896"}
+      ]
+    },
+    {
+      "section": "Markets",
+      "impact": "🟢",
+      "confidence": "High",
+      "date": "2026-12-28",
+      "status": "Developing",
+      "title": "Coinbase confirms Christmas exploit hit corporate cash, not users",
+      "why": "Coinbase said attackers used a bug in deposit processing to take \"a small amount\" of corporate cash, that the bug is patched and customer funds were not affected, Bitcoin Magazine reported. It still gave no figure; trackers count $80 million to $86 million in withdrawals. Shares were down about 4% in early trading.",
+      "sources": [
+        {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit"}
+      ]
+    },
+    {
+      "section": "ZEC",
+      "impact": "🟢",
+      "confidence": "High",
+      "date": "2026-12-28",
+      "status": "No material change",
+      "title": "ZEC edges up to about $788",
+      "why": "Kraken shows ZEC near $788 at 16:30 UK, about 1% above this morning, within a 24-hour range of about $766 to $835. No new Zcash network or listing news since the morning; the Sapling pause polls still close on 5 January.",
+      "sources": [
+        {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"}
+      ]
+    },
+    {
+      "section": "UK",
+      "impact": "🟢",
+      "confidence": "High",
+      "date": "2026-12-28",
+      "status": "New",
+      "title": "FCA and Bank of England publish tokenisation roadmap",
+      "why": "The regulators set out 18 commitments for tokenising UK wholesale markets, including a permanent regime for issuing and settling tokenised securities by mid-2028. It does not change rules for retail crypto holders.",
+      "sources": [
+        {"name": "FCA", "url": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation"},
+        {"name": "Bank of England", "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation"}
+      ]
+    }
+  ],
+  "explained": {
+    "title": "Why a wallet move is not a sale",
+    "body": [
+      "When a large holder such as the Mt. Gox estate moves coins, trackers see the transfer on-chain at once, but they only see addresses, not intentions. Moving to new wallets is often custody housekeeping.",
+      "The signal analysts watch for is coins landing at an exchange deposit address, which makes a sale or a creditor payout possible. Even then, creditors receiving coins may choose to hold rather than sell."
+    ]
+  },
+  "investigating": [
+    "Were Christmas-week ETF inflows a turn or a blip? Tonight's first post-holiday figures from Farside or SoSoValue will answer it.",
+    "Are the Mt. Gox coins heading for repayment? Deposits at Kraken or Bitstamp, or a trustee notice, would tell us.",
+    "Does Cuba or an ally respond? Any official retaliation or a second US strike would change the risk picture."
+  ],
+  "corrections": [],
+  "ahead": [
+    {"when": "Mon 28 Dec about 23:00 UK", "impact": "🟢", "what": "US spot Bitcoin ETF flows for Monday"},
+    {"when": "Wed 30 Dec 19:00 UK", "impact": "🟢", "what": "FOMC minutes (December meeting)"},
+    {"when": "Fri 1 Jan", "impact": "🟢", "what": "US and UK markets closed for New Year's Day"},
+    {"when": "Sat 2 Jan", "impact": "🟢", "what": "China chip-curb bill expected to become law"},
+    {"when": "Sun 3 Jan", "impact": "🟢", "what": "New US Congress sworn in (CLARITY Act resets)"},
+    {"when": "Tue 5 Jan 23:59 UK", "impact": "🟢", "what": "Zcash Sapling withdrawal pause polls close"},
+    {"when": "Fri 8 Jan 13:30 UK", "impact": "🟠", "what": "US jobs report (December)"}
+  ]
+}
