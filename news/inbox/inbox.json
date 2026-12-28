@@ -1,5 +1,35 @@
 [
 {
+"id": "fa02c8234c544936",
+"title": "Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock",
+"link": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases",
+"published": "2026-12-28T14:04:14Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-28T14:07:12Z"
+},
+{
+"id": "39a193badb2e9a86",
+"title": "Proposed NSM Donation in Accordance with ZIP 1018",
+"link": "https://forum.zcashcommunity.com/t/proposed-nsm-donation-in-accordance-with-zip-1018/60583",
+"published": "2026-12-28T13:57:02Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-28T14:07:12Z"
+},
+{
+"id": "1a93c58d313a054f",
+"title": "Vietnam grants first crypto exchange license to SCEX",
+"link": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-28T13:48:41Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-28T14:07:12Z"
+},
+{
 "id": "1e0476e5e2e0ac2c",
 "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
 "link": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -2920,24 +2950,14 @@
 "first_seen": "2026-12-21T14:07:15Z"
 },
 {
-"id": "6e9f4a22ee07e281",
-"title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-"link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-21T13:28:07Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-21T13:37:14Z"
-},
-{
-"id": "7ffab38f70cb9d3b",
-"title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
-"link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
-"published": "2026-12-21T13:27:48Z",
+"id": "20ec52b6a3728517",
+"title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+"link": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
+"published": "2026-12-21T12:48:18Z",
 "source": "Decrypt",
 "desk": null,
 "kind": "news",
-"first_seen": "2026-12-21T13:37:14Z"
+"first_seen": "2026-12-28T14:07:12Z"
 },
 {
 "id": "ebb5be877a628cbf",
