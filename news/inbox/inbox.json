@@ -1,5 +1,25 @@
 [
 {
+"id": "8c1f0aab87e61c30",
+"title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
+"link": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
+"published": "2026-12-28T15:01:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-28T15:07:16Z"
+},
+{
+"id": "67561729545bce21",
+"title": "Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC",
+"link": "https://bitcoinmagazine.com/news/strive-asst-buys-94-bitcoin-at-48344",
+"published": "2026-12-28T14:57:58Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-28T15:07:16Z"
+},
+{
 "id": "8fc7572fa1a106b2",
 "title": "Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Move Above $50,000",
 "link": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike",
@@ -2900,6 +2920,26 @@
 "first_seen": "2026-12-21T15:07:16Z"
 },
 {
+"id": "705c6bfd0c58bf7c",
+"title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
+"link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
+"published": "2026-12-21T14:28:41Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-28T15:07:16Z"
+},
+{
+"id": "b9e68d24cae94b50",
+"title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+"link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
+"published": "2026-12-21T13:35:36Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-28T15:07:16Z"
+},
+{
 "id": "7ffab38f70cb9d3b",
 "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
 "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
@@ -3528,6 +3568,16 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-12-23T15:07:13Z"
+},
+{
+"id": "7293d7f00be96f55",
+"title": "Bitcoin Optech Newsletter #433 Recap Podcast",
+"link": "https://bitcoinops.org/en/podcast/2026/12/01/",
+"published": "2026-12-01T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-28T15:07:16Z"
 },
 {
 "id": "2120f68b597f2294",
