@@ -1,5 +1,15 @@
 [
 {
+"id": "cd2ca042dfddf9b4",
+"title": "Grant Application - zcash-linkcheck: finds payment details and code broken by network upgrades ($7,200)",
+"link": "https://forum.zcashcommunity.com/t/grant-application-zcash-linkcheck-finds-payment-details-and-code-broken-by-network-upgrades-7-200/60581",
+"published": "2026-12-28T08:42:59Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-28T09:07:15Z"
+},
+{
 "id": "f781038a123418d2",
 "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
 "link": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
@@ -8,6 +18,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-28T08:37:16Z"
+},
+{
+"id": "b0a958e72fb4145b",
+"title": "China warns of crypto mining malware targeting AI developers",
+"link": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-28T08:33:45Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-28T09:07:15Z"
 },
 {
 "id": "1c1d1de7c64d8f37",
@@ -188,6 +208,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-27T15:07:12Z"
+},
+{
+"id": "fe80cf5e677a1b95",
+"title": "Mark Valek: The Sovereign Debt Crisis Is Just Beginning",
+"link": "https://bitcoinmagazine.com/videos/mark-valek-the-sovereign-debt-crisis-is-just-beginning",
+"published": "2026-12-27T15:00:07Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-28T09:07:15Z"
 },
 {
 "id": "3af5fb2e7d8998d1",
@@ -2938,46 +2968,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-21T09:37:12Z"
-},
-{
-"id": "7867b8eb8f93d9dd",
-"title": "Bitget secures MiCA license in Austria, eyes European expansion",
-"link": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-21T09:00:00Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-21T09:07:14Z"
-},
-{
-"id": "b3496b13ab363dd8",
-"title": "OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’",
-"link": "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter",
-"published": "2026-12-21T08:45:08Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-21T09:07:14Z"
-},
-{
-"id": "940c93a274129739",
-"title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
-"link": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
-"published": "2026-12-21T08:26:17Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-21T08:37:16Z"
-},
-{
-"id": "25931ca7181c14cc",
-"title": "Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught",
-"link": "https://bitcoinmagazine.com/videos/ariel-deschapell-bitcoin-stands-apart-as-banks-face-ai-hacking-onslaught",
-"published": "2026-12-20T16:00:13Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-21T09:07:14Z"
 },
 {
 "id": "0a17889ddcaa0cd8",
