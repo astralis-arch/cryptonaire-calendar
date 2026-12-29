@@ -1,5 +1,55 @@
 [
 {
+"id": "ab102769fc65103d",
+"title": "North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns",
+"link": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026",
+"published": "2026-12-29T13:00:54Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-29T13:07:15Z"
+},
+{
+"id": "45fab32099ef070e",
+"title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+"link": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+"published": "2026-12-29T12:58:52Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-29T13:07:15Z"
+},
+{
+"id": "e184f52416e7646c",
+"title": "Grant Application - Zcash SafeStart BD",
+"link": "https://forum.zcashcommunity.com/t/grant-application-zcash-safestart-bd/60632",
+"published": "2026-12-29T12:56:47Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-29T13:07:15Z"
+},
+{
+"id": "34f633b8837eeddc",
+"title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+"link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-29T12:51:46Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-29T13:07:15Z"
+},
+{
+"id": "e264ff5ce3aac5e2",
+"title": "Nomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership",
+"link": "https://bitcoinmagazine.com/news/nomura-nmr-agrees-to-sell-laser-digital",
+"published": "2026-12-29T12:39:25Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-29T13:07:15Z"
+},
+{
 "id": "51b3781ee0ec87b6",
 "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
 "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -2758,46 +2808,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-22T13:07:32Z"
-},
-{
-"id": "959ca79744453938",
-"title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
-"link": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
-"published": "2026-12-22T12:23:21Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-22T12:37:27Z"
-},
-{
-"id": "bdde6fee936a8685",
-"title": "Zcash PQC Conformance, CBOM & Fuzzing Suite (librustzcash & Zebra) — $48,500",
-"link": "https://forum.zcashcommunity.com/t/zcash-pqc-conformance-cbom-fuzzing-suite-librustzcash-zebra-48-500/60401",
-"published": "2026-12-22T12:22:09Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-22T12:37:27Z"
-},
-{
-"id": "48268194e3b71271",
-"title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
-"link": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-22T12:21:50Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-22T12:37:27Z"
-},
-{
-"id": "3d22b46bc2688c64",
-"title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
-"link": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-22T12:01:57Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-22T12:37:27Z"
 },
 {
 "id": "53458d6a74cd973c",
