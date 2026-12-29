@@ -1,5 +1,15 @@
 [
 {
+"id": "005be7c008c18ae1",
+"title": "Ethereum to pause attester slashing amid AI security concerns",
+"link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-29T20:35:54Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-29T21:07:17Z"
+},
+{
 "id": "d1f2126eb58d22f5",
 "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
 "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
@@ -2748,26 +2758,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-22T22:37:15Z"
-},
-{
-"id": "b00ed8c1e43da3a3",
-"title": "Proposal to Disable Sapling withdrawals on Jan 12th, until Quantum Recovery Goes Live",
-"link": "https://forum.zcashcommunity.com/t/proposal-to-disable-sapling-withdrawals-on-jan-12th-until-quantum-recovery-goes-live/60414",
-"published": "2026-12-22T21:02:18Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-22T21:07:13Z"
-},
-{
-"id": "3d08d06a1ce02e54",
-"title": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade",
-"link": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
-"published": "2026-12-22T21:02:05Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-22T21:07:13Z"
 },
 {
 "id": "1f67bca651cf9f4e",
