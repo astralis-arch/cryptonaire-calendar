@@ -1,49 +1,124 @@
 {
- "generated": "2026-12-29T16:31:00Z",
+ "generated": "2026-12-29T21:31:00Z",
  "mood": "mixed",
  "briefing": {
   "developments": [
-   "Zcash developers unveiled 'Hinoki', a plan to make all of Zcash's private-payment proofs quantum-resistant within weeks, CoinDesk reported, and ZEC rose to about $870 on Kraken.",
-   "Bitcoin gave back the morning's gain and slipped to about $48,000 as US stocks opened slightly lower.",
-   "US spot Bitcoin ETFs took in $147.9 million on Monday, a third straight day of inflows totalling $449 million, according to SoSoValue data cited by Cointelegraph."
+   "Bitcoin ended the US session near $48,000, down about 2% on the day, as the Nasdaq closed 0.6% lower and the US 10-year yield touched 5.10%, AP and Cointelegraph reported.",
+   "A US federal judge blocked the CFTC's approval of single-stock perpetual contracts at Coinbase, Kalshi and Bitnomial; the CFTC said it would appeal, CoinDesk reported.",
+   "The Zcash Foundation updated its warning that anyone holding ZEC in a FROST multisig should move it out before the first post-quantum upgrade; ordinary holders need do nothing."
   ],
-  "changed": "The two coins have split. ZEC is up another 5% since this morning on a concrete upgrade story, while Bitcoin is down about 2% and back below $48,500. Monday's ETF flow figure is now in, and it was positive. The mood stays mixed.",
-  "question": "Can ETF inflows of a few hundred million dollars offset what Glassnode calls the fastest monthly capital outflow from Bitcoin since at least 2020?",
-  "watch": "US close at 21:00 UK tonight, then FOMC minutes on Wednesday at 19:00 UK."
+  "changed": "Little has moved in price since the afternoon edition. Bitcoin drifted about $200 lower and ZEC eased to about $859 from $870, still up about 5% on the day. The new items are a US court setback for crypto exchanges' stock products and more detail on Zcash's quantum-safety plans. Mood stays mixed.",
+  "question": "Will Wednesday's FOMC minutes, after this month's rate rise, push US yields further above 5% and add pressure on Bitcoin?",
+  "watch": "FOMC minutes on Wednesday 30 December at 19:00 UK."
  },
  "lead": {
-  "headline": "Zcash unveils 'Hinoki' quantum shield as ZEC climbs towards $870",
-  "standfirst": "Developers said Zcash's private payments could be quantum-resistant within weeks. ZEC extended its rally while Bitcoin slipped back to about $48,000.",
+  "headline": "Bitcoin ends US session near $48,000 as tech slides and yields top 5%",
+  "standfirst": "Bitcoin closed the US day about 2% lower as big tech shares fell and Treasury yields rose. A court also blocked new stock-linked products at Coinbase and Kalshi.",
   "body": [
-   "Zcash developers on Tuesday unveiled Hinoki, a system to make the network's private-payment proofs resistant to quantum computers, CoinDesk reported. Sean Bowe, who announced it, said the team aimed to make 'all of Zcash's zk-SNARKs post-quantum within the next few weeks', with a January target.",
-   "Hinoki replaces the elliptic-curve maths used to check private payments with hash-based cryptography and is planned for the NU9 upgrade, according to CoinDesk. It was built by Zakura, a group formed by Project Tachyon and Valar Group, with help from Shielded Labs, and follows optional quantum-resistant signatures added on 17 December.",
-   "ZEC traded near $870 on Kraken at 16:30 UK, up from about $825 at the morning edition, after touching $891. It has risen roughly 7% over the past 24 hours.",
-   "Bitcoin moved the other way. It fell from about $49,000 this morning to near $48,000 on Kraken as the Nasdaq opened 0.37% lower, TokenPost reported. Glassnode data cited by Cointelegraph showed Bitcoin's realised capitalisation down 6.6% in a month, the fastest outflow pace since at least 2020.",
-   "There was some support from funds. US spot Bitcoin ETFs took in $147.9 million on Monday, a third straight day of inflows, according to SoSoValue data. Traders now look to the FOMC minutes on Wednesday at 19:00 UK."
+   "Bitcoin traded near $47,950 on Kraken at the 21:00 UK close of US markets, down from about $48,970 at the start of the day and within reach of the session low of $47,684.",
+   "The fall came as US shares ended lower. The Nasdaq closed down 0.6%, the S&P 500 0.3% and the Dow 0.1%, with Alphabet and Nvidia leading tech lower, AP reported. The US 10-year Treasury yield briefly reached 5.10%, its highest since 4 December, Cointelegraph reported, citing TradingView.",
+   "Mohamed El-Erian told Cointelegraph that no single factor looked strong enough to drive the bond move on its own, pointing to US strikes on Cuba, possible hawkish Fed signals and thin year-end trading.",
+   "In Manhattan, Judge Lorna Schofield temporarily blocked CFTC approvals that let Kalshi, Coinbase Derivatives and Bitnomial offer single-stock perpetual contracts, CoinDesk reported. CFTC Chairman Michael Selig said the agency would take the case to the Second Circuit.",
+   "Zcash held most of its gains. ZEC was about $859 on Kraken, up roughly 5% on the day, after the Zcash Foundation updated its advice that FROST multisig holders should move funds out ahead of a post-quantum upgrade.",
+   "Attention now turns to the minutes of the Federal Reserve's December meeting, due on Wednesday at 19:00 UK."
   ]
  },
- "headline": "Zcash developers unveiled a plan to make private payments quantum-resistant within weeks, and ZEC rose to about $870. Bitcoin slipped back to about $48,000 despite a third day of ETF inflows.",
- "spoken": "Cryptonaire Post, afternoon edition. Zcash developers unveiled Hinoki, a plan to make the network's private payments resistant to quantum computers within weeks, and Zcash climbed to about eight hundred and seventy dollars, up another five percent since this morning. Bitcoin went the other way, slipping back to about forty-eight thousand dollars as US stocks opened a little lower. Bitcoin funds took in about one hundred and forty-eight million dollars on Monday, a third day of inflows. Next up: the US close at nine tonight, then the Fed minutes on Wednesday at seven in the evening. Information only, not advice.",
+ "headline": "Bitcoin ended the US day near $48,000, down about 2%, as tech shares fell and the US 10-year yield touched 5.1%. A judge blocked new stock-linked contracts at Coinbase and Kalshi, and ZEC held most of its gains at about $859.",
+ "spoken": "Cryptonaire Post, evening edition. Bitcoin ended the US session near forty-eight thousand dollars, down about two percent on the day, as tech shares slipped and the US ten-year yield briefly touched five point one percent. A New York judge blocked new single-stock contracts at Coinbase and Kalshi, and the regulator says it will appeal. Zcash held most of its gains at about eight hundred and sixty dollars, and the Zcash Foundation repeated that anyone using a FROST multisig should move their coins. Next up: the Fed minutes tomorrow at seven in the evening. Information only, not advice.",
  "stories": [
+  {
+   "section": "BTC",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-29",
+   "status": "Developing",
+   "title": "Bitcoin ends US session near $48,000, down about 2% on the day",
+   "why": "Bitcoin was about $47,950 on Kraken at the 21:00 UK close, against a day open of about $48,970 and a low of $47,684. The Nasdaq closed 0.6% lower and the S&P 500 0.3% lower, AP reported. Since the afternoon edition it has slipped only about $200, so the US session added little new direction.",
+   "note": {
+    "horizon": "intraday",
+    "read": "Bitcoin stayed below the realised price near $49,400 and the 30-day average trade price near $48,470 cited by Cointelegraph, so the bounce from last week remains capped.",
+    "alt": "Year-end trading is thin and Bitcoin largely tracked tech stocks; the move may say more about holiday liquidity than about demand.",
+    "change": "A move back above about $49,400, or a break below the session low near $47,700 on rising volume."
+   },
+   "sources": [
+    {
+     "name": "Kraken market data",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=XBTUSD"
+    },
+    {
+     "name": "AP via WPTF",
+     "url": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb"
+    }
+   ]
+  },
+  {
+   "section": "Macro",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-29",
+   "status": "New",
+   "title": "US 10-year yield touches 5.10%, highest since 4 December",
+   "why": "The 10-year Treasury yield briefly reached 5.10% before easing to about 5.06%, up from 5.03% late Monday, AP and Cointelegraph reported. Higher yields make non-yielding assets such as Bitcoin less attractive and come a day before the Fed's December minutes, after this month's 25 basis point rise.",
+   "caveat": "Cointelegraph gives a peak of 5.103%; AP rounds it to 5.10%.",
+   "note": {
+    "horizon": "swing",
+    "read": "Rising yields into the minutes are a headwind for risk assets, including Bitcoin, which has been moving with tech shares.",
+    "alt": "El-Erian said no single cause looked compelling; thin year-end bond trading can exaggerate moves that reverse in January.",
+    "change": "Yields falling back below 5% after the minutes, or minutes that sound less hawkish than markets expect."
+   },
+   "sources": [
+    {
+     "name": "AP via WPTF",
+     "url": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb"
+    }
+   ]
+  },
+  {
+   "section": "Policy",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-29",
+   "status": "New",
+   "title": "Judge blocks single-stock perpetual contracts at Coinbase, Kalshi and Bitnomial",
+   "why": "Judge Lorna Schofield in Manhattan granted a preliminary injunction against the CFTC's 3 November approvals, finding the products look more like SEC-overseen swaps, CoinDesk and The Block reported. The CFTC has seven days to comply and its chairman said it would appeal to the Second Circuit. Kalshi had 103 such contracts and $10.75 billion of November volume.",
+   "note": {
+    "horizon": "longer",
+    "read": "A setback for crypto exchanges expanding into stock trading, and a sign the CFTC-versus-SEC turf question is far from settled.",
+    "alt": "It applies only to single-stock contracts and could be reversed on appeal; core crypto products are not affected.",
+    "change": "A stay from the Second Circuit, or the SEC moving to take over these products."
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004"
+    }
+   ]
+  },
   {
    "section": "ZEC",
    "impact": "🟠",
    "confidence": "High",
    "date": "2026-12-29",
-   "status": "Outlook changed",
-   "title": "Zcash unveils 'Hinoki' quantum-resistant payment proofs; ZEC near $870",
-   "why": "Developers said Hinoki would make Zcash's private-payment proofs post-quantum, targeting January via the NU9 upgrade, covering the Ironwood pool that holds about 4 million ZEC, CoinDesk reported. ZEC rose to about $870 on Kraken, up from about $825 this morning, with a high of $891.",
-   "caveat": "CoinDesk gives both about 4 million and about 4.4 million ZEC for the Ironwood pool. January is a target, not a fixed activation date.",
-   "note": {
-    "horizon": "swing",
-    "read": "This morning's move now has a concrete catalyst: a named upgrade with a timeline, building on the 17 December quantum-resistant signatures.",
-    "alt": "Thin holiday liquidity can magnify a news-driven move in a smaller coin, and announcements often move price before any code ships.",
-    "change": "A slipped timeline, a security concern raised in review, or ZEC falling back below about $825 while the story stays the same."
-   },
+   "status": "Developing",
+   "title": "Zcash Foundation updates warning to move funds out of FROST multisigs",
+   "why": "The Foundation's engineers said the first planned post-quantum upgrade will not let anyone spend ZEC held under FROST threshold keys, and the planned recovery path does not cover them. Tuesday's update adds a list of affected projects, such as bridges. People who never set up a FROST multisig need do nothing, but the post says regular shielded spends could be paused if attack details become public. ZEC was about $859 on Kraken, up from about $817 at the day's open.",
+   "caveat": "First posted on 23 December; this is an update, not a new warning.",
    "sources": [
     {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers"
+     "name": "Zcash Community Forum (Zcash Foundation)",
+     "url": "https://forum.zcashcommunity.com/t/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs-updated/60479"
     },
     {
      "name": "Kraken market data",
@@ -52,117 +127,49 @@
    ]
   },
   {
-   "section": "BTC",
-   "impact": "🟠",
-   "confidence": "Medium",
+   "section": "ZEC",
+   "impact": "🟢",
+   "confidence": "High",
    "date": "2026-12-29",
-   "status": "Outlook changed",
-   "title": "Bitcoin gives back gain, slips to about $48,000",
-   "why": "Bitcoin fell from about $49,000 at the morning edition to near $48,000 on Kraken, with a low near $47,860, as the Nasdaq opened 0.37% lower and the S&P 500 0.17% lower, TokenPost reported. It is now further below the realised price of about $49,400 cited this morning.",
-   "caveat": "No reputable outlet had given a specific cause for the US-session dip at the time of writing.",
-   "note": {
-    "horizon": "intraday",
-    "read": "The realised-price level near $49,400 capped the bounce again, which fits this morning's view that spot buying is missing.",
-    "alt": "Thin year-end trading means a small amount of selling can move price; it may simply be following tech stocks.",
-    "change": "A US close well off the lows or a move back above $49,400 would weaken the 'capped' reading."
-   },
+   "status": "Developing",
+   "title": "Miners now polled on pausing Sapling withdrawals",
+   "why": "The Zcash Foundation opened an on-chain miner sentiment poll on pausing Sapling withdrawals, run alongside the holder poll. Miners vote in their blocks from block 3,722,500; it closes at block 3,753,600, estimated at 23:55 UTC on 5 January.",
    "sources": [
     {
-     "name": "Kraken market data",
-     "url": "https://api.kraken.com/0/public/Ticker?pair=XBTUSD"
-    },
-    {
-     "name": "TokenPost",
-     "url": "https://www.tokenpost.com/news/investing/83614"
+     "name": "Zcash Foundation",
+     "url": "https://zfnd.org/miner-sentiment-poll-pausing-sapling-withdrawals/"
     }
    ]
   },
   {
-   "section": "ETFs",
-   "impact": "🟠",
+   "section": "Beyond",
+   "impact": "🟢",
    "confidence": "Medium",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "status": "New",
-   "title": "US spot Bitcoin ETFs add $147.9M on Monday, third day of inflows",
-   "why": "Monday's net inflow of $147.9 million took the three-session total to $449.4 million, according to SoSoValue data reported by Cointelegraph, after about $1.7 billion of outflows from 1 to 24 December.",
-   "caveat": "Farside figures not yet checked; fund-by-fund split not given.",
-   "note": {
-    "horizon": "swing",
-    "read": "Fund demand has turned positive since Christmas Eve, but the amounts are small next to December's outflows.",
-    "alt": "Year-end rebalancing can produce short inflow streaks that fade in January.",
-    "change": "A return to outflows this week, or inflows growing above a few hundred million dollars a day."
-   },
+   "title": "Ethereum to pause automatic attester slashing from 7 January",
+   "why": "Ethereum developers scheduled a 7 January upgrade to switch off automatic attester slashing, guarding against AI-assisted forged signatures that could penalise up to 131,072 validators, Cointelegraph reported. Like Zcash, Ethereum is racing to add quantum-resistant signatures, targeted for the first quarter of 2027.",
    "sources": [
     {
      "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day"
-    }
-   ]
-  },
-  {
-   "section": "BTC",
-   "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-29",
-   "status": "New",
-   "title": "Glassnode: Bitcoin capital outflow at fastest pace since 2020",
-   "why": "Bitcoin's realised capitalisation fell 6.6% over the past month to $994.7 billion, the fastest monthly decline since at least 2020, Glassnode data cited by Cointelegraph showed. It means coins are changing hands at lower prices than they were bought for.",
-   "sources": [
-    {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts"
-    }
-   ]
-  },
-  {
-   "section": "Markets",
-   "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-29",
-   "status": "New",
-   "title": "Tether's market share above 9% for a record 27 days",
-   "why": "USDT's share of the crypto market has stayed above 9% for 27 straight days, a record, CoinDesk reported, a sign that money is sitting in dollars rather than coins. Total crypto market value is down about 40% this year to $1.76 trillion.",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin"
-    }
-   ]
-  },
-  {
-   "section": "Policy",
-   "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-29",
-   "status": "New",
-   "title": "Kazakhstan starts adding locally mined bitcoin to state reserve",
-   "why": "Deputy Prime Minister Zhaslan Madiyev said the state reserve had begun receiving mined bitcoin, with miners giving 10% of output in return for capped power prices, CoinDesk reported citing Qazinform. No amount was disclosed.",
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve"
+     "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns"
     }
    ]
   }
  ],
  "explained": {
-  "title": "Post-quantum zk-SNARKs",
+  "title": "Threshold multisig (FROST)",
   "body": [
-   "A zk-SNARK is a short proof that a private payment follows the rules without revealing who paid whom or how much. Zcash's current proofs rely on elliptic-curve maths, which a large enough quantum computer could in theory break.",
-   "Hinoki swaps that for hash-based maths, which is thought to resist quantum attacks. The trade-off is usually bigger or slower proofs; CoinDesk reported test proofs taking about 0.3 seconds to make and 0.04 seconds to check on a laptop."
+   "A threshold multisig splits control of coins so that, say, two of three keyholders must agree before anything can be spent. FROST does this on Zcash while keeping payments shielded, and it is used by some wallets and bridges.",
+   "Because FROST relies on elliptic-curve maths, the planned quantum-safe recovery route cannot unlock it, which is why the Zcash Foundation is asking FROST users to move funds now rather than after an upgrade."
   ]
  },
  "investigating": [
-  "What caused Bitcoin's US-session dip to about $48,000? A reputable market wrap after the 21:00 UK close would answer it.",
-  "Will China announce specific countermeasures before the chip-export bill becomes law on 1 January? An official statement from Beijing's commerce ministry would answer it."
+  "Did US spot Bitcoin ETFs extend their inflow streak on Tuesday? Farside or SoSoValue figures due on Wednesday morning UK would answer it.",
+  "Will the CFTC win a stay before its seven-day compliance deadline? A Second Circuit filing or order would answer it."
  ],
  "corrections": [],
  "ahead": [
-  {
-   "when": "Tue 29 Dec 21:00 UK",
-   "impact": "🟢",
-   "what": "US stock market close"
-  },
   {
    "when": "Wed 30 Dec 19:00 UK",
    "impact": "🟢",
@@ -184,6 +191,11 @@
    "what": "Zcash Sapling withdrawal pause polls close"
   },
   {
+   "when": "Thu 7 Jan",
+   "impact": "🟢",
+   "what": "Ethereum upgrade pausing attester slashing"
+  },
+  {
    "when": "Fri 8 Jan 13:30 UK",
    "impact": "🟠",
    "what": "US jobs report (December)"
@@ -194,5 +206,5 @@
    "what": "US CPI (December)"
   }
  ],
- "id": "2026-12-29-1631"
+ "id": "2026-12-29-2131"
 }
