@@ -1,53 +1,52 @@
 {
- "generated": "2026-12-28T21:31:00Z",
+ "generated": "2026-12-29T06:31:00Z",
  "mood": "mixed",
  "briefing": {
   "developments": [
-   "Bitcoin recovered to about $48,730 on Kraken by 21:30 UK, up about 0.7% since the afternoon edition but still about 1% down on the day, after the morning's Cuba-strike low near $47,650.",
-   "US stocks closed only slightly lower, with the Nasdaq down 0.38% and the S&P 500 down 0.16%, as chipmakers clawed back their morning losses; the chip index finished up about 0.8%.",
-   "Bitcoin mining difficulty fell 5.94% at the weekend, locking in its first yearly decline on record, Bitcoin Magazine reported."
+   "ZEC rose about 5% in Asian trading to around $825 on Kraken, the strongest of the large coins, CoinDesk reported.",
+   "Bitcoin edged up to about $49,000, just under its realised price of about $49,400, as Asian chip stocks rose despite US export curbs and Monday's US strike on Cuba.",
+   "Blockchain firm BitOK estimated the Christmas Day Coinbase deposit exploit took $87.6 million, far more than the 'small amount' Coinbase described."
   ],
-  "changed": "This afternoon the picture was a market absorbing two shocks. By the close, both had faded: US stocks pared most of their losses, Bitcoin drifted up through the evening, and ZEC rose about 2.5% to near $808. No retaliation from Cuba has been reported. The mood moves from risk-off to mixed.",
-  "question": "Do Monday's US spot Bitcoin ETF flows, the first since Christmas Eve, show buyers returning or more outflows in a year heading for net outflows?",
-  "watch": "US spot Bitcoin ETF flows for Monday, from about 23:00 UK tonight; then FOMC minutes on Wednesday at 19:00 UK."
+  "changed": "Little has changed overnight for Bitcoin, which added about half a percent. The move was in ZEC, up from about $808 last night, and in Asian chip stocks. The 10-year US Treasury yield rose just above 5%, which keeps the rate backdrop tight. The mood stays mixed.",
+  "question": "Can Bitcoin get back above its realised price near $49,400 without real spot buying, which one analyst said is still missing?",
+  "watch": "US spot Bitcoin ETF flows for Monday, expected later today; then FOMC minutes on Wednesday at 19:00 UK."
  },
  "lead": {
-  "headline": "Bitcoin claws back to $48,700 as Wall Street shrugs off Cuba strike",
-  "standfirst": "US stocks ended Monday only slightly lower after a US strike on Havana and new China chip curbs, and Bitcoin recovered most of its morning slide.",
+  "headline": "Zcash leads quiet overnight climb as Asian chip stocks rally",
+  "standfirst": "ZEC rose about 5% in Asian hours while Bitcoin crept back towards $49,000, as investors looked past US chip curbs and Monday's strike on Cuba.",
   "body": [
-   "Bitcoin traded at about $48,730 on Kraken at 21:30 UK on Monday, about 0.7% above the afternoon edition and roughly 1% below where it started the day, having touched about $47,650 shortly before 08:00 UK.",
-   "The early fall followed President Trump's announcement that US forces had struck a naval shipyard in the Port of Havana, CoinDesk reported. By the US close, the shock had largely faded. The S&P 500 closed down 0.16% at 7,418.97, the Nasdaq down 0.38% and the Dow down 0.11%, according to Yahoo Finance prices reported by The Company Chronicle. The Philadelphia chip index, which had led the morning falls on the China chip-curb bill, finished up about 0.8%.",
-   "The 10-year US Treasury yield was unchanged at 5.04%, and gold futures were down about 1.1% near $3,606. Cointelegraph reported gold is on track for its worst year since 2013, down about 17%, while Bitcoin is down more than 43% this year and heading for a second straight annual loss. CME FedWatch shows an 85% chance of another quarter-point Fed rate rise in January, Cointelegraph said.",
-   "On the Bitcoin network, mining difficulty fell 5.94% to 126.67 trillion at the weekend, about 14.6% below the end of 2025, Bitcoin Magazine reported, the first yearly decline since the network began.",
-   "Attention now turns to US spot Bitcoin ETF flows for Monday, due late tonight, and to minutes of the Federal Reserve's December meeting on Wednesday evening."
+   "Zcash's ZEC rose about 5% to roughly $828 in Asian trading on Tuesday, the biggest gain among large cryptocurrencies, CoinDesk reported. Kraken showed it near $825 at 06:30 UK, up from about $808 at the time of last night's edition.",
+   "Bitcoin rose about 1% to just under $49,200 at its high, according to CoinDesk, and traded near $49,000 on Kraken. Ether, Solana and BNB rose as much as 2%, while XRP fell.",
+   "The gains came as MSCI's Asia-Pacific index rose 0.9% and a regional semiconductor gauge rose 2%, led by Taiwan and South Korea, CoinDesk said. Investors looked past US chip-export curbs and Monday's US strike on a Havana naval shipyard, which had pushed Bitcoin and gold lower.",
+   "Not everyone read the bounce as strong. Jeff Ko, an analyst at ViaBTC, told CoinDesk the rebound lacked real spot demand, pointing to a slightly negative Coinbase premium and Bitcoin trading near its realised price of about $49,400. The 10-year Treasury yield rose just above 5%.",
+   "Ko also pointed to 1 January, when the US chip-export bill is due to become law, after Beijing promised 'resolute countermeasures'. Before then, traders will watch Monday's US spot ETF flows, the first since Christmas Eve, and Wednesday's FOMC minutes."
   ]
  },
- "headline": "Bitcoin recovered to about $48,730, down only about 1% on a day that began with a US strike on Cuba, as US stocks closed barely lower. Mining difficulty is set for its first yearly fall on record.",
- "spoken": "Cryptonaire Post, evening edition, Monday the twenty-eighth of December. Bitcoin has clawed back to about forty-eight thousand seven hundred dollars, down only about one percent on the day after this morning's dip on the US strike on Cuba. Wall Street closed only slightly lower, with the Nasdaq off about four tenths of a percent and chipmakers recovering. Zcash rose about two and a half percent to around eight hundred and eight dollars. Bitcoin mining difficulty is on course for its first yearly fall on record. Bitcoin fund flows are due after eleven tonight, and Fed minutes on Wednesday at seven in the evening. Information only, not advice.",
+ "headline": "ZEC rose about 5% overnight to around $825 while Bitcoin crept to about $49,000 alongside an Asian chip-stock rally. One analyst said the bounce still lacks spot buying.",
+ "spoken": "Cryptonaire Post, morning edition. A quiet night for Bitcoin, which edged up to about forty-nine thousand dollars, just below the average price holders paid. Zcash was the standout, up about five percent to around eight hundred and twenty-five dollars, as Asian chip stocks rallied despite US export curbs and Monday's strike on Cuba. One analyst said the bounce still lacks real spot buying. A blockchain firm estimated the Christmas Day Coinbase exploit took about eighty-seven million dollars, far more than Coinbase suggested. Next up: Monday's Bitcoin fund flows later today, then the Fed minutes on Wednesday at seven in the evening. Information only, not advice.",
  "stories": [
   {
-   "section": "Markets",
+   "section": "ZEC",
    "impact": "🟠",
-   "confidence": "Medium",
-   "date": "2026-12-28",
-   "status": "Outlook changed",
-   "title": "US stocks close barely lower as chipmakers recover",
-   "why": "The S&P 500 closed down 0.16% at 7,418.97, the Nasdaq down 0.38% at 25,090.63 and the Dow down 0.11%, with the chip index up 0.84% after leading the morning falls. The VIX rose only to about 15.6. The afternoon's sell-off on the Cuba strike and China chip curbs largely faded by the close.",
-   "caveat": "Closing figures are early prints from Yahoo Finance via a single outlet and may be revised slightly; oil and gold are late futures quotes, not settlements.",
+   "confidence": "High",
+   "date": "2026-12-29",
+   "status": "Developing",
+   "title": "ZEC jumps about 5% to around $825",
+   "why": "ZEC added to last night's gain, touching about $831 on Kraken overnight against a 24-hour low near $766, the strongest of the large coins according to CoinDesk. CoinDesk tied the run to attention on Zcash's cryptography and its mid-December quantum-resistant address upgrade.",
    "note": {
-    "horizon": "intraday",
-    "read": "Markets treated the Cuba strike as a contained event, which takes away the main reason for this morning's risk-off tone.",
-    "alt": "Holiday-thin volume can flatter a recovery; full liquidity returns only in the new year.",
-    "change": "Any Cuban or allied response, a second US strike, or China announcing rare earth curbs."
+    "horizon": "swing",
+    "read": "ZEC is moving on its own story rather than with Bitcoin, which added only about half a percent in the same window.",
+    "alt": "Thin holiday trading can exaggerate moves in smaller coins in both directions.",
+    "change": "A fall back below last night's level near $808 while Bitcoin holds steady would suggest the move was holiday noise."
    },
    "sources": [
     {
-     "name": "The Company Chronicle",
-     "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks"
     },
     {
-     "name": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+     "name": "Kraken market data",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=ZECUSD"
     }
    ]
   },
@@ -55,119 +54,126 @@
    "section": "BTC",
    "impact": "🟠",
    "confidence": "High",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "status": "Developing",
-   "title": "Bitcoin drifts up to about $48,730, down about 1% on the day",
-   "why": "Kraken shows Bitcoin at about $48,730 at 21:30 UK, up from about $48,370 at the afternoon edition and above every hourly close since 16:00 UK, but about 1% below the day's open of $49,240. The day's range was about $47,650 to $49,430. Cointelegraph reported it held near $48,500 as stocks fell.",
+   "title": "Bitcoin edges to about $49,000, just under realised price",
+   "why": "Bitcoin rose about 0.5% since last night to near $49,000 on Kraken, with a high near $49,250, as Asian chip stocks rallied. ViaBTC's Jeff Ko told CoinDesk the bounce lacked real spot demand, citing a slightly negative Coinbase premium and price sitting near the realised price of about $49,400.",
    "note": {
-    "horizon": "swing",
-    "read": "Bitcoin has now held the $47,600 area through two shocks in one day and is recovering with stocks, a sign selling pressure is light.",
-    "alt": "The bounce is small and on thin holiday volume; it tells us little about demand once January liquidity returns.",
-    "change": "Heavy ETF outflows tonight, or a fall back below $47,600."
+    "horizon": "intraday",
+    "read": "Price is pressing against the average cost of all coins, a level that often acts as a pivot in weak markets.",
+    "alt": "With US desks thin between Christmas and New Year, the level may matter less than usual and moves may simply follow equities.",
+    "change": "A sustained move above about $49,400 with a positive Coinbase premium would undercut the 'no spot demand' reading."
    },
    "sources": [
     {
-     "name": "Kraken",
-     "url": "https://www.kraken.com/prices/bitcoin"
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks"
     },
     {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks"
+     "name": "Kraken market data",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=XBTUSD"
     }
    ]
   },
   {
-   "section": "Macro",
+   "section": "Markets",
    "impact": "🟠",
    "confidence": "Medium",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "status": "New",
-   "title": "Gold heads for worst year since 2013; markets price a January Fed hike",
-   "why": "Gold fell below $3,600, about 17% down this year, and Bitcoin is down more than 43%, Cointelegraph reported. It cited CME FedWatch showing an 85% chance of another quarter-point Fed rise in January, with the Fed's preferred inflation measure at 3.8% in November and US spot Bitcoin ETFs heading for their first year of net outflows. The 10-year yield closed unchanged at 5.04%.",
+   "title": "Asian chip stocks rally; 10-year Treasury yield tops 5%",
+   "why": "MSCI's Asia-Pacific index rose 0.9% and a regional chip gauge rose 2%, led by SK Hynix, Advantest and MediaTek, while Nasdaq 100 futures rose 0.2%, CoinDesk reported. The 10-year US yield moved just above 5%, a level that keeps pressure on risk assets.",
+   "caveat": "Market figures here come from a single outlet's morning wrap.",
    "note": {
-    "horizon": "longer",
-    "read": "Rising rates and a strong dollar have weighed on both gold and Bitcoin this year; Wednesday's Fed minutes will show how firmly the Fed leans towards another rise.",
-    "alt": "Year-end positioning and holiday liquidity may exaggerate December's moves.",
-    "change": "Minutes or January data that cut the odds of a January hike."
+    "horizon": "swing",
+    "read": "Crypto followed chip stocks up overnight, as it did on the way down on Monday.",
+    "alt": "The China chip bill becomes law on 1 January and Beijing has promised countermeasures, so the rally may not hold.",
+    "change": "A Chinese retaliation announcement or a jump in yields would likely reverse the risk appetite."
    },
    "sources": [
     {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses"
-    },
-    {
-     "name": "The Company Chronicle",
-     "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks"
     }
    ]
   },
   {
-   "section": "ZEC",
+   "section": "Policy",
    "impact": "🟢",
-   "confidence": "High",
-   "date": "2026-12-28",
+   "confidence": "Medium",
+   "date": "2026-12-29",
    "status": "Developing",
-   "title": "ZEC rises to about $808",
-   "why": "Kraken shows ZEC near $808 at 21:30 UK, up about 2.5% on the afternoon's $788 and about 1.6% on the day, within a 24-hour range of about $766 to $819. No new Zcash network, listing or governance news was found to explain the move; the Sapling pause polls still close on 5 January.",
+   "title": "Analysts put Christmas Coinbase exploit at $87.6 million",
+   "why": "Blockchain firm BitOK estimated the attacker recycled $409,000 of USDC into hundreds of fake deposits to take about $87.6 million, and rehearsed for months, Cointelegraph reported. Coinbase has said only that a 'small amount' of corporate cash was taken.",
+   "caveat": "BitOK's estimate has not been confirmed by Coinbase.",
    "sources": [
     {
-     "name": "Kraken",
-     "url": "https://www.kraken.com/prices/zcash"
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack"
+    }
+   ]
+  },
+  {
+   "section": "DeFi",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-29",
+   "status": "New",
+   "title": "Aave adviser proposes faster unwind of $477M leveraged staking loans",
+   "why": "LlamaRisk proposed freezing the exchange rates Aave uses for liquid staking and restaking tokens and lowering liquidation thresholds, to wind down about $477 million of loans, nearly two-thirds backed by Kelp's rsETH, Cointelegraph reported. It is a governance proposal, not yet adopted.",
+   "sources": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind"
     }
    ]
   },
   {
    "section": "Protocol",
    "impact": "🟢",
-   "confidence": "High",
+   "confidence": "Medium",
    "date": "2026-12-28",
    "status": "New",
-   "title": "Bitcoin difficulty falls 5.94%, first yearly decline on record",
-   "why": "Difficulty dropped to 126.67 trillion on 27 December, 14.6% below the end of 2025, with no further adjustment possible before 31 December, Bitcoin Magazine reported. Hashrate averaged 961 EH/s, 26% below its record. The next adjustment, around 9 January, is projected at about +6%. A falling difficulty eases pressure on miners, who have been squeezed by the lower price.",
+   "title": "Draft wallet standard published for Bitcoin's quantum upgrade",
+   "why": "A developer posted a draft standard on Delving Bitcoin for how hardware wallets and multisig vaults would sign BIP-360 quantum-resistant transactions, CoinDesk reported. It is an early draft and BIP-360 itself is not live.",
    "sources": [
     {
-     "name": "Bitcoin Magazine",
-     "url": "https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to"
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft"
     }
    ]
   },
   {
-   "section": "Whales",
+   "section": "Beyond",
    "impact": "🟢",
-   "confidence": "High",
+   "confidence": "Medium",
    "date": "2026-12-28",
-   "status": "No material change",
-   "title": "Mt. Gox coins still unmoved since transfer to new wallets",
-   "why": "No exchange deposits have been reported since 34,358 BTC moved to fresh addresses, leaving the estate's known wallets with about 28.8 BTC, Decrypt reported citing Arkham. The trustee has not commented; the repayment deadline is 31 October 2027.",
-   "caveat": "A wallet move is not a sale; the receiving addresses are unlabelled.",
+   "status": "New",
+   "title": "Russia makes illegal crypto mining a crime with up to five years' jail",
+   "why": "President Putin signed a law adding criminal penalties for unregistered mining, with fines up to 2.5 million roubles or prison for organised or large-scale cases, The Block reported. It takes effect ten days after Monday's publication.",
    "sources": [
     {
-     "name": "Decrypt",
-     "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity"
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944"
     }
    ]
   }
  ],
  "explained": {
-  "title": "What mining difficulty tells you",
+  "title": "Realised price",
   "body": [
-   "Bitcoin adjusts how hard it is to mine a block every 2,016 blocks, roughly two weeks, so that blocks keep arriving about every ten minutes. When miners switch machines off, blocks slow and difficulty falls; when more power joins, it rises.",
-   "A falling difficulty usually means some miners found it unprofitable at current prices. It does not change the supply schedule, but it can hint at miner stress, and stressed miners sometimes sell coins to cover costs."
+   "Realised price is the average price at which every bitcoin last moved on the blockchain. It is a rough measure of what holders, on average, paid. CoinDesk cited it near $49,400 this morning, just above the market price.",
+   "When the market trades below it, the average holder is at a paper loss, which can mean both selling pressure from people wanting to get out at break-even and buying interest from those who see it as cheap. That is why traders watch it as a pivot level, not a guarantee of anything."
   ]
  },
  "investigating": [
-  "Did ETF buyers return after Christmas? Monday's figures from Farside or SoSoValue, due after 23:00 UK, will answer it.",
-  "Does Cuba or an ally respond to the strike? No response has been reported so far; any official retaliation would reopen the risk.",
-  "Are the Mt. Gox coins heading for repayment? Deposits at Kraken or Bitstamp, or a trustee notice, would tell us."
+  "What were Monday's US spot Bitcoin ETF flows? One outlet's 'Monday' figure of about $217 million out appears to match the 21 December session, so we are waiting for Farside or SoSoValue data for 28 December before reporting it.",
+  "Will China announce specific countermeasures before the chip-export bill becomes law on 1 January? An official statement from Beijing's commerce ministry would answer it."
  ],
  "corrections": [],
  "ahead": [
   {
-   "when": "Mon 28 Dec about 23:00 UK",
+   "when": "Tue 29 Dec (later today)",
    "impact": "🟢",
    "what": "US spot Bitcoin ETF flows for Monday"
   },
@@ -179,12 +185,7 @@
   {
    "when": "Fri 1 Jan",
    "impact": "🟢",
-   "what": "US and UK markets closed for New Year's Day"
-  },
-  {
-   "when": "Sat 2 Jan",
-   "impact": "🟢",
-   "what": "China chip-curb bill expected to become law"
+   "what": "US and UK markets closed; China chip-curb bill becomes law"
   },
   {
    "when": "Sun 3 Jan",
@@ -207,5 +208,5 @@
    "what": "US CPI (December)"
   }
  ],
- "id": "2026-12-28-2131"
+ "id": "2026-12-29-0631"
 }
