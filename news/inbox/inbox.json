@@ -1,5 +1,45 @@
 [
 {
+"id": "3e542abf16b9589d",
+"title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+"link": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+"published": "2026-12-29T11:15:28Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-29T11:37:14Z"
+},
+{
+"id": "3a0edc581b1fb972",
+"title": "Zcash Türkiye University Tour 2027",
+"link": "https://forum.zcashcommunity.com/t/zcash-turkiye-university-tour-2027/60623",
+"published": "2026-12-29T11:13:29Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-29T11:37:14Z"
+},
+{
+"id": "fb1eafbfd871cc67",
+"title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+"link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-29T11:00:20Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-29T11:37:14Z"
+},
+{
+"id": "943033d6655a26df",
+"title": "Crypto’s biggest market winners and losers of 2026",
+"link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-29T11:00:00Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-29T11:37:14Z"
+},
+{
 "id": "8522bc221c26f803",
 "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
 "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -2748,6 +2788,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-22T12:07:15Z"
+},
+{
+"id": "53458d6a74cd973c",
+"title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
+"link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
+"published": "2026-12-22T10:05:07Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-29T11:37:14Z"
 },
 {
 "id": "509bbf99c175bab2",
