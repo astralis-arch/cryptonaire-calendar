@@ -1,5 +1,15 @@
 [
 {
+"id": "d1d7f0ab1a338ded",
+"title": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
+"link": "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin",
+"published": "2026-12-29T13:15:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-29T13:37:15Z"
+},
+{
 "id": "ab102769fc65103d",
 "title": "North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns",
 "link": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026",
@@ -2788,26 +2798,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-22T13:37:15Z"
-},
-{
-"id": "7ba3e846801916b0",
-"title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
-"link": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
-"published": "2026-12-22T12:58:36Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-22T13:07:32Z"
-},
-{
-"id": "9f1c1f43eb5861e2",
-"title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
-"link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
-"published": "2026-12-22T12:56:57Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-22T13:07:32Z"
 },
 {
 "id": "53458d6a74cd973c",
