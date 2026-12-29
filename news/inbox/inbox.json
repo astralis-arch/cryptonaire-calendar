@@ -1,5 +1,35 @@
 [
 {
+"id": "8ca12687ae473620",
+"title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+"link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-29T16:52:31Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-29T17:07:13Z"
+},
+{
+"id": "f7a1407be044377f",
+"title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+"link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+"published": "2026-12-29T16:34:37Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-29T17:07:13Z"
+},
+{
+"id": "09c220f9e6312d7c",
+"title": "Miner Sentiment Poll: Pausing Sapling Withdrawals",
+"link": "https://zfnd.org/miner-sentiment-poll-pausing-sapling-withdrawals/",
+"published": "2026-12-29T16:32:00Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2026-12-29T17:07:13Z"
+},
+{
 "id": "1cadd0c50e57c5af",
 "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
 "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
@@ -2720,34 +2750,14 @@
 "first_seen": "2026-12-22T17:07:21Z"
 },
 {
-"id": "2e5710d3434590b0",
-"title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
-"link": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
-"published": "2026-12-22T16:39:20Z",
-"source": "CoinDesk",
+"id": "6fd20ad1c6f8a710",
+"title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
+"link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
+"published": "2026-12-22T16:01:02Z",
+"source": "Decrypt",
 "desk": null,
 "kind": "news",
-"first_seen": "2026-12-22T16:40:39Z"
-},
-{
-"id": "9c1fe98e3374fa9a",
-"title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
-"link": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
-"published": "2026-12-22T16:28:39Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-22T16:37:16Z"
-},
-{
-"id": "2da97222042abace",
-"title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
-"link": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
-"published": "2026-12-22T16:23:32Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-22T16:37:16Z"
+"first_seen": "2026-12-29T17:07:13Z"
 },
 {
 "id": "9c6c5f8ca0c97aed",
