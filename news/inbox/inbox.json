@@ -1,5 +1,15 @@
 [
 {
+"id": "38ccee08f079779a",
+"title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+"link": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+"published": "2026-12-29T05:10:02Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-29T05:37:15Z"
+},
+{
 "id": "567245fd5ec2a2ca",
 "title": "Coinbase hacker probed crypto exchanges for 19 months before attack",
 "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -2780,16 +2790,6 @@
 "first_seen": "2026-12-22T05:37:15Z"
 },
 {
-"id": "d1f5042e6de0bae9",
-"title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
-"link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
-"published": "2026-12-22T04:45:00Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-22T05:07:32Z"
-},
-{
 "id": "509bbf99c175bab2",
 "title": "Bitcoin Optech Newsletter #436 Recap Podcast",
 "link": "https://bitcoinops.org/en/podcast/2026/12/22/",
@@ -3748,26 +3748,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-23T15:07:13Z"
-},
-{
-"id": "790d27d634733615",
-"title": "Zebra 7.1.0: Security Fixes for Sync and Memory Exhaustion",
-"link": "https://zfnd.org/zebra-7-1-0-security-fixes-for-sync-and-memory-exhaustion/",
-"published": "2026-11-16T21:34:42Z",
-"source": "Zcash Foundation",
-"desk": "ZEC",
-"kind": "official",
-"first_seen": "2026-12-22T05:07:32Z"
-},
-{
-"id": "723341c0cff8ca32",
-"title": "ZCAP Poll Now Open: NU7.1",
-"link": "https://zfnd.org/zcap-poll-now-open-nu7-1/",
-"published": "2026-11-16T20:41:27Z",
-"source": "Zcash Foundation",
-"desk": "ZEC",
-"kind": "official",
-"first_seen": "2026-12-22T05:07:32Z"
 },
 {
 "id": "21d2dfd3cfaf6988",
