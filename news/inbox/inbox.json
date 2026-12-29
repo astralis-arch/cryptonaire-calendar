@@ -1,5 +1,25 @@
 [
 {
+"id": "d46ee2f149578655",
+"title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+"link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-29T13:46:45Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-29T14:07:13Z"
+},
+{
+"id": "c96150bf7fca4b5a",
+"title": "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years",
+"link": "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
+"published": "2026-12-29T13:45:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-29T14:07:13Z"
+},
+{
 "id": "d1d7f0ab1a338ded",
 "title": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
 "link": "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin",
@@ -2770,34 +2790,14 @@
 "first_seen": "2026-12-22T14:07:18Z"
 },
 {
-"id": "01b428a19d15fbe3",
-"title": "Stacks moves up post-quantum upgrade target to Q1 2027",
-"link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-22T13:32:19Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-22T13:37:15Z"
-},
-{
-"id": "f6d348bde0e47c48",
-"title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
-"link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
-"published": "2026-12-22T13:06:49Z",
+"id": "9f1c1f43eb5861e2",
+"title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+"link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
+"published": "2026-12-22T12:56:57Z",
 "source": "Decrypt",
 "desk": null,
 "kind": "news",
-"first_seen": "2026-12-22T13:37:15Z"
-},
-{
-"id": "199d36fb3eadc144",
-"title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
-"link": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-22T13:00:00Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-22T13:37:15Z"
+"first_seen": "2026-12-29T14:07:13Z"
 },
 {
 "id": "53458d6a74cd973c",
