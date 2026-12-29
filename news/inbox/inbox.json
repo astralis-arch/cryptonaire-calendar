@@ -1,5 +1,15 @@
 [
 {
+"id": "953c8edeb72df86b",
+"title": "Solana lender Save to shut down after exploit, citing AI security risks",
+"link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-29T21:59:45Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-29T22:07:16Z"
+},
+{
 "id": "cc98e5814b1f98fb",
 "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
 "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
@@ -2740,16 +2750,6 @@
 "first_seen": "2026-12-22T23:37:14Z"
 },
 {
-"id": "796e542ae4851d17",
-"title": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy",
-"link": "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness",
-"published": "2026-12-22T21:45:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-22T21:53:52Z"
-},
-{
 "id": "e37ceabb110c947a",
 "title": "Lyn Alden & Nic Carter Debate the Future of Satoshi’s Coins, Bitcoin’s Post-Quantum Roadmap",
 "link": "https://bitcoinmagazine.com/videos/lyn-alden-nic-carter-debate-the-future-of-satoshis-coins-bitcoins-post-quantum-roadmap",
@@ -2828,6 +2828,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-29T11:37:14Z"
+},
+{
+"id": "509bbf99c175bab2",
+"title": "Bitcoin Optech Newsletter #436 Recap Podcast",
+"link": "https://bitcoinops.org/en/podcast/2026/12/22/",
+"published": "2026-12-22T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2026-12-29T22:07:16Z"
 },
 {
 "id": "d531088ef6edefd4",
