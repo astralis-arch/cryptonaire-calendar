@@ -1,5 +1,25 @@
 [
 {
+"id": "e94e2af9cdba73f0",
+"title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+"published": "2026-12-29T19:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-29T19:07:15Z"
+},
+{
+"id": "b52ac6c50c0c7169",
+"title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
+"link": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+"published": "2026-12-29T18:54:26Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-29T19:07:15Z"
+},
+{
 "id": "a96c8617dc297738",
 "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
 "link": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
@@ -2728,16 +2748,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-22T19:07:15Z"
-},
-{
-"id": "9a421cdf8bdfd622",
-"title": "Introducing Sotto: Shielded ZEC Payments, Open Source and What's Next",
-"link": "https://forum.zcashcommunity.com/t/introducing-sotto-shielded-zec-payments-open-source-and-whats-next/60410",
-"published": "2026-12-22T18:12:03Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-22T18:37:21Z"
 },
 {
 "id": "e772293f644fd639",
