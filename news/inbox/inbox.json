@@ -1,5 +1,55 @@
 [
 {
+"id": "ad82058a6e147020",
+"title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
+"link": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
+"published": "2026-12-30T22:36:25Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-30T22:37:14Z"
+},
+{
+"id": "a1e945445dbd14d6",
+"title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
+"link": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
+"published": "2026-12-30T22:34:33Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-30T22:37:14Z"
+},
+{
+"id": "0724f599e56b646f",
+"title": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s",
+"link": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration",
+"published": "2026-12-30T22:32:39Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-30T22:37:14Z"
+},
+{
+"id": "70b667d88122dc38",
+"title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+"link": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+"published": "2026-12-30T22:31:02Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T22:37:14Z"
+},
+{
+"id": "c93cb1d9a537b1cf",
+"title": "Trump signs law banning war, death bets on US prediction markets: Report",
+"link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-30T22:11:27Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T22:37:14Z"
+},
+{
 "id": "825459207a200217",
 "title": "Zallet 0.1.0-beta.6 is available",
 "link": "https://forum.zcashcommunity.com/t/zallet-0-1-0-beta-6-is-available/60692",
