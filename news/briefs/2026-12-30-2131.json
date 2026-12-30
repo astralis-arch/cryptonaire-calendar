@@ -1,0 +1,148 @@
+{
+ "generated": "2026-12-30T21:31:00Z",
+ "mood": "mixed",
+ "briefing": {
+  "developments": [
+   "The Fed's December minutes were hawkish: nearly all officials said further rate rises would likely be appropriate, and almost all saw inflation risks tilted to the upside, CoinDesk and Yahoo Finance reported.",
+   "Wall Street fell for a third day, with the Dow down about 1% and the S&P 500 down 0.8%; Bitcoin dipped to about $48,150 after the minutes, then recovered to about $48,800 at the US close.",
+   "ZEC held most of its gains at about $953, up 10% on the day, as Cointelegraph reported $17.9 million of Tuesday inflows into Grayscale's Zcash ETF."
+  ],
+  "changed": "The minutes were the evening's only real news. They hardened the case for more rate rises in 2027 and knocked US stocks, but Bitcoin shrugged them off and ended the window almost where the afternoon edition left it, near $48,800. ZEC edged up from about $941 to $953. Mood stays mixed.",
+  "question": "Can Bitcoin keep ignoring a Fed that is signalling two or three more rate rises, or does the pressure show up once year-end trading thins out?",
+  "watch": "US December jobs report, Friday 8 January, 13:30 UK; markets are closed on New Year's Day."
+ },
+ "lead": {
+  "headline": "Fed minutes signal more rate rises; Bitcoin dips, then recovers",
+  "standfirst": "Minutes of the Federal Reserve's December meeting showed nearly all officials expected further rate rises, sending US stocks lower, while Bitcoin slipped briefly and recovered to about $48,800.",
+  "body": [
+   "Nearly all Federal Reserve officials said further interest-rate rises would likely be appropriate, according to minutes of the December meeting released at 19:00 UK on Wednesday, Yahoo Finance reported. Officials expected a gradual pace of increases.",
+   "\"Almost all participants viewed inflation risks as elevated and tilted to the upside,\" the minutes said, as reported by CoinDesk, which cited tariffs, energy, geopolitics and data-centre construction as the upside risks. A majority described inflation as broad-based. The Fed raised rates by a quarter point to a 4.00% to 4.25% range at that meeting.",
+   "US stocks fell to session lows after the release and closed lower for a third day, with the Dow down about 1% and the S&P 500 down 0.8%, according to Yahoo Finance and Seeking Alpha. The two-year Treasury yield slipped three basis points to 4.835%, CoinDesk reported, which it read as traders doubting the Fed would be quite as hawkish as the minutes suggested.",
+   "Bitcoin fell to about $48,150 on Kraken in the hour after the minutes, from $49,183 earlier in the day, then recovered to about $48,800 by the US close, still up about 1.6% on the day.",
+   "ZEC traded at about $953, up 10% on the day, having touched $977 in the afternoon. US and UK markets are closed on Friday for New Year's Day."
+  ]
+ },
+ "headline": "The Fed's December minutes showed nearly all officials expect more rate rises, and US stocks fell for a third day. Bitcoin dipped to $48,150 and recovered to about $48,800, while ZEC held near $953.",
+ "spoken": "Cryptonaire Post, evening edition. The Federal Reserve's December minutes were hawkish. Nearly all officials said more interest rate rises are likely, and almost all saw inflation risks tilted higher. Wall Street fell for a third day, with the Dow down about one per cent. Bitcoin dipped to about forty eight thousand one hundred and fifty dollars after the release, then recovered to about forty eight thousand eight hundred by the US close. Zcash held near nine hundred and fifty dollars, up ten per cent on the day. Markets close on Friday for New Year's Day. Information only, not advice.",
+ "stories": [
+  {
+   "section": "Macro",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-30",
+   "status": "Outlook changed",
+   "title": "Fed minutes: nearly all officials see more rate rises ahead",
+   "why": "The December minutes said nearly all participants expected further rate increases to be appropriate, at a gradual pace, and almost all saw inflation risks tilted to the upside, Yahoo Finance and CoinDesk reported. That firms up the January rise traders had already priced and points to more in early 2027. The two-year yield fell three basis points to 4.835%, CoinDesk reported.",
+   "note": {
+    "horizon": "swing",
+    "read": "The minutes removed any doubt that the Fed is in a hiking cycle, which keeps pressure on risk assets into the January meeting.",
+    "alt": "The softer two-year yield suggests bond traders think weak jobs data and falling energy prices will force the Fed to stop sooner than the minutes imply.",
+    "change": "A weak December jobs report on 8 January, or soft CPI on 13 January, would undercut the case for multiple rises."
+   },
+   "sources": [
+    {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"},
+    {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"},
+    {"name": "Federal Reserve", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"}
+   ]
+  },
+  {
+   "section": "BTC",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-30",
+   "status": "Developing",
+   "title": "Bitcoin dips to $48,150 on the minutes, recovers to $48,800",
+   "why": "Bitcoin fell from about $48,775 at the afternoon edition to about $48,150 on Kraken after the 19:00 minutes, CoinDesk reported a slip to about $48,200, then rallied to about $48,800 by 21:30 UK. It is up about 1.6% on the day and still inside the $47,600 to $49,200 range.",
+   "note": {
+    "horizon": "intraday",
+    "read": "Holding the range through a hawkish surprise and a falling stock market suggests sellers are scarce at these levels for now.",
+    "alt": "Year-end volumes are thin, so the bounce may say little about demand once normal trading resumes in January.",
+    "change": "A daily close below $47,600 would show the Fed message is starting to bite."
+   },
+   "sources": [
+    {"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"},
+    {"name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"}
+   ]
+  },
+  {
+   "section": "Markets",
+   "impact": "🟢",
+   "confidence": "High",
+   "date": "2026-12-30",
+   "status": "New",
+   "title": "US stocks fall for a third day after the minutes",
+   "why": "The Dow closed down about 1% and the S&P 500 down 0.8%, Yahoo Finance and Seeking Alpha reported; the Nasdaq also fell, though reported figures range from 0.8% to 1.2%. The 10-year yield was about 5.06%.",
+   "caveat": "Sources disagree on the Nasdaq's closing loss.",
+   "sources": [
+    {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"},
+    {"name": "Seeking Alpha", "url": "https://seekingalpha.com/news/4687710-wall-street-ends-lower-after-fomc-minutes-land"}
+   ]
+  },
+  {
+   "section": "ZEC",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-30",
+   "status": "Developing",
+   "title": "ZEC holds near $953 as ETF inflows add to the rally",
+   "why": "ZEC was about $953 on Kraken at 21:30 UK, up from $941 at the afternoon edition and 10% on the day. New evidence: Grayscale's Zcash ETF took $17.9 million on Tuesday, $261 million since August, and Cointelegraph put ZEC up about 84% in 2026 against a 44% fall for Bitcoin.",
+   "caveat": "CoinMarketCap's Alice Liu called it \"a rally in one token\": other privacy coins rose only 4% in the past week, Cointelegraph reported.",
+   "note": {
+    "horizon": "swing",
+    "read": "Steady ETF and treasury-company demand gives the move more support than a pure news spike.",
+    "alt": "Holiday liquidity is thin, so a few large buyers can move a smaller coin a long way.",
+    "change": "ETF outflows or a fall back below about $900 would weaken the demand story."
+   },
+   "sources": [
+    {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn"},
+    {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"}
+   ]
+  },
+  {
+   "section": "Policy",
+   "impact": "🟢",
+   "confidence": "High",
+   "date": "2026-12-30",
+   "status": "New",
+   "title": "New York aligns stablecoin rules with the GENIUS Act",
+   "why": "New York's DFS updated its stablecoin guidance to match the federal GENIUS Act, which takes effect on 18 January, with a $10 billion cap for state-supervised issuers and tighter reserve-custody rules, CoinDesk and The Block reported.",
+   "sources": [
+    {"name": "CoinDesk", "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards"},
+    {"name": "The Block", "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052"}
+   ]
+  },
+  {
+   "section": "ETFs",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-30",
+   "status": "New",
+   "title": "21Shares to close three US altcoin ETFs",
+   "why": "21Shares will liquidate its US Dogecoin, Ethereum staking and Solana staking ETFs, with last trading on 28 January, citing a routine product review, Decrypt reported. No Bitcoin or Zcash fund is affected.",
+   "sources": [
+    {"name": "Decrypt", "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs"}
+   ]
+  }
+ ],
+ "explained": {
+  "title": "What are Fed minutes?",
+  "body": [
+   "Three weeks after each rate decision, the Federal Reserve publishes minutes: a summary of what officials argued about behind closed doors. They show how united the committee is and which risks worry it most.",
+   "Markets watch them because the decision itself is old news. Tonight's mattered because they showed near-unanimity on more rises, rather than the split some traders had hoped for."
+  ]
+ },
+ "investigating": [
+  "What were Wednesday's US spot Bitcoin ETF flows? Farside's daily table would answer it; this session could not reach Farside directly.",
+  "Is there a date for Zcash's Hinoki post-quantum upgrade? A ZIP number or a Zcash Foundation or Electric Coin Company post would answer it.",
+  "Will the Second Circuit pause the stock-perpetuals injunction before 5 January? A court order would answer it."
+ ],
+ "corrections": [],
+ "ahead": [
+  {"when": "Fri 1 Jan", "impact": "🟢", "what": "US and UK markets closed; EU DAC8 tax-data deadline"},
+  {"when": "Sun 3 Jan", "impact": "🟢", "what": "New US Congress sworn in (CLARITY Act resets)"},
+  {"when": "Tue 5 Jan", "impact": "🟢", "what": "CFTC deadline to comply with stock-perpetuals injunction"},
+  {"when": "Tue 5 Jan 23:55 UK", "impact": "🟢", "what": "Zcash Sapling withdrawal pause polls close"},
+  {"when": "Fri 8 Jan 13:30 UK", "impact": "🟠", "what": "US jobs report (December)"},
+  {"when": "Wed 13 Jan 13:30 UK", "impact": "🔴", "what": "US CPI (December)"}
+ ]
+}
