@@ -1,5 +1,15 @@
 [
 {
+"id": "2ea6a348fa27276d",
+"title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+"link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+"published": "2026-12-30T20:56:52Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T21:07:34Z"
+},
+{
 "id": "1da265c80aa72662",
 "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
 "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -2530,14 +2540,14 @@
 "first_seen": "2026-12-23T21:32:15Z"
 },
 {
-"id": "ecd83ff9a3f1ce0d",
-"title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-"link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-"published": "2026-12-23T21:01:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-23T21:07:14Z"
+"id": "197e66809f3118f1",
+"title": "Grant Application - AXELVIQ: Manual verification of 30 unresolved ZecHub links",
+"link": "https://forum.zcashcommunity.com/t/grant-application-axelviq-manual-verification-of-30-unresolved-zechub-links/60495",
+"published": "2026-12-23T20:31:10Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-30T21:07:34Z"
 },
 {
 "id": "6dab0c7f37680e5e",
