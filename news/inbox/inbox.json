@@ -1,5 +1,25 @@
 [
 {
+"id": "5d0e6ec1a946e5d9",
+"title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
+"link": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
+"published": "2026-12-30T11:55:26Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T12:07:14Z"
+},
+{
+"id": "de5dbf4723f8de37",
+"title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+"link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-30T11:44:23Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T12:07:14Z"
+},
+{
 "id": "db3c7c35f62f8413",
 "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
 "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
@@ -2528,6 +2548,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-23T12:07:14Z"
+},
+{
+"id": "363b895fcfa68755",
+"title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+"link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+"published": "2026-12-23T10:43:50Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T12:07:14Z"
 },
 {
 "id": "b431ea497743c593",
