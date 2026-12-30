@@ -1,5 +1,15 @@
 [
 {
+"id": "7029620ae29f3dc0",
+"title": "US agencies name cryptographic algorithms at risk from AI advances",
+"link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-30T23:26:58Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T23:37:17Z"
+},
+{
 "id": "ad82058a6e147020",
 "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
 "link": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
@@ -2580,16 +2590,6 @@
 "first_seen": "2026-12-24T00:37:14Z"
 },
 {
-"id": "e7575ac24ee5395c",
-"title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
-"link": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
-"published": "2026-12-23T23:31:02Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-23T23:37:14Z"
-},
-{
 "id": "aff64766e03b9fcc",
 "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
 "link": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
@@ -2598,16 +2598,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-24T00:37:14Z"
-},
-{
-"id": "c7897d901f17db07",
-"title": "Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
-"link": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
-"published": "2026-12-23T22:15:30Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-23T23:37:14Z"
 },
 {
 "id": "197e66809f3118f1",
@@ -3140,6 +3130,26 @@
 "first_seen": "2026-12-24T17:07:15Z"
 },
 {
+"id": "cfbf1b07928c0ef9",
+"title": "Zebra 8.0.1",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1",
+"published": "2026-12-16T20:55:03Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-30T23:37:17Z"
+},
+{
+"id": "1bf37e1e70ab0666",
+"title": "zebra-network-v21.0.1",
+"link": "https://github.com/ZcashFoundation/zebra/releases/tag/zebra-network-v21.0.1",
+"published": "2026-12-16T20:41:24Z",
+"source": "Zebra releases",
+"desk": "ZEC",
+"kind": "protocol",
+"first_seen": "2026-12-30T23:37:17Z"
+},
+{
 "id": "bdb8f2e26fb2bec3",
 "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
 "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
@@ -3520,6 +3530,16 @@
 "first_seen": "2026-12-24T03:37:12Z"
 },
 {
+"id": "c7e293a85e523b2a",
+"title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
+"link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
+"published": "2026-11-25T12:25:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-30T23:37:17Z"
+},
+{
 "id": "04af64fc022b2902",
 "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
 "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
@@ -3798,6 +3818,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-25T06:37:12Z"
+},
+{
+"id": "2b7b524d13f1a180",
+"title": "Bowman, The U.S. Economy and Considerations for Monetary Policy",
+"link": "https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm",
+"published": "2026-11-10T20:30:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2026-12-30T23:37:17Z"
 },
 {
 "id": "26d3012260db32ae",
