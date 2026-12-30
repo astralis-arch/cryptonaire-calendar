@@ -1,5 +1,35 @@
 [
 {
+"id": "b17952f78a2c4e89",
+"title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
+"link": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
+"published": "2026-12-30T06:01:00Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T06:07:14Z"
+},
+{
+"id": "76e0b5dbaea3c31c",
+"title": "Here's how bitcoin and XRP bear markets keep getting deeper",
+"link": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
+"published": "2026-12-30T05:47:16Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T06:07:14Z"
+},
+{
+"id": "19ed1d0fe42fd260",
+"title": "Zcash Côte d’Ivoire – Community Development Proposal 2027",
+"link": "https://forum.zcashcommunity.com/t/zcash-cote-d-ivoire-community-development-proposal-2027/60649",
+"published": "2026-12-30T05:39:57Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-30T06:07:14Z"
+},
+{
 "id": "7f21128e0d32f753",
 "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
 "link": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
@@ -2728,16 +2758,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-23T06:07:14Z"
-},
-{
-"id": "bb5db466255a08c9",
-"title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
-"link": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
-"published": "2026-12-23T05:21:39Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-23T05:37:15Z"
 },
 {
 "id": "1f67bca651cf9f4e",
