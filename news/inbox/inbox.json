@@ -1,5 +1,45 @@
 [
 {
+"id": "c5881c9c45b231a8",
+"title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+"link": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
+"published": "2026-12-30T19:32:04Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T19:37:26Z"
+},
+{
+"id": "c93123851e824f4a",
+"title": "Zallet finds a new home at Shielded Labs",
+"link": "https://forum.zcashcommunity.com/t/zallet-finds-a-new-home-at-shielded-labs/60690",
+"published": "2026-12-30T19:17:23Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-30T19:37:26Z"
+},
+{
+"id": "fb132b7dece094fd",
+"title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
+"link": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+"published": "2026-12-30T19:13:50Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T19:37:26Z"
+},
+{
+"id": "427434f035d1c2fd",
+"title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+"link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-30T19:09:45Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T19:37:26Z"
+},
+{
 "id": "8655541140e0dc0e",
 "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
 "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
@@ -2508,26 +2548,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-23T20:07:14Z"
-},
-{
-"id": "2530888ac5319e20",
-"title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
-"link": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
-"published": "2026-12-23T19:31:02Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-23T19:37:17Z"
-},
-{
-"id": "5d7b74da1a76258e",
-"title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-"link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-23T19:00:13Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-23T19:37:17Z"
 },
 {
 "id": "6dab0c7f37680e5e",
