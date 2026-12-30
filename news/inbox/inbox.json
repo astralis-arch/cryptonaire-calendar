@@ -1,5 +1,45 @@
 [
 {
+"id": "72751f40504c1f18",
+"title": "What my first months in Zcash taught me",
+"link": "https://forum.zcashcommunity.com/t/what-my-first-months-in-zcash-taught-me/60668",
+"published": "2026-12-30T16:34:10Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-30T16:37:15Z"
+},
+{
+"id": "33f28d0239264b90",
+"title": "Grant Application - Romanian Financial Privacy Academy: a free Zcash course",
+"link": "https://forum.zcashcommunity.com/t/grant-application-romanian-financial-privacy-academy-a-free-zcash-course/60667",
+"published": "2026-12-30T16:22:43Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-30T16:37:15Z"
+},
+{
+"id": "955acdd80104adbc",
+"title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+"link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-30T16:21:32Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T16:37:15Z"
+},
+{
+"id": "0828268b93e70dcc",
+"title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
+"link": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
+"published": "2026-12-30T16:16:26Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-30T16:37:15Z"
+},
+{
 "id": "c3dc341a3a97f32f",
 "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
 "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -2518,36 +2558,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-23T17:07:14Z"
-},
-{
-"id": "6ec268c08973f0f4",
-"title": "China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs",
-"link": "https://bitcoinmagazine.com/news/china-proposes-wider-crypto-mining",
-"published": "2026-12-23T16:00:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-23T16:07:32Z"
-},
-{
-"id": "fc1dc782a1e98db5",
-"title": "Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat",
-"link": "https://bitcoinmagazine.com/news/lyn-alden-and-nic-carter-discuss-bitcoin",
-"published": "2026-12-23T15:59:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-23T16:07:32Z"
-},
-{
-"id": "97f67dee4d141540",
-"title": "Zelenskyy Signs Ukraine Crypto Legalization Law, With Changes Agreed With the IMF Due by March 2027",
-"link": "https://bitcoinmagazine.com/news/zelenskyy-signs-ukraine-crypto-legalize",
-"published": "2026-12-23T15:38:56Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-23T16:07:32Z"
 },
 {
 "id": "9a48867c9b578ed0",
