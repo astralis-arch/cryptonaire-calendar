@@ -1,5 +1,35 @@
 [
 {
+"id": "40a79aeff81fa974",
+"title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+"link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-30T10:25:56Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T10:37:22Z"
+},
+{
+"id": "0a16b6fa7ae11493",
+"title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
+"link": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
+"published": "2026-12-30T10:15:47Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T10:37:22Z"
+},
+{
+"id": "4f9d2ae2444f502d",
+"title": "Venice’s AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks",
+"link": "https://www.coindesk.com/markets/2026/12/30/venice-s-ai-token-vvv-extends-december-gains-to-nearly-60-as-ai-sales-fund-buybacks",
+"published": "2026-12-30T10:14:59Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T10:37:22Z"
+},
+{
 "id": "07f18e62cb1d956b",
 "title": "Bittensor stops producing blocks amid suspected crypto exploit",
 "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -2518,16 +2548,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-23T11:07:15Z"
-},
-{
-"id": "d7233380a021c971",
-"title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
-"link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-23T09:38:14Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-23T10:07:13Z"
 },
 {
 "id": "b431ea497743c593",
