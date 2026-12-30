@@ -1,5 +1,15 @@
 [
 {
+"id": "836714e514954ee3",
+"title": "South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks",
+"link": "https://bitcoinmagazine.com/news/south-koreas-fair-commission-naver-dunamu",
+"published": "2026-12-30T14:25:00Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-30T14:37:24Z"
+},
+{
 "id": "0c5ca4ac92ea93f6",
 "title": "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom",
 "link": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
@@ -2490,24 +2500,24 @@
 "first_seen": "2026-12-23T15:07:13Z"
 },
 {
-"id": "9a48867c9b578ed0",
-"title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
-"link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
-"published": "2026-12-23T14:34:13Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-23T14:37:13Z"
-},
-{
-"id": "b30831bb54ce60a1",
-"title": "Retroactive Grant Application - Security findings in Zcash Lightwalletd, zebra and zaino-pc wallet",
-"link": "https://forum.zcashcommunity.com/t/retroactive-grant-application-security-findings-in-zcash-lightwalletd-zebra-and-zaino-pc-wallet/60470",
-"published": "2026-12-23T13:46:50Z",
+"id": "06b8c398a142e55f",
+"title": "PSA: Use 2FA 🔒 for your forum account",
+"link": "https://forum.zcashcommunity.com/t/psa-use-2fa-for-your-forum-account/60467",
+"published": "2026-12-23T13:35:43Z",
 "source": "Zcash Community Forum",
 "desk": "ZEC",
 "kind": "community",
-"first_seen": "2026-12-23T14:07:21Z"
+"first_seen": "2026-12-30T14:37:24Z"
+},
+{
+"id": "4f743fc3ef83b564",
+"title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+"link": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+"published": "2026-12-23T13:16:26Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T14:37:24Z"
 },
 {
 "id": "229df4abb91d41de",
