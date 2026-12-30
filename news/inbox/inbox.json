@@ -1,5 +1,25 @@
 [
 {
+"id": "0c5ca4ac92ea93f6",
+"title": "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom",
+"link": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
+"published": "2026-12-30T13:57:01Z",
+"source": "Bitcoin Magazine",
+"desk": "BTC",
+"kind": "news",
+"first_seen": "2026-12-30T14:07:15Z"
+},
+{
+"id": "13dabf82b7e360d1",
+"title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+"link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-30T13:48:57Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T14:07:15Z"
+},
+{
 "id": "2fc1a0db541e0110",
 "title": "Grant Application - lwp-conformance: shared error tests for light wallet servers",
 "link": "https://forum.zcashcommunity.com/t/grant-application-lwp-conformance-shared-error-tests-for-light-wallet-servers/60662",
@@ -2488,26 +2508,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-23T14:07:21Z"
-},
-{
-"id": "06b8c398a142e55f",
-"title": "PSA: Use 2FA 🔒 for your forum account",
-"link": "https://forum.zcashcommunity.com/t/psa-use-2fa-for-your-forum-account/60467",
-"published": "2026-12-23T13:35:43Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-23T13:37:15Z"
-},
-{
-"id": "4f743fc3ef83b564",
-"title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
-"link": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
-"published": "2026-12-23T13:16:26Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-23T13:37:15Z"
 },
 {
 "id": "229df4abb91d41de",
