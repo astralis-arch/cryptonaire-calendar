@@ -1,5 +1,25 @@
 [
 {
+"id": "7f21128e0d32f753",
+"title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+"link": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+"published": "2026-12-30T05:04:37Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T05:07:25Z"
+},
+{
+"id": "939e8792e79639ac",
+"title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+"link": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+"published": "2026-12-30T04:50:01Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T05:07:25Z"
+},
+{
 "id": "7b0614c358462dd1",
 "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
 "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -2718,26 +2738,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-23T05:37:15Z"
-},
-{
-"id": "44eb71ab9ba5cc09",
-"title": "Zcash ($ZEC) Is Surging Today! What’s Driving This Rally?",
-"link": "https://forum.zcashcommunity.com/t/zcash-zec-is-surging-today-what-s-driving-this-rally/60423",
-"published": "2026-12-23T04:29:42Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-23T04:37:15Z"
-},
-{
-"id": "eafc264ce1e8e714",
-"title": "Governments take services offline as AI hackers threaten Christmas",
-"link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-23T04:07:23Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-23T04:37:15Z"
 },
 {
 "id": "1f67bca651cf9f4e",
