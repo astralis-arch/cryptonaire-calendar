@@ -1,5 +1,15 @@
 [
 {
+"id": "f6799b0944574ccf",
+"title": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
+"link": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps",
+"published": "2026-12-30T09:18:02Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T09:37:15Z"
+},
+{
 "id": "6c6fe3f7267af893",
 "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
 "link": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
@@ -2508,16 +2518,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-23T10:07:13Z"
-},
-{
-"id": "dbbeaf8e15f02a3b",
-"title": "New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin",
-"link": "https://bitcoinmagazine.com/culture/illinois-bitcoin-tax-vagabond",
-"published": "2026-12-23T09:32:00Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-23T09:37:14Z"
 },
 {
 "id": "b431ea497743c593",
