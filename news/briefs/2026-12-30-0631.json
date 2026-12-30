@@ -1,0 +1,217 @@
+{
+ "generated": "2026-12-30T06:31:00Z",
+ "mood": "mixed",
+ "briefing": {
+  "developments": [
+   "ZEC rose to about $938 on Kraken early on Wednesday, up about 8% since midnight UTC and roughly 9% above Tuesday evening's level, extending a second day of gains.",
+   "Bitcoin dipped to $47,627 in the Asia session, then bounced to about $48,700 shortly before 06:00 UK, after CoinDesk reported it had slipped under $48,000 alongside gold as Cuba fears lifted bond yields.",
+   "Coinbase confirmed an estimated $87.5 million loss of corporate cash from a Christmas Day exploit of its Solana deposit checks, Cointelegraph reported."
+  ],
+  "changed": "Overnight was mostly a story of ZEC strength: it added about $80 since the evening edition while Bitcoin finished roughly where it started after a dip and a bounce. US spot Bitcoin ETFs appear to have ended a three-day inflow run with a small outflow on Tuesday. Mood stays mixed ahead of tonight's FOMC minutes.",
+  "question": "Will tonight's FOMC minutes confirm the Fed expects more rate rises in 2027, keeping the 10-year yield above 5%?",
+  "watch": "FOMC minutes today, Wednesday 30 December, at 19:00 UK."
+ },
+ "lead": {
+  "headline": "ZEC jumps 8% overnight as Bitcoin dips and recovers near $48,700",
+  "standfirst": "Zcash extended a second day of gains in the Asia session while Bitcoin shook off a slide below $48,000, ahead of the Federal Reserve's December minutes tonight.",
+  "body": [
+   "Zcash rose to about $938 on Kraken early on Wednesday, up about 8% from its midnight UTC open of $865 and touching $943, according to exchange data. CoinDesk had reported late on Tuesday that ZEC was up nearly 7% at about $874, bucking a broader slide; no single cause for the move was reported.",
+   "Bitcoin traded at about $48,700 shortly before 06:00 UK. It fell as low as $47,627 in the Asia session before a sharp bounce around 05:00 UK, Kraken data showed. CoinDesk reported that Bitcoin and gold had slipped as fears that a US strike on Cuba could become a prolonged conflict pushed US 10-year yields just above 5%, making non-yielding assets less attractive.",
+   "Coinbase confirmed an estimated $87.5 million loss from a Christmas Day exploit, in which an attacker made 298 fraudulent deposits across 54 accounts by abusing a flaw in its Solana deposit checks, Cointelegraph reported. The exchange described the loss as corporate cash, about 1% of its cash at the end of the third quarter.",
+   "US spot Bitcoin ETFs took in $147.8 million on Monday, a third straight day of inflows according to Farside, but SoSoValue data showed a small net outflow of about $12.6 million on Tuesday.",
+   "Attention now turns to the minutes of the Fed's December meeting, due at 19:00 UK, after the central bank raised rates and signalled more increases in 2027, CoinDesk reported."
+  ]
+ },
+ "headline": "ZEC jumped about 8% overnight to near $938 while Bitcoin dipped below $48,000 and bounced back to about $48,700. Coinbase confirmed an $87.5 million exploit loss, and the Fed's minutes land at 19:00 UK tonight.",
+ "spoken": "Cryptonaire Post, morning edition. Zcash had a strong night, rising about eight per cent to around nine hundred and thirty eight dollars, its second day of gains. Bitcoin dipped below forty eight thousand dollars in the Asia session as bond yields stayed above five per cent on Cuba fears, then bounced back to about forty eight thousand seven hundred. Coinbase confirmed it lost about eighty seven and a half million dollars of its own cash in a Christmas Day exploit. Bitcoin funds saw a small outflow on Tuesday after three days of inflows. Tonight at seven o'clock UK time, the Federal Reserve publishes minutes from its December rate rise. Information only, not advice.",
+ "stories": [
+  {
+   "section": "ZEC",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-30",
+   "status": "Developing",
+   "title": "ZEC climbs about 8% overnight to near $938",
+   "why": "ZEC was about $938 on Kraken at 06:30 UK, up from a $865 midnight UTC open and about $859 at Tuesday's evening edition, with a high of $943. CoinDesk reported a near 7% gain late on Tuesday as most large tokens fell, so the overnight move adds a second leg to that rally.",
+   "caveat": "No outlet has reported a specific cause for the overnight move.",
+   "note": {
+    "horizon": "intraday",
+    "read": "ZEC keeps decoupling from Bitcoin, in line with its strong December run and the post-quantum upgrade story.",
+    "alt": "A thin holiday market can exaggerate moves in a smaller coin, and leveraged short covering can drive a jump that fades.",
+    "change": "A quick fall back below about $870 would suggest a holiday squeeze rather than fresh demand."
+   },
+   "sources": [
+    {
+     "name": "Kraken",
+     "url": "https://www.kraken.com/prices/zcash"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"
+    }
+   ]
+  },
+  {
+   "section": "BTC",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-30",
+   "status": "Developing",
+   "title": "Bitcoin dips to $47,627 in Asia, then bounces to about $48,700",
+   "why": "Bitcoin slid below $48,000 with gold as Cuba fears kept the US 10-year yield above 5%, CoinDesk reported. Kraken data show a low of $47,627 around 04:00 UK and a jump to about $48,700 by 06:00, leaving it roughly $700 above the evening edition.",
+   "note": {
+    "horizon": "intraday",
+    "read": "Bitcoin is holding a narrow $47,600 to $49,000 range while yields and the Fed decide direction.",
+    "alt": "The early bounce may be thin holiday trading that reverses once Europe and the US open.",
+    "change": "A break below Tuesday's $47,600 low, or a move above $49,000 after the minutes, would end the range."
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"
+    },
+    {
+     "name": "Kraken",
+     "url": "https://www.kraken.com/prices/bitcoin"
+    }
+   ]
+  },
+  {
+   "section": "Macro",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-30",
+   "status": "Developing",
+   "title": "Fed minutes tonight with yields just above 5%",
+   "why": "The minutes of the Fed's December meeting, when it raised rates and signalled more increases in 2027, are due at 19:00 UK. US 10-year yields sat just above 5% and gold held near $3,550 an ounce after a near 3% two-day drop, CoinDesk reported.",
+   "note": {
+    "horizon": "swing",
+    "read": "Minutes that sound keen on further rises would add to pressure on yields and Bitcoin.",
+    "alt": "Markets may already price more hikes, so a hawkish read could change little.",
+    "change": "Signs of division over further rises would weaken the higher-for-longer case."
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"
+    }
+   ]
+  },
+  {
+   "section": "BTC",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-30",
+   "status": "New",
+   "title": "Coinbase confirms $87.5 million loss from Christmas Day exploit",
+   "why": "An attacker made 298 fraudulent deposits across 54 accounts by exploiting a flaw in how Coinbase verified Solana deposits; Coinbase blocked a further $16.2 million and reversed about $11 million, Cointelegraph reported. The loss is corporate cash, about 1% of its cash at the end of September; the report did not mention customer funds.",
+   "sources": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss"
+    }
+   ]
+  },
+  {
+   "section": "ETFs",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-29",
+   "status": "New",
+   "title": "Bitcoin ETFs end three-day inflow run with small outflow",
+   "why": "US spot Bitcoin ETFs took in $147.8 million on Monday, the third straight day of inflows, per Farside. Tuesday showed a net outflow of about $12.6 million, with IBIT out $14.1 million and FBTC in $13.5 million, according to SoSoValue data. December remains about $1.55 billion net negative.",
+   "caveat": "Tuesday's figure comes from SoSoValue via a news aggregator; Farside's final figure may differ.",
+   "sources": [
+    {
+     "name": "CoinInsider (Farside data)",
+     "url": "https://www.coininsider.org/news/bitcoin-etfs-three-session-inflows-december-outflows/"
+    },
+    {
+     "name": "KuCoin News (SoSoValue data)",
+     "url": "https://www.kucoin.com/news/flash/bitcoin-spot-etfs-see-12-6m-net-outflow-on-dec-29-blackrock-s-ibit-leads-with-14-1m-outflow"
+    }
+   ]
+  },
+  {
+   "section": "ETFs",
+   "impact": "🟢",
+   "confidence": "High",
+   "date": "2026-12-30",
+   "status": "New",
+   "title": "21Shares to close nine US crypto ETFs in January",
+   "why": "21Shares will close its Ether staking, Solana staking and Dogecoin ETFs on 28 January, bringing its January closures to nine after a routine review, Cointelegraph and CoinDesk reported. Teucrium is also closing a small spot Bitcoin and carbon credit fund. Big spot Bitcoin ETFs are unaffected.",
+   "sources": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup"
+    }
+   ]
+  },
+  {
+   "section": "BTC",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-29",
+   "status": "New",
+   "title": "Strategy adds 2,500 BTC, but holdings per share fall 5%",
+   "why": "Strategy put $116.2 million into 2,500 BTC over the four weeks to 27 December, roughly $46,500 each, Cointelegraph reported. Most of the $1.61 billion raised from share sales went to buying back preferred stock, and Bitcoin per share fell 5% as the share count grew.",
+   "sources": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5"
+    }
+   ]
+  }
+ ],
+ "investigating": [
+  "What drove ZEC's overnight jump? Exchange funding rates, open interest or a sourced news report would answer it.",
+  "Did Farside confirm Tuesday's small Bitcoin ETF outflow? Its daily table, due later today, would answer it.",
+  "Will the CFTC win a stay of the ruling against single-stock perpetuals before its seven-day deadline? A Second Circuit order would answer it."
+ ],
+ "corrections": [],
+ "ahead": [
+  {
+   "when": "Wed 30 Dec 19:00 UK",
+   "impact": "🟠",
+   "what": "FOMC minutes (December meeting)"
+  },
+  {
+   "when": "Fri 1 Jan",
+   "impact": "🟢",
+   "what": "US and UK markets closed"
+  },
+  {
+   "when": "Sun 3 Jan",
+   "impact": "🟢",
+   "what": "New US Congress sworn in (CLARITY Act resets)"
+  },
+  {
+   "when": "Tue 5 Jan 23:55 UK",
+   "impact": "🟢",
+   "what": "Zcash Sapling withdrawal pause polls close"
+  },
+  {
+   "when": "Thu 7 Jan",
+   "impact": "🟢",
+   "what": "Ethereum upgrade pausing attester slashing"
+  },
+  {
+   "when": "Fri 8 Jan 13:30 UK",
+   "impact": "🟠",
+   "what": "US jobs report (December)"
+  },
+  {
+   "when": "Wed 13 Jan 13:30 UK",
+   "impact": "🔴",
+   "what": "US CPI (December)"
+  }
+ ]
+}
