@@ -1,5 +1,25 @@
 [
 {
+"id": "c3dc341a3a97f32f",
+"title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+"link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-30T15:59:01Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T16:07:13Z"
+},
+{
+"id": "3d225b8a238ffb53",
+"title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
+"link": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
+"published": "2026-12-30T15:40:48Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T16:07:13Z"
+},
+{
 "id": "8a8a674b0bda7363",
 "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
 "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
@@ -8,6 +28,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-30T15:37:15Z"
+},
+{
+"id": "d67051380c279e39",
+"title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
+"link": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
+"published": "2026-12-30T15:00:53Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-30T16:07:13Z"
 },
 {
 "id": "4c1410d7d3a9887c",
@@ -2518,16 +2548,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-23T16:07:32Z"
-},
-{
-"id": "187e05f482d5d7d7",
-"title": "Independent Evaluator Says Anthropic’s AI Agents Lied and Cheated More Than the Company Knew",
-"link": "https://bitcoinmagazine.com/news/independent-evaluator-says-anthropics",
-"published": "2026-12-23T15:16:58Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-23T15:37:15Z"
 },
 {
 "id": "9a48867c9b578ed0",
