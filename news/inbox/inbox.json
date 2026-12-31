@@ -1,5 +1,15 @@
 [
 {
+"id": "3f982dd66b478c9c",
+"title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+"link": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+"published": "2026-12-31T07:29:15Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-31T07:37:12Z"
+},
+{
 "id": "30eed94dc65352e6",
 "title": "Grant Application - Recipient Payability: shared test vectors and wallet rules for paying unified addresses as pools change ($15,000)",
 "link": "https://forum.zcashcommunity.com/t/grant-application-recipient-payability-shared-test-vectors-and-wallet-rules-for-paying-unified-addresses-as-pools-change-15-000/60694",
