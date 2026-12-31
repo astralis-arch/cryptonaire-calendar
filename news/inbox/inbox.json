@@ -1,5 +1,15 @@
 [
 {
+"id": "80848d84ac88bbaf",
+"title": "CampuZ Platform 2027",
+"link": "https://forum.zcashcommunity.com/t/campuz-platform-2027/60707",
+"published": "2026-12-31T18:31:19Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-31T18:37:12Z"
+},
+{
 "id": "5e5e60ae2d1d3ccd",
 "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
 "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
@@ -8,6 +18,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-31T18:07:10Z"
+},
+{
+"id": "9082671e4bb6b606",
+"title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+"link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-31T18:00:00Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-31T18:37:12Z"
 },
 {
 "id": "ffe05d4cdcdb6086",
@@ -2588,36 +2608,6 @@
 "desk": "BTC",
 "kind": "news",
 "first_seen": "2026-12-24T20:37:13Z"
-},
-{
-"id": "adb48437ac8c3a03",
-"title": "The Best AI Large Language Models of 2026",
-"link": "https://decrypt.co/385403/best-ai-large-language-models-2026",
-"published": "2026-12-24T18:01:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-24T18:07:13Z"
-},
-{
-"id": "41f4b1d08989793c",
-"title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-"link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-24T18:00:00Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-24T18:07:13Z"
-},
-{
-"id": "c3b6e33ba2cedc43",
-"title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-"link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-24T17:31:54Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-24T18:07:13Z"
 },
 {
 "id": "3f246ddc0aebd390",
