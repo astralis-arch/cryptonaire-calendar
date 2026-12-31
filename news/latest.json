@@ -1,54 +1,76 @@
 {
- "generated": "2026-12-31T06:31:00Z",
- "mood": "risk-on",
+ "generated": "2026-12-31T16:31:00Z",
+ "mood": "risk-off",
  "briefing": {
   "developments": [
-   "Bitcoin broke above $51,000 overnight, peaking near $51,670 on Kraken, as about $350 million of short bets were forced shut, Cointelegraph reported citing CoinGlass.",
-   "ZEC crossed $1,000 for the first time in this run, trading about $1,038 on Kraken, while DASH jumped more than 20%, CoinDesk reported.",
-   "Bitcoin developers revised the Waystone quantum-security proposal so it now allows today's signatures on their own, bringing it close to the rival Hashstone plan, CoinDesk reported."
+   "A sharp US bond sell-off pushed the 10-year Treasury yield up 14 basis points to 5.20%, its highest since mid-October, after President Trump signed a 15% tariff on refined copper and reportedly weighed new strikes on Iran, CoinDesk reported.",
+   "Bitcoin gave back its overnight squeeze, falling from about $51,150 at the morning edition to about $49,300 on Kraken at 16:30 UK, down about 3.6%.",
+   "ZEC briefly hit about $1,077 on Kraken before easing to about $1,013, still above $1,000 and outperforming Bitcoin in the window."
   ],
-  "changed": "The picture flipped overnight. The evening edition had Bitcoin near $48,800 shrugging off hawkish Fed minutes; by morning it was about $51,150, up about 5% in the window, on a short squeeze in thin year-end trading. ZEC went from $953 to about $1,038. The macro backdrop has not improved: the dollar index topped 107 and the 10-year yield stayed above 5%. Mood moves from mixed to risk-on for crypto.",
-  "question": "Is the move above $51,000 real demand or mostly a short squeeze that fades once forced buying is done, in very thin New Year trading?",
-  "watch": "Whether Bitcoin holds above $51,000 through the US session from 14:30 UK; US and UK markets are closed tomorrow, New Year's Day."
+  "changed": "The morning's risk-on read did not survive the US open. Bitcoin lost the $51,000 level and slipped below $50,000 as yields jumped, oil rose nearly 7% and the Nasdaq fell 1.3%. The question this morning was whether the squeeze would hold; so far it has not. ZEC held up better. Mood moves from risk-on to risk-off.",
+  "question": "Does a 10-year yield above 5.2% and an oil spike on Iran fears keep pressure on Bitcoin over a long holiday weekend with US and UK markets shut tomorrow?",
+  "watch": "The US close at 21:00 UK and whether Bitcoin holds the $48,000 to $49,000 area; tomorrow, New Year's Day, US and UK markets are closed."
  },
  "lead": {
-  "headline": "Short squeeze lifts Bitcoin above $51,000 as ZEC tops $1,000",
-  "standfirst": "Bitcoin rose about 5% overnight to its highest level in this run, forcing out short sellers, while ZEC broke through $1,000 in thin year-end trading.",
+  "headline": "Bond rout on copper tariff and Iran fears drags Bitcoin below $50,000",
+  "standfirst": "A New Year's Eve sell-off in US Treasuries sent the 10-year yield to 5.20%, and Bitcoin surrendered the short-squeeze gains that had carried it above $51,000 overnight.",
   "body": [
-   "Bitcoin climbed above $51,000 in Asian hours on Thursday, peaking at about $51,670 on Kraken before settling near $51,150 at 06:30 UK. That compared with about $48,800 at the US close on Wednesday.",
-   "Nearly $350 million of bets against Bitcoin were liquidated as the price rose, out of $424.8 million in total crypto liquidations over 24 hours, Cointelegraph reported, citing CoinGlass data. Shorts made up 82.4% of the total. Glassnode had flagged $51,000 as key resistance.",
-   "The rally came despite a hawkish backdrop. Minutes released on Wednesday showed nearly all Federal Reserve officials expected further rate rises, the dollar index topped 107, its highest since March 2025, and the 10-year Treasury yield stayed above 5%, CoinDesk reported.",
-   "Cointelegraph also linked the move to progress on Bitcoin's quantum-security debate. Developers revised the Waystone proposal to allow standalone use of Bitcoin's current signature scheme, which CoinDesk said brings it close to the rival Hashstone plan. It has no activation date.",
-   "Privacy coins led the altcoin market. ZEC rose about 2% further to trade near $1,000 after a 12% gain on Wednesday, CoinDesk reported, and was about $1,038 on Kraken at 06:30 UK. DASH jumped more than 20% to $36, while Monero was flat.",
-   "US markets trade on New Year's Eve and close on Friday for New Year's Day, which tends to leave trading thin."
+   "Bitcoin fell back below $50,000 on Thursday afternoon, trading about $49,300 on Kraken at 16:30 UK, down about 3.6% since the morning edition, as a sell-off in US government bonds hit risk assets.",
+   "The 10-year Treasury yield rose 14 basis points to 5.20%, its highest since mid-October, and the two-year yield rose 12 basis points to 4.96%, CoinDesk reported. The move followed President Donald Trump signing a 15% tariff on refined copper imports, effective on 1 January and rising to 30% in 2028, and reports that he had met top officials about resuming major military strikes on Iran.",
+   "Copper jumped as much as nearly 20% and oil rose nearly 7%, according to CoinDesk. The Nasdaq fell 1.3% and the S&P 500 fell 1%, with only energy and materials stocks higher.",
+   "The drop reversed most of an overnight rally in which about $350 million of Bitcoin short bets were forced shut, according to CoinGlass data cited by Cointelegraph. Kraken showed a session high near $51,670.",
+   "ZEC was steadier, at about $1,013 on Kraken after touching about $1,077. US spot Bitcoin ETFs took in a net $53 million on Wednesday, led by Fidelity's FBTC, while BlackRock's IBIT saw an $8.7 million outflow, Cointelegraph reported.",
+   "US and UK markets close for New Year's Day on Friday, leaving crypto to trade through thin holiday liquidity. The next major scheduled data are the US jobs report on 8 January and US CPI on 13 January."
   ]
  },
- "headline": "Bitcoin broke above $51,000 overnight on a short squeeze, with about $350 million of short bets wiped out. ZEC crossed $1,000 as privacy coins led, despite a dollar at its strongest since March 2025.",
- "spoken": "Cryptonaire Post, morning edition. Bitcoin jumped overnight, topping fifty-one thousand dollars and trading about fifty-one thousand one hundred and fifty at six thirty UK time, up about five per cent since last night. Around three hundred and fifty million dollars of short bets were forced shut. Zcash crossed one thousand dollars, now about one thousand and thirty-eight, with Dash up more than twenty per cent. Bitcoin developers also moved closer to agreeing a quantum security upgrade. The backdrop is still hawkish, with the dollar at its strongest since March last year. US and UK markets are closed tomorrow. Information only, not advice.",
+ "headline": "A US bond sell-off on a new copper tariff and Iran strike fears pushed the 10-year yield to 5.20% and dragged Bitcoin back below $50,000. ZEC held above $1,000.",
+ "spoken": "Cryptonaire Post, afternoon edition. Bitcoin has given back its overnight jump and is around forty-nine thousand three hundred dollars, down nearly four per cent since this morning. A sharp sell-off in US government bonds pushed the ten-year yield up to five point two per cent, after President Trump signed a copper tariff and reportedly weighed fresh strikes on Iran. Oil rose nearly seven per cent and the Nasdaq fell more than one per cent. Zcash held up better, around one thousand and thirteen dollars. Watch the US close at nine tonight; US and UK markets are shut tomorrow for New Year's Day. Information only, not advice.",
  "stories": [
+  {
+   "section": "Macro",
+   "impact": "🔴",
+   "confidence": "Medium",
+   "date": "2026-12-31",
+   "status": "Outlook changed",
+   "title": "10-year Treasury yield jumps to 5.20% on copper tariff and Iran fears",
+   "why": "The 10-year yield rose 14 basis points to 5.20%, its highest since mid-October, and the two-year rose 12 basis points to 4.96%, CoinDesk reported. Trump signed a 15% tariff on refined copper from 1 January, rising to 30% in 2028, and reportedly met officials about resuming strikes on Iran; oil rose nearly 7%, the Nasdaq fell 1.3%. This turns this morning's strong-dollar, high-yield backdrop into an active headwind.",
+   "caveat": "The Iran meeting rests on unnamed reports cited by CoinDesk; no strike has been announced.",
+   "note": {
+    "horizon": "swing",
+    "read": "Rising long-term yields on inflation worries (tariffs, oil) are the macro force that has weighed on Bitcoin all year; today's jump repeats that pattern.",
+    "alt": "Year-end positioning and thin holiday liquidity may have exaggerated the bond move, which could partly reverse next week.",
+    "change": "A pull-back in the 10-year below 5% or de-escalation on Iran would weaken this read."
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes"
+    }
+   ]
+  },
   {
    "section": "BTC",
    "impact": "🔴",
    "confidence": "High",
    "date": "2026-12-31",
    "status": "Outlook changed",
-   "title": "Bitcoin tops $51,000 as $350 million of shorts are liquidated",
-   "why": "Bitcoin rose from about $48,800 at the evening edition to a peak near $51,670 on Kraken and about $51,150 at 06:30 UK. Cointelegraph, citing CoinGlass, said nearly $350 million of BTC shorts were liquidated and 82.4% of $424.8 million in total liquidations were shorts; CoinDesk said BTC was up 6% over 24 hours. This changes the evening read that Bitcoin was merely holding up against the Fed minutes.",
-   "caveat": "CoinDesk's article body showed a stale $45,339 price beside a $51,158 ticker; the Kraken price confirms the higher figure.",
+   "title": "Bitcoin gives back the squeeze and slips below $50,000",
+   "why": "Bitcoin fell from about $51,150 at the morning edition to about $49,300 on Kraken at 16:30 UK, after a session high near $51,670. CoinDesk said it retreated to about $49,500 as bonds sold off. The overnight rally was driven by about $350 million of short liquidations, per CoinGlass via Cointelegraph, and has now largely unwound.",
+   "caveat": "CoinDesk's page showed conflicting BTC quotes; Kraken is used here.",
    "note": {
     "horizon": "intraday",
-    "read": "A forced-buying move: heavy short liquidations through a level Glassnode flagged as resistance, in thin holiday trading.",
-    "alt": "Genuine demand returning on quantum-debate progress and year-end positioning, with the squeeze only accelerating it.",
-    "change": "Holding above $51,000 through the US session and New Year with liquidations fading would point to real demand; a quick slide back under $50,000 would suggest a squeeze that has run its course."
+    "read": "This morning's open question, squeeze or real demand, is leaning towards squeeze: once forced buying ended, macro selling took over.",
+    "alt": "A dip after a 5% overnight jump in thin trade is ordinary; the level is still well above the early-December low near $40,800.",
+    "change": "A recovery above $51,000 despite higher yields would point to genuine demand."
    },
    "sources": [
     {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated"
+     "name": "Kraken",
+     "url": "https://www.kraken.com/prices/bitcoin"
     },
     {
      "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
+     "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes"
     }
    ]
   },
@@ -58,121 +80,89 @@
    "confidence": "High",
    "date": "2026-12-31",
    "status": "Developing",
-   "title": "ZEC crosses $1,000 as privacy coins lead",
-   "why": "ZEC was about $1,038 on Kraken at 06:30 UK, up from $953 at the evening edition, with an overnight high of about $1,050. CoinDesk said it added 2% after Wednesday's 12% jump, while DASH rose more than 20% to $36 and Monero was flat. New evidence: the rally extended through a round number in Asian hours.",
+   "title": "ZEC touches $1,077, holds above $1,000 as Bitcoin falls",
+   "why": "ZEC reached about $1,077 on Kraken today and was about $1,013 at 16:30 UK, down about 2% since the morning edition against Bitcoin's 3.6% fall. New evidence: the privacy-coin strength has so far survived the macro sell-off.",
    "note": {
     "horizon": "swing",
-    "read": "Continuation of the ETF-inflow-driven run reported in the last two editions, helped by the broader crypto squeeze.",
-    "alt": "A sector rotation into privacy coins (DASH's jump) that can reverse as fast as it came in thin markets.",
-    "change": "Fresh Grayscale Zcash ETF flow data for Wednesday; outflows alongside a price stall would weaken the read."
+    "read": "ZEC is trading on its own privacy narrative rather than following Bitcoin.",
+    "alt": "Thin holiday liquidity can make moves in smaller coins look stronger than demand warrants.",
+    "change": "A drop back below $1,000 alongside Bitcoin would suggest the decoupling is fading."
    },
    "sources": [
     {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
+     "name": "Kraken",
+     "url": "https://www.kraken.com/prices/zcash"
     }
    ]
   },
   {
-   "section": "Protocol",
+   "section": "ETFs",
    "impact": "🟠",
-   "confidence": "High",
+   "confidence": "Medium",
    "date": "2026-12-30",
    "status": "New",
-   "title": "Waystone quantum proposal revised, now close to rival Hashstone",
-   "why": "Bitcoin Core developer Antoine Poinsot said Waystone's new address type will allow standalone secp256k1 signatures, reversing a design that banned them, CoinDesk reported; supporters say it is now effectively the same as Hashstone. It is still a proposal with no activation date and will not freeze coins. Cointelegraph reported Matt Corallo standing by the compromise despite a fresh NSA warning.",
-   "note": {
-    "horizon": "longer",
-    "read": "Less risk of a split developer camp over quantum security, which Cointelegraph cited as one driver of the rally.",
-    "alt": "Markets may simply have rallied on positioning, with the quantum news a convenient explanation.",
-    "change": "Published BIPs and an activation timeline, or renewed disagreement among developers."
-   },
+   "title": "US spot Bitcoin ETFs took in $53 million on Wednesday",
+   "why": "Fidelity's FBTC led with $56.7 million, while BlackRock's IBIT had an $8.7 million outflow, Cointelegraph reported; the week's total was $188 million. Modest buying, which answers this morning's question: the overnight rally had some institutional support, but small.",
    "sources": [
     {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
-    },
-    {
-     "name": "Bitcoin Magazine",
-     "url": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade"
-    },
-    {
      "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning"
+     "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026"
     }
    ]
   },
   {
-   "section": "Policy",
+   "section": "BTC",
    "impact": "🟢",
-   "confidence": "High",
-   "date": "2026-12-30",
-   "status": "New",
-   "title": "US agencies list cryptography to move away from as AI advances",
-   "why": "Five US agencies including the NSA and NIST said vulnerable elliptic-curve schemes such as ECDSA P-256 and Ed25519 need a rapid transition, and pairing-based cryptography needs immediate mitigation, Cointelegraph reported. Bitcoin's secp256k1 curve was not named, though Cointelegraph said it falls in a flagged category; Ethereum validators' BLS signatures are pairing-based.",
-   "sources": [
-    {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances"
-    },
-    {
-     "name": "Bitcoin Magazine",
-     "url": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration"
-    }
-   ]
-  },
-  {
-   "section": "Macro",
-   "impact": "🟠",
    "confidence": "Medium",
    "date": "2026-12-31",
-   "status": "Developing",
-   "title": "Dollar index tops 107 after hawkish Fed minutes",
-   "why": "The dollar index rose above 107, its highest since March 2025 and on track for a 9% gain this year, and the 10-year Treasury yield stayed above 5%, CoinDesk reported. New evidence since the minutes: the strong-dollar, high-yield backdrop has not eased, even as crypto rallied. Cointelegraph said traders are already pricing a January rate rise.",
+   "status": "New",
+   "title": "Bitcoin active addresses fall to lowest since 2019",
+   "why": "The seven-day average of active addresses fell 10.8% in a week to 573,500, the lowest since January 2019, per CryptoQuant data cited by Cointelegraph, and Glassnode said weekly fees fell to their lowest since January 2020. Thin network use backs up the picture of a thin holiday market.",
    "sources": [
     {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
-    },
-    {
      "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated"
+     "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return"
     }
    ]
   },
   {
-   "section": "ZEC",
+   "section": "Beyond",
    "impact": "🟢",
    "confidence": "Medium",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "status": "New",
-   "title": "Zallet beta.6 helps move old Sapling funds ahead of proposed pause",
-   "why": "The new Zallet wallet beta can send Sapling funds from old zcashd addresses and imported keys to the Ironwood pool, the Zcash forum post said. It flags a proposal, not yet decided, to pause Sapling transactions from 12 January 2027; the community poll closes 5 January.",
+   "title": "Bittensor loses 229,000 TAO after missing a security fix",
+   "why": "The Opentensor Foundation said an attacker exploited a bug in the RISC Zero library used in Bittensor's post-quantum wallet migration; a fix had been available since 10 December but was not applied, The Block reported. About 159,000 TAO left through bridges. A reminder that quantum-migration code is itself a new attack surface, relevant as Bitcoin debates its own plan.",
    "sources": [
     {
-     "name": "Zcash Community Forum",
-     "url": "https://forum.zcashcommunity.com/t/zallet-0-1-0-beta-6-is-available/60692"
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084"
     }
    ]
   }
  ],
  "explained": {
-  "title": "What a short squeeze is",
+  "title": "Why a bond sell-off hits Bitcoin",
   "body": [
-   "Traders who bet on a price falling (shorts) often borrow to do it. If the price rises far enough, exchanges close their positions automatically, which means buying the coin back. That forced buying pushes the price higher still, triggering more closures.",
-   "Overnight, shorts made up about 82% of crypto liquidations, according to CoinGlass via Cointelegraph. Squeezes can move prices fast, but once the forced buyers are gone the move needs fresh demand to hold."
+   "When bond prices fall, their yields rise. A 10-year US Treasury paying 5.2% a year with almost no risk raises the bar for anything that pays no income, such as Bitcoin, and it usually lifts the dollar too.",
+   "That is why a jump in yields, especially one driven by inflation fears such as tariffs or an oil spike, tends to push investors out of riskier assets at the same time."
   ]
  },
  "investigating": [
-  "Did US spot Bitcoin ETFs take money in or out on Wednesday? Farside or SoSoValue daily flow data would show whether the overnight rally had institutional support.",
-  "How large were Grayscale Zcash ETF flows on Wednesday, after Tuesday's $17.9 million inflow?"
+  "Will Thursday's US spot ETF flows turn negative after the bond sell-off? Farside or SoSoValue data, likely published only after the New Year holiday, would show it.",
+  "Is the Iran strike talk turning into action? Official White House or Pentagon statements, not unnamed reports, would answer it."
  ],
  "corrections": [],
  "ahead": [
   {
+   "when": "Thu 31 Dec 21:00 UK",
+   "impact": "🟠",
+   "what": "US market close, last session of 2026"
+  },
+  {
    "when": "Fri 1 Jan",
    "impact": "🟢",
-   "what": "US and UK markets closed; EU DAC8 tax-data deadline"
+   "what": "US and UK markets closed; US copper tariff takes effect; EU DAC8 tax-data deadline"
   },
   {
    "when": "Sun 3 Jan",
@@ -200,5 +190,5 @@
    "what": "US CPI (December)"
   }
  ],
- "id": "2026-12-31-0631"
+ "id": "2026-12-31-1631"
 }
