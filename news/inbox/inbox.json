@@ -1,5 +1,25 @@
 [
 {
+"id": "17576b5ea7bf8c9e",
+"title": "Grant Application - P.CASH: Open-Source Multiplatform Zcash SDK Development ($30,000)",
+"link": "https://forum.zcashcommunity.com/t/grant-application-p-cash-open-source-multiplatform-zcash-sdk-development-30-000/60706",
+"published": "2026-12-31T17:34:32Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2026-12-31T17:37:11Z"
+},
+{
+"id": "4ff0f9dbeaa6cb7a",
+"title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+"link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-31T17:32:01Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-31T17:37:11Z"
+},
+{
 "id": "f3eec80745b112c1",
 "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
 "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
@@ -8,6 +28,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-31T17:07:10Z"
+},
+{
+"id": "0b7dfd0c20d333ea",
+"title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+"link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2026-12-31T16:59:29Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-31T17:37:11Z"
 },
 {
 "id": "f5d5592d8a9978e3",
@@ -2580,26 +2610,6 @@
 "first_seen": "2026-12-24T18:37:15Z"
 },
 {
-"id": "f804221565fcd9dc",
-"title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
-"link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
-"published": "2026-12-24T17:01:02Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-24T17:07:15Z"
-},
-{
-"id": "fa0cb48570f5046a",
-"title": "One Token Is a Third of Tokenized Commodities",
-"link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
-"published": "2026-12-24T17:00:00Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-24T17:07:15Z"
-},
-{
 "id": "e2d794d2b2de7a85",
 "title": "Grant Application - ZecBelajar: Bahasa Indonesia Shielded Zcash Onboarding Kit",
 "link": "https://forum.zcashcommunity.com/t/grant-application-zecbelajar-bahasa-indonesia-shielded-zcash-onboarding-kit/60508",
@@ -3068,76 +3078,6 @@
 "desk": "ZEC",
 "kind": "official",
 "first_seen": "2026-12-25T01:07:14Z"
-},
-{
-"id": "657db3d308b5e142",
-"title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-"published": "2026-12-17T16:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-24T17:07:15Z"
-},
-{
-"id": "8bfcff3c68583960",
-"title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-"published": "2026-12-17T16:00:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-24T17:07:15Z"
-},
-{
-"id": "92426dad69cdc30e",
-"title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
-"link": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
-"published": "2026-12-17T15:00:00Z",
-"source": "Bank of England",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-12-24T17:07:15Z"
-},
-{
-"id": "9c5d63b510e6af10",
-"title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-"link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-"published": "2026-12-17T12:00:00Z",
-"source": "Bank of England",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-12-24T17:07:15Z"
-},
-{
-"id": "9f1bd03f87dfba06",
-"title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
-"link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
-"published": "2026-12-17T12:00:00Z",
-"source": "Bank of England",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-12-24T17:07:15Z"
-},
-{
-"id": "78158eefa30ebdad",
-"title": "Monetary Policy Committee dates for 2028",
-"link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
-"published": "2026-12-17T12:00:00Z",
-"source": "Bank of England",
-"desk": "UK",
-"kind": "official",
-"first_seen": "2026-12-24T17:07:15Z"
-},
-{
-"id": "13a089fef56593f3",
-"title": "NU8 is live: post-quantum signatures arrive on Zcash Mainnet",
-"link": "https://zfnd.org/nu8-is-live-post-quantum-signatures-arrive-on-zcash-mainnet/",
-"published": "2026-12-17T08:00:00Z",
-"source": "Zcash Foundation",
-"desk": "ZEC",
-"kind": "official",
-"first_seen": "2026-12-24T17:07:15Z"
 },
 {
 "id": "cfbf1b07928c0ef9",
