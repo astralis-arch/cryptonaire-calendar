@@ -1,5 +1,15 @@
 [
 {
+"id": "668baf567c9ffdb2",
+"title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+"link": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+"published": "2026-12-31T07:42:59Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-31T08:07:30Z"
+},
+{
 "id": "3f982dd66b478c9c",
 "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
 "link": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
@@ -2558,16 +2568,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-24T08:37:14Z"
-},
-{
-"id": "cc9695099ab2506f",
-"title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
-"link": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
-"published": "2026-12-24T07:41:12Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-24T08:07:19Z"
 },
 {
 "id": "197e66809f3118f1",
