@@ -1,0 +1,203 @@
+{
+ "generated": "2026-12-31T06:31:00Z",
+ "mood": "risk-on",
+ "briefing": {
+  "developments": [
+   "Bitcoin broke above $51,000 overnight, peaking near $51,670 on Kraken, as about $350 million of short bets were forced shut, Cointelegraph reported citing CoinGlass.",
+   "ZEC crossed $1,000 for the first time in this run, trading about $1,038 on Kraken, while DASH jumped more than 20%, CoinDesk reported.",
+   "Bitcoin developers revised the Waystone quantum-security proposal so it now allows today's signatures on their own, bringing it close to the rival Hashstone plan, CoinDesk reported."
+  ],
+  "changed": "The picture flipped overnight. The evening edition had Bitcoin near $48,800 shrugging off hawkish Fed minutes; by morning it was about $51,150, up about 5% in the window, on a short squeeze in thin year-end trading. ZEC went from $953 to about $1,038. The macro backdrop has not improved: the dollar index topped 107 and the 10-year yield stayed above 5%. Mood moves from mixed to risk-on for crypto.",
+  "question": "Is the move above $51,000 real demand or mostly a short squeeze that fades once forced buying is done, in very thin New Year trading?",
+  "watch": "Whether Bitcoin holds above $51,000 through the US session from 14:30 UK; US and UK markets are closed tomorrow, New Year's Day."
+ },
+ "lead": {
+  "headline": "Short squeeze lifts Bitcoin above $51,000 as ZEC tops $1,000",
+  "standfirst": "Bitcoin rose about 5% overnight to its highest level in this run, forcing out short sellers, while ZEC broke through $1,000 in thin year-end trading.",
+  "body": [
+   "Bitcoin climbed above $51,000 in Asian hours on Thursday, peaking at about $51,670 on Kraken before settling near $51,150 at 06:30 UK. That compared with about $48,800 at the US close on Wednesday.",
+   "Nearly $350 million of bets against Bitcoin were liquidated as the price rose, out of $424.8 million in total crypto liquidations over 24 hours, Cointelegraph reported, citing CoinGlass data. Shorts made up 82.4% of the total. Glassnode had flagged $51,000 as key resistance.",
+   "The rally came despite a hawkish backdrop. Minutes released on Wednesday showed nearly all Federal Reserve officials expected further rate rises, the dollar index topped 107, its highest since March 2025, and the 10-year Treasury yield stayed above 5%, CoinDesk reported.",
+   "Cointelegraph also linked the move to progress on Bitcoin's quantum-security debate. Developers revised the Waystone proposal to allow standalone use of Bitcoin's current signature scheme, which CoinDesk said brings it close to the rival Hashstone plan. It has no activation date.",
+   "Privacy coins led the altcoin market. ZEC rose about 2% further to trade near $1,000 after a 12% gain on Wednesday, CoinDesk reported, and was about $1,038 on Kraken at 06:30 UK. DASH jumped more than 20% to $36, while Monero was flat.",
+   "US markets trade on New Year's Eve and close on Friday for New Year's Day, which tends to leave trading thin."
+  ]
+ },
+ "headline": "Bitcoin broke above $51,000 overnight on a short squeeze, with about $350 million of short bets wiped out. ZEC crossed $1,000 as privacy coins led, despite a dollar at its strongest since March 2025.",
+ "spoken": "Cryptonaire Post, morning edition. Bitcoin jumped overnight, topping fifty-one thousand dollars and trading about fifty-one thousand one hundred and fifty at six thirty UK time, up about five per cent since last night. Around three hundred and fifty million dollars of short bets were forced shut. Zcash crossed one thousand dollars, now about one thousand and thirty-eight, with Dash up more than twenty per cent. Bitcoin developers also moved closer to agreeing a quantum security upgrade. The backdrop is still hawkish, with the dollar at its strongest since March last year. US and UK markets are closed tomorrow. Information only, not advice.",
+ "stories": [
+  {
+   "section": "BTC",
+   "impact": "🔴",
+   "confidence": "High",
+   "date": "2026-12-31",
+   "status": "Outlook changed",
+   "title": "Bitcoin tops $51,000 as $350 million of shorts are liquidated",
+   "why": "Bitcoin rose from about $48,800 at the evening edition to a peak near $51,670 on Kraken and about $51,150 at 06:30 UK. Cointelegraph, citing CoinGlass, said nearly $350 million of BTC shorts were liquidated and 82.4% of $424.8 million in total liquidations were shorts; CoinDesk said BTC was up 6% over 24 hours. This changes the evening read that Bitcoin was merely holding up against the Fed minutes.",
+   "caveat": "CoinDesk's article body showed a stale $45,339 price beside a $51,158 ticker; the Kraken price confirms the higher figure.",
+   "note": {
+    "horizon": "intraday",
+    "read": "A forced-buying move: heavy short liquidations through a level Glassnode flagged as resistance, in thin holiday trading.",
+    "alt": "Genuine demand returning on quantum-debate progress and year-end positioning, with the squeeze only accelerating it.",
+    "change": "Holding above $51,000 through the US session and New Year with liquidations fading would point to real demand; a quick slide back under $50,000 would suggest a squeeze that has run its course."
+   },
+   "sources": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
+    }
+   ]
+  },
+  {
+   "section": "ZEC",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-31",
+   "status": "Developing",
+   "title": "ZEC crosses $1,000 as privacy coins lead",
+   "why": "ZEC was about $1,038 on Kraken at 06:30 UK, up from $953 at the evening edition, with an overnight high of about $1,050. CoinDesk said it added 2% after Wednesday's 12% jump, while DASH rose more than 20% to $36 and Monero was flat. New evidence: the rally extended through a round number in Asian hours.",
+   "note": {
+    "horizon": "swing",
+    "read": "Continuation of the ETF-inflow-driven run reported in the last two editions, helped by the broader crypto squeeze.",
+    "alt": "A sector rotation into privacy coins (DASH's jump) that can reverse as fast as it came in thin markets.",
+    "change": "Fresh Grayscale Zcash ETF flow data for Wednesday; outflows alongside a price stall would weaken the read."
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
+    }
+   ]
+  },
+  {
+   "section": "Protocol",
+   "impact": "🟠",
+   "confidence": "High",
+   "date": "2026-12-30",
+   "status": "New",
+   "title": "Waystone quantum proposal revised, now close to rival Hashstone",
+   "why": "Bitcoin Core developer Antoine Poinsot said Waystone's new address type will allow standalone secp256k1 signatures, reversing a design that banned them, CoinDesk reported; supporters say it is now effectively the same as Hashstone. It is still a proposal with no activation date and will not freeze coins. Cointelegraph reported Matt Corallo standing by the compromise despite a fresh NSA warning.",
+   "note": {
+    "horizon": "longer",
+    "read": "Less risk of a split developer camp over quantum security, which Cointelegraph cited as one driver of the rally.",
+    "alt": "Markets may simply have rallied on positioning, with the quantum news a convenient explanation.",
+    "change": "Published BIPs and an activation timeline, or renewed disagreement among developers."
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
+    },
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning"
+    }
+   ]
+  },
+  {
+   "section": "Policy",
+   "impact": "🟢",
+   "confidence": "High",
+   "date": "2026-12-30",
+   "status": "New",
+   "title": "US agencies list cryptography to move away from as AI advances",
+   "why": "Five US agencies including the NSA and NIST said vulnerable elliptic-curve schemes such as ECDSA P-256 and Ed25519 need a rapid transition, and pairing-based cryptography needs immediate mitigation, Cointelegraph reported. Bitcoin's secp256k1 curve was not named, though Cointelegraph said it falls in a flagged category; Ethereum validators' BLS signatures are pairing-based.",
+   "sources": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances"
+    },
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration"
+    }
+   ]
+  },
+  {
+   "section": "Macro",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2026-12-31",
+   "status": "Developing",
+   "title": "Dollar index tops 107 after hawkish Fed minutes",
+   "why": "The dollar index rose above 107, its highest since March 2025 and on track for a 9% gain this year, and the 10-year Treasury yield stayed above 5%, CoinDesk reported. New evidence since the minutes: the strong-dollar, high-yield backdrop has not eased, even as crypto rallied. Cointelegraph said traders are already pricing a January rate rise.",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated"
+    }
+   ]
+  },
+  {
+   "section": "ZEC",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2026-12-30",
+   "status": "New",
+   "title": "Zallet beta.6 helps move old Sapling funds ahead of proposed pause",
+   "why": "The new Zallet wallet beta can send Sapling funds from old zcashd addresses and imported keys to the Ironwood pool, the Zcash forum post said. It flags a proposal, not yet decided, to pause Sapling transactions from 12 January 2027; the community poll closes 5 January.",
+   "sources": [
+    {
+     "name": "Zcash Community Forum",
+     "url": "https://forum.zcashcommunity.com/t/zallet-0-1-0-beta-6-is-available/60692"
+    }
+   ]
+  }
+ ],
+ "explained": {
+  "title": "What a short squeeze is",
+  "body": [
+   "Traders who bet on a price falling (shorts) often borrow to do it. If the price rises far enough, exchanges close their positions automatically, which means buying the coin back. That forced buying pushes the price higher still, triggering more closures.",
+   "Overnight, shorts made up about 82% of crypto liquidations, according to CoinGlass via Cointelegraph. Squeezes can move prices fast, but once the forced buyers are gone the move needs fresh demand to hold."
+  ]
+ },
+ "investigating": [
+  "Did US spot Bitcoin ETFs take money in or out on Wednesday? Farside or SoSoValue daily flow data would show whether the overnight rally had institutional support.",
+  "How large were Grayscale Zcash ETF flows on Wednesday, after Tuesday's $17.9 million inflow?"
+ ],
+ "corrections": [],
+ "ahead": [
+  {
+   "when": "Fri 1 Jan",
+   "impact": "🟢",
+   "what": "US and UK markets closed; EU DAC8 tax-data deadline"
+  },
+  {
+   "when": "Sun 3 Jan",
+   "impact": "🟢",
+   "what": "New US Congress sworn in (CLARITY Act resets)"
+  },
+  {
+   "when": "Tue 5 Jan",
+   "impact": "🟢",
+   "what": "CFTC deadline to comply with stock-perpetuals injunction"
+  },
+  {
+   "when": "Tue 5 Jan 23:55 UK",
+   "impact": "🟢",
+   "what": "Zcash Sapling withdrawal pause polls close"
+  },
+  {
+   "when": "Fri 8 Jan 13:30 UK",
+   "impact": "🟠",
+   "what": "US jobs report (December)"
+  },
+  {
+   "when": "Wed 13 Jan 13:30 UK",
+   "impact": "🔴",
+   "what": "US CPI (December)"
+  }
+ ]
+}
