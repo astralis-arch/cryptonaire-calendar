@@ -1,5 +1,35 @@
 [
 {
+"id": "f5d5592d8a9978e3",
+"title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+"link": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
+"published": "2026-12-31T16:02:46Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-31T16:07:16Z"
+},
+{
+"id": "030d78fbed07cc6d",
+"title": "Crypto for Advisors: Crypto is about to get boring, and that's a good thing",
+"link": "https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing",
+"published": "2026-12-31T16:02:11Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-31T16:07:16Z"
+},
+{
+"id": "0c46e6224fa85f3a",
+"title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+"link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+"published": "2026-12-31T16:01:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2026-12-31T16:07:16Z"
+},
+{
 "id": "6daa3fa2e65f31e9",
 "title": "Introducing zipherd: a fast, open-source Zcash wallet server",
 "link": "https://forum.zcashcommunity.com/t/introducing-zipherd-a-fast-open-source-zcash-wallet-server/60705",
@@ -2570,16 +2600,6 @@
 "first_seen": "2026-12-24T16:37:14Z"
 },
 {
-"id": "3df1c0e18bc59ed6",
-"title": "Merry Christmas from all of us at Noir 🎄",
-"link": "https://forum.zcashcommunity.com/t/merry-christmas-from-all-of-us-at-noir/60512",
-"published": "2026-12-24T16:03:58Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-24T16:07:15Z"
-},
-{
 "id": "9383ac64c1dec007",
 "title": "Merry Zmas from the Noir team 🎄",
 "link": "https://forum.zcashcommunity.com/t/merry-zmas-from-the-noir-team/60512",
@@ -2588,16 +2608,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-24T16:25:05Z"
-},
-{
-"id": "81c3651b0fc64f6c",
-"title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
-"link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
-"published": "2026-12-24T16:01:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-24T16:07:15Z"
 },
 {
 "id": "e2d794d2b2de7a85",
