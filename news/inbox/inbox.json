@@ -2570,16 +2570,6 @@
 "first_seen": "2026-12-25T08:55:17Z"
 },
 {
-"id": "8c4a11d50670c8cd",
-"title": "China moves to ban building, selling and even storing bitcoin mining machines",
-"link": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
-"published": "2026-12-25T06:45:19Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-25T07:07:23Z"
-},
-{
 "id": "88542cc52a850283",
 "title": "Unofficial Proposal Idea: Balancing Zcash Bug Bounty Tiers & Attack-Chain Incentives",
 "link": "https://forum.zcashcommunity.com/t/unofficial-proposal-idea-balancing-zcash-bug-bounty-tiers-attack-chain-incentives/60515",
@@ -3778,6 +3768,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-26T03:07:13Z"
+},
+{
+"id": "c726a8b2b0e3c236",
+"title": "Barr, American Inequality and the Future of AI",
+"link": "https://www.federalreserve.gov/newsevents/speech/barr20261112a.htm",
+"published": "2026-11-12T15:00:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2027-01-01T07:37:12Z"
 },
 {
 "id": "2b7b524d13f1a180",
