@@ -1,0 +1,137 @@
+{
+ "generated": "2027-01-01T16:31:00Z",
+ "mood": "mixed",
+ "briefing": {
+  "developments": [
+   "Bitcoin dipped to about $48,350 on Kraken during the day, below Thursday's low near $48,640, before recovering to around $49,060 by 16:30 UK.",
+   "US spot Bitcoin ETFs lost a net $32.4 million on 31 December, ending 2026 with $7.29 billion of net outflows, their first losing year, Cointelegraph reported citing Farside data.",
+   "Cross-chain protocol Relay halted services on all chains after a suspected $10.9 million exploit flagged by ZachXBT; Relay said no user funds were at risk."
+  ],
+  "changed": "Slightly weaker than the morning edition. Bitcoin briefly broke below Thursday's low before bouncing, the year-end ETF figure came in as a small outflow, and the mood shifts from calm to mixed. ZEC is firmer at about $1,034.",
+  "question": "Was the dip to $48,350 a holiday-liquidity wobble, or the start of a move away from Bitcoin's realised price near $49,400 once US traders return on Monday?",
+  "watch": "Wall Street reopens on Mon 4 Jan at 14:30 UK with the first ETF flows of 2027; next 🔴 event is US CPI on Wed 13 Jan at 13:30 UK."
+ },
+ "lead": {
+  "headline": "ETFs end 2026 with first annual outflow as Bitcoin dips",
+  "standfirst": "US spot Bitcoin funds lost $7.29 billion over 2026, and Bitcoin briefly slipped to a new low for the week on a thin New Year's Day.",
+  "body": [
+   "US spot Bitcoin exchange-traded funds recorded net outflows of $7.29 billion in 2026, their first calendar year of net withdrawals since launching in January 2024, Cointelegraph reported, citing Farside Investors data.",
+   "The funds took in about $454 million in the first ten months, before a record $6.2 billion left in November and $1.54 billion in December, the outlet calculated. On New Year's Eve a net $32.4 million was withdrawn, including $25.7 million from Fidelity's FBTC and $6.7 million from BlackRock's IBIT.",
+   "Grayscale's GBTC led the annual outflows at $3.29 billion, followed by IBIT at $2.39 billion and FBTC at $2.05 billion, according to the report.",
+   "Bitcoin fell as low as about $48,350 on Kraken on Friday, below Thursday's low near $48,640, before recovering to around $49,060 by 16:30 UK time. Cointelegraph, citing CoinGlass, put 24-hour crypto long liquidations at $182 million as of 13:00 UTC. Bitcoin closed 2026 down 43.6%, the outlet said.",
+   "Economist Mohamed El-Erian warned that January's US jobs, activity and inflation data would be the first test of 2027, Cointelegraph reported. Wall Street is closed until Monday."
+  ]
+ },
+ "headline": "US spot Bitcoin ETFs ended 2026 with $7.29 billion of net outflows, their first losing year, and Bitcoin briefly dipped to about $48,350 before recovering near $49,000. A suspected $10.9 million exploit halted the Relay bridge.",
+ "spoken": "Cryptonaire Post, afternoon edition, New Year's Day. Bitcoin briefly slipped to about forty-eight thousand three hundred and fifty dollars, below Thursday's low, before recovering to around forty-nine thousand at half past four UK time. US spot Bitcoin funds lost about thirty two million dollars on New Year's Eve, ending twenty twenty-six with seven point three billion dollars of outflows, their first losing year. The cross-chain service Relay paused after a suspected eleven million dollar exploit. Zcash is firmer at about one thousand and thirty dollars. Wall Street reopens on Monday afternoon. The next big event is US inflation on Wednesday the thirteenth at half past one. Information only, not advice.",
+ "stories": [
+  {
+   "section": "ETFs",
+   "impact": "🔴",
+   "confidence": "Medium",
+   "date": "2027-01-01",
+   "status": "Outlook changed",
+   "title": "Bitcoin ETFs post first annual net outflow: $7.29 billion",
+   "why": "A net $32.4 million left US spot Bitcoin ETFs on 31 December (FBTC -$25.7 million, IBIT -$6.7 million), taking 2026 to $7.29 billion of net outflows, Cointelegraph reported citing Farside. New evidence: the morning's small 30 December inflow did not carry into year-end, and November's record $6.2 billion exit dominated the year.",
+   "caveat": "Cointelegraph also said the last week of 2026 had about $155.9 million of net inflows; weekly and annual totals depend on the calculation.",
+   "note": {
+    "horizon": "swing",
+    "read": "Institutional demand, a key prop in 2024 and 2025, turned into a headwind in late 2026 and has not yet come back.",
+    "alt": "Year-end outflows may partly be tax and rebalancing moves that reverse in January.",
+    "change": "Several days of net inflows once US markets reopen on Monday."
+   },
+   "sources": [
+    {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales"},
+    {"name": "Farside Investors", "url": "https://farside.co.uk/btc/"}
+   ]
+  },
+  {
+   "section": "BTC",
+   "impact": "🔴",
+   "confidence": "High",
+   "date": "2027-01-01",
+   "status": "Outlook changed",
+   "title": "Bitcoin dips below Thursday's low, then bounces to $49,000",
+   "why": "Bitcoin traded as low as about $48,350 on Kraken on Friday, below Thursday's low near $48,640, and was about $49,060 at 16:30 UK, against about $49,300 at the morning edition. Cointelegraph, citing CoinGlass, put 24-hour crypto long liquidations at $182 million by 13:00 UTC.",
+   "note": {
+    "horizon": "intraday",
+    "read": "The morning's stated trigger, a break below Thursday's low, was hit but not held, so the range has widened rather than broken.",
+    "alt": "Thin holiday trade can produce false breaks; the real test comes when US liquidity returns.",
+    "change": "A daily close below $48,000 or a recovery above $50,000."
+   },
+   "sources": [
+    {"name": "Kraken", "url": "https://www.kraken.com/prices/bitcoin"},
+    {"name": "Cointelegraph", "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks"}
+   ]
+  },
+  {
+   "section": "DeFi",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2027-01-01",
+   "status": "New",
+   "title": "Relay bridge halts all chains after suspected $10.9 million exploit",
+   "why": "Cross-chain protocol Relay suspended services on every supported blockchain after ZachXBT said it may have lost about $10.9 million on EVM chains, Cointelegraph reported. Relay said no user funds were at risk, it had found the source and was working on a fix, with no timeline to restart.",
+   "sources": [
+    {"name": "Cointelegraph", "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit"}
+   ]
+  },
+  {
+   "section": "Macro",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2027-01-01",
+   "status": "Developing",
+   "title": "El-Erian flags January data as 2027's first big test",
+   "why": "Mohamed El-Erian said 2026's macro uncertainties would return, naming January's US jobs, activity and inflation data as the first test, Cointelegraph reported; it also cited Fed December minutes showing almost all policymakers expected further rate hikes. No new Iran decision was reported today.",
+   "sources": [
+    {"name": "Cointelegraph", "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks"}
+   ]
+  },
+  {
+   "section": "ZEC",
+   "impact": "🟢",
+   "confidence": "High",
+   "date": "2027-01-01",
+   "status": "Developing",
+   "title": "ZEC recovers to about $1,034 after a wide day",
+   "why": "ZEC traded between about $973 and $1,065 on Kraken over 24 hours and was about $1,034 at 16:30 UK, up from about $1,020 at the morning edition. No new Zcash network or exchange news; forum activity was grant applications and year-end reports.",
+   "sources": [
+    {"name": "Kraken", "url": "https://www.kraken.com/prices/zcash"}
+   ]
+  },
+  {
+   "section": "Protocol",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2027-01-01",
+   "status": "New",
+   "title": "Quantum exposure guide and first Optech of 2027",
+   "why": "Decrypt published a guide to checking whether Bitcoin addresses have exposed public keys, a concern in the quantum debate, and Bitcoin Optech issued newsletter #437. Background only; no change to Bitcoin's rules.",
+   "sources": [
+    {"name": "Decrypt", "url": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check"},
+    {"name": "Bitcoin Optech", "url": "https://bitcoinops.org/en/newsletters/2027/01/01/"}
+   ]
+  }
+ ],
+ "explained": {
+  "title": "Why ETF flows matter for Bitcoin",
+  "body": [
+   "A spot Bitcoin ETF holds real Bitcoin. When investors put in more money than they take out, the fund has to buy coins; net outflows mean it sells, or at least stops buying.",
+   "That is why the 2026 total of $7.29 billion out matters: a big, steady buyer of 2024 and 2025 became a seller, mostly in November and December."
+  ]
+ },
+ "investigating": [
+  "Do ETF outflows continue into January? Farside daily flows from Mon 4 Jan will answer it.",
+  "Was Relay's loss contained as it says? A post-mortem and a restart of services would settle it."
+ ],
+ "corrections": [],
+ "ahead": [
+  {"when": "Sun 3 Jan", "impact": "🟢", "what": "New US Congress sworn in (CLARITY Act resets)"},
+  {"when": "Mon 4 Jan 14:30 UK", "impact": "🟢", "what": "Wall Street reopens after the holiday"},
+  {"when": "Tue 5 Jan", "impact": "🟢", "what": "CFTC deadline to comply with stock-perpetuals injunction"},
+  {"when": "Tue 5 Jan 23:55 UK", "impact": "🟢", "what": "Zcash Sapling withdrawal pause polls close"},
+  {"when": "Fri 8 Jan 13:30 UK", "impact": "🟠", "what": "US jobs report (December)"},
+  {"when": "Wed 13 Jan 13:30 UK", "impact": "🔴", "what": "US CPI (December)"}
+ ]
+}
