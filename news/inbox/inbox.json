@@ -1,5 +1,15 @@
 [
 {
+"id": "5cbf6451ffdc5cd9",
+"title": "Where crypto’s biggest predictions went wrong in 2026",
+"link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2027-01-01T17:13:39Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2027-01-01T17:37:09Z"
+},
+{
 "id": "4ac7635909cbca5f",
 "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
 "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -2580,16 +2590,6 @@
 "first_seen": "2026-12-25T18:07:15Z"
 },
 {
-"id": "699f780c12092dd5",
-"title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
-"link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
-"published": "2026-12-25T17:00:00Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-25T17:07:15Z"
-},
-{
 "id": "e2d794d2b2de7a85",
 "title": "Grant Application - ZecBelajar: Bahasa Indonesia Shielded Zcash Onboarding Kit",
 "link": "https://forum.zcashcommunity.com/t/grant-application-zecbelajar-bahasa-indonesia-shielded-zcash-onboarding-kit/60508",
@@ -2960,6 +2960,16 @@
 "first_seen": "2026-12-25T18:37:15Z"
 },
 {
+"id": "d5d572e570280556",
+"title": "Bowman, Opening Remarks",
+"link": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+"published": "2026-12-18T16:00:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2027-01-01T17:37:09Z"
+},
+{
 "id": "a947d1f9076ae9d8",
 "title": "Bitcoin Optech Newsletter #436: 2026 Year-in-Review Special",
 "link": "https://bitcoinops.org/en/newsletters/2026/12/18/",
@@ -3220,6 +3230,16 @@
 "first_seen": "2026-12-25T17:37:16Z"
 },
 {
+"id": "ea20ffdfae20adfc",
+"title": "NU8 update",
+"link": "https://zfnd.org/nu8-update/",
+"published": "2026-12-11T13:33:00Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2027-01-01T17:37:09Z"
+},
+{
 "id": "37f096acc0080907",
 "title": "Bitcoin Optech Newsletter #435",
 "link": "https://bitcoinops.org/en/newsletters/2026/12/11/",
@@ -3400,6 +3420,16 @@
 "first_seen": "2026-12-28T15:07:16Z"
 },
 {
+"id": "2120f68b597f2294",
+"title": "Bitcoin Optech Newsletter #433",
+"link": "https://bitcoinops.org/en/newsletters/2026/11/27/",
+"published": "2026-11-27T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2027-01-01T17:37:09Z"
+},
+{
 "id": "e6520a247e2b33f9",
 "title": "Financial Policy Committee Record – November 2026",
 "link": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
@@ -3498,6 +3528,26 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-25T18:37:15Z"
+},
+{
+"id": "b31d9867d890f456",
+"title": "Waller, Opening Remarks",
+"link": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
+"published": "2026-11-20T13:25:00Z",
+"source": "Federal Reserve (speeches)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2027-01-01T17:37:09Z"
+},
+{
+"id": "cf7a4b242930c0a0",
+"title": "Zcon7 Recap",
+"link": "https://zfnd.org/zcon7-recap/",
+"published": "2026-11-20T12:46:49Z",
+"source": "Zcash Foundation",
+"desk": "ZEC",
+"kind": "official",
+"first_seen": "2027-01-01T17:37:09Z"
 },
 {
 "id": "c768e98272503ad2",
