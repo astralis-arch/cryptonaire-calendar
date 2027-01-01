@@ -1,5 +1,35 @@
 [
 {
+"id": "0a3050d1d65204d3",
+"title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+"link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+"published": "2027-01-01T16:01:04Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2027-01-01T16:07:09Z"
+},
+{
+"id": "57260c67c4ab15cd",
+"title": "ZCG Retroactive Grant Nomination - Minezcash: Zcash Forum Moderator Long Service Award",
+"link": "https://forum.zcashcommunity.com/t/zcg-retroactive-grant-nomination-minezcash-zcash-forum-moderator-long-service-award/60728",
+"published": "2027-01-01T15:49:13Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2027-01-01T16:07:09Z"
+},
+{
+"id": "89523129358543d9",
+"title": "10 outrageous forecasts for 2027",
+"link": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
+"published": "2027-01-01T15:46:53Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2027-01-01T16:07:09Z"
+},
+{
 "id": "0f36f1904f14e41b",
 "title": "Prediction market mania: Where do they go from here?",
 "link": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
@@ -2938,36 +2968,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-25T16:37:12Z"
-},
-{
-"id": "0fe753c7b8203e43",
-"title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-"link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
-"published": "2026-12-18T13:18:36Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-25T15:37:24Z"
-},
-{
-"id": "719e087891e268cf",
-"title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
-"link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
-"published": "2026-12-18T13:07:43Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-25T15:37:24Z"
-},
-{
-"id": "b5248c7b5e9f1128",
-"title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-"link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
-"published": "2026-12-18T12:55:58Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-25T15:37:24Z"
 },
 {
 "id": "a947d1f9076ae9d8",
