@@ -1,5 +1,15 @@
 [
 {
+"id": "a1845c532e06ba03",
+"title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+"link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2027-01-01T11:43:13Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2027-01-01T12:07:08Z"
+},
+{
 "id": "9351788d579e4034",
 "title": "Happy New Year 2027: Building a Future of Privacy with Zcash! 🎉",
 "link": "https://forum.zcashcommunity.com/t/happy-new-year-2027-building-a-future-of-privacy-with-zcash/60720",
@@ -2538,26 +2548,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-25T12:37:26Z"
-},
-{
-"id": "2cd05db704e01ed2",
-"title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
-"link": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
-"published": "2026-12-25T11:30:00Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-25T11:37:14Z"
-},
-{
-"id": "88542cc52a850283",
-"title": "Unofficial Proposal Idea: Balancing Zcash Bug Bounty Tiers & Attack-Chain Incentives",
-"link": "https://forum.zcashcommunity.com/t/unofficial-proposal-idea-balancing-zcash-bug-bounty-tiers-attack-chain-incentives/60515",
-"published": "2026-12-25T06:25:17Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-25T11:37:14Z"
 },
 {
 "id": "e2d794d2b2de7a85",
