@@ -2580,16 +2580,6 @@
 "first_seen": "2026-12-25T22:07:15Z"
 },
 {
-"id": "2ee3530b4aaceba0",
-"title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
-"link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
-"published": "2026-12-25T19:01:02Z",
-"source": "The Block",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-25T19:07:14Z"
-},
-{
 "id": "e2d794d2b2de7a85",
 "title": "Grant Application - ZecBelajar: Bahasa Indonesia Shielded Zcash Onboarding Kit",
 "link": "https://forum.zcashcommunity.com/t/grant-application-zecbelajar-bahasa-indonesia-shielded-zcash-onboarding-kit/60508",
@@ -2938,16 +2928,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-25T20:07:17Z"
-},
-{
-"id": "81545e9c95af3846",
-"title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-"link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
-"published": "2026-12-18T17:52:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-25T19:07:14Z"
 },
 {
 "id": "d5d572e570280556",
@@ -3508,6 +3488,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-25T20:07:17Z"
+},
+{
+"id": "62496b2db1339ced",
+"title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+"published": "2026-11-20T15:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2027-01-01T19:37:09Z"
 },
 {
 "id": "b31d9867d890f456",
