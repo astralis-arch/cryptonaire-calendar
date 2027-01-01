@@ -2590,26 +2590,6 @@
 "first_seen": "2026-12-25T19:07:14Z"
 },
 {
-"id": "79cfbace0a8ac285",
-"title": "The 10 Most-Hyped Crypto Projects of 2026",
-"link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
-"published": "2026-12-25T18:01:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-25T18:07:15Z"
-},
-{
-"id": "4d8925054fa340ff",
-"title": "Bitcoin went mainstream, but can it stay revolutionary?",
-"link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-25T18:00:00Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-25T18:07:15Z"
-},
-{
 "id": "e2d794d2b2de7a85",
 "title": "Grant Application - ZecBelajar: Bahasa Indonesia Shielded Zcash Onboarding Kit",
 "link": "https://forum.zcashcommunity.com/t/grant-application-zecbelajar-bahasa-indonesia-shielded-zcash-onboarding-kit/60508",
@@ -3238,6 +3218,16 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-25T20:37:14Z"
+},
+{
+"id": "d0d0930caf4f908a",
+"title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+"published": "2026-12-11T16:00:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2027-01-01T18:07:43Z"
 },
 {
 "id": "ea20ffdfae20adfc",
