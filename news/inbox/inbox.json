@@ -1,5 +1,25 @@
 [
 {
+"id": "e547823d81fdc7c1",
+"title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+"link": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+"published": "2027-01-01T23:01:02Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2027-01-01T23:07:12Z"
+},
+{
+"id": "8a379bc17e7fc133",
+"title": "31 Days, 31 Videos: One Zcash Project at a Time",
+"link": "https://forum.zcashcommunity.com/t/31-days-31-videos-one-zcash-project-at-a-time/60743",
+"published": "2027-01-01T22:45:06Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2027-01-01T23:07:12Z"
+},
+{
 "id": "933ac8c7e7c070be",
 "title": "Grant Application - Team 04 Zcash Wallet Safety and Claim Dashboard",
 "link": "https://forum.zcashcommunity.com/t/grant-application-team-04-zcash-wallet-safety-and-claim-dashboard/60739",
@@ -2938,16 +2958,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-26T17:37:12Z"
-},
-{
-"id": "8137b0a719088cf4",
-"title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-"link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-"published": "2026-12-18T21:36:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-25T22:37:28Z"
 },
 {
 "id": "d5d572e570280556",
