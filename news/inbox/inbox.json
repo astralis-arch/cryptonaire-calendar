@@ -1,5 +1,25 @@
 [
 {
+"id": "7e3abe12826e8417",
+"title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+"link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+"published": "2027-01-01T14:01:03Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2027-01-01T14:07:09Z"
+},
+{
+"id": "f64151c24a0317ac",
+"title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+"link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2027-01-01T13:33:03Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2027-01-01T14:07:09Z"
+},
+{
 "id": "bcf770d8f2f145a6",
 "title": "Grant Application - Shielded Receipts: Acceptance-Locked Payment Requests for Zcash Freelance Work",
 "link": "https://forum.zcashcommunity.com/t/grant-application-shielded-receipts-acceptance-locked-payment-requests-for-zcash-freelance-work/60722",
@@ -2560,16 +2580,6 @@
 "first_seen": "2026-12-25T14:37:28Z"
 },
 {
-"id": "67097f57a6b9a897",
-"title": "Coinbase confirms exploit on Christmas, says user funds safe",
-"link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-25T13:31:41Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-25T13:37:26Z"
-},
-{
 "id": "e2d794d2b2de7a85",
 "title": "Grant Application - ZecBelajar: Bahasa Indonesia Shielded Zcash Onboarding Kit",
 "link": "https://forum.zcashcommunity.com/t/grant-application-zecbelajar-bahasa-indonesia-shielded-zcash-onboarding-kit/60508",
@@ -2978,6 +2988,16 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-25T15:37:24Z"
+},
+{
+"id": "a947d1f9076ae9d8",
+"title": "Bitcoin Optech Newsletter #436: 2026 Year-in-Review Special",
+"link": "https://bitcoinops.org/en/newsletters/2026/12/18/",
+"published": "2026-12-18T00:00:00Z",
+"source": "Bitcoin Optech",
+"desk": "Protocol",
+"kind": "protocol",
+"first_seen": "2027-01-01T14:07:09Z"
 },
 {
 "id": "b4314e635f408fe8",
