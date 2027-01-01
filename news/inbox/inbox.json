@@ -1,5 +1,15 @@
 [
 {
+"id": "14bb16143aaa39d4",
+"title": "Grant Application - ZEC Checkout Kit: self-hosted shielded ZEC payments for Next.js apps",
+"link": "https://forum.zcashcommunity.com/t/grant-application-zec-checkout-kit-self-hosted-shielded-zec-payments-for-next-js-apps/60744",
+"published": "2027-01-01T23:25:02Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2027-01-01T23:37:08Z"
+},
+{
 "id": "e547823d81fdc7c1",
 "title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
 "link": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
@@ -3338,16 +3348,6 @@
 "desk": "UK",
 "kind": "official",
 "first_seen": "2026-12-28T09:41:58Z"
-},
-{
-"id": "5c685d9e5389a86e",
-"title": "Federal Reserve Board announces approval of application by First Bancorp",
-"link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-"published": "2026-12-04T21:30:00Z",
-"source": "Federal Reserve (press)",
-"desk": "Macro",
-"kind": "official",
-"first_seen": "2026-12-25T23:07:32Z"
 },
 {
 "id": "7d4f77f99c89df88",
