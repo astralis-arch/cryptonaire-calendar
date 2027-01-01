@@ -1,5 +1,25 @@
 [
 {
+"id": "4ac7635909cbca5f",
+"title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+"link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"published": "2027-01-01T16:14:13Z",
+"source": "Cointelegraph",
+"desk": null,
+"kind": "news",
+"first_seen": "2027-01-01T16:37:09Z"
+},
+{
+"id": "e5c3381f91073f6b",
+"title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+"link": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+"published": "2027-01-01T16:13:16Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2027-01-01T16:37:09Z"
+},
+{
 "id": "0a3050d1d65204d3",
 "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
 "link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
@@ -2570,26 +2590,6 @@
 "first_seen": "2026-12-25T17:07:15Z"
 },
 {
-"id": "9ed6dc468b94b3ed",
-"title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-"link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"published": "2026-12-25T16:04:58Z",
-"source": "Cointelegraph",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-25T16:29:42Z"
-},
-{
-"id": "88156349021bcbc2",
-"title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-"link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
-"published": "2026-12-25T16:01:04Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-25T16:07:12Z"
-},
-{
 "id": "e2d794d2b2de7a85",
 "title": "Grant Application - ZecBelajar: Bahasa Indonesia Shielded Zcash Onboarding Kit",
 "link": "https://forum.zcashcommunity.com/t/grant-application-zecbelajar-bahasa-indonesia-shielded-zcash-onboarding-kit/60508",
@@ -3240,16 +3240,6 @@
 "first_seen": "2026-12-25T16:37:12Z"
 },
 {
-"id": "37f096acc0080907",
-"title": "Bitcoin Optech Newsletter #435",
-"link": "https://bitcoinops.org/en/newsletters/2026/12/11/",
-"published": "2026-12-11T00:00:00Z",
-"source": "Bitcoin Optech",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-12-25T16:07:12Z"
-},
-{
 "id": "20c417314d0e93bf",
 "title": "v32.2rc1: Bitcoin Core 32.2 release candidate 1",
 "link": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2rc1",
@@ -3348,16 +3338,6 @@
 "desk": "Macro",
 "kind": "official",
 "first_seen": "2026-12-25T23:07:32Z"
-},
-{
-"id": "7d4f77f99c89df88",
-"title": "Bitcoin Optech Newsletter #434",
-"link": "https://bitcoinops.org/en/newsletters/2026/12/04/",
-"published": "2026-12-04T00:00:00Z",
-"source": "Bitcoin Optech",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-12-25T16:07:12Z"
 },
 {
 "id": "3b802bfa09d202d5",
