@@ -1,45 +1,43 @@
 {
- "generated": "2026-12-31T21:31:00Z",
- "mood": "risk-off",
+ "generated": "2027-01-01T06:31:00Z",
+ "mood": "calm",
  "briefing": {
   "developments": [
-   "Wall Street ended 2026 lower, with the S&P 500 down 0.88% at 7,266.93 and the Nasdaq down 0.93%, as oil jumped on Iran strike fears and the 10-year yield hit its highest since mid-October, Invezz and AP reported.",
-   "Bitcoin held steady after the afternoon slide, at about $49,400 on Kraken at 21:30 UK against about $49,300 at the afternoon edition, after a day low near $48,640.",
-   "Ethereum researcher Justin Drake urged users to pull roughly $500 million from Tornado Cash, RAILGUN and the first Privacy Pools, saying their cryptography could be broken within weeks, Cointelegraph reported."
+   "Bitcoin traded in a narrow overnight band between about $49,040 and $49,670 on Kraken and stood near $49,300 at 06:30 UK, almost exactly where the evening edition left it.",
+   "Leverage kept draining: about $102.5 million of Bitcoin futures were liquidated in the 24 hours to 05:06 UTC, 88% of them longs, crypto.news reported, citing CoinGlass.",
+   "ZEC gave back most of its evening gain, easing about 3% to around $1,020 from about $1,053."
   ],
-  "changed": "Less moved than the afternoon. Bitcoin stopped falling and spent the evening between about $49,000 and $49,400, while ZEC rose about 4% to around $1,053. Stocks closed the year near their lows. Mood stays risk-off.",
-  "question": "With US and UK markets shut tomorrow and Iran strike talk unresolved, does thin holiday trading leave Bitcoin exposed to a weekend shock below $48,600?",
-  "watch": "Friday's US spot Bitcoin ETF flow figures for Thursday, and any Iran news over the holiday; next 🔴 event is US CPI on Wed 13 Jan at 13:30 UK."
+  "changed": "Little has moved since the evening edition. Bitcoin stayed between about $49,000 and $49,700 through the New Year, no new Iran decision was reported, and the mood eases from risk-off to calm while US and UK markets are shut.",
+  "question": "Does Bitcoin's close run along its realised price near $49,400 hold through the long holiday weekend, with US markets shut until Monday and Iran still unresolved?",
+  "watch": "US spot Bitcoin ETF flows for 31 December when issuers report, and any Iran headlines over the weekend; next 🔴 event is US CPI on Wed 13 Jan at 13:30 UK."
  },
  "lead": {
-  "headline": "Wall Street ends 2026 lower as Bitcoin clings to $49,000",
-  "standfirst": "US stocks closed the year's final session down nearly 1% as oil and bond yields rose on Iran strike fears. Bitcoin stopped sliding but stayed below $50,000.",
+  "headline": "Bitcoin enters 2027 quietly, pinned just below $49,500",
+  "standfirst": "A calm New Year's night left Bitcoin close to where 2026 ended, as holiday-thinned markets waited on Iran and fresh ETF data.",
   "body": [
-   "US stocks fell on the last trading day of 2026. The S&P 500 closed down 0.88% at 7,266.93, the Dow lost 447 points to 49,515.09 and the Nasdaq dropped 0.93%, according to Invezz. All three still ended the year higher, though with their smallest gains since 2022.",
-   "The pressure came from oil and bonds. Brent crude rose about 7% after reports that the White House was weighing new strikes on Iran, and the 10-year Treasury yield reached 5.18% in morning trade, up from 5.06% on Wednesday, AP reported.",
-   "Bitcoin steadied after the afternoon sell-off. It traded at about $49,400 on Kraken at 21:30 UK, little changed from the afternoon edition, after a low of about $48,640. Cointelegraph said it fell 15% in December and about 42% over the year; The Block put the yearly fall nearer 50%.",
-   "ZEC outperformed again, rising about 4% in the evening to roughly $1,053 on Kraken, near the day's high of $1,077.",
-   "In the privacy corner, Ethereum Foundation researcher Justin Drake urged users to withdraw about $500 million from Tornado Cash, RAILGUN and the first Privacy Pools, saying the BN254 curve they rely on could be broken within days or weeks. He said it was his personal view and offered no public proof, Cointelegraph reported.",
-   "US and UK markets are closed on New Year's Day. The next scheduled 🔴 event is US inflation data on 13 January."
+   "Bitcoin began 2027 in a tight range, trading between about $49,040 and $49,670 on Kraken overnight and standing near $49,300 at 06:30 UK time, little changed from the evening edition.",
+   "The price was still about 4% below a day earlier, when it briefly rose above $51,000, crypto.news reported. It said about $102.5 million of Bitcoin futures positions were liquidated in the 24 hours to 05:06 UTC, 88% of them bets on a rise, according to CoinGlass data.",
+   "The backdrop was unchanged. President Trump told Axios he had made no decision on renewed strikes on Iran, crypto.news reported, after Brent crude rose 7.1% to $90.33 a barrel. The US 10-year Treasury yield ended 2026 near 5.21%, its first annual close above 5% since 2001, the outlet said.",
+   "Fund flows offered little direction. US spot Bitcoin ETFs took in a net $53.2 million on 30 December, with Fidelity's FBTC adding $56.7 million and BlackRock's IBIT losing $8.7 million, The Crypto Times reported, citing Farside data. Figures for 31 December had not yet been posted.",
+   "ZEC eased about 3% to around $1,020 on Kraken after its evening rally. US and UK markets are closed on Friday, and Wall Street does not reopen until Monday."
   ]
  },
- "headline": "US stocks ended 2026 nearly 1% lower on Iran-driven oil and yield gains, while Bitcoin steadied near $49,400. ZEC rose about 4% to $1,053.",
- "spoken": "Cryptonaire Post, evening edition, New Year's Eve. Wall Street closed the year lower, with the S and P five hundred down just under one percent, as oil and bond yields rose on fears of new US strikes on Iran. Bitcoin stopped falling and sat near forty nine thousand four hundred dollars at half past nine, after dipping to about forty eight thousand six hundred. Zcash rose about four percent to around one thousand and fifty dollars. An Ethereum researcher urged users to pull about five hundred million dollars from older privacy protocols over cryptography fears. Markets are closed tomorrow. The next big event is US inflation on the thirteenth of January at half past one. Happy New Year. Information only, not advice.",
+ "headline": "A quiet New Year's night: Bitcoin held near $49,300, little changed since the evening edition, as long liquidations continued and Iran stayed undecided. ZEC eased about 3% to $1,020.",
+ "spoken": "Cryptonaire Post, morning edition, New Year's Day. A quiet night. Bitcoin held in a narrow band overnight and was about forty-nine thousand three hundred dollars at half past six UK time, almost unchanged since last night. Around one hundred million dollars of Bitcoin futures were liquidated over the past day, mostly bets on a rise. There was no new decision on Iran, and oil stays near ninety dollars. ETF flows for the thirtieth were a small inflow of about fifty three million dollars. Zcash eased about three percent to around one thousand and twenty dollars. US and UK markets are closed today. The next big event is US inflation on Wednesday the thirteenth at half past one. Information only, not advice.",
  "stories": [
   {
    "section": "BTC",
    "impact": "🔴",
    "confidence": "High",
-   "date": "2026-12-31",
-   "status": "Developing",
-   "title": "Bitcoin steadies near $49,400 after the afternoon slide",
-   "why": "Bitcoin was about $49,400 on Kraken at 21:30 UK, little changed from about $49,300 at the afternoon edition, after a day low near $48,640 and a high near $51,670. New evidence: the sell-off paused through the US close rather than extending. Cointelegraph said Bitcoin fell 15% in December, with a December low of $40,800 per CoinGlass.",
-   "caveat": "Full-year figures differ: Cointelegraph put Bitcoin about 42% down in 2026, The Block said about 50% down year to date.",
+   "date": "2027-01-01",
+   "status": "No material change",
+   "title": "Bitcoin holds a tight overnight range near $49,300",
+   "why": "Bitcoin traded between about $49,040 and $49,670 on Kraken overnight and was near $49,300 at 06:30 UK, against about $49,400 at the evening edition. New evidence: the sell-off from Thursday's high above $51,000 did not resume, but nor did buyers return; crypto.news put the 24-hour fall at about 4%.",
    "note": {
-    "horizon": "swing",
-    "read": "Bitcoin held up better than stocks into the close, which Glassnode called relative strength earlier in the day, but it remains below $50,000 with yields high.",
-    "alt": "Holiday liquidity is thin, so the calm may simply reflect few sellers and buyers rather than real support.",
-    "change": "A move back above about $51,600, the day's high, or a break below about $48,600, the day's low."
+    "horizon": "intraday",
+    "read": "Thin holiday trade is holding Bitcoin in place rather than signalling a new direction.",
+    "alt": "The calm may reflect absent US traders, so moves could come in a rush when the US session returns on Monday.",
+    "change": "A break below Thursday's low near $48,640 or back above $51,000."
    },
    "sources": [
     {
@@ -47,38 +45,71 @@
      "url": "https://www.kraken.com/prices/bitcoin"
     },
     {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session"
-    },
-    {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332"
+     "name": "crypto.news",
+     "url": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
     }
    ]
   },
   {
-   "section": "Markets",
+   "section": "BTC",
    "impact": "🟠",
    "confidence": "Medium",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "status": "Developing",
-   "title": "Wall Street closes 2026 lower on Iran-driven oil and yield jump",
-   "why": "The S&P 500 closed down 0.88% at 7,266.93, the Dow fell 447 points to 49,515.09 and the Nasdaq fell 0.93% to 24,499.64, Invezz reported; all three gained for the year, the smallest gains since 2022. AP said Brent rose 6.6% to $89.89 and the 10-year yield reached 5.18% in morning trade. New evidence: losses held through the close, so the risk-off tone carries into the holiday.",
-   "caveat": "Closing figures come from one outlet; AP's latest version gave morning figures only. The afternoon edition's 5.20% 10-year yield was CoinDesk's figure.",
+   "title": "Long bets keep getting flushed out",
+   "why": "About $102.5 million of Bitcoin futures were liquidated in the 24 hours to 05:06 UTC, $90.1 million of them longs, crypto.news reported citing CoinGlass, after nearly $343 million of mostly short liquidations on 31 December. New evidence: the squeeze flipped from shorts to longs as the price faded.",
+   "caveat": "The Crypto Times, also citing CoinGlass, gave about $105 million for Bitcoin over a slightly different window.",
    "note": {
-    "horizon": "swing",
-    "read": "Higher yields and oil are the main headwind for Bitcoin, more than anything crypto-specific.",
-    "alt": "Year-end rebalancing and thin volume may have exaggerated the last-day fall.",
-    "change": "Yields falling back below about 5.05%, or Iran tension easing."
+    "horizon": "intraday",
+    "read": "Leverage is being washed out on both sides, which tends to calm moves once it is done.",
+    "alt": "Leverage may simply rebuild when liquidity returns, reviving sharp swings.",
+    "change": "A fresh jump in liquidations above $300 million in a day."
    },
    "sources": [
     {
-     "name": "Invezz",
-     "url": "https://invezz.com/news/2026/12/31/dow-jones-closes-447-points-lower-as-wall-street-ends-volatile-2026-on-a-low-note/"
+     "name": "crypto.news",
+     "url": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
     },
     {
-     "name": "AP via KOB 4",
-     "url": "https://www.kob.com/ap-top-news/markets-dip-oil-prices-soar-and-treasury-yields-rise-to-close-out-a-turbulent-2026/"
+     "name": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2027/01/01/bitcoin-enters-2027-near-49k-cryptoquant-projects-99k-price-with-post-quantum-caveat/"
+    }
+   ]
+  },
+  {
+   "section": "Macro",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2027-01-01",
+   "status": "No material change",
+   "title": "No Iran decision yet; oil and yields stay high",
+   "why": "Trump told Axios he had made no decision on renewed Iran strikes, crypto.news reported; Brent rose 7.1% to $90.33 and the 10-year yield closed 2026 near 5.21%, its first annual close above 5% since 2001. Nothing new was reported overnight.",
+   "caveat": "The evening edition, citing AP, gave Brent at $89.89; figures differ by source and time.",
+   "note": {
+    "horizon": "swing",
+    "read": "Higher oil and yields keep pressure on risk assets, Bitcoin included.",
+    "alt": "If strikes do not come, the oil premium could fade quickly and ease that pressure.",
+    "change": "A confirmed strike or a diplomatic opening over the weekend."
+   },
+   "sources": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
+    }
+   ]
+  },
+  {
+   "section": "ETFs",
+   "impact": "🟠",
+   "confidence": "Medium",
+   "date": "2027-01-01",
+   "status": "Developing",
+   "title": "Small ETF inflow on 30 December; year-end figure still due",
+   "why": "US spot Bitcoin ETFs took in a net $53.2 million on 30 December, led by Fidelity's FBTC (+$56.7 million) while BlackRock's IBIT lost $8.7 million, The Crypto Times reported citing Farside. The 31 December figure had not been posted.",
+   "sources": [
+    {
+     "name": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2027/01/01/bitcoin-enters-2027-near-49k-cryptoquant-projects-99k-price-with-post-quantum-caveat/"
     }
    ]
   },
@@ -86,16 +117,10 @@
    "section": "ZEC",
    "impact": "🟠",
    "confidence": "High",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "status": "Developing",
-   "title": "ZEC climbs about 4% in the evening to around $1,053",
-   "why": "ZEC was about $1,053 on Kraken at 21:30 UK, up from about $1,013 at the afternoon edition and near the day's high of $1,077, after opening the day near $973. New evidence: ZEC rose while Bitcoin was flat, extending its outperformance.",
-   "note": {
-    "horizon": "intraday",
-    "read": "ZEC keeps decoupling from Bitcoin on a risk-off day.",
-    "alt": "Small holiday volumes can move ZEC more easily than Bitcoin, so the move may not last.",
-    "change": "A fall back below $1,000 while Bitcoin holds steady."
-   },
+   "title": "ZEC eases about 3% to around $1,020",
+   "why": "ZEC was about $1,020 on Kraken at 06:30 UK, down from about $1,053 at the evening edition and off Thursday's high of $1,077. New evidence: the evening outperformance against Bitcoin partly reversed overnight. No new Zcash network or exchange news was found.",
    "sources": [
     {
      "name": "Kraken",
@@ -105,32 +130,16 @@
   },
   {
    "section": "Protocol",
-   "impact": "🟠",
+   "impact": "🟢",
    "confidence": "Medium",
-   "date": "2026-12-31",
-   "status": "New",
-   "title": "Ethereum researcher urges $500 million out of older privacy protocols",
-   "why": "Justin Drake said pools on the BN254 curve, Tornado Cash, RAILGUN and the first Privacy Pools, could be drained in days or weeks, putting about $500 million at risk; he said it was his personal view without public proof, Cointelegraph reported. Stacks co-founder Muneeb Ali named Zcash's Sapling pool as also needing mitigation, which ties into the open proposal to pause Sapling from 12 January.",
-   "caveat": "Unverified warning from one researcher; RAILGUN, Privacy Pools and OpenZeppelin had not commented.",
+   "date": "2027-01-01",
+   "status": "No material change",
+   "title": "No sign yet of an attack on BN254 privacy pools",
+   "why": "No public proof, drained pool or formal response from RAILGUN or Privacy Pools was found overnight after Justin Drake's warning that about $500 million in older Ethereum privacy protocols was at risk. Still relevant to the privacy-coin debate around ZEC's Sapling pool.",
    "sources": [
     {
      "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk"
-    }
-   ]
-  },
-  {
-   "section": "Policy",
-   "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2026-12-31",
-   "status": "New",
-   "title": "Senator presses Polymarket over bets placed before US strikes on Cuba",
-   "why": "Sen. Richard Blumenthal asked Polymarket what logs it kept on bets from more than 60 new accounts placed before Monday's US strikes on Cuba, The Block reported. He will chair a Senate investigations panel when Democrats take over next week, a sign of tougher scrutiny of crypto platforms in the new Congress.",
-   "sources": [
-    {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102"
+     "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days"
     }
    ]
   },
@@ -140,25 +149,25 @@
    "confidence": "Medium",
    "date": "2026-12-31",
    "status": "New",
-   "title": "Strategy and Coinbase shares fell about 60% in 2026",
-   "why": "Strategy, holding 855,000 BTC, fell over 60% and Coinbase about 60% this year, while miner Riot rose about 20% as miners turned to AI data centres, The Block reported. It shows how hard the Bitcoin bear market hit crypto shares.",
+   "title": "Crypto venture funding fell 40% in 2026",
+   "why": "Crypto firms raised just over $12 billion across 480-plus deals in 2026, against about $20 billion across 1,264 deals in 2025, The Block reported; prediction markets took 27% of funding and Q4 was the weakest quarter at $1.82 billion.",
    "sources": [
     {
      "name": "The Block",
-     "url": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332"
+     "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118"
     }
    ]
   }
  ],
  "explained": {
-  "title": "Why thin holiday trading matters",
+  "title": "Realised price",
   "body": [
-   "Crypto trades every day, but on New Year's Day US and UK stock and bond markets are shut and many large desks are away. With fewer buyers and sellers, a single big order or headline can move the price further than usual, in either direction.",
-   "Moves made in thin markets often get tested once full trading returns, here from Friday 2 January for stocks."
+   "Realised price is the average price at which every Bitcoin last moved on-chain, a rough guide to what holders paid. When the market price sits below it, the average holder is at a loss.",
+   "The Crypto Times, citing CryptoQuant, put Bitcoin's realised price at about $49,400 on 28 December and said Bitcoin had closed below it on 24 of the previous 25 days, which is why today's price near $49,300 is being watched so closely."
   ]
  },
  "investigating": [
-  "Did US spot Bitcoin ETFs see inflows or outflows on the year's last day? Friday's flow data from issuers will answer it.",
+  "Did US spot Bitcoin ETFs see inflows or outflows on 31 December? Issuer and Farside data, expected later today or on Monday, will answer it.",
   "Is Justin Drake's BN254 warning backed by a working attack? A public proof, a drained pool or a response from RAILGUN or Privacy Pools would settle it."
  ],
  "corrections": [],
@@ -172,6 +181,11 @@
    "when": "Sun 3 Jan",
    "impact": "🟢",
    "what": "New US Congress sworn in (CLARITY Act resets)"
+  },
+  {
+   "when": "Mon 4 Jan 14:30 UK",
+   "impact": "🟢",
+   "what": "Wall Street reopens after the holiday"
   },
   {
    "when": "Tue 5 Jan",
@@ -194,5 +208,5 @@
    "what": "US CPI (December)"
   }
  ],
- "id": "2026-12-31-2131"
+ "id": "2027-01-01-0631"
 }
