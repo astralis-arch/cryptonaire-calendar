@@ -1,69 +1,44 @@
 {
- "generated": "2027-01-01T16:31:00Z",
- "mood": "mixed",
+ "generated": "2027-01-01T21:31:00Z",
+ "mood": "risk-off",
  "briefing": {
   "developments": [
-   "Bitcoin dipped to about $48,350 on Kraken during the day, below Thursday's low near $48,640, before recovering to around $49,060 by 16:30 UK.",
-   "US spot Bitcoin ETFs lost a net $32.4 million on 31 December, ending 2026 with $7.29 billion of net outflows, their first losing year, Cointelegraph reported citing Farside data.",
-   "Cross-chain protocol Relay halted services on all chains after a suspected $10.9 million exploit flagged by ZachXBT; Relay said no user funds were at risk."
+   "Bitcoin fell below $48,000 around 21:00 UK, touching about $47,650 on Kraken, a fresh low for the week, and was near $47,900 at 21:30 UK, about 3% lower over 24 hours.",
+   "The Block reported that Democrats take control of the key crypto committees in the new Congress, with Elizabeth Warren at Senate Banking and Maxine Waters at House Financial Services, clouding the stalled CLARITY Act.",
+   "Bitcoin mining difficulty fell 14.6% in 2026, its first annual decline, as miners switched sites to AI data centres, Cointelegraph reported."
   ],
-  "changed": "Slightly weaker than the morning edition. Bitcoin briefly broke below Thursday's low before bouncing, the year-end ETF figure came in as a small outflow, and the mood shifts from calm to mixed. ZEC is firmer at about $1,034.",
-  "question": "Was the dip to $48,350 a holiday-liquidity wobble, or the start of a move away from Bitcoin's realised price near $49,400 once US traders return on Monday?",
-  "watch": "Wall Street reopens on Mon 4 Jan at 14:30 UK with the first ETF flows of 2027; next 🔴 event is US CPI on Wed 13 Jan at 13:30 UK."
+  "changed": "Weaker than the afternoon edition. The afternoon's line in the sand, a move below $48,000, was crossed in the last hour of New Year's Day on thin holiday trade, and the mood moves from mixed to risk-off. No single news trigger has been reported. ZEC slipped to about $1,005.",
+  "question": "Does Bitcoin hold below $48,000 through the weekend, or is this another thin-market false break that reverses before US traders return on Monday?",
+  "watch": "Wall Street reopens Mon 4 Jan at 14:30 UK with the first ETF flows of 2027; next 🔴 event is US CPI on Wed 13 Jan at 13:30 UK."
  },
  "lead": {
-  "headline": "ETFs end 2026 with first annual outflow as Bitcoin dips",
-  "standfirst": "US spot Bitcoin funds lost $7.29 billion over 2026, and Bitcoin briefly slipped to a new low for the week on a thin New Year's Day.",
+  "headline": "Bitcoin slips below $48,000 as New Year's Day ends",
+  "standfirst": "The world's biggest cryptocurrency touched a new low for the week in thin holiday trade, with no single trigger reported.",
   "body": [
-   "US spot Bitcoin exchange-traded funds recorded net outflows of $7.29 billion in 2026, their first calendar year of net withdrawals since launching in January 2024, Cointelegraph reported, citing Farside Investors data.",
-   "The funds took in about $454 million in the first ten months, before a record $6.2 billion left in November and $1.54 billion in December, the outlet calculated. On New Year's Eve a net $32.4 million was withdrawn, including $25.7 million from Fidelity's FBTC and $6.7 million from BlackRock's IBIT.",
-   "Grayscale's GBTC led the annual outflows at $3.29 billion, followed by IBIT at $2.39 billion and FBTC at $2.05 billion, according to the report.",
-   "Bitcoin fell as low as about $48,350 on Kraken on Friday, below Thursday's low near $48,640, before recovering to around $49,060 by 16:30 UK time. Cointelegraph, citing CoinGlass, put 24-hour crypto long liquidations at $182 million as of 13:00 UTC. Bitcoin closed 2026 down 43.6%, the outlet said.",
-   "Economist Mohamed El-Erian warned that January's US jobs, activity and inflation data would be the first test of 2027, Cointelegraph reported. Wall Street is closed until Monday."
+   "Bitcoin fell below $48,000 late on Friday, trading as low as about $47,650 on Kraken shortly after 21:00 UK time, before steadying near $47,900 by 21:30. The price was about 3% lower than 24 hours earlier.",
+   "PANews, citing OKX data, reported the break below $48,000 at about 21:18 UTC. The fall extended a slide that had already taken Bitcoin below Thursday's low earlier in the day.",
+   "No specific catalyst was reported for the late move. Earlier on Friday, Investing.com pointed to expectations of further Federal Reserve rate rises, with CME FedWatch showing a 73.4% chance of a hike in March, and to a rotation of money from crypto into AI stocks.",
+   "The year-end backdrop was weak. US spot Bitcoin ETFs ended 2026 with $7.29 billion of net outflows, their first losing year, Cointelegraph reported, and Bitcoin closed the year down 43.6%.",
+   "Politics may add pressure. The Block reported that Democrats take the chairs of the main crypto committees in the new Congress, including Elizabeth Warren at Senate Banking, which could slow the stalled CLARITY Act. US markets reopen on Monday."
   ]
  },
- "headline": "US spot Bitcoin ETFs ended 2026 with $7.29 billion of net outflows, their first losing year, and Bitcoin briefly dipped to about $48,350 before recovering near $49,000. A suspected $10.9 million exploit halted the Relay bridge.",
- "spoken": "Cryptonaire Post, afternoon edition, New Year's Day. Bitcoin briefly slipped to about forty-eight thousand three hundred and fifty dollars, below Thursday's low, before recovering to around forty-nine thousand at half past four UK time. US spot Bitcoin funds lost about thirty two million dollars on New Year's Eve, ending twenty twenty-six with seven point three billion dollars of outflows, their first losing year. The cross-chain service Relay paused after a suspected eleven million dollar exploit. Zcash is firmer at about one thousand and thirty dollars. Wall Street reopens on Monday afternoon. The next big event is US inflation on Wednesday the thirteenth at half past one. Information only, not advice.",
+ "headline": "Bitcoin broke below $48,000 late on New Year's Day, touching about $47,650 on thin trade with no clear trigger. A Democrat-led Congress takes over the key crypto committees from Sunday.",
+ "spoken": "Cryptonaire Post, evening edition, New Year's Day. Bitcoin slipped below forty-eight thousand dollars just after nine o'clock UK time, touching about forty-seven thousand six hundred and fifty, a new low for the week, and was near forty-seven thousand nine hundred at half past nine. No single trigger has been reported, and holiday trade is thin. The new US Congress puts crypto sceptics Elizabeth Warren and Maxine Waters in charge of the key committees. Zcash eased to about one thousand dollars. Wall Street reopens on Monday afternoon. The next big event is US inflation on Wednesday the thirteenth at half past one. Information only, not advice.",
  "stories": [
-  {
-   "section": "ETFs",
-   "impact": "🔴",
-   "confidence": "Medium",
-   "date": "2027-01-01",
-   "status": "Outlook changed",
-   "title": "Bitcoin ETFs post first annual net outflow: $7.29 billion",
-   "why": "A net $32.4 million left US spot Bitcoin ETFs on 31 December (FBTC -$25.7 million, IBIT -$6.7 million), taking 2026 to $7.29 billion of net outflows, Cointelegraph reported citing Farside. New evidence: the morning's small 30 December inflow did not carry into year-end, and November's record $6.2 billion exit dominated the year.",
-   "caveat": "Cointelegraph also said the last week of 2026 had about $155.9 million of net inflows; weekly and annual totals depend on the calculation.",
-   "note": {
-    "horizon": "swing",
-    "read": "Institutional demand, a key prop in 2024 and 2025, turned into a headwind in late 2026 and has not yet come back.",
-    "alt": "Year-end outflows may partly be tax and rebalancing moves that reverse in January.",
-    "change": "Several days of net inflows once US markets reopen on Monday."
-   },
-   "sources": [
-    {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales"
-    },
-    {
-     "name": "Farside Investors",
-     "url": "https://farside.co.uk/btc/"
-    }
-   ]
-  },
   {
    "section": "BTC",
    "impact": "🔴",
    "confidence": "High",
    "date": "2027-01-01",
    "status": "Outlook changed",
-   "title": "Bitcoin dips below Thursday's low, then bounces to $49,000",
-   "why": "Bitcoin traded as low as about $48,350 on Kraken on Friday, below Thursday's low near $48,640, and was about $49,060 at 16:30 UK, against about $49,300 at the morning edition. Cointelegraph, citing CoinGlass, put 24-hour crypto long liquidations at $182 million by 13:00 UTC.",
+   "title": "Bitcoin breaks below $48,000 in late holiday trade",
+   "why": "Bitcoin fell from about $49,060 at the afternoon edition to a low near $47,650 on Kraken after 21:00 UK, and was about $47,900 at 21:30 UK, down about 3% over 24 hours. PANews, citing OKX, reported the break of $48,000 at 21:18 UTC. New evidence: the afternoon's stated trigger, a move below $48,000, has now been hit.",
+   "caveat": "Intraday; a daily close, not a wick, is the usual test. No liquidation figure for the late move was confirmed at publication.",
    "note": {
-    "horizon": "intraday",
-    "read": "The morning's stated trigger, a break below Thursday's low, was hit but not held, so the range has widened rather than broken.",
-    "alt": "Thin holiday trade can produce false breaks; the real test comes when US liquidity returns.",
-    "change": "A daily close below $48,000 or a recovery above $50,000."
+    "horizon": "swing",
+    "read": "Bitcoin is now trading about $1,500 below its realised price near $49,400, so the average holder is under water, which can add selling pressure.",
+    "alt": "Very thin New Year's Day liquidity can exaggerate moves; weekend trade may reverse it before US markets reopen.",
+    "change": "A recovery back above $49,000, or net ETF inflows on Monday, would weaken the bearish read; a close below $47,000 would strengthen it."
    },
    "sources": [
     {
@@ -71,23 +46,37 @@
      "url": "https://www.kraken.com/prices/bitcoin"
     },
     {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks"
+     "name": "PANews",
+     "url": "https://panews.io/articles/01a2d31d-e782-7247-9267-bbce92cc9d07"
+    },
+    {
+     "name": "Investing.com via Yahoo Finance",
+     "url": "https://ca.finance.yahoo.com/news/bitcoin-pinned-below-50k-2027-092413332.html"
     }
    ]
   },
   {
-   "section": "DeFi",
+   "section": "Policy",
    "impact": "🟠",
    "confidence": "Medium",
    "date": "2027-01-01",
    "status": "New",
-   "title": "Relay bridge halts all chains after suspected $10.9 million exploit",
-   "why": "Cross-chain protocol Relay suspended services on every supported blockchain after ZachXBT said it may have lost about $10.9 million on EVM chains, Cointelegraph reported. Relay said no user funds were at risk, it had found the source and was working on a fix, with no timeline to restart.",
+   "title": "Warren and Waters take over crypto committees in new Congress",
+   "why": "Democrats control both chambers from Sunday. Elizabeth Warren is set to chair Senate Banking, Maxine Waters House Financial Services, and Sherrod Brown is expected at Senate Agriculture, The Block reported. The CLARITY Act passed the House but stalled in the Senate; several Democrats say ethics concerns over Trump family crypto interests must come first, with no timeline.",
+   "note": {
+    "horizon": "longer",
+    "read": "Market-structure legislation, once seen as a 2026 tailwind, now looks slower and more conditional.",
+    "alt": "Some Democrats still see a path for a deal, and tax legislation could move.",
+    "change": "A bipartisan CLARITY markup date, or hearings that subpoena SEC and CFTC chairs."
+   },
    "sources": [
     {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit"
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces"
     }
    ]
   },
@@ -97,12 +86,47 @@
    "confidence": "Medium",
    "date": "2027-01-01",
    "status": "Developing",
-   "title": "El-Erian flags January data as 2027's first big test",
-   "why": "Mohamed El-Erian said 2026's macro uncertainties would return, naming January's US jobs, activity and inflation data as the first test, Cointelegraph reported; it also cited Fed December minutes showing almost all policymakers expected further rate hikes. No new Iran decision was reported today.",
+   "title": "Rate-hike bets and a Canada tariff rise frame the new year",
+   "why": "CME FedWatch showed a 73.4% chance of a Fed hike to 4.75% in March, Investing.com reported. Separately, the White House raised the US tariff on Canadian cars and key parts to 35% on New Year's Eve; Bitcoin barely reacted, CryptoTicker said. New evidence: no fresh macro trigger was reported for the late fall.",
+   "sources": [
+    {
+     "name": "Investing.com via Yahoo Finance",
+     "url": "https://ca.finance.yahoo.com/news/bitcoin-pinned-below-50k-2027-092413332.html"
+    },
+    {
+     "name": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-market-january-1-2027/"
+    }
+   ]
+  },
+  {
+   "section": "BTC",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2027-01-01",
+   "status": "New",
+   "title": "Mining difficulty posts first annual fall, down 14.6%",
+   "why": "Difficulty fell 14.6% in 2026 and hashrate about 12%, to a seven-day average of 938.4 EH/s, as miners converted sites to AI data centres, Cointelegraph reported. The next adjustment is due around 8 January.",
    "sources": [
     {
      "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks"
+     "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry"
+    }
+   ]
+  },
+  {
+   "section": "Whales",
+   "impact": "🟢",
+   "confidence": "Medium",
+   "date": "2027-01-01",
+   "status": "New",
+   "title": "Old coins woke up in 2026, but few reached exchanges",
+   "why": "About 43,079 BTC dormant for seven years or more moved during December, Decrypt reported citing Kairos Research, which found only 9.7% of reactivated coins reached identified exchange wallets. The roughly 1.1 million BTC attributed to Satoshi had not moved as of 28 December, per Glassnode.",
+   "caveat": "Movement is not proof of sale.",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026"
     }
    ]
   },
@@ -112,43 +136,29 @@
    "confidence": "High",
    "date": "2027-01-01",
    "status": "Developing",
-   "title": "ZEC recovers to about $1,034 after a wide day",
-   "why": "ZEC traded between about $973 and $1,065 on Kraken over 24 hours and was about $1,034 at 16:30 UK, up from about $1,020 at the morning edition. No new Zcash network or exchange news; forum activity was grant applications and year-end reports.",
+   "title": "ZEC eases to about $1,005; NU8 still has no mainnet date",
+   "why": "ZEC was about $1,005 on Kraken at 21:30 UK, down from about $1,034 at the afternoon edition, in a 24-hour range of $973 to $1,056. The Zcash Foundation's NU8 update says the upgrade is live on testnet only and the mainnet activation height is not yet set.",
    "sources": [
     {
      "name": "Kraken",
      "url": "https://www.kraken.com/prices/zcash"
-    }
-   ]
-  },
-  {
-   "section": "Protocol",
-   "impact": "🟢",
-   "confidence": "Medium",
-   "date": "2027-01-01",
-   "status": "New",
-   "title": "Quantum exposure guide and first Optech of 2027",
-   "why": "Decrypt published a guide to checking whether Bitcoin addresses have exposed public keys, a concern in the quantum debate, and Bitcoin Optech issued newsletter #437. Background only; no change to Bitcoin's rules.",
-   "sources": [
-    {
-     "name": "Decrypt",
-     "url": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check"
     },
     {
-     "name": "Bitcoin Optech",
-     "url": "https://bitcoinops.org/en/newsletters/2027/01/01/"
+     "name": "Zcash Foundation",
+     "url": "https://zfnd.org/nu8-update/"
     }
    ]
   }
  ],
  "explained": {
-  "title": "Why ETF flows matter for Bitcoin",
+  "title": "Realised price",
   "body": [
-   "A spot Bitcoin ETF holds real Bitcoin. When investors put in more money than they take out, the fund has to buy coins; net outflows mean it sells, or at least stops buying.",
-   "That is why the 2026 total of $7.29 billion out matters: a big, steady buyer of 2024 and 2025 became a seller, mostly in November and December."
+   "Realised price is the average price at which every Bitcoin last moved on-chain, a rough guide to what the typical holder paid. It sits near $49,400.",
+   "When the market price falls below it, the average holder is at a loss. Historically that has coincided with deep bear-market phases, but it is a description of the market, not a signal on its own."
   ]
  },
  "investigating": [
+  "Was the late fall driven by forced selling? Exchange liquidation data for 21:00 to 22:00 UK will show it.",
   "Do ETF outflows continue into January? Farside daily flows from Mon 4 Jan will answer it.",
   "Was Relay's loss contained as it says? A post-mortem and a restart of services would settle it."
  ],
@@ -180,10 +190,15 @@
    "what": "US jobs report (December)"
   },
   {
+   "when": "Fri 8 Jan (approx.)",
+   "impact": "🟢",
+   "what": "Bitcoin mining difficulty adjustment"
+  },
+  {
    "when": "Wed 13 Jan 13:30 UK",
    "impact": "🔴",
    "what": "US CPI (December)"
   }
  ],
- "id": "2027-01-01-1631"
+ "id": "2027-01-01-2131"
 }
