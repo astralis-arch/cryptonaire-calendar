@@ -1,5 +1,25 @@
 [
 {
+"id": "bcf770d8f2f145a6",
+"title": "Grant Application - Shielded Receipts: Acceptance-Locked Payment Requests for Zcash Freelance Work",
+"link": "https://forum.zcashcommunity.com/t/grant-application-shielded-receipts-acceptance-locked-payment-requests-for-zcash-freelance-work/60722",
+"published": "2027-01-01T13:19:50Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2027-01-01T13:37:09Z"
+},
+{
+"id": "821d501ee794bd21",
+"title": "Global Ambassador Elzz December 2026 Report",
+"link": "https://forum.zcashcommunity.com/t/global-ambassador-elzz-december-2026-report/60721",
+"published": "2027-01-01T13:14:17Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2027-01-01T13:37:09Z"
+},
+{
 "id": "36c9fa96150d7d99",
 "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
 "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -2550,16 +2570,6 @@
 "first_seen": "2026-12-25T13:37:26Z"
 },
 {
-"id": "1ae0f10615a2a95c",
-"title": "The SEC is breaking down the barriers between Wall Street and crypto",
-"link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
-"published": "2026-12-25T13:00:00Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-25T13:07:17Z"
-},
-{
 "id": "e2d794d2b2de7a85",
 "title": "Grant Application - ZecBelajar: Bahasa Indonesia Shielded Zcash Onboarding Kit",
 "link": "https://forum.zcashcommunity.com/t/grant-application-zecbelajar-bahasa-indonesia-shielded-zcash-onboarding-kit/60508",
@@ -2968,36 +2978,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-25T15:37:24Z"
-},
-{
-"id": "4cf266a36a417c3a",
-"title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-"link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-"published": "2026-12-18T11:40:30Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-25T13:07:17Z"
-},
-{
-"id": "60fcd7f64405f6ee",
-"title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
-"link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
-"published": "2026-12-18T10:31:02Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-25T13:07:17Z"
-},
-{
-"id": "a947d1f9076ae9d8",
-"title": "Bitcoin Optech Newsletter #436: 2026 Year-in-Review Special",
-"link": "https://bitcoinops.org/en/newsletters/2026/12/18/",
-"published": "2026-12-18T00:00:00Z",
-"source": "Bitcoin Optech",
-"desk": "Protocol",
-"kind": "protocol",
-"first_seen": "2026-12-25T13:07:17Z"
 },
 {
 "id": "b4314e635f408fe8",
