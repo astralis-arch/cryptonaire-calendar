@@ -1,5 +1,25 @@
 [
 {
+"id": "0f36f1904f14e41b",
+"title": "Prediction market mania: Where do they go from here?",
+"link": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
+"published": "2027-01-01T15:01:02Z",
+"source": "The Block",
+"desk": null,
+"kind": "news",
+"first_seen": "2027-01-01T15:07:11Z"
+},
+{
+"id": "64601f1069c5a2de",
+"title": "Grant Application – fanOS Zcash Creator Payments Toolkit ($25,000)",
+"link": "https://forum.zcashcommunity.com/t/grant-application-fanos-zcash-creator-payments-toolkit-25-000/60727",
+"published": "2027-01-01T14:55:30Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2027-01-01T15:07:11Z"
+},
+{
 "id": "d8c6a550ba846f72",
 "title": "Who is omega wolf?",
 "link": "https://forum.zcashcommunity.com/t/who-is-omega-wolf/60725",
@@ -2558,26 +2578,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-25T15:07:13Z"
-},
-{
-"id": "51ff8c4107c245ef",
-"title": "Coinbase exploited for more than $80 million through deposit-processing bug",
-"link": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
-"published": "2026-12-25T14:24:30Z",
-"source": "CoinDesk",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-25T14:37:28Z"
-},
-{
-"id": "b94098efbe6d7998",
-"title": "Bitcoin: The Fed Stole Christmas",
-"link": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
-"published": "2026-12-25T14:00:05Z",
-"source": "Bitcoin Magazine",
-"desk": "BTC",
-"kind": "news",
-"first_seen": "2026-12-25T14:37:28Z"
 },
 {
 "id": "e2d794d2b2de7a85",
