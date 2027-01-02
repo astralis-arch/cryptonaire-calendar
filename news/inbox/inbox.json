@@ -1,5 +1,25 @@
 [
 {
+"id": "a8b4e76fdd19d6ef",
+"title": "Iran’s largest crypto exchange paused withdrawals as U.S. and Israel launched airstrikes",
+"link": "https://www.coindesk.com/business/2027/01/02/iran-s-largest-crypto-exchange-freezes-withdrawals-just-as-users-may-need-them-most",
+"published": "2027-01-02T16:04:43Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2027-01-02T16:07:29Z"
+},
+{
+"id": "5aefec83d9ef0fca",
+"title": "Post-Quantum Crypto 101: What Every Holder Should Know Heading Into 2027",
+"link": "https://decrypt.co/385851/post-quantum-crypto-101-what-every-holder-should-know-2027",
+"published": "2027-01-02T16:01:04Z",
+"source": "Decrypt",
+"desk": null,
+"kind": "news",
+"first_seen": "2027-01-02T16:07:29Z"
+},
+{
 "id": "1e74ce60490bd8aa",
 "title": "Grant Application - Backup and recovery for post-quantum multisig groups (ZIP 48)",
 "link": "https://forum.zcashcommunity.com/t/grant-application-backup-and-recovery-for-post-quantum-multisig-groups-zip-48/60755",
@@ -2678,16 +2698,6 @@
 "desk": null,
 "kind": "news",
 "first_seen": "2026-12-26T17:37:12Z"
-},
-{
-"id": "b053fa9920d80877",
-"title": "Grant Application - Zallet: Spending from Imported and Migrated Sapling Keys",
-"link": "https://forum.zcashcommunity.com/t/grant-application-zallet-spending-from-imported-and-migrated-sapling-keys/60562",
-"published": "2026-12-26T15:32:31Z",
-"source": "Zcash Community Forum",
-"desk": "ZEC",
-"kind": "community",
-"first_seen": "2026-12-26T15:37:27Z"
 },
 {
 "id": "e2d794d2b2de7a85",
