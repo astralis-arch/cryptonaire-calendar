@@ -1,5 +1,15 @@
 [
 {
+"id": "1e74ce60490bd8aa",
+"title": "Grant Application - Backup and recovery for post-quantum multisig groups (ZIP 48)",
+"link": "https://forum.zcashcommunity.com/t/grant-application-backup-and-recovery-for-post-quantum-multisig-groups-zip-48/60755",
+"published": "2027-01-02T15:18:45Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2027-01-02T15:37:10Z"
+},
+{
 "id": "7e4d56414252c0df",
 "title": "Draft Spec & Conformance Vectors: Post-Quantum Signed Message Format (ZPM0) for ZIP 273 / ZIP 48",
 "link": "https://forum.zcashcommunity.com/t/draft-spec-conformance-vectors-post-quantum-signed-message-format-zpm0-for-zip-273-zip-48/60754",
@@ -2678,16 +2688,6 @@
 "desk": "ZEC",
 "kind": "community",
 "first_seen": "2026-12-26T15:37:27Z"
-},
-{
-"id": "0bca2d5df23aba61",
-"title": "Every AI Tool You Need in 2027",
-"link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
-"published": "2026-12-26T15:01:03Z",
-"source": "Decrypt",
-"desk": null,
-"kind": "news",
-"first_seen": "2026-12-26T15:07:13Z"
 },
 {
 "id": "e2d794d2b2de7a85",
