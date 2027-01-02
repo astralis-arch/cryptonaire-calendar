@@ -1,5 +1,25 @@
 [
 {
+"id": "702a25342c0dc531",
+"title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+"link": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+"published": "2027-01-02T02:25:08Z",
+"source": "CoinDesk",
+"desk": null,
+"kind": "news",
+"first_seen": "2027-01-02T02:37:10Z"
+},
+{
+"id": "b871ea0bdbc39376",
+"title": "Grant Application - libzcashbonsai a reusable C99 Bonsai library",
+"link": "https://forum.zcashcommunity.com/t/grant-application-libzcashbonsai-a-reusable-c99-bonsai-library/60745",
+"published": "2027-01-02T02:22:21Z",
+"source": "Zcash Community Forum",
+"desk": "ZEC",
+"kind": "community",
+"first_seen": "2027-01-02T02:37:10Z"
+},
+{
 "id": "90946eb3770c6ed3",
 "title": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
 "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran",
@@ -3508,6 +3528,16 @@
 "desk": "Protocol",
 "kind": "protocol",
 "first_seen": "2026-12-30T15:37:15Z"
+},
+{
+"id": "137217fbade893d4",
+"title": "Federal Reserve announces College Fed Challenge winners",
+"link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+"published": "2026-11-20T21:15:00Z",
+"source": "Federal Reserve (press)",
+"desk": "Macro",
+"kind": "official",
+"first_seen": "2027-01-02T02:37:10Z"
 },
 {
 "id": "da9cc5ebd5f30535",
